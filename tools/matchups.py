@@ -30,6 +30,9 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
 CK = REPO / "checkpoints" / "C_1v1"
+# Live output goes to an untracked dir (not touched by other agents' `git add` + `pull --autostash`,
+# which dropped 15 appended lines once); finished runs are appended to CK and the live file removed.
+LIVE = REPO / ".c_run_C"
 CAND = REPO / "data" / "candidates.json"
 OUT = REPO / "data" / "matchups_1v1.parquet"
 SEED_START = 300000  # inside the search-seed range 0..999,999, shared by every cell (CRN)
@@ -74,7 +77,7 @@ def cell_key(s: Dict, o: Dict, n: int, seed_start: int, engine: str) -> str:
 
 def done_cells() -> set:
     keys = set()
-    for fp in glob.glob(str(CK / "*.jsonl")):
+    for fp in glob.glob(str(CK / "*.jsonl")) + glob.glob(str(LIVE / "*.jsonl")):
         with open(fp) as f:
             for line in f:
                 try:
@@ -131,7 +134,8 @@ def cmd_run(a):
     if a.dry:
         return
     CK.mkdir(parents=True, exist_ok=True)
-    out = CK / f"{a.tag}_s{i}of{k}.jsonl"
+    LIVE.mkdir(parents=True, exist_ok=True)
+    out = LIVE / f"{a.tag}_s{i}of{k}.jsonl"
     t0 = time.time()
     last = t0
 
@@ -152,13 +156,25 @@ def cmd_run(a):
         with Pool(a.workers) as pool:
             for c, row in enumerate(pool.imap_unordered(run_cell, todo, chunksize=4), 1):
                 emit(row, c)
+    if out.is_file():
+        good = []
+        with open(out) as f:
+            for line in f:
+                try:
+                    json.loads(line)
+                    good.append(line if line.endswith("\n") else line + "\n")
+                except json.JSONDecodeError:
+                    pass
+        with open(CK / out.name, "a") as f:
+            f.writelines(good)
+        out.unlink()
     print(f"done {len(todo)} cells in {time.time() - t0:.0f}s", flush=True)
 
 
 def load_table():
     import pandas as pd
     rows = {}
-    for fp in sorted(glob.glob(str(CK / "*.jsonl"))):
+    for fp in sorted(glob.glob(str(CK / "*.jsonl")) + glob.glob(str(LIVE / "*.jsonl"))):
         with open(fp) as f:
             for line in f:
                 try:
@@ -308,7 +324,7 @@ if __name__ == "__main__":
     b = sub.add_parser("build")
     b.set_defaults(func=cmd_build)
     rp = sub.add_parser("report")
-    rp.add_argument("--engine", default="vendor")
+    rp.add_argument("--engine", default="fast")
     rp.set_defaults(func=cmd_report)
     a = ap.parse_args()
     a.func(a)

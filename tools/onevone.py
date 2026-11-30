@@ -56,11 +56,11 @@ def load_engine(engine: str = "vendor") -> Dict[str, Any]:
         from engine.baseline_policy import choose_move, _get_data
         ns = {"Battle": Battle, "CynthiaBot": CynthiaBot, "choose_move": choose_move, "data": _get_data()}
     elif engine == "fast":
-        import fastsim  # type: ignore  # Agent A's package; see fastsim/README.md
-        ns = fastsim.onevone_api() if hasattr(fastsim, "onevone_api") else {
-            "Battle": fastsim.Battle, "CynthiaBot": fastsim.CynthiaBot,
-            "choose_move": fastsim.baseline_choose_move, "data": fastsim.get_data(),
-        }
+        # Agent A's behavior-identical copy (fastsim/README.md); reads data from vendor/sim by absolute path
+        from fastsim.battle import Battle as FBattle
+        from fastsim.cynthia import CynthiaBot as FBot
+        from fastsim.baseline_policy import choose_move as fchoose, _get_data as fdata
+        ns = {"Battle": FBattle, "CynthiaBot": FBot, "choose_move": fchoose, "data": fdata()}
     else:
         raise ValueError(f"unknown engine {engine!r}")
     _ENGINE[engine] = ns
