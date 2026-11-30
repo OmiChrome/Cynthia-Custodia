@@ -1,0 +1,86 @@
+{
+  "variant": "t3_dpp_ou_offense_d1",
+  "archetype": "dpp_ou_offense",
+  "description": "DPP OU hyper offense: Garchomp/Metagross/Latias/Infernape/Jolteon/Weavile",
+  "team": [
+    {
+      "species": "garchomp",
+      "moves": [
+        "earthquake",
+        "dragon-claw",
+        "stone-edge",
+        "fire-fang"
+      ]
+    },
+    {
+      "species": "metagross",
+      "moves": [
+        "meteor-mash",
+        "earthquake",
+        "zen-headbutt",
+        "bullet-punch"
+      ]
+    },
+    {
+      "species": "latias",
+      "moves": [
+        "dragon-pulse",
+        "psychic",
+        "surf",
+        "thunderbolt"
+      ]
+    },
+    {
+      "species": "infernape",
+      "moves": [
+        "flare-blitz",
+        "mach-punch",
+        "stone-edge",
+        "earthquake"
+      ]
+    },
+    {
+      "species": "jolteon",
+      "moves": [
+        "thunderbolt",
+        "shadow-ball",
+        "signal-beam",
+        "quick-attack"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "night-slash",
+        "ice-punch",
+        "brick-break",
+        "quick-attack"
+      ]
+    }
+  ],
+  "shuffle_lead": true,
+  "level": 6,
+  "style": "patient",
+  "search_depth": 1,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 2.07,
+  "danger_threshold": 0.59,
+  "weak_offense_threshold": 0.59,
+  "aggression": 1.09,
+  "status_weight": 1.13,
+  "priority_weight": 1.57,
+  "endgame_closer_weight": 1.38,
+  "stall_penalty": 0.58,
+  "switch_cooldown": 3,
+  "closer_species": "garchomp",
+  "lead_order": [
+    1,
+    4,
+    3,
+    5,
+    0,
+    2
+  ]
+}

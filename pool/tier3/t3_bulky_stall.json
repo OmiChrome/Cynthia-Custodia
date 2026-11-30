@@ -1,0 +1,86 @@
+{
+  "variant": "t3_bulky_stall",
+  "archetype": "bulky_stall",
+  "description": "Bulky waters/stall: Suicune/Vaporeon/Swampert/Milotic/Slowbro/Blissey",
+  "team": [
+    {
+      "species": "suicune",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "extrasensory",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "vaporeon",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "shadow-ball",
+        "signal-beam"
+      ]
+    },
+    {
+      "species": "swampert",
+      "moves": [
+        "earthquake",
+        "waterfall",
+        "ice-punch",
+        "stone-edge"
+      ]
+    },
+    {
+      "species": "milotic",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "dragon-pulse",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "slowbro",
+      "moves": [
+        "surf",
+        "psychic",
+        "fire-blast",
+        "ice-beam"
+      ]
+    },
+    {
+      "species": "blissey",
+      "moves": [
+        "ice-beam",
+        "thunderbolt",
+        "flamethrower",
+        "psychic"
+      ]
+    }
+  ],
+  "shuffle_lead": true,
+  "level": 6,
+  "style": "patient",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 1.63,
+  "danger_threshold": 0.49,
+  "weak_offense_threshold": 0.21,
+  "aggression": 1.0,
+  "status_weight": 1.24,
+  "priority_weight": 1.75,
+  "endgame_closer_weight": 1.36,
+  "stall_penalty": 0.6,
+  "switch_cooldown": 5,
+  "closer_species": "swampert",
+  "lead_order": [
+    2,
+    5,
+    0,
+    3,
+    1,
+    4
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "variant": "t3_legend_mixed_d1",
+  "archetype": "legend_mixed",
+  "description": "Sub-uber legendaries: Latias/Cresselia/Heatran/Suicune/Zapdos/Shaymin",
+  "team": [
+    {
+      "species": "latias",
+      "moves": [
+        "dragon-pulse",
+        "psychic",
+        "surf",
+        "thunderbolt"
+      ]
+    },
+    {
+      "species": "cresselia",
+      "moves": [
+        "psychic",
+        "ice-beam",
+        "energy-ball",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "heatran",
+      "moves": [
+        "flamethrower",
+        "earth-power",
+        "flash-cannon",
+        "dragon-pulse"
+      ]
+    },
+    {
+      "species": "suicune",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "extrasensory",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "zapdos",
+      "moves": [
+        "thunderbolt",
+        "heat-wave",
+        "drill-peck",
+        "signal-beam"
+      ]
+    },
+    {
+      "species": "shaymin-land",
+      "moves": [
+        "seed-flare",
+        "earth-power",
+        "psychic",
+        "energy-ball"
+      ]
+    }
+  ],
+  "shuffle_lead": true,
+  "level": 6,
+  "style": "status",
+  "search_depth": 1,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 2.6,
+  "danger_threshold": 0.48,
+  "weak_offense_threshold": 0.34,
+  "aggression": 1.74,
+  "status_weight": 0.76,
+  "priority_weight": 1.51,
+  "endgame_closer_weight": 1.54,
+  "stall_penalty": 0.52,
+  "switch_cooldown": 4,
+  "closer_species": "latias",
+  "lead_order": [
+    4,
+    1,
+    5,
+    0,
+    2,
+    3
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "variant": "t3_fire_electric",
+  "archetype": "fire_electric",
+  "description": "Fire/Electric specials: Magmortar/Electivire/Zapdos/Entei/Raikou/Porygon-Z",
+  "team": [
+    {
+      "species": "magmortar",
+      "moves": [
+        "fire-blast",
+        "thunderbolt",
+        "focus-blast",
+        "psychic"
+      ]
+    },
+    {
+      "species": "electivire",
+      "moves": [
+        "thunderbolt",
+        "earthquake",
+        "fire-punch",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "zapdos",
+      "moves": [
+        "thunderbolt",
+        "heat-wave",
+        "drill-peck",
+        "signal-beam"
+      ]
+    },
+    {
+      "species": "entei",
+      "moves": [
+        "fire-blast",
+        "stone-edge",
+        "extrasensory",
+        "iron-head"
+      ]
+    },
+    {
+      "species": "raikou",
+      "moves": [
+        "thunderbolt",
+        "shadow-ball",
+        "extrasensory",
+        "signal-beam"
+      ]
+    },
+    {
+      "species": "porygon-z",
+      "moves": [
+        "tri-attack",
+        "thunderbolt",
+        "ice-beam",
+        "dark-pulse"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 1,
+  "style": "speed",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 2.15,
+  "danger_threshold": 0.65,
+  "weak_offense_threshold": 0.5,
+  "aggression": 1.43,
+  "status_weight": 1.3,
+  "priority_weight": 1.47,
+  "endgame_closer_weight": 1.4,
+  "stall_penalty": 0.8,
+  "switch_cooldown": 2,
+  "closer_species": "zapdos",
+  "lead_order": [
+    3,
+    0,
+    5,
+    4,
+    2,
+    1
+  ]
+}
