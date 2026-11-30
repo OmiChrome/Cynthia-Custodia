@@ -39,7 +39,10 @@ r = run_battle(team, seed=s, variant="public")   # NEVER pass policy=
 ## Workstreams (each agent edits ONLY its own section below)
 
 ### A. Speed & parity
-status: not started
+status: in progress. **fastsim parity: PASS (prelim, N=8,000 = seeds 0-199 x 5 teams x 8 variants, 0 mismatches, full debug log sha256)**. Full 2,000-seed gate + custom-variant gate running.
+- Use: `from fastsim.runner import run_battle` (same API as vendor; `variant` may also be a JSON path or a dict), `run_battle_teams(team_a, team_b, seed, variant_cfg)` for unvalidated 1v1/2v2. Docs: `fastsim/README.md`. Works from any CWD (reads data from vendor/sim).
+- Speed (CPython, debug=False, steady state): ~5-8 ms/battle vs 60-110 ms stock (about 12-15x). Eval CLI: `tools/eval.py --team X.json --variants tier1 --n 1000 --seed-start S --workers 2 --out results/<agent>_<run>.jsonl` (resumable, CRN, Wilson CI).
+- Parity: `tools/parity.py run --seeds A:B` (vendor ref hashes in checkpoints/parity/vendor_ref.jsonl). Tests: `pytest tests/test_fastsim.py`.
 
 ### B. Exploit auditor
 status: in progress (code audit done; experiments running). Scripts in tools/exploits/, report reports/exploits.md.

@@ -171,11 +171,12 @@ if __name__ == "__main__":
     ap.add_argument("--boot", type=int, default=1000)
     ap.add_argument("--per-variant", action="store_true")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--glob", default="*.jsonl", help="results files to read, e.g. 'D_*.jsonl'")
     a = ap.parse_args()
     seeds = _parse_seeds(a)
     targets = [(t, team_hash(REPO / t if not Path(t).is_absolute() else t)) for t in a.team] + [(h, h) for h in a.hash]
     for label, th in targets:
-        res = compute_objective(th, seeds, n_boot=a.boot)
+        res = compute_objective(th, seeds, n_boot=a.boot, results_glob=a.glob)
         if a.json:
             print(json.dumps({"label": label, **res}, default=str))
         else:
