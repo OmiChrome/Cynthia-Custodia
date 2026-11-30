@@ -4,7 +4,7 @@
   "engine": "vendor/sim",
   "n_legal_species": 458,
   "n_with_sets": 443,
-  "n_kept": 74,
+  "n_kept": 83,
   "pool": [
    {
     "variant": "public",
@@ -217,7 +217,7 @@
    }
   ],
   "duel_score": "deterministic expected-damage 1v1: win -> 1+HP frac left, loss -> -(opp HP frac left); duel_vec is per pool opponent in meta.pool order, duel_score is the weighted mean",
-  "secs": 16.3
+  "secs": 15.2
  },
  "candidates": [
   {
@@ -3952,6 +3952,150 @@
    ]
   },
   {
+   "species": "hippopotas",
+   "cost": 4,
+   "bst": 330,
+   "types": [
+    "ground"
+   ],
+   "generation": 4,
+   "base": {
+    "hp": 68,
+    "atk": 72,
+    "def": 78,
+    "spa": 38,
+    "spd": 42,
+    "spe": 32
+   },
+   "lv50": {
+    "hp": 143,
+    "atk": 92,
+    "def": 98,
+    "spa": 58,
+    "spd": 62,
+    "spe": 52
+   },
+   "n_legal_moves": 16,
+   "has_priority": [],
+   "has_special": [
+    "fissure"
+   ],
+   "sets": [
+    {
+     "name": "hippopotas:pool",
+     "tags": [
+      "pool",
+      "aggr_patient",
+      "special"
+     ],
+     "moves": [
+      "water-pulse",
+      "earthquake",
+      "rock-slide",
+      "fissure"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      -0.617,
+      -1.0,
+      -1.0,
+      -0.077,
+      -1.0,
+      -0.7,
+      -0.671,
+      -0.114,
+      -0.068,
+      -0.452,
+      -0.479,
+      1.11,
+      -0.77,
+      -0.87,
+      -1.0,
+      -0.4,
+      -0.4,
+      -0.7,
+      -0.7
+     ],
+     "duel_score": -0.5651
+    },
+    {
+     "name": "hippopotas:public",
+     "tags": [
+      "public"
+     ],
+     "moves": [
+      "bite",
+      "body-slam",
+      "earthquake",
+      "fissure"
+     ],
+     "rationale": "best vs the public team (Spiritomb..Garchomp)",
+     "duel_vec": [
+      -0.617,
+      -1.0,
+      -1.0,
+      -0.077,
+      -1.0,
+      -0.7,
+      -0.795,
+      -0.114,
+      -0.068,
+      -0.452,
+      -0.479,
+      1.11,
+      -0.839,
+      -0.922,
+      -1.0,
+      -0.4,
+      -0.4,
+      -0.7,
+      -0.7
+     ],
+     "duel_score": -0.5753
+    },
+    {
+     "name": "hippopotas:safe",
+     "tags": [
+      "safe"
+     ],
+     "moves": [
+      "water-pulse",
+      "earth-power",
+      "earthquake",
+      "rock-slide"
+     ],
+     "rationale": "no move <90% accuracy, no recoil, no 5-PP move",
+     "duel_vec": [
+      -0.617,
+      -1.0,
+      -1.0,
+      -0.077,
+      -1.0,
+      -0.707,
+      -0.671,
+      -0.114,
+      -0.068,
+      -0.452,
+      -0.479,
+      1.11,
+      -0.77,
+      -0.87,
+      -1.0,
+      -0.436,
+      -0.423,
+      -0.755,
+      -0.808
+     ],
+     "duel_score": -0.5758
+    }
+   ],
+   "best_score": -0.5651,
+   "protected": [
+    "1v1 rescue: Tier-1 mean 0.174 > best kept at cost<=4; aggressive 0.285 vs 0.179"
+   ],
+   "frontier": []
+  },
+  {
    "species": "houndour",
    "cost": 4,
    "bst": 330,
@@ -5554,6 +5698,186 @@
    "frontier": [
     "vs public/gastrodon"
    ]
+  },
+  {
+   "species": "spheal",
+   "cost": 4,
+   "bst": 290,
+   "types": [
+    "ice",
+    "water"
+   ],
+   "generation": 3,
+   "base": {
+    "hp": 70,
+    "atk": 40,
+    "def": 50,
+    "spa": 55,
+    "spd": 50,
+    "spe": 25
+   },
+   "lv50": {
+    "hp": 145,
+    "atk": 60,
+    "def": 70,
+    "spa": 75,
+    "spd": 70,
+    "spe": 45
+   },
+   "n_legal_moves": 20,
+   "has_priority": [],
+   "has_special": [
+    "fissure",
+    "sheer-cold"
+   ],
+   "sets": [
+    {
+     "name": "spheal:pool",
+     "tags": [
+      "pool",
+      "special"
+     ],
+     "moves": [
+      "aqua-tail",
+      "fissure",
+      "ice-beam",
+      "surf"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      -0.7,
+      -1.0,
+      -0.7,
+      -1.0,
+      -0.4,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -0.7,
+      -1.0,
+      1.254,
+      -0.628,
+      -0.4,
+      -0.4,
+      -0.603,
+      -0.43,
+      -0.694
+     ],
+     "duel_score": -0.6825
+    },
+    {
+     "name": "spheal:public",
+     "tags": [
+      "public"
+     ],
+     "moves": [
+      "aqua-tail",
+      "blizzard",
+      "aurora-beam",
+      "fissure"
+     ],
+     "rationale": "best vs the public team (Spiritomb..Garchomp)",
+     "duel_vec": [
+      -0.7,
+      -1.0,
+      -0.7,
+      -1.0,
+      -0.4,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -0.7,
+      -1.0,
+      1.254,
+      -0.665,
+      -0.4,
+      -0.4,
+      -0.7,
+      -0.499,
+      -0.7
+     ],
+     "duel_score": -0.6913
+    },
+    {
+     "name": "spheal:aggr_patient",
+     "tags": [
+      "aggr_patient"
+     ],
+     "moves": [
+      "aqua-tail",
+      "blizzard",
+      "fissure",
+      "surf"
+     ],
+     "rationale": "best vs aggressive+patient teams",
+     "duel_vec": [
+      -0.7,
+      -1.0,
+      -0.7,
+      -1.0,
+      -0.4,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -0.7,
+      -1.0,
+      1.254,
+      -0.628,
+      -0.4,
+      -0.4,
+      -0.603,
+      -0.43,
+      -0.7
+     ],
+     "duel_score": -0.6828
+    },
+    {
+     "name": "spheal:safe",
+     "tags": [
+      "safe"
+     ],
+     "moves": [
+      "signal-beam",
+      "earthquake",
+      "ice-beam",
+      "surf"
+     ],
+     "rationale": "no move <90% accuracy, no recoil, no 5-PP move",
+     "duel_vec": [
+      -0.701,
+      -1.0,
+      -0.751,
+      -1.0,
+      -0.682,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -0.721,
+      -1.0,
+      1.254,
+      -0.628,
+      -0.669,
+      -0.595,
+      -0.603,
+      -0.43,
+      -0.694
+     ],
+     "duel_score": -0.7277
+    }
+   ],
+   "best_score": -0.6825,
+   "protected": [
+    "1v1 rescue: Tier-1 mean 0.188 > best kept at cost<=4 (0.170)"
+   ],
+   "frontier": []
   },
   {
    "species": "geodude",
@@ -8414,6 +8738,150 @@
    ]
   },
   {
+   "species": "grovyle",
+   "cost": 6,
+   "bst": 405,
+   "types": [
+    "grass"
+   ],
+   "generation": 3,
+   "base": {
+    "hp": 50,
+    "atk": 65,
+    "def": 45,
+    "spa": 85,
+    "spd": 65,
+    "spe": 95
+   },
+   "lv50": {
+    "hp": 125,
+    "atk": 85,
+    "def": 65,
+    "spa": 105,
+    "spd": 85,
+    "spe": 115
+   },
+   "n_legal_moves": 22,
+   "has_priority": [
+    "quick-attack"
+   ],
+   "has_special": [],
+   "sets": [
+    {
+     "name": "grovyle:pool",
+     "tags": [
+      "pool",
+      "public",
+      "safe"
+     ],
+     "moves": [
+      "aerial-ace",
+      "brick-break",
+      "energy-ball",
+      "leaf-blade"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      -0.307,
+      -0.556,
+      2.0,
+      -0.557,
+      1.049,
+      -0.707,
+      -1.0,
+      -1.0,
+      -1.0,
+      -0.471,
+      -0.839,
+      -1.0,
+      -1.0,
+      -0.87,
+      -0.339,
+      -0.218,
+      -0.757,
+      1.43,
+      -0.911
+     ],
+     "duel_score": -0.2708
+    },
+    {
+     "name": "grovyle:aggr_patient",
+     "tags": [
+      "aggr_patient"
+     ],
+     "moves": [
+      "thunder-punch",
+      "x-scissor",
+      "energy-ball",
+      "leaf-blade"
+     ],
+     "rationale": "best vs aggressive+patient teams",
+     "duel_vec": [
+      -0.307,
+      -0.705,
+      2.0,
+      -0.779,
+      1.049,
+      -0.707,
+      -1.0,
+      -1.0,
+      -1.0,
+      -0.471,
+      -0.839,
+      -1.0,
+      -1.0,
+      -0.74,
+      -0.339,
+      -0.146,
+      -0.757,
+      1.43,
+      -0.911
+     ],
+     "duel_score": -0.2902
+    },
+    {
+     "name": "grovyle:priority",
+     "tags": [
+      "priority"
+     ],
+     "moves": [
+      "quick-attack",
+      "brick-break",
+      "energy-ball",
+      "leaf-blade"
+     ],
+     "rationale": "best set containing a priority move",
+     "duel_vec": [
+      -0.307,
+      -0.851,
+      2.0,
+      -0.557,
+      1.049,
+      -0.629,
+      -0.91,
+      -0.886,
+      -0.879,
+      -0.471,
+      -0.839,
+      -1.0,
+      -0.925,
+      -0.87,
+      -0.339,
+      -0.218,
+      -0.757,
+      1.43,
+      -0.911
+     ],
+     "duel_score": -0.2704
+    }
+   ],
+   "best_score": -0.2704,
+   "protected": [
+    "1v1 rescue: cheapest answer to public Milotic (cost 6, P(win) 0.95; cheapest kept is cost 7)"
+   ],
+   "frontier": []
+  },
+  {
    "species": "quagsire",
    "cost": 7,
    "bst": 430,
@@ -10348,6 +10816,400 @@
    ]
   },
   {
+   "species": "gliscor",
+   "cost": 9,
+   "bst": 510,
+   "types": [
+    "ground",
+    "flying"
+   ],
+   "generation": 4,
+   "base": {
+    "hp": 75,
+    "atk": 95,
+    "def": 125,
+    "spa": 45,
+    "spd": 75,
+    "spe": 95
+   },
+   "lv50": {
+    "hp": 150,
+    "atk": 115,
+    "def": 145,
+    "spa": 65,
+    "spd": 95,
+    "spe": 115
+   },
+   "n_legal_moves": 27,
+   "has_priority": [
+    "quick-attack"
+   ],
+   "has_special": [
+    "guillotine"
+   ],
+   "sets": [
+    {
+     "name": "gliscor:pool",
+     "tags": [
+      "pool",
+      "aggr_patient",
+      "safe"
+     ],
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "aqua-tail"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      1.169,
+      1.466,
+      -0.537,
+      2.0,
+      -0.546,
+      1.265,
+      1.233,
+      1.544,
+      1.124,
+      1.623,
+      1.523,
+      1.446,
+      1.58,
+      -0.139,
+      -0.537,
+      1.403,
+      1.702,
+      1.562,
+      -0.265
+     ],
+     "duel_score": 0.934
+    },
+    {
+     "name": "gliscor:public",
+     "tags": [
+      "public"
+     ],
+     "moves": [
+      "earthquake",
+      "aerial-ace",
+      "ice-fang",
+      "aqua-tail"
+     ],
+     "rationale": "best vs the public team (Spiritomb..Garchomp)",
+     "duel_vec": [
+      1.169,
+      1.466,
+      -0.537,
+      2.0,
+      -0.546,
+      1.265,
+      1.233,
+      1.544,
+      1.124,
+      1.623,
+      1.523,
+      1.446,
+      1.58,
+      -0.44,
+      -0.537,
+      1.403,
+      1.105,
+      1.562,
+      -0.265
+     ],
+     "duel_score": 0.8966
+    },
+    {
+     "name": "gliscor:priority",
+     "tags": [
+      "priority"
+     ],
+     "moves": [
+      "quick-attack",
+      "earthquake",
+      "fire-fang",
+      "ice-fang"
+     ],
+     "rationale": "best set containing a priority move",
+     "duel_vec": [
+      1.169,
+      1.466,
+      -0.537,
+      2.0,
+      -0.546,
+      1.265,
+      1.233,
+      1.544,
+      1.124,
+      1.623,
+      1.523,
+      1.446,
+      1.58,
+      -0.139,
+      -0.537,
+      1.403,
+      1.702,
+      1.343,
+      -0.265
+     ],
+     "duel_score": 0.9249
+    },
+    {
+     "name": "gliscor:special",
+     "tags": [
+      "special"
+     ],
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ],
+     "rationale": "best set with fixed-damage/OHKO move(s): guillotine",
+     "duel_vec": [
+      1.169,
+      1.466,
+      -0.537,
+      2.0,
+      -0.546,
+      1.265,
+      1.233,
+      1.544,
+      1.124,
+      1.623,
+      1.523,
+      1.446,
+      1.58,
+      -0.1,
+      -0.537,
+      1.403,
+      1.702,
+      1.343,
+      -0.265
+     ],
+     "duel_score": 0.9265
+    }
+   ],
+   "best_score": 0.934,
+   "protected": [
+    "1v1 rescue: Tier-1 mean 0.743 > best kept at cost<=9 (0.709); aggressive 0.954"
+   ],
+   "frontier": []
+  },
+  {
+   "species": "vaporeon",
+   "cost": 9,
+   "bst": 525,
+   "types": [
+    "water"
+   ],
+   "generation": 1,
+   "base": {
+    "hp": 130,
+    "atk": 65,
+    "def": 60,
+    "spa": 110,
+    "spd": 95,
+    "spe": 65
+   },
+   "lv50": {
+    "hp": 205,
+    "atk": 85,
+    "def": 80,
+    "spa": 130,
+    "spd": 115,
+    "spe": 85
+   },
+   "n_legal_moves": 21,
+   "has_priority": [
+    "quick-attack"
+   ],
+   "has_special": [],
+   "sets": [
+    {
+     "name": "vaporeon:pool",
+     "tags": [
+      "pool"
+     ],
+     "moves": [
+      "shadow-ball",
+      "signal-beam",
+      "ice-beam",
+      "hydro-pump"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      1.746,
+      -0.351,
+      1.175,
+      1.318,
+      -0.245,
+      1.4,
+      1.501,
+      1.624,
+      -0.479,
+      1.508,
+      -0.035,
+      -0.275,
+      1.537,
+      1.033,
+      -0.029,
+      1.453,
+      1.705,
+      1.472,
+      -0.654
+     ],
+     "duel_score": 0.8045
+    },
+    {
+     "name": "vaporeon:public",
+     "tags": [
+      "public"
+     ],
+     "moves": [
+      "shadow-ball",
+      "ice-beam",
+      "hydro-pump",
+      "aqua-tail"
+     ],
+     "rationale": "best vs the public team (Spiritomb..Garchomp)",
+     "duel_vec": [
+      1.746,
+      -0.351,
+      1.175,
+      1.318,
+      -0.245,
+      1.4,
+      1.501,
+      1.624,
+      -0.479,
+      1.508,
+      -0.035,
+      -0.275,
+      1.537,
+      1.033,
+      -0.029,
+      1.271,
+      1.705,
+      1.472,
+      -0.654
+     ],
+     "duel_score": 0.7969
+    },
+    {
+     "name": "vaporeon:aggr_patient",
+     "tags": [
+      "aggr_patient"
+     ],
+     "moves": [
+      "shadow-ball",
+      "signal-beam",
+      "hydro-pump",
+      "blizzard"
+     ],
+     "rationale": "best vs aggressive+patient teams",
+     "duel_vec": [
+      1.746,
+      -0.434,
+      1.175,
+      1.318,
+      -0.245,
+      1.4,
+      1.501,
+      1.624,
+      -0.479,
+      1.508,
+      -0.035,
+      -0.275,
+      1.537,
+      1.033,
+      -0.029,
+      1.453,
+      1.705,
+      1.472,
+      -0.692
+     ],
+     "duel_score": 0.7964
+    },
+    {
+     "name": "vaporeon:safe",
+     "tags": [
+      "safe"
+     ],
+     "moves": [
+      "shadow-ball",
+      "signal-beam",
+      "surf",
+      "ice-beam"
+     ],
+     "rationale": "no move <90% accuracy, no recoil, no 5-PP move",
+     "duel_vec": [
+      1.746,
+      -0.351,
+      1.175,
+      1.318,
+      -0.245,
+      1.4,
+      1.501,
+      1.624,
+      -0.486,
+      1.508,
+      -0.046,
+      -0.275,
+      1.537,
+      1.033,
+      -0.029,
+      1.453,
+      1.705,
+      1.472,
+      -0.654
+     ],
+     "duel_score": 0.8038
+    },
+    {
+     "name": "vaporeon:priority",
+     "tags": [
+      "priority"
+     ],
+     "moves": [
+      "quick-attack",
+      "shadow-ball",
+      "ice-beam",
+      "hydro-pump"
+     ],
+     "rationale": "best set containing a priority move",
+     "duel_vec": [
+      1.746,
+      -0.202,
+      1.175,
+      1.318,
+      -0.15,
+      1.4,
+      1.501,
+      1.624,
+      -0.358,
+      1.508,
+      1.17,
+      -0.275,
+      1.537,
+      1.033,
+      1.029,
+      1.271,
+      1.705,
+      1.472,
+      -0.654
+     ],
+     "duel_score": 0.9146
+    }
+   ],
+   "best_score": 0.9146,
+   "protected": [
+    "1v1 rescue: patient-team mean 0.890 > best kept at cost<=9 (0.835)"
+   ],
+   "frontier": []
+  },
+  {
    "species": "heracross",
    "cost": 9,
    "bst": 500,
@@ -10527,6 +11389,184 @@
    ]
   },
   {
+   "species": "hippowdon",
+   "cost": 9,
+   "bst": 525,
+   "types": [
+    "ground"
+   ],
+   "generation": 4,
+   "base": {
+    "hp": 108,
+    "atk": 112,
+    "def": 118,
+    "spa": 68,
+    "spd": 72,
+    "spe": 47
+   },
+   "lv50": {
+    "hp": 183,
+    "atk": 132,
+    "def": 138,
+    "spa": 88,
+    "spd": 92,
+    "spe": 67
+   },
+   "n_legal_moves": 20,
+   "has_priority": [],
+   "has_special": [
+    "fissure"
+   ],
+   "sets": [
+    {
+     "name": "hippowdon:pool",
+     "tags": [
+      "pool",
+      "safe"
+     ],
+     "moves": [
+      "earthquake",
+      "crunch",
+      "fire-fang",
+      "ice-fang"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      1.651,
+      -0.145,
+      1.173,
+      1.521,
+      -0.484,
+      1.218,
+      1.35,
+      1.609,
+      1.619,
+      1.35,
+      1.192,
+      1.53,
+      1.398,
+      -0.015,
+      -0.472,
+      1.241,
+      1.747,
+      -0.301,
+      -0.397
+     ],
+     "duel_score": 0.8605
+    },
+    {
+     "name": "hippowdon:public",
+     "tags": [
+      "public"
+     ],
+     "moves": [
+      "bite",
+      "earthquake",
+      "crunch",
+      "ice-fang"
+     ],
+     "rationale": "best vs the public team (Spiritomb..Garchomp)",
+     "duel_vec": [
+      1.651,
+      -0.145,
+      1.173,
+      1.521,
+      -0.484,
+      1.218,
+      1.35,
+      1.609,
+      1.619,
+      1.35,
+      1.192,
+      1.53,
+      1.398,
+      -0.507,
+      -0.472,
+      1.241,
+      1.494,
+      -0.301,
+      -0.397
+     ],
+     "duel_score": 0.8294
+    },
+    {
+     "name": "hippowdon:aggr_patient",
+     "tags": [
+      "aggr_patient"
+     ],
+     "moves": [
+      "bite",
+      "earthquake",
+      "fire-fang",
+      "ice-fang"
+     ],
+     "rationale": "best vs aggressive+patient teams",
+     "duel_vec": [
+      1.651,
+      -0.145,
+      1.173,
+      1.521,
+      -0.484,
+      1.218,
+      1.35,
+      1.609,
+      1.619,
+      1.35,
+      1.192,
+      1.53,
+      1.398,
+      -0.015,
+      -0.472,
+      1.241,
+      1.747,
+      -0.301,
+      -0.446
+     ],
+     "duel_score": 0.8581
+    },
+    {
+     "name": "hippowdon:special",
+     "tags": [
+      "special"
+     ],
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "fissure"
+     ],
+     "rationale": "best set with fixed-damage/OHKO move(s): fissure",
+     "duel_vec": [
+      1.651,
+      -0.145,
+      1.173,
+      1.521,
+      -0.484,
+      1.218,
+      1.35,
+      1.609,
+      1.619,
+      1.35,
+      1.192,
+      1.53,
+      1.398,
+      -0.015,
+      -0.472,
+      1.241,
+      1.747,
+      -0.301,
+      -0.4
+     ],
+     "duel_score": 0.8604
+    }
+   ],
+   "best_score": 0.8605,
+   "protected": [
+    "1v1 rescue: Tier-1 mean 0.758 > best kept at cost<=9 (0.709); aggressive 0.970"
+   ],
+   "frontier": []
+  },
+  {
    "species": "starmie",
    "cost": 9,
    "bst": 520,
@@ -10700,6 +11740,113 @@
    "best_score": 0.8471,
    "protected": [
     "member of baseline meomeow"
+   ],
+   "frontier": []
+  },
+  {
+   "species": "politoed",
+   "cost": 9,
+   "bst": 500,
+   "types": [
+    "water"
+   ],
+   "generation": 2,
+   "base": {
+    "hp": 90,
+    "atk": 75,
+    "def": 75,
+    "spa": 90,
+    "spd": 100,
+    "spe": 70
+   },
+   "lv50": {
+    "hp": 165,
+    "atk": 95,
+    "def": 95,
+    "spa": 110,
+    "spd": 120,
+    "spe": 90
+   },
+   "n_legal_moves": 16,
+   "has_priority": [],
+   "has_special": [],
+   "sets": [
+    {
+     "name": "politoed:pool",
+     "tags": [
+      "pool",
+      "public",
+      "aggr_patient"
+     ],
+     "moves": [
+      "earthquake",
+      "ice-beam",
+      "surf",
+      "blizzard"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      1.406,
+      -0.454,
+      1.133,
+      1.189,
+      1.035,
+      -0.043,
+      1.478,
+      1.603,
+      -0.348,
+      1.478,
+      -0.195,
+      -0.221,
+      1.515,
+      -0.449,
+      1.292,
+      1.344,
+      1.694,
+      1.443,
+      -0.708
+     ],
+     "duel_score": 0.7277
+    },
+    {
+     "name": "politoed:safe",
+     "tags": [
+      "safe"
+     ],
+     "moves": [
+      "brick-break",
+      "earthquake",
+      "ice-beam",
+      "surf"
+     ],
+     "rationale": "no move <90% accuracy, no recoil, no 5-PP move",
+     "duel_vec": [
+      1.406,
+      -0.454,
+      1.133,
+      1.189,
+      1.035,
+      -0.043,
+      1.478,
+      1.603,
+      -0.348,
+      1.478,
+      -0.195,
+      -0.221,
+      1.515,
+      -0.449,
+      1.292,
+      1.344,
+      1.694,
+      1.443,
+      -0.708
+     ],
+     "duel_score": 0.7277
+    }
+   ],
+   "best_score": 0.7277,
+   "protected": [
+    "1v1 rescue: patient-team mean 0.882 > best kept at cost<=9 (0.835)"
    ],
    "frontier": []
   },
@@ -11380,6 +12527,218 @@
    ]
   },
   {
+   "species": "snorlax",
+   "cost": 10,
+   "bst": 540,
+   "types": [
+    "normal"
+   ],
+   "generation": 1,
+   "base": {
+    "hp": 160,
+    "atk": 110,
+    "def": 65,
+    "spa": 65,
+    "spd": 110,
+    "spe": 30
+   },
+   "lv50": {
+    "hp": 235,
+    "atk": 130,
+    "def": 85,
+    "spa": 85,
+    "spd": 130,
+    "spe": 50
+   },
+   "n_legal_moves": 33,
+   "has_priority": [],
+   "has_special": [
+    "fissure"
+   ],
+   "sets": [
+    {
+     "name": "snorlax:pool",
+     "tags": [
+      "pool"
+     ],
+     "moves": [
+      "ice-punch",
+      "seed-bomb",
+      "earthquake",
+      "fire-blast"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      1.409,
+      1.43,
+      1.659,
+      -0.125,
+      1.505,
+      1.003,
+      1.589,
+      -0.173,
+      1.368,
+      1.193,
+      1.132,
+      1.709,
+      1.243,
+      1.204,
+      1.469,
+      1.438,
+      1.759,
+      -0.259,
+      -0.172
+     ],
+     "duel_score": 1.0773
+    },
+    {
+     "name": "snorlax:public",
+     "tags": [
+      "public"
+     ],
+     "moves": [
+      "body-slam",
+      "seed-bomb",
+      "earthquake",
+      "blizzard"
+     ],
+     "rationale": "best vs the public team (Spiritomb..Garchomp)",
+     "duel_vec": [
+      1.409,
+      1.43,
+      1.659,
+      -0.125,
+      1.505,
+      1.003,
+      1.178,
+      -0.173,
+      1.368,
+      1.193,
+      1.132,
+      1.709,
+      1.243,
+      -0.505,
+      1.469,
+      1.579,
+      -0.043,
+      -0.252,
+      -0.387
+     ],
+     "duel_score": 0.9092
+    },
+    {
+     "name": "snorlax:aggr_patient",
+     "tags": [
+      "aggr_patient"
+     ],
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "ice-beam",
+      "fire-blast"
+     ],
+     "rationale": "best vs aggressive+patient teams",
+     "duel_vec": [
+      1.409,
+      1.43,
+      -0.298,
+      -0.125,
+      1.257,
+      1.003,
+      1.589,
+      -0.173,
+      1.368,
+      1.193,
+      1.132,
+      1.709,
+      1.243,
+      1.204,
+      1.204,
+      1.438,
+      1.759,
+      -0.149,
+      -0.172
+     ],
+     "duel_score": 0.9054
+    },
+    {
+     "name": "snorlax:safe",
+     "tags": [
+      "safe"
+     ],
+     "moves": [
+      "flamethrower",
+      "ice-punch",
+      "seed-bomb",
+      "earthquake"
+     ],
+     "rationale": "no move <90% accuracy, no recoil, no 5-PP move",
+     "duel_vec": [
+      1.409,
+      1.43,
+      1.659,
+      -0.125,
+      1.505,
+      1.003,
+      1.589,
+      -0.173,
+      1.368,
+      1.193,
+      1.132,
+      1.709,
+      1.243,
+      1.204,
+      1.469,
+      1.438,
+      1.759,
+      -0.259,
+      -0.172
+     ],
+     "duel_score": 1.0773
+    },
+    {
+     "name": "snorlax:special",
+     "tags": [
+      "special"
+     ],
+     "moves": [
+      "seed-bomb",
+      "earthquake",
+      "ice-beam",
+      "fissure"
+     ],
+     "rationale": "best set with fixed-damage/OHKO move(s): fissure",
+     "duel_vec": [
+      1.409,
+      1.43,
+      1.659,
+      -0.125,
+      1.505,
+      1.003,
+      1.178,
+      -0.173,
+      1.368,
+      1.193,
+      1.132,
+      1.709,
+      1.622,
+      -0.431,
+      1.469,
+      1.438,
+      1.038,
+      -0.149,
+      -0.1
+     ],
+     "duel_score": 0.9859
+    }
+   ],
+   "best_score": 1.0773,
+   "protected": [
+    "1v1 rescue: public-team mean 0.853 > best kept at cost<=10 (0.714)"
+   ],
+   "frontier": []
+  },
+  {
    "species": "milotic",
    "cost": 10,
    "bst": 540,
@@ -11692,6 +13051,219 @@
    "frontier": [
     "patient team mean"
    ]
+  },
+  {
+   "species": "gyarados",
+   "cost": 10,
+   "bst": 540,
+   "types": [
+    "water",
+    "flying"
+   ],
+   "generation": 1,
+   "base": {
+    "hp": 95,
+    "atk": 125,
+    "def": 79,
+    "spa": 60,
+    "spd": 100,
+    "spe": 81
+   },
+   "lv50": {
+    "hp": 170,
+    "atk": 145,
+    "def": 99,
+    "spa": 80,
+    "spd": 120,
+    "spe": 101
+   },
+   "n_legal_moves": 24,
+   "has_priority": [],
+   "has_special": [
+    "dragon-rage"
+   ],
+   "sets": [
+    {
+     "name": "gyarados:pool",
+     "tags": [
+      "pool"
+     ],
+     "moves": [
+      "ice-fang",
+      "aqua-tail",
+      "earthquake",
+      "fire-blast"
+     ],
+     "rationale": "best weighted expected-duel score over the official pool",
+     "duel_vec": [
+      1.423,
+      1.159,
+      1.532,
+      1.45,
+      1.263,
+      -0.234,
+      -0.067,
+      1.446,
+      -1.0,
+      -0.312,
+      1.668,
+      -1.0,
+      -0.264,
+      1.529,
+      1.462,
+      1.576,
+      2.0,
+      1.416,
+      -0.747
+     ],
+     "duel_score": 0.8093
+    },
+    {
+     "name": "gyarados:public",
+     "tags": [
+      "public"
+     ],
+     "moves": [
+      "bite",
+      "ice-fang",
+      "aqua-tail",
+      "earthquake"
+     ],
+     "rationale": "best vs the public team (Spiritomb..Garchomp)",
+     "duel_vec": [
+      1.423,
+      1.159,
+      1.532,
+      1.45,
+      1.263,
+      -0.234,
+      -0.067,
+      1.446,
+      -1.0,
+      -0.312,
+      1.668,
+      -1.0,
+      -0.264,
+      1.058,
+      1.462,
+      1.576,
+      -0.035,
+      1.416,
+      -0.747
+     ],
+     "duel_score": 0.7049
+    },
+    {
+     "name": "gyarados:aggr_patient",
+     "tags": [
+      "aggr_patient"
+     ],
+     "moves": [
+      "ice-beam",
+      "aqua-tail",
+      "earthquake",
+      "fire-blast"
+     ],
+     "rationale": "best vs aggressive+patient teams",
+     "duel_vec": [
+      1.423,
+      1.159,
+      1.532,
+      1.45,
+      1.263,
+      -0.298,
+      -0.202,
+      1.446,
+      -1.0,
+      -0.312,
+      1.668,
+      -1.0,
+      -0.043,
+      1.529,
+      1.462,
+      1.576,
+      2.0,
+      1.416,
+      -0.785
+     ],
+     "duel_score": 0.8062
+    },
+    {
+     "name": "gyarados:safe",
+     "tags": [
+      "safe"
+     ],
+     "moves": [
+      "flamethrower",
+      "ice-fang",
+      "aqua-tail",
+      "earthquake"
+     ],
+     "rationale": "no move <90% accuracy, no recoil, no 5-PP move",
+     "duel_vec": [
+      1.423,
+      1.159,
+      1.532,
+      1.45,
+      1.263,
+      -0.234,
+      -0.067,
+      1.446,
+      -1.0,
+      -0.312,
+      1.668,
+      -1.0,
+      -0.264,
+      1.529,
+      1.462,
+      1.576,
+      2.0,
+      1.416,
+      -0.747
+     ],
+     "duel_score": 0.8093
+    },
+    {
+     "name": "gyarados:special",
+     "tags": [
+      "special"
+     ],
+     "moves": [
+      "dragon-rage",
+      "aqua-tail",
+      "earthquake",
+      "fire-blast"
+     ],
+     "rationale": "best set with fixed-damage/OHKO move(s): dragon-rage",
+     "duel_vec": [
+      1.423,
+      1.159,
+      1.532,
+      1.45,
+      1.263,
+      -0.636,
+      -0.765,
+      1.446,
+      -1.0,
+      -0.312,
+      1.668,
+      -1.0,
+      -0.286,
+      1.529,
+      1.462,
+      1.576,
+      2.0,
+      1.416,
+      -0.797
+     ],
+     "duel_score": 0.7467
+    }
+   ],
+   "best_score": 0.8093,
+   "protected": [
+    "1v1 rescue: public-team mean 0.826 > best kept at cost<=10 (0.714)"
+   ],
+   "frontier": []
   },
   {
    "species": "garchomp",
@@ -13149,21 +14721,6 @@
    ]
   },
   {
-   "species": "hippopotas",
-   "cost": 4,
-   "dominated_by": "phanpy",
-   "dominator_cost": 4,
-   "best_score": -0.5651,
-   "dominator_score": -0.4025,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 23/23",
-   "best_set": [
-    "water-pulse",
-    "earthquake",
-    "rock-slide",
-    "fissure"
-   ]
-  },
-  {
    "species": "horsea",
    "cost": 4,
    "dominated_by": "squirtle",
@@ -13521,21 +15078,6 @@
     "ice-punch",
     "earthquake",
     "fire-blast"
-   ]
-  },
-  {
-   "species": "spheal",
-   "cost": 4,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
-   "best_score": -0.6825,
-   "dominator_score": -0.3909,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
-   "best_set": [
-    "aqua-tail",
-    "fissure",
-    "ice-beam",
-    "surf"
    ]
   },
   {
@@ -14301,21 +15843,6 @@
     "seed-bomb",
     "earth-power",
     "energy-ball"
-   ]
-  },
-  {
-   "species": "grovyle",
-   "cost": 6,
-   "dominated_by": "azumarill",
-   "dominator_cost": 6,
-   "best_score": -0.2704,
-   "dominator_score": -0.032,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; azumarill alone covers 20/23",
-   "best_set": [
-    "quick-attack",
-    "brick-break",
-    "energy-ball",
-    "leaf-blade"
    ]
   },
   {
@@ -16689,21 +18216,6 @@
    ]
   },
   {
-   "species": "gliscor",
-   "cost": 9,
-   "dominated_by": "lickilicky",
-   "dominator_cost": 9,
-   "best_score": 0.934,
-   "dominator_score": 0.9524,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 13/23",
-   "best_set": [
-    "earthquake",
-    "fire-fang",
-    "ice-fang",
-    "aqua-tail"
-   ]
-  },
-  {
    "species": "golduck",
    "cost": 9,
    "dominated_by": "vaporeon",
@@ -16716,21 +18228,6 @@
     "strength",
     "ice-beam",
     "hydro-pump"
-   ]
-  },
-  {
-   "species": "hippowdon",
-   "cost": 9,
-   "dominated_by": "gliscor",
-   "dominator_cost": 9,
-   "best_score": 0.8605,
-   "dominator_score": 0.934,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 20/23",
-   "best_set": [
-    "earthquake",
-    "crunch",
-    "fire-fang",
-    "ice-fang"
    ]
   },
   {
@@ -16959,21 +18456,6 @@
    ]
   },
   {
-   "species": "politoed",
-   "cost": 9,
-   "dominated_by": "vaporeon",
-   "dominator_cost": 9,
-   "best_score": 0.7277,
-   "dominator_score": 0.9146,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 21/23",
-   "best_set": [
-    "earthquake",
-    "ice-beam",
-    "surf",
-    "blizzard"
-   ]
-  },
-  {
    "species": "poliwrath",
    "cost": 9,
    "dominated_by": "vaporeon",
@@ -17184,21 +18666,6 @@
    ]
   },
   {
-   "species": "vaporeon",
-   "cost": 9,
-   "dominated_by": "machamp",
-   "dominator_cost": 9,
-   "best_score": 0.9146,
-   "dominator_score": 0.9208,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 17/23",
-   "best_set": [
-    "quick-attack",
-    "shadow-ball",
-    "ice-beam",
-    "hydro-pump"
-   ]
-  },
-  {
    "species": "venusaur",
    "cost": 9,
    "dominated_by": "ludicolo",
@@ -17379,21 +18846,6 @@
    ]
   },
   {
-   "species": "gyarados",
-   "cost": 10,
-   "dominated_by": "machamp",
-   "dominator_cost": 9,
-   "best_score": 0.8093,
-   "dominator_score": 0.9208,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 17/23",
-   "best_set": [
-    "ice-fang",
-    "aqua-tail",
-    "earthquake",
-    "fire-blast"
-   ]
-  },
-  {
    "species": "infernape",
    "cost": 10,
    "dominated_by": "gliscor",
@@ -17526,21 +18978,6 @@
     "earthquake",
     "energy-ball",
     "focus-blast"
-   ]
-  },
-  {
-   "species": "snorlax",
-   "cost": 10,
-   "dominated_by": "swampert",
-   "dominator_cost": 10,
-   "best_score": 1.0773,
-   "dominator_score": 1.0857,
-   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; swampert alone covers 16/23",
-   "best_set": [
-    "ice-punch",
-    "seed-bomb",
-    "earthquake",
-    "fire-blast"
    ]
   },
   {
