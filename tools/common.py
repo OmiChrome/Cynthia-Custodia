@@ -48,7 +48,18 @@ def canonical_team(team: Any) -> List[Dict[str, Any]]:
 
 
 def team_hash(team: Any) -> str:
-    """Order-sensitive hash (slot 0 is the lead, so order matters). Move order inside a mon does not."""
+    """Fully order-sensitive hash: slot order AND move order inside each mon.
+
+    Move order matters: the pilot breaks expected-damage ties (capped at 100) by the lowest move slot
+    (reports/exploits.md finding 1), so reordering moves changes results.
+    """
+    t = canonical_team(team)
+    key = "v2|" + json.dumps([[p["species"], p["moves"]] for p in t], separators=(",", ":"))
+    return hashlib.sha1(key.encode()).hexdigest()[:16]
+
+
+def team_hash_v1(team: Any) -> str:
+    """DEPRECATED (move-order-insensitive). Only for migrating old results rows (tools/migrate_hash.py)."""
     t = canonical_team(team)
     key = json.dumps([[p["species"], sorted(p["moves"])] for p in t], separators=(",", ":"))
     return hashlib.sha1(key.encode()).hexdigest()[:16]
