@@ -61,9 +61,11 @@ def pool_entries(tiers: List[int], names: List[str] | None = None) -> List[Dict[
 
 
 def run(team_path: str, tiers: List[int], n: int, seed_start: int, out: str, workers: int,
-        engine: str, names: List[str] | None = None, src: str = "D/pool_eval", skip_scope: str = "all") -> None:
+        engine: str, names: List[str] | None = None, src: str = "D/pool_eval", skip_scope: str = "all",
+        hash_v1: bool = False) -> None:
     team = canonical_team(REPO / team_path if not os.path.isabs(team_path) else team_path)
-    th = team_hash(team)
+    from tools import common as _c
+    th = _c.team_hash_v1(team) if hash_v1 else _c.team_hash(team)
     if skip_scope == "out":  # only trust rows already in our own output file
         done = set()
         if (REPO / out).is_file():
@@ -123,9 +125,10 @@ if __name__ == "__main__":
     ap.add_argument("--out", default="results/D_pool.jsonl")
     ap.add_argument("--workers", type=int, default=1)
     ap.add_argument("--engine", choices=["vendor", "fast"], default="vendor")
+    ap.add_argument("--hash-v1", action="store_true", help="key rows with the legacy v1 hash (resume pre-migration runs)")
     ap.add_argument("--skip-scope", choices=["all", "out"], default="all",
                     help="skip (team,variant,seed) already in any results/ file (all) or only in --out (out)")
     a = ap.parse_args()
     for t in a.team:
         run(t, [int(x) for x in a.tiers.split(",")], a.n, a.seed_start, a.out, a.workers, a.engine,
-            a.names.split(",") if a.names else None, skip_scope=a.skip_scope)
+            a.names.split(",") if a.names else None, skip_scope=a.skip_scope, hash_v1=a.hash_v1)
