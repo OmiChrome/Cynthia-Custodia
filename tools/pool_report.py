@@ -25,13 +25,14 @@ def main():
     ap.add_argument("--team", action="append", required=True)
     ap.add_argument("--seeds", default=None)
     ap.add_argument("--worst", type=int, default=8)
+    ap.add_argument("--glob", default="D_*.jsonl")
     a = ap.parse_args()
     seeds = None
     if a.seeds:
         lo, _, hi = a.seeds.partition("-")
         seeds = set(range(int(lo), int(hi) + 1))
     labels = [Path(t).stem for t in a.team]
-    res = [compute_objective(team_hash(REPO / t), seeds, n_boot=2000) for t in a.team]
+    res = [compute_objective(team_hash(REPO / t), seeds, n_boot=2000, results_glob=a.glob) for t in a.team]
     byname = [{v["name"]: v for v in r["per_variant"]} for r in res]
     pool = load_pool()
     hdr = "| tier | variant | " + " | ".join(f"{l} win% [95% CI] | n | turns(win)" for l in labels) + " |"
