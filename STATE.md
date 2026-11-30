@@ -34,6 +34,8 @@ r = run_battle(team, seed=s, variant="public")   # NEVER pass policy=
 - Kaggle CLI is authenticated (user `omichrome`) through `KAGGLE_API_TOKEN`. Colab CLI is present.
 - **`engine.data.load_all()` reads `cynthia_data` relative to the CWD**: chdir to `vendor/sim` (or pass an absolute `data_dir`) before running battles.
 - Kaggle: `kaggle/pack.sh` uploads code to the PRIVATE dataset `omichrome/cynthia-code`; `kaggle/launch.sh <slug> none|TpuV5E8 "<cmd>"` runs a job; fetch with `kaggle kernels output omichrome/<slug> -p <dir>`.
+- Kaggle CPU kernel (probe 2026-11-30): 4 vCPU = 2 physical cores (HT), 31 GB RAM, Xeon 2.20GHz, py3.13. Stock vendor sim (MEOMEOW, T1 mix): 6.1 battles/s on 1 worker, **11.9/s on 4 workers (~43k/h)** vs 45/s (~160k/h) on this 4-core box. A Kaggle CPU session ≈ 1/4 of local throughput.
+- Kaggle TPU v5e-8 probe: queued >40 min (capacity-contended); no data yet.
 - Checkpointing: `tools/checkpoint.sh "msg"` (flock-serialized, pull --rebase --autostash, 4 push retries, privacy guard).
 
 ## Workstreams (each agent edits ONLY its own section below)

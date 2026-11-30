@@ -26,13 +26,18 @@ def main():
     ap.add_argument("--seeds", default=None)
     ap.add_argument("--worst", type=int, default=8)
     ap.add_argument("--glob", default="D_*.jsonl")
+    ap.add_argument("--v1", action="store_true", help="use the legacy v1 team hash (rows not yet migrated)")
     a = ap.parse_args()
     seeds = None
     if a.seeds:
         lo, _, hi = a.seeds.partition("-")
         seeds = set(range(int(lo), int(hi) + 1))
     labels = [Path(t).stem for t in a.team]
-    res = [compute_objective(team_hash(REPO / t), seeds, n_boot=2000, results_glob=a.glob) for t in a.team]
+    from tools import common as _c
+    _h = _c.team_hash_v1 if a.v1 else _c.team_hash
+    print(f"<!-- team hash: {'v1' if a.v1 else 'v2'}: " + ", ".join(f"{Path(t).stem}={_h(REPO / t)}" for t in a.team) + " -->")
+    print()
+    res = [compute_objective(_h(REPO / t), seeds, n_boot=2000, results_glob=a.glob) for t in a.team]
     byname = [{v["name"]: v for v in r["per_variant"]} for r in res]
     pool = load_pool()
     hdr = "| tier | variant | " + " | ".join(f"{l} win% [95% CI] | n | turns(win)" for l in labels) + " |"
