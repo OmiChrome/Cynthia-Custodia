@@ -35,7 +35,12 @@ fi
 
 if [ -z "${CKPT_NO_PUSH:-}" ]; then
   for i in 1 2 3 4; do
-    git pull -q --rebase --autostash origin "$BRANCH" 2>/dev/null || true
+    # Only rebase when the remote has commits we lack (e.g. a Kaggle job pushed). Avoids --autostash
+    # races with live appenders to tracked files (it once dropped appended lines).
+    git fetch -q origin "$BRANCH" 2>/dev/null || true
+    if git rev-parse -q --verify "origin/$BRANCH" >/dev/null && ! git merge-base --is-ancestor "origin/$BRANCH" HEAD; then
+      git pull -q --rebase --autostash origin "$BRANCH" 2>/dev/null || true
+    fi
     if git push -q -u origin "$BRANCH"; then echo "[ckpt] pushed $BRANCH"; exit 0; fi
     sleep $((2**i))
   done
