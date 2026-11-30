@@ -48,10 +48,10 @@ On the vendor side, custom configs run via `tools/parity.py:vendor_run_cfg`. Tha
 **11,000 / 11,000 identical.** Full gate (seeds 0–1,999 × 5 × 8 = 80,000, plus 0–299 × 5 × 3 synthetic): see section 3b (status is also in STATE.md).
 
 ### 3b. Full gate status
-_running; updated when it finishes_
+Started 2026-11-30 about 23:20 UTC as a detached job (2 workers): `tools/parity.py run --seeds 0:2000 --chunk 50`, then `--seeds 0:300 --custom`. The log is in `checkpoints/parity_full.log` and the per-battle checks are appended to `checkpoints/parity/check.jsonl`. At about 13 battles/s on the loaded box, it needs about 1.5 h. It is resumable: re-running the same command skips battles that already passed. Check with `python tools/parity.py summary`.
 
-### PyPy gate
-_see section 5_
+### PyPy gate (seeds 0–199, all 5 teams × 11 configs)
+Under PyPy 3.11.13, **both** the vendor engine and fastsim were re-run and compared with the CPython vendor reference: **11,000 / 11,000 identical for each engine, 0 mismatches** (`checkpoints/parity/check_pypy.jsonl`).
 
 `tests/test_fastsim.py` (pytest, 29 tests, about 11 s) re-checks a few seeds per variant and team, the dict and path custom variants, an illegal team (identical error dict), and `run_battle_teams`.
 
@@ -83,7 +83,7 @@ Memory: after 400 mixed battles the memo tables hold about 8k pre-damage and 4k 
 - `pypy3.11-v7.3.20-linux64.tar.bz2` from downloads.python.org (sha256 `1410db3a…ccb3e`) runs from the scratchpad; nothing is installed system-wide.
 - `random.Random(int)` and `random.Random("lead-public-7")` (string seeding, sha512 path) produce the same sequences as CPython: checked directly, and by the parity gate below.
 - Speed: PyPy runs the stock engine 2.1x faster than CPython, but it runs fastsim 2x **slower** than CPython does: the memo-dict-heavy code gains little from the JIT. Not worth using.
-- PyPy parity gate (vendor under PyPy AND fastsim under PyPy, each vs the CPython vendor reference, seeds 0–199, all teams and variants): _see the result line below_.
+- PyPy parity gate (vendor under PyPy AND fastsim under PyPy, each vs the CPython vendor reference, seeds 0–199, all teams and variants): **11,000 battles, 0 mismatches.** PyPy is therefore a valid ground-truth runner if ever needed (for example, a 2x faster vendor/sim for Phase 4 holdout runs).
 
 ## 6. What fastsim changes
 
