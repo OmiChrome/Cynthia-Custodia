@@ -1,2 +1,13 @@
 # PyPy 3.11.13  n=15/team/variant  teams=2
 variant       vendor ms    fast ms   ratio
+public            53.30      20.05     2.7x
+offensive         46.95      17.02     2.8x
+defensive         56.72      14.93     3.8x
+speed             43.74      12.02     3.6x
+status            40.39      12.67     3.2x
+policy            48.23      16.56     2.9x
+aggressive        41.91      12.06     3.5x
+patient           56.95      14.09     4.0x
+ALL               48.52      14.93     3.3x
+vendor: 20.6 battles/s/core = 74,190/h/core, x4 cores = 296,761/h
+fast: 67.0 battles/s/core = 241,182/h/core, x4 cores = 964,730/h

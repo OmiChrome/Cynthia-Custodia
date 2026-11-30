@@ -57,7 +57,7 @@ def is_ohko_move(move: Move | str) -> bool:
 
 
 _PRE_MEMO: Dict[tuple, Any] = {}
-_PRE_MEMO_MAX = 2_000_000
+_PRE_MEMO_MAX = 500_000
 
 
 def calculate_damage(
