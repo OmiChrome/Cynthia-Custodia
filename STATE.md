@@ -1,0 +1,52 @@
+# STATE.md: single source of truth
+
+Last update: 2026-11-30 (session 1, orchestrator)
+
+## Session 1 scope
+Phases 0, 1 and 2 only. **No Phase 3 (team search) until the user reviews `reports/SESSION1.md`.**
+
+## Provenance
+| Item | SHA256 |
+|---|---|
+| Upload `Cynthia_X_Custodia.zip.zst` | `6812dc4e5119890e6e77d94fbf137f915dbc1772b3ff93da05a600083959ddf2` |
+| `CynthiaXCustodia.zip` (decompressed, extracted to `vendor/sim/`) | `174d4596c7f96a5293733397bc8ad329e95683642a032ee57b365ddd47df5562` |
+| Upload `cynthia_data.zip` (newer data, in `data/cynthia_data_v2/`) | `7f712d1feda67af17113281c447dfb7076a5590a4d2de005b25d18414781eb9e` |
+
+- `vendor/sim/` holds 35,578 files, committed with `git add -f` because its own `.gitignore` would hide `variants_private/` etc. Per-file hashes are in `vendor/SIM_MANIFEST.sha256`. Run `tools/verify_vendor.sh` to check that it is unchanged.
+- `data/cynthia_data_v2/` differs from `vendor/sim/cynthia_data/` only in `learnsets.csv` and `DATA_NOTES.md`. v2 is pre-filtered to supported moves: it drops 19,450 rows, **all of them unsupported moves (verified)**, so team legality is unchanged.
+- Baselines: `baselines/meomeow.json` (shiroanon/meomeow @ 17f0e67), `baselines/datasage.json` (DataSage-Parth/cynthia-gauntlet @ 1614264), `baselines/example_best_team.json`.
+
+## How to run (ground truth)
+```python
+import sys; sys.path.insert(0, "vendor/sim")
+from engine.runner import run_battle
+r = run_battle(team, seed=s, variant="public")   # NEVER pass policy=
+```
+
+## Corrections to CLAUDE.md (trust the code)
+- `variants_private/aggressive.json` and `patient.json` have **no `level`, `search_depth` or `node_budget`**, so `CynthiaBot` uses the defaults `level=1`, `search_depth=0`, `node_budget=500` (not level 6). `style="aggressive"` **never tactically switches** (`cynthia.py`: `self.style != "aggressive"`). Both have `shuffle_lead=false`.
+- The rulebook in the zip says 100 battles (34/33/33) per final evaluation. The brief's 1000×3 is our measurement protocol; the score is the same expectation (mean win rate).
+- The repo `OmiChrome/Cynthia-Custodia` was **public** at session start. The proxy refuses settings writes, so the user was asked to make it private. `tools/checkpoint.sh` refuses to push while it is public.
+
+## Infra
+- Local machine: 4 cores, 15 GB RAM, CPython 3.13. No PyPy installed.
+- Stock sim speed (CPython 3.13, 1 core): 0.05–0.10 s/battle (MEOMEOW/DataSage, 20 seeds × 3 variants).
+- Kaggle CLI is authenticated (user `omichrome`) through `KAGGLE_API_TOKEN`. Colab CLI is present.
+- Checkpointing: `tools/checkpoint.sh "msg"` (flock-serialized, pull --rebase --autostash, 4 push retries, privacy guard).
+
+## Workstreams (each agent edits ONLY its own section below)
+
+### A. Speed & parity
+status: not started
+
+### B. Exploit auditor
+status: not started
+
+### C. Candidates & 1v1 matchups
+status: not started
+
+### D. Opponent pool & objective
+status: not started
+
+## Next
+Phase 1/2 workstreams A–D in parallel, then `reports/SESSION1.md`, then STOP for user review.
