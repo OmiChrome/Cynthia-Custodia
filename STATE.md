@@ -48,7 +48,12 @@ status: not started
 status: not started
 
 ### D. Opponent pool & objective
-status: not started
+status: pool built + loader verified; baseline measurements running (vendor, 1 worker)
+- `tools/custom_variant.py`: `run_battle_cfg(team, seed, cfg_path_or_dict)` = copy of runner.run_battle with `CynthiaBot(config_path=...)`. Selftest vs `run_battle` on 8 official variants x 50 seeds x 2 teams: **800/800 identical** (winner, turns, end_reason, full-log hash).
+- `pool/`: tier1 (3) + tier2 (5) official copies, tier3 = 30 synthetic configs (`tools/pool_build.py`, sampler seed 20261130, deterministic). `pool/manifest.json`, `pool/README.md`.
+- `tools/pool_eval.py` (resumable pool runner, vendor or fast), `tools/objective.py` (J, tier means, CVaR25, bootstrap CIs).
+- Code facts: Cynthia's `level`, `switch_threshold`, `time_budget_ms` are inert; only `aggressive`/`patient` styles have code paths; `search_depth=1` works (SearchAgent, ~1.3x slower). Policy boss mode is 30% of seeds (code default GAUNTLET_BOSS_FREQ=3), not 60% as the comment says.
+- Baselines → `results/D_baselines.jsonl` (Tier1 seeds 50000-50999, Tier2/3 50000-50299).
 
 ## Next
 Phase 1/2 workstreams A–D in parallel, then `reports/SESSION1.md`, then STOP for user review.

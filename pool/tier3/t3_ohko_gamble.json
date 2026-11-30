@@ -1,0 +1,86 @@
+{
+  "variant": "t3_ohko_gamble",
+  "archetype": "ohko_gamble",
+  "description": "OHKO spam (30% each): Lapras/Walrein/Kingler/Hippowdon/Rhyperior/Gliscor",
+  "team": [
+    {
+      "species": "lapras",
+      "moves": [
+        "sheer-cold",
+        "horn-drill",
+        "surf",
+        "thunderbolt"
+      ]
+    },
+    {
+      "species": "walrein",
+      "moves": [
+        "sheer-cold",
+        "surf",
+        "earthquake",
+        "ice-beam"
+      ]
+    },
+    {
+      "species": "kingler",
+      "moves": [
+        "guillotine",
+        "crabhammer",
+        "x-scissor",
+        "rock-slide"
+      ]
+    },
+    {
+      "species": "hippowdon",
+      "moves": [
+        "fissure",
+        "earthquake",
+        "crunch",
+        "stone-edge"
+      ]
+    },
+    {
+      "species": "rhyperior",
+      "moves": [
+        "horn-drill",
+        "earthquake",
+        "stone-edge",
+        "megahorn"
+      ]
+    },
+    {
+      "species": "gliscor",
+      "moves": [
+        "guillotine",
+        "earthquake",
+        "stone-edge",
+        "x-scissor"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 1,
+  "style": "status",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 1.77,
+  "danger_threshold": 0.64,
+  "weak_offense_threshold": 0.23,
+  "aggression": 1.76,
+  "status_weight": 1.5,
+  "priority_weight": 1.12,
+  "endgame_closer_weight": 1.3,
+  "stall_penalty": 0.67,
+  "switch_cooldown": 2,
+  "closer_species": "rhyperior",
+  "lead_order": [
+    5,
+    2,
+    0,
+    4,
+    3,
+    1
+  ]
+}

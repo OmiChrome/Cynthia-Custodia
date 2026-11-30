@@ -1,0 +1,86 @@
+{
+  "variant": "t3_fast_special",
+  "archetype": "fast_special",
+  "description": "Fast special attackers: Alakazam/Gengar/Jolteon/Starmie/Azelf/Latios",
+  "team": [
+    {
+      "species": "alakazam",
+      "moves": [
+        "psychic",
+        "focus-blast",
+        "shadow-ball",
+        "energy-ball"
+      ]
+    },
+    {
+      "species": "gengar",
+      "moves": [
+        "shadow-ball",
+        "sludge-bomb",
+        "thunderbolt",
+        "focus-blast"
+      ]
+    },
+    {
+      "species": "jolteon",
+      "moves": [
+        "thunderbolt",
+        "shadow-ball",
+        "signal-beam",
+        "quick-attack"
+      ]
+    },
+    {
+      "species": "starmie",
+      "moves": [
+        "surf",
+        "thunderbolt",
+        "ice-beam",
+        "psychic"
+      ]
+    },
+    {
+      "species": "azelf",
+      "moves": [
+        "psychic",
+        "flamethrower",
+        "thunderbolt",
+        "energy-ball"
+      ]
+    },
+    {
+      "species": "latios",
+      "moves": [
+        "dragon-pulse",
+        "psychic",
+        "surf",
+        "thunderbolt"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 6,
+  "style": "aggressive",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 2.39,
+  "danger_threshold": 0.64,
+  "weak_offense_threshold": 0.42,
+  "aggression": 1.03,
+  "status_weight": 1.47,
+  "priority_weight": 1.12,
+  "endgame_closer_weight": 1.47,
+  "stall_penalty": 0.82,
+  "switch_cooldown": 5,
+  "closer_species": "latios",
+  "lead_order": [
+    5,
+    4,
+    3,
+    0,
+    2,
+    1
+  ]
+}

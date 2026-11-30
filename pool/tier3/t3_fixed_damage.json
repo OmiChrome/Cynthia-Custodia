@@ -1,0 +1,86 @@
+{
+  "variant": "t3_fixed_damage",
+  "archetype": "fixed_damage",
+  "description": "Fixed-damage / chip users: Gengar(night-shade)/Machamp(seismic-toss)/Dusknoir/Dragonite(dragon-rage)/Magnezone(sonic-boom)/Miltank",
+  "team": [
+    {
+      "species": "gengar",
+      "moves": [
+        "night-shade",
+        "shadow-ball",
+        "thunderbolt",
+        "focus-blast"
+      ]
+    },
+    {
+      "species": "machamp",
+      "moves": [
+        "seismic-toss",
+        "cross-chop",
+        "stone-edge",
+        "earthquake"
+      ]
+    },
+    {
+      "species": "dusknoir",
+      "moves": [
+        "night-shade",
+        "shadow-sneak",
+        "earthquake",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "dragonite",
+      "moves": [
+        "dragon-rage",
+        "dragon-claw",
+        "earthquake",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "magnezone",
+      "moves": [
+        "sonic-boom",
+        "thunderbolt",
+        "flash-cannon",
+        "signal-beam"
+      ]
+    },
+    {
+      "species": "miltank",
+      "moves": [
+        "seismic-toss",
+        "body-slam",
+        "earthquake",
+        "ice-punch"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 1,
+  "style": "speed",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 3.74,
+  "danger_threshold": 0.55,
+  "weak_offense_threshold": 0.29,
+  "aggression": 1.21,
+  "status_weight": 0.68,
+  "priority_weight": 1.14,
+  "endgame_closer_weight": 1.31,
+  "stall_penalty": 0.62,
+  "switch_cooldown": 5,
+  "closer_species": "dragonite",
+  "lead_order": [
+    4,
+    3,
+    5,
+    1,
+    2,
+    0
+  ]
+}

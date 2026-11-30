@@ -1,0 +1,86 @@
+{
+  "variant": "t3_physical_brutes",
+  "archetype": "physical_brutes",
+  "description": "Physical brutes: Machamp/Rhyperior/Heracross/Snorlax/Gyarados/Aerodactyl",
+  "team": [
+    {
+      "species": "machamp",
+      "moves": [
+        "dynamic-punch",
+        "stone-edge",
+        "earthquake",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "rhyperior",
+      "moves": [
+        "earthquake",
+        "stone-edge",
+        "megahorn",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "heracross",
+      "moves": [
+        "megahorn",
+        "brick-break",
+        "stone-edge",
+        "earthquake"
+      ]
+    },
+    {
+      "species": "snorlax",
+      "moves": [
+        "body-slam",
+        "earthquake",
+        "crunch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "gyarados",
+      "moves": [
+        "waterfall",
+        "earthquake",
+        "stone-edge",
+        "ice-fang"
+      ]
+    },
+    {
+      "species": "aerodactyl",
+      "moves": [
+        "stone-edge",
+        "earthquake",
+        "crunch",
+        "aerial-ace"
+      ]
+    }
+  ],
+  "shuffle_lead": true,
+  "level": 6,
+  "style": "patient",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 3.63,
+  "danger_threshold": 0.69,
+  "weak_offense_threshold": 0.23,
+  "aggression": 0.88,
+  "status_weight": 1.45,
+  "priority_weight": 1.09,
+  "endgame_closer_weight": 1.4,
+  "stall_penalty": 0.51,
+  "switch_cooldown": 4,
+  "closer_species": "rhyperior",
+  "lead_order": [
+    4,
+    3,
+    5,
+    0,
+    1,
+    2
+  ]
+}

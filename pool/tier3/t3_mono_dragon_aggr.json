@@ -1,0 +1,86 @@
+{
+  "variant": "t3_mono_dragon_aggr",
+  "archetype": "mono_dragon",
+  "description": "All-Dragon: Dragonite/Salamence/Garchomp/Flygon/Kingdra/Latios",
+  "team": [
+    {
+      "species": "dragonite",
+      "moves": [
+        "dragon-claw",
+        "earthquake",
+        "fire-punch",
+        "thunder-punch"
+      ]
+    },
+    {
+      "species": "salamence",
+      "moves": [
+        "dragon-claw",
+        "earthquake",
+        "fire-blast",
+        "stone-edge"
+      ]
+    },
+    {
+      "species": "garchomp",
+      "moves": [
+        "earthquake",
+        "dragon-claw",
+        "stone-edge",
+        "fire-fang"
+      ]
+    },
+    {
+      "species": "flygon",
+      "moves": [
+        "earthquake",
+        "dragon-claw",
+        "stone-edge",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "kingdra",
+      "moves": [
+        "hydro-pump",
+        "dragon-pulse",
+        "ice-beam",
+        "waterfall"
+      ]
+    },
+    {
+      "species": "latios",
+      "moves": [
+        "dragon-pulse",
+        "psychic",
+        "surf",
+        "thunderbolt"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 1,
+  "style": "aggressive",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 1.52,
+  "danger_threshold": 0.7,
+  "weak_offense_threshold": 0.48,
+  "aggression": 1.24,
+  "status_weight": 0.9,
+  "priority_weight": 1.17,
+  "endgame_closer_weight": 1.59,
+  "stall_penalty": 0.7,
+  "switch_cooldown": 5,
+  "closer_species": "garchomp",
+  "lead_order": [
+    4,
+    5,
+    0,
+    3,
+    2,
+    1
+  ]
+}
