@@ -417,6 +417,23 @@ def prune(entries: Dict[str, Dict], pool: List[Dict], d_opp: float = 0.15, d_agg
     return pruned
 
 
+# Rescued after the real 1v1 validation of EVERY pruned species' best set (fastsim, N=200 per cell,
+# seeds 300000-300199; reports/candidates.md section 6). Rule: restore a pruned species if its 1v1 mean
+# P(win) (Tier-1 overall, or vs one Tier-1 team by > 0.02) beats every kept species at <= its cost, or
+# it is the cheapest P(win) >= 0.75 answer to a Tier-1 opponent mon.
+RESCUED = {
+    "hippowdon": "1v1 rescue: Tier-1 mean 0.758 > best kept at cost<=9 (0.709); aggressive 0.970",
+    "gliscor": "1v1 rescue: Tier-1 mean 0.743 > best kept at cost<=9 (0.709); aggressive 0.954",
+    "spheal": "1v1 rescue: Tier-1 mean 0.188 > best kept at cost<=4 (0.170)",
+    "hippopotas": "1v1 rescue: Tier-1 mean 0.174 > best kept at cost<=4; aggressive 0.285 vs 0.179",
+    "snorlax": "1v1 rescue: public-team mean 0.853 > best kept at cost<=10 (0.714)",
+    "gyarados": "1v1 rescue: public-team mean 0.826 > best kept at cost<=10 (0.714)",
+    "vaporeon": "1v1 rescue: patient-team mean 0.890 > best kept at cost<=9 (0.835)",
+    "politoed": "1v1 rescue: patient-team mean 0.882 > best kept at cost<=9 (0.835)",
+    "grovyle": "1v1 rescue: cheapest answer to public Milotic (cost 6, P(win) 0.95; cheapest kept is cost 7)",
+}
+
+
 def main():
     t0 = time.time()
     load_cache()
@@ -472,6 +489,9 @@ def main():
                 e["sets"].append({"name": f"{s}:baseline_{bf}", "tags": [f"baseline_{bf}"], "moves": mvs,
                                   "rationale": f"exact set used by baseline team {bf} (its order)",
                                   "duel_vec": [round(float(x), 3) for x in vec], "duel_score": round(float(vec @ w), 4)})
+    for s, why in RESCUED.items():
+        if s in entries:
+            entries[s]["protected"] = entries[s].get("protected", []) + [why]
     pruned = prune(entries, pool)
     kept = {s: e for s, e in entries.items() if s not in pruned}
     print(f"kept after epsilon-frontier pruning: {len(kept)}", flush=True)

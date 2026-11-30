@@ -30,9 +30,10 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
 CK = REPO / "checkpoints" / "C_1v1"
-# Live output goes to an untracked dir (not touched by other agents' `git add` + `pull --autostash`,
-# which dropped 15 appended lines once); finished runs are appended to CK and the live file removed.
-LIVE = REPO / ".c_run_C"
+# Live output of a running job goes to its own file under checkpoints/C_1v1_live/ and is appended to CK
+# (then deleted) when the run ends. If a concurrent `git pull --autostash` ever drops appended lines
+# (seen once: 15 lines), re-running the same command recomputes exactly the missing cells.
+LIVE = REPO / "checkpoints" / "C_1v1_live"
 CAND = REPO / "data" / "candidates.json"
 OUT = REPO / "data" / "matchups_1v1.parquet"
 SEED_START = 300000  # inside the search-seed range 0..999,999, shared by every cell (CRN)
@@ -272,15 +273,26 @@ def cmd_report(a):
               f"Spearman(duel score, P(win)) over {len(kk)} cells = {sp_c:.3f}; win/loss call agreement = {acc:.3f}.", ""]
     pr = agg[agg["set_id"].str.endswith(":pruned_best") & agg["opp_variant"].isin(["public", "aggressive", "patient"])]
     if len(pr):
-        pm = pr.groupby(["species", "cost"])["p_win"].mean().reset_index()
-        km = tm.groupby("cost")["tier1"].max()
-        L += ["### Pruning validation: best set of the top-2 pruned species per cost vs the best kept species at the same cost", "",
-              "| pruned species | cost | Tier-1 1v1 P(win) | best kept at that cost | verdict |", "|---|---|---|---|---|"]
-        for r in pm.sort_values(["cost", "p_win"]).itertuples():
-            kc = tm[tm["cost"] == r.cost].sort_values("tier1", ascending=False).head(1)
-            kv = float(kc["tier1"].iloc[0]) if len(kc) else float("nan")
-            ks = kc["species"].iloc[0] if len(kc) else "-"
-            L.append(f"| {r.species} | {r.cost} | {r.p_win:.3f} | {ks} {kv:.3f} | {'OK (kept is better)' if r.p_win <= kv + 0.02 else 'CHECK: pruned looks better'} |")
+        kept_species = set(tm["species"])
+        pm = pr.groupby(["species", "cost", "opp_variant"])["p_win"].mean().unstack().reset_index()
+        pm["tier1"] = pm[["public", "aggressive", "patient"]].mean(axis=1)
+        pm["rescued"] = pm["species"].isin(kept_species)
+        best_kept = tm.sort_values("tier1", ascending=False).drop_duplicates("species")
+
+        def kb(c):
+            k = best_kept[best_kept["cost"] <= c]
+            return (k["species"].iloc[0], float(k["tier1"].iloc[0])) if len(k) else ("-", float("nan"))
+        n_beat = sum(1 for r in pm.itertuples() if not r.rescued and r.tier1 > kb(r.cost)[1] + 0.02)
+        L += ["### Pruning validation (real 1v1 of the best set of EVERY pruned species)", "",
+              f"{len(pm)} pruned species re-run (best duel set, N=200 per cell, Tier-1 mons). Rescued back into the "
+              f"candidate list (rule in `tools/candidates.py:RESCUED`): {', '.join(sorted(pm[pm.rescued]['species']))}. "
+              f"Still-pruned species whose Tier-1 1v1 mean beats the best kept species at <= their cost by > 0.02: {n_beat}.", "",
+              "Top 20 pruned species by Tier-1 1v1 mean:", "",
+              "| species | cost | Tier-1 | public | aggr | patient | best kept at <= cost (Tier-1) | status |", "|---|---|---|---|---|---|---|---|"]
+        for r in pm.sort_values("tier1", ascending=False).head(20).itertuples():
+            ks, kv = kb(r.cost)
+            L.append(f"| {r.species} | {r.cost} | {r.tier1:.3f} | {r.public:.3f} | {r.aggressive:.3f} | {r.patient:.3f} | "
+                     f"{ks} {kv:.3f} | {'rescued' if r.rescued else 'pruned'} |")
         L.append("")
     t2 = df[df["opp_variant"].isin(["offensive", "defensive", "speed", "status"])]
     if len(t2):
