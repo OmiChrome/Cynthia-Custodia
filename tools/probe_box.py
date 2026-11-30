@@ -8,7 +8,12 @@ TEAM = os.path.join(ROOT, "baselines", "meomeow.json")
 def work(args):
     wid, deadline = args
     os.chdir(os.path.join(ROOT, "vendor", "sim"))  # engine.data.load_all reads ./cynthia_data
-    from engine.runner import run_battle
+    if os.environ.get("PROBE_ENGINE", "vendor") == "fast":
+        sys.path.insert(0, ROOT)
+        from fastsim.runner import run_battle
+    else:
+        from engine.runner import run_battle
+    run_battle(json.load(open(TEAM)), seed=1, variant="public")  # warm-up (data load) outside the timed loop
     team = json.load(open(TEAM)); n = 0; s = 900000 + wid * 100000
     v = ["public", "aggressive", "patient"]
     while time.time() < deadline:
@@ -24,6 +29,7 @@ if __name__ == "__main__":
     try:
         info["cpu_model"] = [l.split(":")[1].strip() for l in open("/proc/cpuinfo") if l.startswith("model name")][0]
     except Exception: pass
+    info["engine"] = os.environ.get("PROBE_ENGINE", "vendor")
     print("BOX", json.dumps(info), flush=True)
     for k in sorted({1, info["affinity"]}):
         dl = time.time() + DUR
