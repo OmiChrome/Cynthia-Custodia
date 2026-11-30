@@ -246,22 +246,25 @@ def _winit() -> None:
     _W["cfg"] = {k: json.loads((FIX / f"{k}.json").read_text()) for k in CUSTOM if (FIX / f"{k}.json").is_file()}
 
 
-def _job(args: Tuple[str, str, List[int], Dict[str, Dict[str, Any]]]) -> List[Tuple[str, Dict, Dict, float, float]]:
-    team_id, variant, seeds, have_ref = args
+def _job(args: Tuple[str, str, List[int], Dict[str, Dict[str, Any]], bool]) -> List[Tuple[str, Dict, Dict, float, float, Any]]:
+    team_id, variant, seeds, have_ref, vendor_too = args
     team = _W["teams"][team_id]
     out = []
     for s in seeds:
         k = f"{team_id}|{variant}|{s}"
         tv = 0.0
         ref = have_ref.get(k)
-        if ref is None:
+        vdig = None
+        if ref is None or vendor_too:
             t0 = time.perf_counter()
             if variant in CUSTOM:
                 r = vendor_run_cfg(team, s, FIX / f"{variant}.json", debug=True)
             else:
                 r = _W["v"](team, seed=s, variant=variant, debug=True)
             tv = time.perf_counter() - t0
-            ref = digest(r)
+            vdig = digest(r)
+            if ref is None:
+                ref = vdig
         t0 = time.perf_counter()
         if variant in CUSTOM:
             how = CUSTOM[variant]
@@ -270,7 +273,7 @@ def _job(args: Tuple[str, str, List[int], Dict[str, Dict[str, Any]]]) -> List[Tu
         else:
             r2 = _W["f"](team, seed=s, variant=variant, debug=True)
         tf = time.perf_counter() - t0
-        out.append((k, ref, digest(r2), tv, tf))
+        out.append((k, ref, digest(r2), tv, tf, vdig))
     return out
 
 
@@ -286,10 +289,14 @@ def load_jsonl(p: Path) -> Dict[str, Dict[str, Any]]:
     return d
 
 
-def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: int) -> int:
+def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: int,
+        tag: str = "", vendor_too: bool = False) -> int:
+    """tag: write checks to check_<tag>.jsonl (e.g. "pypy"). vendor_too: also re-run the vendor
+    engine in this interpreter and compare it with the stored (CPython) reference."""
     PDIR.mkdir(parents=True, exist_ok=True)
+    check_path = PDIR / f"check_{tag}.jsonl" if tag else CHECK
     ref = load_jsonl(REF)
-    done = {k for k, o in load_jsonl(CHECK).items() if o.get("ok")}
+    done = {k for k, o in load_jsonl(check_path).items() if o.get("ok")}
     variants = list(CUSTOM) if custom else VARIANTS
     jobs = []
     for t in teams:
@@ -297,19 +304,21 @@ def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: i
             todo = [s for s in seeds if f"{t}|{v}|{s}" not in done]
             for i in range(0, len(todo), chunk):
                 part = todo[i:i + chunk]
-                jobs.append((t, v, part, {f"{t}|{v}|{s}": ref[f"{t}|{v}|{s}"] for s in part if f"{t}|{v}|{s}" in ref}))
+                jobs.append((t, v, part, {f"{t}|{v}|{s}": ref[f"{t}|{v}|{s}"] for s in part if f"{t}|{v}|{s}" in ref},
+                             vendor_too))
     total = sum(len(j[2]) for j in jobs)
     print(f"[parity] {total} battles to check ({len(jobs)} jobs, {workers} workers)", flush=True)
     n = bad = 0
     tv = tf = 0.0
     nv = 0
     t_start = time.time()
-    with Pool(workers, initializer=_winit) as pool, REF.open("a") as fr, CHECK.open("a") as fc:
+    with Pool(workers, initializer=_winit) as pool, REF.open("a") as fr, check_path.open("a") as fc:
         for res in pool.imap_unordered(_job, jobs):
-            for k, r_ref, r_fast, a, b in res:
+            for k, r_ref, r_fast, a, b, vdig in res:
                 if k not in ref:
                     fr.write(json.dumps(dict(r_ref, k=k), separators=(",", ":")) + "\n")
                     ref[k] = r_ref
+                if vdig is not None:
                     tv += a
                     nv += 1
                 diff = [f for f in r_ref["f"] if r_ref["f"][f] != r_fast["f"].get(f)]
@@ -317,6 +326,8 @@ def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: i
                     diff.append("log")
                 if r_ref["res"] != r_fast["res"]:
                     diff.append("res")
+                if vdig is not None and vdig["res"] != r_ref["res"]:
+                    diff.append("vendor_vs_ref")
                 ok = not diff
                 fc.write(json.dumps({"k": k, "ok": ok, "diff": diff}, separators=(",", ":")) + "\n")
                 n += 1
@@ -334,8 +345,8 @@ def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: i
     return bad
 
 
-def summary() -> None:
-    chk = load_jsonl(CHECK)
+def summary(tag: str = "") -> None:
+    chk = load_jsonl(PDIR / f"check_{tag}.jsonl" if tag else CHECK)
     from collections import defaultdict
     agg: Dict[Tuple[str, str], List[int]] = defaultdict(lambda: [0, 0, 10**9, -1])
     for k, o in chk.items():
@@ -375,15 +386,18 @@ def main() -> None:
     r.add_argument("--custom", action="store_true")
     r.add_argument("--teams", default=",".join(TEAMS))
     r.add_argument("--chunk", type=int, default=25)
-    sub.add_parser("summary")
+    r.add_argument("--tag", default="", help="checks go to check_<tag>.jsonl (e.g. pypy)")
+    r.add_argument("--vendor-too", action="store_true", help="re-run vendor here and compare with stored ref")
+    sm = sub.add_parser("summary")
+    sm.add_argument("--tag", default="")
     a = ap.parse_args()
     if a.cmd == "fixtures":
         make_fixtures()
     elif a.cmd == "run":
-        bad = run(parse_seeds(a.seeds), a.workers, a.custom, a.teams.split(","), a.chunk)
+        bad = run(parse_seeds(a.seeds), a.workers, a.custom, a.teams.split(","), a.chunk, a.tag, a.vendor_too)
         sys.exit(1 if bad else 0)
     else:
-        summary()
+        summary(a.tag)
 
 
 if __name__ == "__main__":

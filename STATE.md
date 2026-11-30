@@ -48,7 +48,8 @@ status: in progress. **fastsim parity: PASS (prelim, N=8,000 = seeds 0-199 x 5 t
 status: in progress (code audit done; experiments running). Scripts in tools/exploits/, report reports/exploits.md.
 
 ### C. Candidates & 1v1 matchups
-status: running (1v1 table, Tier-1 + Giratina, N=40, vendor engine, 1 worker)
+status: running. Vendor 1v1 table DONE (4,883 cells x N=40, seeds 300000-300039). Fastsim 1v1 parity vs vendor: 150 random cells x 40 seeds, 0 mismatches (wins, turns, HP, pilot move counts), 8.6x faster. Now running on fastsim, 2 workers: Tier-1+Giratina N=200, pruned-validation N=200, Tier-2 N=200.
+- Live 1v1 output is written to untracked `.c_run_C/` and appended to `checkpoints/C_1v1/` when a run ends (another agent's `checkpoint.sh` autostash dropped 15 appended lines from a tracked live file once; they were re-run). Other agents with long-running appenders to tracked files should do the same.
 - `tools/candidates.py` -> `data/candidates.json`: 458 legal species, 443 can field 4 legal moves, 74 kept (257 sets) after epsilon-frontier pruning on a deterministic expected-damage duel model.
 - `tools/onevone.py` (1v1 mode, vendor or fastsim), `tools/matchups.py` (resumable, `--shard i/k`, cells in `checkpoints/C_1v1/*.jsonl`, `build` -> `data/matchups_1v1.parquet`).
 - Engine facts used (verified in code): all 201 supported moves are damaging (no status move is legal); secondary effects/stat changes/healing are never applied; pilot models the opponent as 100 HP so all moves with ED >= ~99.5 tie and the LOWEST MOVE INDEX wins (move order matters; e.g. Slaking [double-edge, ..., ice-punch] uses Double-Edge on Garchomp, ice-punch-first uses Ice Punch).
