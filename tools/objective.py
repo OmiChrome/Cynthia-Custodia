@@ -172,9 +172,12 @@ if __name__ == "__main__":
     ap.add_argument("--per-variant", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--glob", default="*.jsonl", help="results files to read, e.g. 'D_*.jsonl'")
+    ap.add_argument("--v1", action="store_true", help="use the legacy v1 team hash (rows not yet migrated)")
     a = ap.parse_args()
     seeds = _parse_seeds(a)
-    targets = [(t, team_hash(REPO / t if not Path(t).is_absolute() else t)) for t in a.team] + [(h, h) for h in a.hash]
+    from tools import common as _c
+    _h = _c.team_hash_v1 if a.v1 else _c.team_hash  # always the current hash fn, never cached values
+    targets = [(t, _h(REPO / t if not Path(t).is_absolute() else t)) for t in a.team] + [(h, h) for h in a.hash]
     for label, th in targets:
         res = compute_objective(th, seeds, n_boot=a.boot, results_glob=a.glob)
         if a.json:
