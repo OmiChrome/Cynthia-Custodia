@@ -42,7 +42,7 @@ r = run_battle(team, seed=s, variant="public")   # NEVER pass policy=
 status: not started
 
 ### B. Exploit auditor
-status: not started
+status: in progress (code audit done; experiments running). Scripts in tools/exploits/, report reports/exploits.md.
 
 ### C. Candidates & 1v1 matchups
 status: running (1v1 table, Tier-1 + Giratina, N=40, vendor engine, 1 worker)

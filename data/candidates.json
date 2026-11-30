@@ -217,7 +217,7 @@
    }
   ],
   "duel_score": "deterministic expected-damage 1v1: win -> 1+HP frac left, loss -> -(opp HP frac left); duel_vec is per pool opponent in meta.pool order, duel_score is the weighted mean",
-  "secs": 15.5
+  "secs": 16.3
  },
  "candidates": [
   {
@@ -12135,34 +12135,58 @@
    "dominator_cost": 1,
    "best_score": -0.9626,
    "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ralts alone covers 23/23",
+   "best_set": [
+    "body-slam",
+    "headbutt",
+    "surf",
+    "blizzard"
+   ]
   },
   {
    "species": "sunkern",
    "cost": 1,
-   "dominated_by": "ralts",
+   "dominated_by": "feebas",
    "dominator_cost": 1,
    "best_score": -0.9812,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.9189,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; feebas alone covers 23/23",
+   "best_set": [
+    "seed-bomb",
+    "earth-power",
+    "energy-ball",
+    "cut"
+   ]
   },
   {
    "species": "cleffa",
    "cost": 2,
-   "dominated_by": "marill",
+   "dominated_by": "togepi",
    "dominator_cost": 2,
    "best_score": -0.8873,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7972,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; togepi alone covers 23/23",
+   "best_set": [
+    "magical-leaf",
+    "signal-beam",
+    "fire-blast",
+    "flamethrower"
+   ]
   },
   {
    "species": "combee",
    "cost": 2,
-   "dominated_by": "ralts",
-   "dominator_cost": 1,
+   "dominated_by": "marill",
+   "dominator_cost": 2,
    "best_score": -0.9291,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7054,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "gust",
+    "bug-bite",
+    "ominous-wind",
+    "air-cutter"
+   ]
   },
   {
    "species": "happiny",
@@ -12171,16 +12195,28 @@
    "dominator_cost": 1,
    "best_score": -0.9472,
    "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ralts alone covers 23/23",
+   "best_set": [
+    "shock-wave",
+    "psychic",
+    "drain-punch",
+    "fire-blast"
+   ]
   },
   {
    "species": "igglybuff",
    "cost": 2,
-   "dominated_by": "ralts",
-   "dominator_cost": 1,
+   "dominated_by": "togepi",
+   "dominator_cost": 2,
    "best_score": -0.945,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7972,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; togepi alone covers 23/23",
+   "best_set": [
+    "feint-attack",
+    "fire-blast",
+    "flamethrower",
+    "headbutt"
+   ]
   },
   {
    "species": "lotad",
@@ -12189,52 +12225,88 @@
    "dominator_cost": 2,
    "best_score": -0.8786,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "astonish",
+    "seed-bomb",
+    "surf",
+    "blizzard"
+   ]
   },
   {
    "species": "poochyena",
    "cost": 2,
-   "dominated_by": "ralts",
+   "dominated_by": "feebas",
    "dominator_cost": 1,
    "best_score": -0.9889,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.9189,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; feebas alone covers 23/23",
+   "best_set": [
+    "bite",
+    "astonish",
+    "crunch",
+    "rock-smash"
+   ]
   },
   {
    "species": "seedot",
    "cost": 2,
-   "dominated_by": "ralts",
-   "dominator_cost": 1,
+   "dominated_by": "marill",
+   "dominator_cost": 2,
    "best_score": -0.919,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7054,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "bullet-seed",
+    "seed-bomb",
+    "energy-ball"
+   ]
   },
   {
    "species": "sentret",
    "cost": 2,
-   "dominated_by": "marill",
+   "dominated_by": "togepi",
    "dominator_cost": 2,
    "best_score": -0.8698,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7972,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; togepi alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "u-turn",
+    "fire-punch",
+    "flamethrower"
+   ]
   },
   {
    "species": "slugma",
    "cost": 2,
-   "dominated_by": "ralts",
+   "dominated_by": "feebas",
    "dominator_cost": 1,
    "best_score": -0.9612,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.9189,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; feebas alone covers 23/23",
+   "best_set": [
+    "body-slam",
+    "earth-power",
+    "ancient-power",
+    "fire-blast"
+   ]
   },
   {
    "species": "spinarak",
    "cost": 2,
-   "dominated_by": "marill",
+   "dominated_by": "swinub",
    "dominator_cost": 2,
    "best_score": -0.8969,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7574,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; swinub alone covers 23/23",
+   "best_set": [
+    "shadow-sneak",
+    "leech-life",
+    "signal-beam",
+    "giga-drain"
+   ]
   },
   {
    "species": "starly",
@@ -12243,7 +12315,13 @@
    "dominator_cost": 2,
    "best_score": -0.8207,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "aerial-ace",
+    "brave-bird",
+    "heat-wave"
+   ]
   },
   {
    "species": "tyrogue",
@@ -12252,25 +12330,43 @@
    "dominator_cost": 2,
    "best_score": -0.8927,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "vacuum-wave",
+    "bullet-punch",
+    "mach-punch",
+    "rock-smash"
+   ]
   },
   {
    "species": "zigzagoon",
    "cost": 2,
-   "dominated_by": "marill",
+   "dominated_by": "starly",
    "dominator_cost": 2,
    "best_score": -0.9152,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.8207,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; starly alone covers 23/23",
+   "best_set": [
+    "headbutt",
+    "seed-bomb",
+    "surf",
+    "blizzard"
+   ]
   },
   {
    "species": "zubat",
    "cost": 2,
-   "dominated_by": "marill",
+   "dominated_by": "starly",
    "dominator_cost": 2,
    "best_score": -0.8618,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.8207,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; starly alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "aerial-ace",
+    "brave-bird",
+    "heat-wave"
+   ]
   },
   {
    "species": "barboach",
@@ -12279,25 +12375,43 @@
    "dominator_cost": 2,
    "best_score": -0.706,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 16/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "hydro-pump",
+    "fissure"
+   ]
   },
   {
    "species": "budew",
    "cost": 3,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "surskit",
+   "dominator_cost": 3,
    "best_score": -0.7859,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6197,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; surskit alone covers 21/23",
+   "best_set": [
+    "extrasensory",
+    "energy-ball",
+    "seed-bomb",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "cherubi",
    "cost": 3,
-   "dominated_by": "ralts",
-   "dominator_cost": 1,
+   "dominated_by": "marill",
+   "dominator_cost": 2,
    "best_score": -0.9265,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7054,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "magical-leaf",
+    "energy-ball",
+    "giga-drain",
+    "razor-leaf"
+   ]
   },
   {
    "species": "chingling",
@@ -12306,7 +12420,13 @@
    "dominator_cost": 2,
    "best_score": -0.8261,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 21/23",
+   "best_set": [
+    "shock-wave",
+    "astonish",
+    "shadow-ball",
+    "psychic"
+   ]
   },
   {
    "species": "diglett",
@@ -12315,43 +12435,73 @@
    "dominator_cost": 2,
    "best_score": -0.7744,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 19/23",
+   "best_set": [
+    "aerial-ace",
+    "ancient-power",
+    "fissure",
+    "earthquake"
+   ]
   },
   {
    "species": "ekans",
    "cost": 3,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "surskit",
+   "dominator_cost": 3,
    "best_score": -0.8113,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6197,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; surskit alone covers 21/23",
+   "best_set": [
+    "acid",
+    "seed-bomb",
+    "earthquake",
+    "gunk-shot"
+   ]
   },
   {
    "species": "jigglypuff",
    "cost": 3,
-   "dominated_by": "marill",
+   "dominated_by": "togepi",
    "dominator_cost": 2,
    "best_score": -0.7891,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7972,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; togepi alone covers 20/23",
+   "best_set": [
+    "double-edge",
+    "fire-blast",
+    "ice-beam",
+    "blizzard"
+   ]
   },
   {
    "species": "kirlia",
    "cost": 3,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "hoothoot",
+   "dominator_cost": 3,
    "best_score": -0.8546,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6895,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hoothoot alone covers 23/23",
+   "best_set": [
+    "magical-leaf",
+    "fire-punch",
+    "thunderbolt",
+    "psychic"
+   ]
   },
   {
    "species": "ledyba",
    "cost": 3,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "surskit",
+   "dominator_cost": 3,
    "best_score": -0.7829,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6197,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; surskit alone covers 21/23",
+   "best_set": [
+    "mach-punch",
+    "bug-buzz",
+    "giga-drain",
+    "air-cutter"
+   ]
   },
   {
    "species": "nidoran-f",
@@ -12360,7 +12510,13 @@
    "dominator_cost": 2,
    "best_score": -0.9068,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "double-kick",
+    "aerial-ace",
+    "crunch",
+    "thunderbolt"
+   ]
   },
   {
    "species": "nidoran-m",
@@ -12369,7 +12525,13 @@
    "dominator_cost": 2,
    "best_score": -0.8952,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "double-kick",
+    "ice-beam",
+    "head-smash",
+    "horn-drill"
+   ]
   },
   {
    "species": "nincada",
@@ -12378,34 +12540,58 @@
    "dominator_cost": 2,
    "best_score": -0.905,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "x-scissor",
+    "bug-buzz",
+    "night-slash",
+    "giga-drain"
+   ]
   },
   {
    "species": "paras",
    "cost": 3,
-   "dominated_by": "ralts",
-   "dominator_cost": 1,
+   "dominated_by": "surskit",
+   "dominator_cost": 3,
    "best_score": -0.9188,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6197,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; surskit alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "bug-bite",
+    "brick-break",
+    "x-scissor"
+   ]
   },
   {
    "species": "pidgey",
    "cost": 3,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "riolu",
+   "dominator_cost": 3,
    "best_score": -0.7748,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6255,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; riolu alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "aerial-ace",
+    "brave-bird",
+    "heat-wave"
+   ]
   },
   {
    "species": "rattata",
    "cost": 3,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "taillow",
+   "dominator_cost": 3,
    "best_score": -0.7977,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7593,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; taillow alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "flame-wheel",
+    "double-edge",
+    "iron-tail"
+   ]
   },
   {
    "species": "shinx",
@@ -12414,7 +12600,13 @@
    "dominator_cost": 2,
    "best_score": -0.8518,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "swift",
+    "signal-beam",
+    "thunderbolt"
+   ]
   },
   {
    "species": "skitty",
@@ -12423,7 +12615,13 @@
    "dominator_cost": 2,
    "best_score": -0.8507,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "thunderbolt",
+    "ice-beam",
+    "double-edge",
+    "blizzard"
+   ]
   },
   {
    "species": "slakoth",
@@ -12432,16 +12630,28 @@
    "dominator_cost": 2,
    "best_score": -0.7601,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 20/23",
+   "best_set": [
+    "body-slam",
+    "brick-break",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "spearow",
    "cost": 3,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "taillow",
+   "dominator_cost": 3,
    "best_score": -0.8206,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7593,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; taillow alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "drill-peck",
+    "steel-wing",
+    "heat-wave"
+   ]
   },
   {
    "species": "taillow",
@@ -12450,7 +12660,13 @@
    "dominator_cost": 2,
    "best_score": -0.7593,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 21/23",
+   "best_set": [
+    "quick-attack",
+    "u-turn",
+    "brave-bird",
+    "heat-wave"
+   ]
   },
   {
    "species": "wingull",
@@ -12459,115 +12675,193 @@
    "dominator_cost": 2,
    "best_score": -0.7979,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "shock-wave",
+    "water-pulse",
+    "air-slash"
+   ]
   },
   {
    "species": "abra",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7673,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "shock-wave",
+    "signal-beam",
+    "energy-ball",
+    "psychic"
+   ]
   },
   {
    "species": "aron",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "chinchou",
+   "dominator_cost": 4,
    "best_score": -0.8951,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5691,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; chinchou alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "shock-wave",
+    "body-slam",
+    "iron-head"
+   ]
   },
   {
    "species": "bagon",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7061,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "fire-blast",
+    "hydro-pump",
+    "dragon-claw"
+   ]
   },
   {
    "species": "baltoy",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "squirtle",
+   "dominator_cost": 4,
    "best_score": -0.8069,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4072,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; squirtle alone covers 23/23",
+   "best_set": [
+    "earth-power",
+    "earthquake",
+    "ice-beam",
+    "ancient-power"
+   ]
   },
   {
    "species": "beldum",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "stunky",
+   "dominator_cost": 4,
    "best_score": -0.8269,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5979,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; stunky alone covers 23/23",
+   "best_set": [
+    "headbutt",
+    "iron-head",
+    "zen-headbutt",
+    "take-down"
+   ]
   },
   {
    "species": "bellsprout",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "bulbasaur",
+   "dominator_cost": 4,
    "best_score": -0.7372,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6402,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; bulbasaur alone covers 23/23",
+   "best_set": [
+    "acid",
+    "seed-bomb",
+    "energy-ball",
+    "giga-drain"
+   ]
   },
   {
    "species": "bonsly",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "phanpy",
+   "dominator_cost": 4,
    "best_score": -0.8777,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4025,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "earth-power",
+    "double-edge",
+    "rock-slide"
+   ]
   },
   {
    "species": "bronzor",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "cubone",
+   "dominator_cost": 4,
    "best_score": -0.7885,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5588,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; cubone alone covers 22/23",
+   "best_set": [
+    "earthquake",
+    "flash-cannon",
+    "psychic",
+    "charge-beam"
+   ]
   },
   {
    "species": "carvanha",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7623,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "aqua-jet",
+    "bite",
+    "crunch",
+    "ancient-power"
+   ]
   },
   {
    "species": "charmander",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "remoraid",
+   "dominator_cost": 4,
    "best_score": -0.7626,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6685,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; remoraid alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "dragon-rage",
+    "fire-blast",
+    "flare-blitz"
+   ]
   },
   {
    "species": "chikorita",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "teddiursa",
+   "dominator_cost": 4,
    "best_score": -0.641,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5041,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; teddiursa alone covers 21/23",
+   "best_set": [
+    "body-slam",
+    "giga-drain",
+    "seed-bomb",
+    "energy-ball"
+   ]
   },
   {
    "species": "chimchar",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "vulpix",
+   "dominator_cost": 4,
    "best_score": -0.7197,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.58,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vulpix alone covers 23/23",
+   "best_set": [
+    "vacuum-wave",
+    "u-turn",
+    "strength",
+    "fire-blast"
+   ]
   },
   {
    "species": "clefairy",
@@ -12576,25 +12870,43 @@
    "dominator_cost": 4,
    "best_score": -0.5853,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "thunderbolt",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "corphish",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6794,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "surf",
+    "ice-beam",
+    "crabhammer",
+    "guillotine"
+   ]
   },
   {
    "species": "croagunk",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "phanpy",
+   "dominator_cost": 4,
    "best_score": -0.8238,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4025,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 23/23",
+   "best_set": [
+    "vacuum-wave",
+    "astonish",
+    "feint",
+    "mud-bomb"
+   ]
   },
   {
    "species": "cubone",
@@ -12603,52 +12915,88 @@
    "dominator_cost": 4,
    "best_score": -0.5588,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 19/23",
+   "best_set": [
+    "earth-power",
+    "earthquake",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "cyndaquil",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "houndour",
+   "dominator_cost": 4,
    "best_score": -0.7211,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; houndour alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "double-kick",
+    "double-edge",
+    "fire-blast"
+   ]
   },
   {
    "species": "delibird",
    "cost": 4,
-   "dominated_by": "seel",
+   "dominated_by": "teddiursa",
    "dominator_cost": 4,
    "best_score": -0.5758,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5041,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; teddiursa alone covers 21/23",
+   "best_set": [
+    "ice-shard",
+    "water-pulse",
+    "brick-break",
+    "seed-bomb"
+   ]
   },
   {
    "species": "doduo",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7205,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "brave-bird",
+    "air-cutter",
+    "steel-wing"
+   ]
   },
   {
    "species": "dratini",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6605,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "extreme-speed",
+    "ice-beam",
+    "fire-blast",
+    "blizzard"
+   ]
   },
   {
    "species": "drowzee",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7327,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "psycho-cut",
+    "fire-punch",
+    "ice-punch",
+    "thunder-punch"
+   ]
   },
   {
    "species": "duskull",
@@ -12657,43 +13005,73 @@
    "dominator_cost": 4,
    "best_score": -0.6069,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "shadow-sneak",
+    "astonish",
+    "night-shade",
+    "ice-beam"
+   ]
   },
   {
    "species": "eevee",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "teddiursa",
+   "dominator_cost": 4,
    "best_score": -0.7325,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5041,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; teddiursa alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "headbutt",
+    "shadow-ball",
+    "iron-tail"
+   ]
   },
   {
    "species": "electrike",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "houndour",
+   "dominator_cost": 4,
    "best_score": -0.7058,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; houndour alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "flamethrower",
+    "signal-beam",
+    "thunderbolt"
+   ]
   },
   {
    "species": "exeggcute",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "turtwig",
+   "dominator_cost": 4,
    "best_score": -0.832,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6686,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; turtwig alone covers 23/23",
+   "best_set": [
+    "bullet-seed",
+    "energy-ball",
+    "psychic",
+    "ancient-power"
+   ]
   },
   {
    "species": "gastly",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "surskit",
+   "dominator_cost": 3,
    "best_score": -0.7683,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6197,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; surskit alone covers 21/23",
+   "best_set": [
+    "night-shade",
+    "shadow-ball",
+    "thunderbolt",
+    "energy-ball"
+   ]
   },
   {
    "species": "gible",
@@ -12702,133 +13080,223 @@
    "dominator_cost": 4,
    "best_score": -0.5527,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 19/23",
+   "best_set": [
+    "aerial-ace",
+    "dragon-rage",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "glameow",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.803,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "water-pulse",
+    "thunderbolt",
+    "thunder"
+   ]
   },
   {
    "species": "goldeen",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "totodile",
+   "dominator_cost": 4,
    "best_score": -0.631,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4176,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; totodile alone covers 22/23",
+   "best_set": [
+    "ice-beam",
+    "aqua-tail",
+    "horn-drill",
+    "hydro-pump"
+   ]
   },
   {
    "species": "grimer",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6428,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "shadow-sneak",
+    "fire-punch",
+    "thunder-punch",
+    "fire-blast"
+   ]
   },
   {
    "species": "gulpin",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7885,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "fire-punch",
+    "seed-bomb",
+    "shadow-ball",
+    "ice-beam"
+   ]
   },
   {
    "species": "hippopotas",
    "cost": 4,
-   "dominated_by": "seel",
+   "dominated_by": "phanpy",
    "dominator_cost": 4,
    "best_score": -0.5651,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4025,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 23/23",
+   "best_set": [
+    "water-pulse",
+    "earthquake",
+    "rock-slide",
+    "fissure"
+   ]
   },
   {
    "species": "horsea",
    "cost": 4,
-   "dominated_by": "seel",
+   "dominated_by": "squirtle",
    "dominator_cost": 4,
    "best_score": -0.579,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4072,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; squirtle alone covers 22/23",
+   "best_set": [
+    "dragon-rage",
+    "ice-beam",
+    "hydro-pump",
+    "surf"
+   ]
   },
   {
    "species": "larvitar",
    "cost": 4,
-   "dominated_by": "marill",
+   "dominated_by": "swinub",
    "dominator_cost": 2,
    "best_score": -0.8887,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7574,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; swinub alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "earth-power",
+    "earthquake",
+    "stone-edge"
+   ]
   },
   {
    "species": "meowth",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7715,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "feint",
+    "u-turn",
+    "seed-bomb",
+    "thunderbolt"
+   ]
   },
   {
    "species": "mime-jr",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "stunky",
+   "dominator_cost": 4,
    "best_score": -0.7961,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5979,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; stunky alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "signal-beam",
+    "thunderbolt",
+    "psychic"
+   ]
   },
   {
    "species": "mudkip",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6561,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "ice-beam",
+    "aqua-tail",
+    "double-edge",
+    "hydro-pump"
+   ]
   },
   {
    "species": "natu",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6781,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "night-shade",
+    "giga-drain",
+    "heat-wave"
+   ]
   },
   {
    "species": "numel",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "phanpy",
+   "dominator_cost": 4,
    "best_score": -0.7578,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4025,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 21/23",
+   "best_set": [
+    "body-slam",
+    "ancient-power",
+    "fire-blast",
+    "earthquake"
+   ]
   },
   {
    "species": "oddish",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7163,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "acid",
+    "energy-ball",
+    "seed-bomb",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "pikachu",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6869,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "feint",
+    "brick-break",
+    "thunder-punch",
+    "thunderbolt"
+   ]
   },
   {
    "species": "pineco",
@@ -12837,52 +13305,88 @@
    "dominator_cost": 2,
    "best_score": -0.9101,
    "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marill alone covers 23/23",
+   "best_set": [
+    "bug-bite",
+    "earthquake",
+    "double-edge",
+    "giga-drain"
+   ]
   },
   {
    "species": "piplup",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6294,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "drill-peck",
+    "brick-break",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "poliwag",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7625,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "body-slam",
+    "surf",
+    "waterfall",
+    "hydro-pump"
+   ]
   },
   {
    "species": "psyduck",
    "cost": 4,
-   "dominated_by": "seel",
+   "dominated_by": "squirtle",
    "dominator_cost": 4,
    "best_score": -0.583,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4072,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; squirtle alone covers 23/23",
+   "best_set": [
+    "ice-beam",
+    "surf",
+    "cross-chop",
+    "hydro-pump"
+   ]
   },
   {
    "species": "remoraid",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6685,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "seed-bomb",
+    "signal-beam",
+    "surf",
+    "fire-blast"
+   ]
   },
   {
    "species": "sandshrew",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "phanpy",
+   "dominator_cost": 4,
    "best_score": -0.7167,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4025,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "strength",
+    "earthquake",
+    "rock-slide"
+   ]
   },
   {
    "species": "shellder",
@@ -12891,7 +13395,13 @@
    "dominator_cost": 4,
    "best_score": -0.611,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 20/23",
+   "best_set": [
+    "ice-shard",
+    "bubble-beam",
+    "secret-power",
+    "surf"
+   ]
   },
   {
    "species": "shellos",
@@ -12900,34 +13410,58 @@
    "dominator_cost": 4,
    "best_score": -0.5277,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "earth-power",
+    "ice-beam",
+    "surf",
+    "fissure"
+   ]
   },
   {
    "species": "shroomish",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.787,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "bullet-seed",
+    "seed-bomb",
+    "energy-ball",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "shuppet",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "phanpy",
+   "dominator_cost": 4,
    "best_score": -0.7972,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4025,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 23/23",
+   "best_set": [
+    "shadow-sneak",
+    "astonish",
+    "dark-pulse",
+    "night-shade"
+   ]
   },
   {
    "species": "skorupi",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7715,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "crunch",
+    "x-scissor",
+    "aqua-tail"
+   ]
   },
   {
    "species": "slowpoke",
@@ -12936,52 +13470,88 @@
    "dominator_cost": 4,
    "best_score": -0.5908,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "aqua-tail",
+    "fire-blast"
+   ]
   },
   {
    "species": "smoochum",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.8544,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "signal-beam",
+    "ice-beam",
+    "psychic",
+    "blizzard"
+   ]
   },
   {
    "species": "snorunt",
    "cost": 4,
-   "dominated_by": "seel",
+   "dominated_by": "squirtle",
    "dominator_cost": 4,
    "best_score": -0.5935,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4072,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; squirtle alone covers 22/23",
+   "best_set": [
+    "ice-shard",
+    "crunch",
+    "ice-beam",
+    "ice-fang"
+   ]
   },
   {
    "species": "snubbull",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7314,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "ice-punch",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "spheal",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6825,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "aqua-tail",
+    "fissure",
+    "ice-beam",
+    "surf"
+   ]
   },
   {
    "species": "spoink",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "teddiursa",
+   "dominator_cost": 4,
    "best_score": -0.7665,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5041,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; teddiursa alone covers 22/23",
+   "best_set": [
+    "power-gem",
+    "shadow-ball",
+    "signal-beam",
+    "psychic"
+   ]
   },
   {
    "species": "stunky",
@@ -12990,88 +13560,148 @@
    "dominator_cost": 4,
    "best_score": -0.5979,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 20/23",
+   "best_set": [
+    "feint",
+    "crunch",
+    "double-edge",
+    "fire-blast"
+   ]
   },
   {
    "species": "swablu",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6734,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "aerial-ace",
+    "ice-beam",
+    "heat-wave",
+    "take-down"
+   ]
   },
   {
    "species": "torchic",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "houndour",
+   "dominator_cost": 4,
    "best_score": -0.656,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; houndour alone covers 22/23",
+   "best_set": [
+    "feint",
+    "aerial-ace",
+    "strength",
+    "fire-blast"
+   ]
   },
   {
    "species": "totodile",
    "cost": 4,
-   "dominated_by": "seel",
+   "dominated_by": "squirtle",
    "dominator_cost": 4,
    "best_score": -0.4176,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4072,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; squirtle alone covers 23/23",
+   "best_set": [
+    "aqua-jet",
+    "brick-break",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "trapinch",
    "cost": 4,
-   "dominated_by": "marill",
+   "dominated_by": "swinub",
    "dominator_cost": 2,
    "best_score": -0.8115,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.7574,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; swinub alone covers 23/23",
+   "best_set": [
+    "feint",
+    "bug-bite",
+    "earthquake",
+    "fissure"
+   ]
   },
   {
    "species": "treecko",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6591,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "quick-attack",
+    "brick-break",
+    "energy-ball",
+    "seed-bomb"
+   ]
   },
   {
    "species": "turtwig",
    "cost": 4,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "phanpy",
+   "dominator_cost": 4,
    "best_score": -0.6686,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4025,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; phanpy alone covers 21/23",
+   "best_set": [
+    "crunch",
+    "seed-bomb",
+    "earth-power",
+    "energy-ball"
+   ]
   },
   {
    "species": "venonat",
    "cost": 4,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.8161,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "bug-bite",
+    "giga-drain",
+    "psychic",
+    "zen-headbutt"
+   ]
   },
   {
    "species": "aipom",
    "cost": 5,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.2969,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 15/23",
+   "best_set": [
+    "brick-break",
+    "fire-punch",
+    "ice-punch",
+    "seed-bomb"
+   ]
   },
   {
    "species": "anorith",
    "cost": 5,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "magby",
+   "dominator_cost": 5,
    "best_score": -0.642,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.258,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "x-scissor",
+    "earth-power",
+    "rock-slide"
+   ]
   },
   {
    "species": "buneary",
@@ -13080,43 +13710,73 @@
    "dominator_cost": 4,
    "best_score": -0.5834,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 20/23",
+   "best_set": [
+    "quick-attack",
+    "fire-punch",
+    "dizzy-punch",
+    "ice-beam"
+   ]
   },
   {
    "species": "cacnea",
    "cost": 5,
-   "dominated_by": "ralts",
-   "dominator_cost": 1,
+   "dominated_by": "surskit",
+   "dominator_cost": 3,
    "best_score": -0.933,
-   "dominator_score": -0.9166,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6197,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; surskit alone covers 23/23",
+   "best_set": [
+    "acid",
+    "brick-break",
+    "dark-pulse",
+    "energy-ball"
+   ]
   },
   {
    "species": "clamperl",
    "cost": 5,
-   "dominated_by": "seel",
+   "dominated_by": "squirtle",
    "dominator_cost": 4,
    "best_score": -0.5078,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4072,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; squirtle alone covers 22/23",
+   "best_set": [
+    "body-slam",
+    "ice-beam",
+    "surf",
+    "blizzard"
+   ]
   },
   {
    "species": "cranidos",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7226,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "fire-punch",
+    "ancient-power",
+    "double-edge",
+    "stone-edge"
+   ]
   },
   {
    "species": "drifloon",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "luvdisc",
+   "dominator_cost": 4,
    "best_score": -0.7608,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5215,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; luvdisc alone covers 23/23",
+   "best_set": [
+    "shadow-ball",
+    "thunderbolt",
+    "psychic",
+    "silver-wind"
+   ]
   },
   {
    "species": "elekid",
@@ -13125,7 +13785,13 @@
    "dominator_cost": 5,
    "best_score": -0.3568,
    "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 18/23",
+   "best_set": [
+    "ice-punch",
+    "thunder-punch",
+    "thunderbolt",
+    "cross-chop"
+   ]
   },
   {
    "species": "farfetchd",
@@ -13134,88 +13800,148 @@
    "dominator_cost": 5,
    "best_score": -0.385,
    "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 20/23",
+   "best_set": [
+    "feint",
+    "leaf-blade",
+    "aerial-ace",
+    "heat-wave"
+   ]
   },
   {
    "species": "flaaffy",
    "cost": 5,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "magby",
+   "dominator_cost": 5,
    "best_score": -0.5471,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.258,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 21/23",
+   "best_set": [
+    "power-gem",
+    "fire-punch",
+    "signal-beam",
+    "thunderbolt"
+   ]
   },
   {
    "species": "growlithe",
    "cost": 5,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "magby",
+   "dominator_cost": 5,
    "best_score": -0.4054,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.258,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "double-edge",
+    "flare-blitz",
+    "fire-blast"
+   ]
   },
   {
    "species": "kabuto",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "luvdisc",
+   "dominator_cost": 4,
    "best_score": -0.7433,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5215,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; luvdisc alone covers 23/23",
+   "best_set": [
+    "aqua-jet",
+    "giga-drain",
+    "ancient-power",
+    "rock-slide"
+   ]
   },
   {
    "species": "koffing",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "farfetchd",
+   "dominator_cost": 5,
    "best_score": -0.8059,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.385,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; farfetchd alone covers 23/23",
+   "best_set": [
+    "dark-pulse",
+    "flamethrower",
+    "sludge-bomb",
+    "fire-blast"
+   ]
   },
   {
    "species": "lileep",
    "cost": 5,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.645,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 20/23",
+   "best_set": [
+    "earth-power",
+    "energy-ball",
+    "ancient-power",
+    "rock-slide"
+   ]
   },
   {
    "species": "luxio",
    "cost": 5,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "voltorb",
+   "dominator_cost": 4,
    "best_score": -0.6531,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6116,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; voltorb alone covers 22/23",
+   "best_set": [
+    "crunch",
+    "signal-beam",
+    "spark",
+    "thunderbolt"
+   ]
   },
   {
    "species": "mantyke",
    "cost": 5,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "magby",
+   "dominator_cost": 5,
    "best_score": -0.5469,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.258,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 21/23",
+   "best_set": [
+    "signal-beam",
+    "surf",
+    "ice-beam",
+    "air-cutter"
+   ]
   },
   {
    "species": "nidorina",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7534,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "poison-jab",
+    "crunch",
+    "thunderbolt",
+    "ice-beam"
+   ]
   },
   {
    "species": "nidorino",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7466,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 23/23",
+   "best_set": [
+    "double-kick",
+    "shadow-claw",
+    "thunderbolt",
+    "horn-drill"
+   ]
   },
   {
    "species": "nuzleaf",
@@ -13224,61 +13950,103 @@
    "dominator_cost": 4,
    "best_score": -0.5979,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "dark-pulse",
+    "seed-bomb",
+    "energy-ball"
+   ]
   },
   {
    "species": "omanyte",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7246,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 21/23",
+   "best_set": [
+    "bite",
+    "aurora-beam",
+    "ancient-power",
+    "hydro-pump"
+   ]
   },
   {
    "species": "pidgeotto",
    "cost": 5,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "magby",
+   "dominator_cost": 5,
    "best_score": -0.538,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.258,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 20/23",
+   "best_set": [
+    "quick-attack",
+    "aerial-ace",
+    "u-turn",
+    "heat-wave"
+   ]
   },
   {
    "species": "shieldon",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "magnemite",
+   "dominator_cost": 4,
    "best_score": -0.7252,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6116,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magnemite alone covers 22/23",
+   "best_set": [
+    "ancient-power",
+    "fire-blast",
+    "stone-edge",
+    "fissure"
+   ]
   },
   {
    "species": "skiploom",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "delibird",
+   "dominator_cost": 4,
    "best_score": -0.7937,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5758,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; delibird alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "u-turn",
+    "seed-bomb",
+    "energy-ball"
+   ]
   },
   {
    "species": "spinda",
    "cost": 5,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "loudred",
+   "dominator_cost": 5,
    "best_score": -0.5368,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3693,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; loudred alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "fire-punch",
+    "ice-punch",
+    "double-edge"
+   ]
   },
   {
    "species": "staravia",
    "cost": 5,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "loudred",
+   "dominator_cost": 5,
    "best_score": -0.5754,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3693,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; loudred alone covers 21/23",
+   "best_set": [
+    "quick-attack",
+    "u-turn",
+    "brave-bird",
+    "heat-wave"
+   ]
   },
   {
    "species": "staryu",
@@ -13287,79 +14055,133 @@
    "dominator_cost": 4,
    "best_score": -0.5452,
    "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 20/23",
+   "best_set": [
+    "signal-beam",
+    "thunderbolt",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "tentacool",
    "cost": 5,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.7292,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "poison-jab",
+    "giga-drain",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "vibrava",
    "cost": 5,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "aipom",
+   "dominator_cost": 5,
    "best_score": -0.4347,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2969,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; aipom alone covers 19/23",
+   "best_set": [
+    "dragon-pulse",
+    "earthquake",
+    "giga-drain",
+    "heat-wave"
+   ]
   },
   {
    "species": "ariados",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "munchlax",
+   "dominator_cost": 6,
    "best_score": -0.4211,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 22/23",
+   "best_set": [
+    "shadow-sneak",
+    "poison-jab",
+    "night-shade",
+    "giga-drain"
+   ]
   },
   {
    "species": "bayleef",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "lombre",
+   "dominator_cost": 5,
    "best_score": -0.4002,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3139,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lombre alone covers 21/23",
+   "best_set": [
+    "rock-smash",
+    "seed-bomb",
+    "energy-ball",
+    "ancient-power"
+   ]
   },
   {
    "species": "beautifly",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "volbeat",
+   "dominator_cost": 6,
    "best_score": -0.5463,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3917,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; volbeat alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "bug-buzz",
+    "energy-ball",
+    "air-cutter"
+   ]
   },
   {
    "species": "beedrill",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "volbeat",
+   "dominator_cost": 6,
    "best_score": -0.5773,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3917,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; volbeat alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "x-scissor",
+    "giga-drain",
+    "ominous-wind"
+   ]
   },
   {
    "species": "butterfree",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "illumise",
+   "dominator_cost": 6,
    "best_score": -0.3683,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2117,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; illumise alone covers 23/23",
+   "best_set": [
+    "bug-buzz",
+    "energy-ball",
+    "psychic",
+    "air-cutter"
+   ]
   },
   {
    "species": "charmeleon",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "quilava",
+   "dominator_cost": 6,
    "best_score": -0.2881,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2505,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quilava alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "thunder-punch",
+    "dragon-rage",
+    "fire-blast"
+   ]
   },
   {
    "species": "combusken",
@@ -13368,88 +14190,148 @@
    "dominator_cost": 6,
    "best_score": -0.2314,
    "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 20/23",
+   "best_set": [
+    "vacuum-wave",
+    "shadow-claw",
+    "flare-blitz",
+    "fire-blast"
+   ]
   },
   {
    "species": "corsola",
    "cost": 6,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "seel",
+   "dominator_cost": 4,
    "best_score": -0.6464,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3909,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; seel alone covers 22/23",
+   "best_set": [
+    "surf",
+    "earthquake",
+    "ice-beam",
+    "stone-edge"
+   ]
   },
   {
    "species": "croconaw",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.2925,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "ice-beam",
+    "surf",
+    "aqua-tail"
+   ]
   },
   {
    "species": "delcatty",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "azumarill",
+   "dominator_cost": 6,
    "best_score": -0.5649,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.032,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; azumarill alone covers 23/23",
+   "best_set": [
+    "rock-smash",
+    "strength",
+    "thunderbolt",
+    "ice-beam"
+   ]
   },
   {
    "species": "dustox",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "volbeat",
+   "dominator_cost": 6,
    "best_score": -0.4702,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3917,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; volbeat alone covers 23/23",
+   "best_set": [
+    "shadow-ball",
+    "bug-buzz",
+    "energy-ball",
+    "psychic"
+   ]
   },
   {
    "species": "gloom",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.4055,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 21/23",
+   "best_set": [
+    "seed-bomb",
+    "energy-ball",
+    "sludge-bomb",
+    "drain-punch"
+   ]
   },
   {
    "species": "graveler",
    "cost": 6,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "rhyhorn",
+   "dominator_cost": 5,
    "best_score": -0.6204,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.6138,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; rhyhorn alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "earthquake",
+    "fire-blast",
+    "stone-edge"
+   ]
   },
   {
    "species": "grotle",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "kadabra",
+   "dominator_cost": 6,
    "best_score": -0.3306,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2065,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kadabra alone covers 21/23",
+   "best_set": [
+    "crunch",
+    "seed-bomb",
+    "earth-power",
+    "energy-ball"
+   ]
   },
   {
    "species": "grovyle",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "azumarill",
+   "dominator_cost": 6,
    "best_score": -0.2704,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.032,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; azumarill alone covers 20/23",
+   "best_set": [
+    "quick-attack",
+    "brick-break",
+    "energy-ball",
+    "leaf-blade"
+   ]
   },
   {
    "species": "haunter",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "kadabra",
+   "dominator_cost": 6,
    "best_score": -0.3823,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2065,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kadabra alone covers 20/23",
+   "best_set": [
+    "shadow-ball",
+    "thunderbolt",
+    "energy-ball",
+    "psychic"
+   ]
   },
   {
    "species": "illumise",
@@ -13458,142 +14340,238 @@
    "dominator_cost": 6,
    "best_score": -0.2117,
    "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 17/23",
+   "best_set": [
+    "quick-attack",
+    "thunderbolt",
+    "bug-buzz",
+    "giga-drain"
+   ]
   },
   {
    "species": "ivysaur",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.3781,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 21/23",
+   "best_set": [
+    "energy-ball",
+    "seed-bomb",
+    "sludge-bomb",
+    "double-edge"
+   ]
   },
   {
    "species": "kricketune",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "volbeat",
+   "dominator_cost": 6,
    "best_score": -0.5461,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3917,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; volbeat alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "night-slash",
+    "x-scissor",
+    "bug-buzz"
+   ]
   },
   {
    "species": "ledian",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "illumise",
+   "dominator_cost": 6,
    "best_score": -0.4708,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2117,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; illumise alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "bug-buzz",
+    "giga-drain",
+    "focus-blast"
+   ]
   },
   {
    "species": "lickitung",
    "cost": 6,
-   "dominated_by": "marshtomp",
+   "dominated_by": "munchlax",
    "dominator_cost": 6,
    "best_score": -0.1808,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 20/23",
+   "best_set": [
+    "ice-beam",
+    "power-whip",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "magcargo",
    "cost": 6,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "quilava",
+   "dominator_cost": 6,
    "best_score": -0.7174,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2505,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quilava alone covers 23/23",
+   "best_set": [
+    "body-slam",
+    "earth-power",
+    "ancient-power",
+    "fire-blast"
+   ]
   },
   {
    "species": "mawile",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "murkrow",
+   "dominator_cost": 6,
    "best_score": -0.2671,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.1031,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; murkrow alone covers 21/23",
+   "best_set": [
+    "iron-head",
+    "thunder-punch",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "medicham",
    "cost": 6,
-   "dominated_by": "marshtomp",
+   "dominated_by": "munchlax",
    "dominator_cost": 6,
    "best_score": -0.1507,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 20/23",
+   "best_set": [
+    "feint",
+    "ice-punch",
+    "energy-ball",
+    "focus-blast"
+   ]
   },
   {
    "species": "minun",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "plusle",
+   "dominator_cost": 6,
    "best_score": -0.3054,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.1631,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; plusle alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "thunderbolt",
+    "iron-tail",
+    "signal-beam"
+   ]
   },
   {
    "species": "nosepass",
    "cost": 6,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "cubone",
+   "dominator_cost": 4,
    "best_score": -0.8086,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.5588,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; cubone alone covers 23/23",
+   "best_set": [
+    "ice-punch",
+    "thunderbolt",
+    "earthquake",
+    "head-smash"
+   ]
   },
   {
    "species": "onix",
    "cost": 6,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "totodile",
+   "dominator_cost": 4,
    "best_score": -0.7443,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.4176,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; totodile alone covers 22/23",
+   "best_set": [
+    "earth-power",
+    "earthquake",
+    "ancient-power",
+    "stone-edge"
+   ]
   },
   {
    "species": "pachirisu",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "munchlax",
+   "dominator_cost": 6,
    "best_score": -0.49,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "seed-bomb",
+    "thunderbolt",
+    "gunk-shot"
+   ]
   },
   {
    "species": "parasect",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "grovyle",
+   "dominator_cost": 6,
    "best_score": -0.477,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2704,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; grovyle alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "seed-bomb",
+    "x-scissor",
+    "energy-ball"
+   ]
   },
   {
    "species": "poliwhirl",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "azumarill",
+   "dominator_cost": 6,
    "best_score": -0.2831,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.032,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; azumarill alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "earthquake",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "ponyta",
    "cost": 6,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "magby",
+   "dominator_cost": 5,
    "best_score": -0.2088,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.258,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; magby alone covers 19/23",
+   "best_set": [
+    "double-kick",
+    "double-edge",
+    "flare-blitz",
+    "fire-blast"
+   ]
   },
   {
    "species": "porygon",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "sealeo",
+   "dominator_cost": 6,
    "best_score": -0.333,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0075,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; sealeo alone covers 20/23",
+   "best_set": [
+    "signal-beam",
+    "thunderbolt",
+    "ice-beam",
+    "psychic"
+   ]
   },
   {
    "species": "prinplup",
@@ -13602,52 +14580,88 @@
    "dominator_cost": 6,
    "best_score": -0.0755,
    "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 18/23",
+   "best_set": [
+    "drill-peck",
+    "signal-beam",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "pupitar",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.4531,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 23/23",
+   "best_set": [
+    "crunch",
+    "earthquake",
+    "earth-power",
+    "ancient-power"
+   ]
   },
   {
    "species": "quilava",
    "cost": 6,
-   "dominated_by": "marshtomp",
+   "dominated_by": "monferno",
    "dominator_cost": 6,
    "best_score": -0.2505,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.1244,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; monferno alone covers 21/23",
+   "best_set": [
+    "quick-attack",
+    "brick-break",
+    "double-edge",
+    "fire-blast"
+   ]
   },
   {
    "species": "roselia",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "ivysaur",
+   "dominator_cost": 6,
    "best_score": -0.4623,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3781,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ivysaur alone covers 22/23",
+   "best_set": [
+    "shadow-ball",
+    "energy-ball",
+    "sludge-bomb",
+    "cut"
+   ]
   },
   {
    "species": "sableye",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "machoke",
+   "dominator_cost": 6,
    "best_score": -0.3088,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0098,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machoke alone covers 21/23",
+   "best_set": [
+    "shadow-sneak",
+    "fire-punch",
+    "ice-punch",
+    "night-shade"
+   ]
   },
   {
    "species": "sudowoodo",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.6098,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "fire-punch",
+    "ice-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "togetic",
@@ -13656,169 +14670,283 @@
    "dominator_cost": 6,
    "best_score": -0.2118,
    "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 19/23",
+   "best_set": [
+    "magical-leaf",
+    "psychic",
+    "double-edge",
+    "fire-blast"
+   ]
   },
   {
    "species": "volbeat",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "illumise",
+   "dominator_cost": 6,
    "best_score": -0.3917,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2117,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; illumise alone covers 21/23",
+   "best_set": [
+    "u-turn",
+    "brick-break",
+    "thunder-punch",
+    "giga-drain"
+   ]
   },
   {
    "species": "wailmer",
    "cost": 6,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "azumarill",
+   "dominator_cost": 6,
    "best_score": -0.2783,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.032,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; azumarill alone covers 21/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "hydro-pump",
+    "fissure"
+   ]
   },
   {
    "species": "wartortle",
    "cost": 6,
-   "dominated_by": "marshtomp",
+   "dominated_by": "prinplup",
    "dominator_cost": 6,
    "best_score": -0.1389,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0755,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; prinplup alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "ice-beam",
+    "zen-headbutt",
+    "hydro-pump"
+   ]
   },
   {
    "species": "weepinbell",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "ivysaur",
+   "dominator_cost": 6,
    "best_score": -0.5458,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3781,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ivysaur alone covers 23/23",
+   "best_set": [
+    "acid",
+    "seed-bomb",
+    "energy-ball",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "yanma",
    "cost": 6,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "munchlax",
+   "dominator_cost": 6,
    "best_score": -0.4903,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 22/23",
+   "best_set": [
+    "feint",
+    "bug-buzz",
+    "giga-drain",
+    "air-slash"
+   ]
   },
   {
    "species": "arbok",
    "cost": 7,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "munchlax",
+   "dominator_cost": 6,
    "best_score": -0.4543,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 23/23",
+   "best_set": [
+    "seed-bomb",
+    "earthquake",
+    "fire-fang",
+    "gunk-shot"
+   ]
   },
   {
    "species": "castform",
    "cost": 7,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "quagsire",
+   "dominator_cost": 7,
    "best_score": -0.1637,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 19/23",
+   "best_set": [
+    "secret-power",
+    "energy-ball",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "chatot",
    "cost": 7,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "fearow",
+   "dominator_cost": 7,
    "best_score": -0.2068,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0924,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; fearow alone covers 20/23",
+   "best_set": [
+    "chatter",
+    "night-shade",
+    "hyper-voice",
+    "heat-wave"
+   ]
   },
   {
    "species": "chimecho",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.3403,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 21/23",
+   "best_set": [
+    "shock-wave",
+    "signal-beam",
+    "energy-ball",
+    "psychic"
+   ]
   },
   {
    "species": "dragonair",
    "cost": 7,
-   "dominated_by": "marshtomp",
+   "dominated_by": "azumarill",
    "dominator_cost": 6,
    "best_score": -0.2557,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.032,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; azumarill alone covers 20/23",
+   "best_set": [
+    "dragon-pulse",
+    "ice-beam",
+    "fire-blast",
+    "dragon-rush"
+   ]
   },
   {
    "species": "dunsparce",
    "cost": 7,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "quagsire",
+   "dominator_cost": 7,
    "best_score": -0.2329,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 21/23",
+   "best_set": [
+    "strength",
+    "earthquake",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "fearow",
    "cost": 7,
-   "dominated_by": "marshtomp",
+   "dominated_by": "munchlax",
    "dominator_cost": 6,
    "best_score": -0.0924,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 18/23",
+   "best_set": [
+    "drill-peck",
+    "secret-power",
+    "u-turn",
+    "heat-wave"
+   ]
   },
   {
    "species": "furret",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "vigoroth",
+   "dominator_cost": 7,
    "best_score": -0.2931,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.1141,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vigoroth alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "brick-break",
+    "flamethrower",
+    "ice-punch"
+   ]
   },
   {
    "species": "gligar",
    "cost": 7,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "quagsire",
+   "dominator_cost": 7,
    "best_score": 0.185,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 19/23",
+   "best_set": [
+    "feint",
+    "aerial-ace",
+    "earthquake",
+    "guillotine"
+   ]
   },
   {
    "species": "kecleon",
    "cost": 7,
-   "dominated_by": "marshtomp",
+   "dominated_by": "munchlax",
    "dominator_cost": 6,
    "best_score": -0.0765,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 17/23",
+   "best_set": [
+    "strength",
+    "ice-beam",
+    "aqua-tail",
+    "fire-blast"
+   ]
   },
   {
    "species": "lairon",
    "cost": 7,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "murkrow",
+   "dominator_cost": 6,
    "best_score": -0.5593,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.1031,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; murkrow alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "ancient-power",
+    "double-edge",
+    "stone-edge"
+   ]
   },
   {
    "species": "linoone",
    "cost": 7,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "quagsire",
+   "dominator_cost": 7,
    "best_score": -0.1806,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 19/23",
+   "best_set": [
+    "seed-bomb",
+    "strength",
+    "thunderbolt",
+    "ice-beam"
+   ]
   },
   {
    "species": "lunatone",
    "cost": 7,
-   "dominated_by": "surskit",
-   "dominator_cost": 3,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.6604,
-   "dominator_score": -0.6197,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 23/23",
+   "best_set": [
+    "signal-beam",
+    "ice-beam",
+    "psychic",
+    "earth-power"
+   ]
   },
   {
    "species": "marowak",
@@ -13827,16 +14955,28 @@
    "dominator_cost": 7,
    "best_score": 0.2358,
    "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 20/23",
+   "best_set": [
+    "brick-break",
+    "earthquake",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "masquerain",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "illumise",
+   "dominator_cost": 6,
    "best_score": -0.299,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2117,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; illumise alone covers 21/23",
+   "best_set": [
+    "quick-attack",
+    "bug-buzz",
+    "energy-ball",
+    "air-slash"
+   ]
   },
   {
    "species": "metang",
@@ -13845,34 +14985,58 @@
    "dominator_cost": 6,
    "best_score": -0.218,
    "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 21/23",
+   "best_set": [
+    "bullet-punch",
+    "ice-punch",
+    "thunder-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "mightyena",
    "cost": 7,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "machoke",
+   "dominator_cost": 6,
    "best_score": -0.6098,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0098,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machoke alone covers 23/23",
+   "best_set": [
+    "bite",
+    "dark-pulse",
+    "rock-smash",
+    "strength"
+   ]
   },
   {
    "species": "misdreavus",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "vigoroth",
+   "dominator_cost": 7,
    "best_score": -0.3241,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.1141,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vigoroth alone covers 22/23",
+   "best_set": [
+    "shadow-sneak",
+    "shadow-ball",
+    "thunderbolt",
+    "psychic"
+   ]
   },
   {
    "species": "mothim",
    "cost": 7,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "volbeat",
+   "dominator_cost": 6,
    "best_score": -0.4435,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.3917,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; volbeat alone covers 22/23",
+   "best_set": [
+    "aerial-ace",
+    "bug-buzz",
+    "energy-ball",
+    "air-slash"
+   ]
   },
   {
    "species": "noctowl",
@@ -13881,124 +15045,208 @@
    "dominator_cost": 6,
    "best_score": -0.0201,
    "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 18/23",
+   "best_set": [
+    "shadow-ball",
+    "silver-wind",
+    "air-slash",
+    "heat-wave"
+   ]
   },
   {
    "species": "persian",
    "cost": 7,
-   "dominated_by": "marshtomp",
+   "dominated_by": "munchlax",
    "dominator_cost": 6,
    "best_score": -0.1709,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 18/23",
+   "best_set": [
+    "slash",
+    "night-slash",
+    "seed-bomb",
+    "thunderbolt"
+   ]
   },
   {
    "species": "qwilfish",
    "cost": 7,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "gligar",
+   "dominator_cost": 7,
    "best_score": -0.2545,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.185,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gligar alone covers 21/23",
+   "best_set": [
+    "aqua-jet",
+    "aqua-tail",
+    "poison-jab",
+    "hydro-pump"
+   ]
   },
   {
    "species": "raticate",
    "cost": 7,
-   "dominated_by": "marshtomp",
+   "dominated_by": "munchlax",
    "dominator_cost": 6,
    "best_score": -0.2373,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 19/23",
+   "best_set": [
+    "crunch",
+    "thunderbolt",
+    "ice-beam",
+    "double-edge"
+   ]
   },
   {
    "species": "seadra",
    "cost": 7,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "quagsire",
+   "dominator_cost": 7,
    "best_score": 0.1893,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 16/23",
+   "best_set": [
+    "signal-beam",
+    "dragon-pulse",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "shelgon",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "machoke",
+   "dominator_cost": 6,
    "best_score": -0.2685,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0098,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machoke alone covers 20/23",
+   "best_set": [
+    "brick-break",
+    "dragon-claw",
+    "zen-headbutt",
+    "fire-blast"
+   ]
   },
   {
    "species": "solrock",
    "cost": 7,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.601,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 22/23",
+   "best_set": [
+    "zen-headbutt",
+    "earthquake",
+    "fire-blast",
+    "stone-edge"
+   ]
   },
   {
    "species": "sunflora",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "kecleon",
+   "dominator_cost": 7,
    "best_score": -0.3464,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0765,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kecleon alone covers 21/23",
+   "best_set": [
+    "seed-bomb",
+    "earth-power",
+    "energy-ball",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "swellow",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "marshtomp",
+   "dominator_cost": 6,
    "best_score": -0.2809,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1933,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; marshtomp alone covers 21/23",
+   "best_set": [
+    "aerial-ace",
+    "secret-power",
+    "u-turn",
+    "heat-wave"
+   ]
   },
   {
    "species": "vigoroth",
    "cost": 7,
-   "dominated_by": "marshtomp",
+   "dominated_by": "munchlax",
    "dominator_cost": 6,
    "best_score": -0.1141,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 16/23",
+   "best_set": [
+    "brick-break",
+    "ice-punch",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "wigglytuff",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "quagsire",
+   "dominator_cost": 7,
    "best_score": -0.268,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 21/23",
+   "best_set": [
+    "strength",
+    "ice-beam",
+    "fire-blast",
+    "focus-blast"
+   ]
   },
   {
    "species": "wormadam-plant",
    "cost": 7,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "kadabra",
+   "dominator_cost": 6,
    "best_score": -0.3663,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.2065,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kadabra alone covers 21/23",
+   "best_set": [
+    "seed-bomb",
+    "signal-beam",
+    "energy-ball",
+    "psychic"
+   ]
   },
   {
    "species": "absol",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "miltank",
+   "dominator_cost": 8,
    "best_score": 0.1811,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6777,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; miltank alone covers 19/23",
+   "best_set": [
+    "feint",
+    "ice-beam",
+    "megahorn",
+    "fire-blast"
+   ]
   },
   {
    "species": "altaria",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "miltank",
+   "dominator_cost": 8,
    "best_score": 0.088,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6777,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; miltank alone covers 19/23",
+   "best_set": [
+    "aerial-ace",
+    "ice-beam",
+    "dragon-pulse",
+    "fire-blast"
+   ]
   },
   {
    "species": "ambipom",
@@ -14007,223 +15255,373 @@
    "dominator_cost": 8,
    "best_score": 0.655,
    "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 18/23",
+   "best_set": [
+    "brick-break",
+    "fire-punch",
+    "ice-punch",
+    "seed-bomb"
+   ]
   },
   {
    "species": "banette",
    "cost": 8,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "kangaskhan",
+   "dominator_cost": 8,
    "best_score": -0.262,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6962,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kangaskhan alone covers 23/23",
+   "best_set": [
+    "shadow-sneak",
+    "night-shade",
+    "shadow-claw",
+    "thunderbolt"
+   ]
   },
   {
    "species": "bellossom",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.0043,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 23/23",
+   "best_set": [
+    "secret-power",
+    "leaf-blade",
+    "drain-punch",
+    "energy-ball"
+   ]
   },
   {
    "species": "breloom",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "primeape",
+   "dominator_cost": 8,
    "best_score": 0.2882,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6064,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; primeape alone covers 21/23",
+   "best_set": [
+    "mach-punch",
+    "seed-bomb",
+    "sky-uppercut",
+    "focus-blast"
+   ]
   },
   {
    "species": "cacturne",
    "cost": 8,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "shiftry",
+   "dominator_cost": 8,
    "best_score": -0.3065,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.1825,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; shiftry alone covers 23/23",
+   "best_set": [
+    "absorb",
+    "dark-pulse",
+    "focus-blast",
+    "seed-bomb"
+   ]
   },
   {
    "species": "camerupt",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": 0.0567,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 21/23",
+   "best_set": [
+    "fire-blast",
+    "earthquake",
+    "earth-power",
+    "fissure"
+   ]
   },
   {
    "species": "carnivine",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": -0.1205,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 22/23",
+   "best_set": [
+    "crunch",
+    "sludge-bomb",
+    "power-whip",
+    "energy-ball"
+   ]
   },
   {
    "species": "chansey",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "kecleon",
+   "dominator_cost": 7,
    "best_score": -0.2244,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0765,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kecleon alone covers 22/23",
+   "best_set": [
+    "thunderbolt",
+    "ice-beam",
+    "psychic",
+    "fire-blast"
+   ]
   },
   {
    "species": "cherrim",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.0063,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 23/23",
+   "best_set": [
+    "bullet-seed",
+    "seed-bomb",
+    "energy-ball",
+    "take-down"
+   ]
   },
   {
    "species": "clefable",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "tauros",
+   "dominator_cost": 8,
    "best_score": 0.2775,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6267,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; tauros alone covers 20/23",
+   "best_set": [
+    "ice-beam",
+    "psychic",
+    "fire-blast",
+    "focus-blast"
+   ]
   },
   {
    "species": "crawdaunt",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.0792,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "crunch",
+    "ice-beam",
+    "surf"
+   ]
   },
   {
    "species": "dodrio",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": -0.1828,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "drill-peck",
+    "secret-power",
+    "steel-wing"
+   ]
   },
   {
    "species": "dusclops",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "gastrodon",
+   "dominator_cost": 8,
    "best_score": 0.0459,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.622,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gastrodon alone covers 22/23",
+   "best_set": [
+    "shadow-sneak",
+    "night-shade",
+    "earthquake",
+    "ice-beam"
+   ]
   },
   {
    "species": "electabuzz",
    "cost": 8,
-   "dominated_by": "ludicolo",
+   "dominated_by": "ambipom",
    "dominator_cost": 8,
    "best_score": 0.3868,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.655,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ambipom alone covers 20/23",
+   "best_set": [
+    "ice-punch",
+    "thunderbolt",
+    "psychic",
+    "focus-blast"
+   ]
   },
   {
    "species": "electrode",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.0325,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 21/23",
+   "best_set": [
+    "swift",
+    "headbutt",
+    "signal-beam",
+    "thunderbolt"
+   ]
   },
   {
    "species": "exploud",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.1945,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 19/23",
+   "best_set": [
+    "strength",
+    "earthquake",
+    "ice-beam",
+    "focus-blast"
+   ]
   },
   {
    "species": "forretress",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "whiscash",
+   "dominator_cost": 8,
    "best_score": 0.0442,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6153,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; whiscash alone covers 21/23",
+   "best_set": [
+    "bug-bite",
+    "earthquake",
+    "giga-drain",
+    "flash-cannon"
+   ]
   },
   {
    "species": "froslass",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "miltank",
+   "dominator_cost": 8,
    "best_score": 0.2029,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6777,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; miltank alone covers 19/23",
+   "best_set": [
+    "signal-beam",
+    "thunderbolt",
+    "ice-beam",
+    "psychic"
+   ]
   },
   {
    "species": "girafarig",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": -0.1094,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 21/23",
+   "best_set": [
+    "thunderbolt",
+    "energy-ball",
+    "psychic",
+    "earthquake"
+   ]
   },
   {
    "species": "glalie",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "dewgong",
+   "dominator_cost": 8,
    "best_score": 0.1781,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.4836,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; dewgong alone covers 21/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "ice-fang",
+    "sheer-cold"
+   ]
   },
   {
    "species": "golbat",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "kangaskhan",
+   "dominator_cost": 8,
    "best_score": -0.1722,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6962,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kangaskhan alone covers 21/23",
+   "best_set": [
+    "aerial-ace",
+    "u-turn",
+    "giga-drain",
+    "heat-wave"
+   ]
   },
   {
    "species": "golem",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "gastrodon",
+   "dominator_cost": 8,
    "best_score": 0.0008,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.622,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gastrodon alone covers 20/23",
+   "best_set": [
+    "brick-break",
+    "earthquake",
+    "fire-blast",
+    "stone-edge"
+   ]
   },
   {
    "species": "gorebyss",
    "cost": 8,
-   "dominated_by": "ludicolo",
+   "dominated_by": "octillery",
    "dominator_cost": 8,
    "best_score": 0.3712,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.606,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; octillery alone covers 19/23",
+   "best_set": [
+    "signal-beam",
+    "hydro-pump",
+    "ice-beam",
+    "psychic"
+   ]
   },
   {
    "species": "granbull",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "tauros",
+   "dominator_cost": 8,
    "best_score": 0.0673,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6267,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; tauros alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "ice-punch",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "grumpig",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": 0.0323,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 21/23",
+   "best_set": [
+    "shock-wave",
+    "energy-ball",
+    "psychic",
+    "focus-blast"
+   ]
   },
   {
    "species": "hariyama",
@@ -14232,70 +15630,118 @@
    "dominator_cost": 8,
    "best_score": 0.6434,
    "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 15/23",
+   "best_set": [
+    "vacuum-wave",
+    "ice-punch",
+    "thunder-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "hitmonchan",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": 0.2381,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 17/23",
+   "best_set": [
+    "mach-punch",
+    "fire-punch",
+    "ice-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "hitmonlee",
    "cost": 8,
-   "dominated_by": "ludicolo",
+   "dominated_by": "hariyama",
    "dominator_cost": 8,
    "best_score": 0.384,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 20/23",
+   "best_set": [
+    "feint",
+    "brick-break",
+    "earthquake",
+    "blaze-kick"
+   ]
   },
   {
    "species": "hitmontop",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": -0.0252,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 22/23",
+   "best_set": [
+    "feint",
+    "brick-break",
+    "earthquake",
+    "stone-edge"
+   ]
   },
   {
    "species": "huntail",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "gorebyss",
+   "dominator_cost": 8,
    "best_score": 0.3006,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3712,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gorebyss alone covers 23/23",
+   "best_set": [
+    "crunch",
+    "ice-beam",
+    "hydro-pump",
+    "aqua-tail"
+   ]
   },
   {
    "species": "hypno",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "kangaskhan",
+   "dominator_cost": 8,
    "best_score": -0.0539,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6962,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kangaskhan alone covers 22/23",
+   "best_set": [
+    "fire-punch",
+    "thunder-punch",
+    "psychic",
+    "focus-blast"
+   ]
   },
   {
    "species": "jumpluff",
    "cost": 8,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": -0.5001,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "u-turn",
+    "seed-bomb",
+    "energy-ball"
+   ]
   },
   {
    "species": "jynx",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ambipom",
+   "dominator_cost": 8,
    "best_score": 0.271,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.655,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ambipom alone covers 19/23",
+   "best_set": [
+    "ice-beam",
+    "energy-ball",
+    "psychic",
+    "focus-blast"
+   ]
   },
   {
    "species": "kangaskhan",
@@ -14304,43 +15750,73 @@
    "dominator_cost": 8,
    "best_score": 0.6962,
    "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 16/23",
+   "best_set": [
+    "ice-punch",
+    "earthquake",
+    "double-edge",
+    "fire-blast"
+   ]
   },
   {
    "species": "kingler",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.2761,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "strength",
+    "ice-beam",
+    "crabhammer"
+   ]
   },
   {
    "species": "lopunny",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ambipom",
+   "dominator_cost": 8,
    "best_score": 0.2804,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.655,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ambipom alone covers 21/23",
+   "best_set": [
+    "fire-punch",
+    "strength",
+    "thunder-punch",
+    "ice-beam"
+   ]
   },
   {
    "species": "lumineon",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "tauros",
+   "dominator_cost": 8,
    "best_score": 0.2155,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6267,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; tauros alone covers 21/23",
+   "best_set": [
+    "u-turn",
+    "ice-beam",
+    "surf",
+    "aqua-tail"
+   ]
   },
   {
    "species": "manectric",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.071,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 20/23",
+   "best_set": [
+    "quick-attack",
+    "signal-beam",
+    "thunderbolt",
+    "flamethrower"
+   ]
   },
   {
    "species": "mantine",
@@ -14349,34 +15825,58 @@
    "dominator_cost": 8,
    "best_score": 0.5662,
    "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 20/23",
+   "best_set": [
+    "aerial-ace",
+    "seed-bomb",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "miltank",
    "cost": 8,
-   "dominated_by": "ludicolo",
+   "dominated_by": "kangaskhan",
    "dominator_cost": 8,
    "best_score": 0.6777,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6962,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kangaskhan alone covers 17/23",
+   "best_set": [
+    "seismic-toss",
+    "body-slam",
+    "ice-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "mr-mime",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": 0.1218,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 22/23",
+   "best_set": [
+    "thunderbolt",
+    "energy-ball",
+    "psychic",
+    "focus-blast"
+   ]
   },
   {
    "species": "ninjask",
    "cost": 8,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "primeape",
+   "dominator_cost": 8,
    "best_score": -0.3773,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6064,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; primeape alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "x-scissor",
+    "giga-drain",
+    "air-cutter"
+   ]
   },
   {
    "species": "octillery",
@@ -14385,178 +15885,298 @@
    "dominator_cost": 8,
    "best_score": 0.606,
    "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 18/23",
+   "best_set": [
+    "seed-bomb",
+    "surf",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "pidgeot",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "miltank",
+   "dominator_cost": 8,
    "best_score": 0.0261,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6777,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; miltank alone covers 20/23",
+   "best_set": [
+    "quick-attack",
+    "aerial-ace",
+    "u-turn",
+    "heat-wave"
+   ]
   },
   {
    "species": "piloswine",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "tauros",
+   "dominator_cost": 8,
    "best_score": 0.1398,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6267,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; tauros alone covers 20/23",
+   "best_set": [
+    "earthquake",
+    "earth-power",
+    "ice-beam",
+    "ancient-power"
+   ]
   },
   {
    "species": "purugly",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "miltank",
+   "dominator_cost": 8,
    "best_score": -0.1583,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6777,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; miltank alone covers 22/23",
+   "best_set": [
+    "u-turn",
+    "body-slam",
+    "shadow-claw",
+    "thunderbolt"
+   ]
   },
   {
    "species": "raichu",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "electabuzz",
+   "dominator_cost": 8,
    "best_score": 0.1236,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3868,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; electabuzz alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "strength",
+    "thunderbolt",
+    "focus-blast"
+   ]
   },
   {
    "species": "relicanth",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "whiscash",
+   "dominator_cost": 8,
    "best_score": -0.1609,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6153,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; whiscash alone covers 22/23",
+   "best_set": [
+    "waterfall",
+    "earthquake",
+    "head-smash",
+    "ice-beam"
+   ]
   },
   {
    "species": "rhydon",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "gastrodon",
+   "dominator_cost": 8,
    "best_score": 0.0189,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.622,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gastrodon alone covers 22/23",
+   "best_set": [
+    "ice-punch",
+    "earthquake",
+    "megahorn",
+    "fire-blast"
+   ]
   },
   {
    "species": "sandslash",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "quagsire",
+   "dominator_cost": 7,
    "best_score": 0.173,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3684,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; quagsire alone covers 20/23",
+   "best_set": [
+    "x-scissor",
+    "earthquake",
+    "shadow-claw",
+    "stone-edge"
+   ]
   },
   {
    "species": "seaking",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.2041,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 22/23",
+   "best_set": [
+    "ice-beam",
+    "surf",
+    "aqua-tail",
+    "megahorn"
+   ]
   },
   {
    "species": "seviper",
    "cost": 8,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "machoke",
+   "dominator_cost": 6,
    "best_score": -0.4473,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0098,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machoke alone covers 22/23",
+   "best_set": [
+    "poison-jab",
+    "earthquake",
+    "flamethrower",
+    "giga-drain"
+   ]
   },
   {
    "species": "sharpedo",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "miltank",
+   "dominator_cost": 8,
    "best_score": 0.1007,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6777,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; miltank alone covers 21/23",
+   "best_set": [
+    "aqua-jet",
+    "surf",
+    "earthquake",
+    "ice-beam"
+   ]
   },
   {
    "species": "shiftry",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": -0.1825,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "dark-pulse",
+    "seed-bomb",
+    "focus-blast"
+   ]
   },
   {
    "species": "skarmory",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ambipom",
+   "dominator_cost": 8,
    "best_score": 0.2392,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.655,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ambipom alone covers 19/23",
+   "best_set": [
+    "drill-peck",
+    "night-slash",
+    "x-scissor",
+    "rock-slide"
+   ]
   },
   {
    "species": "skuntank",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "miltank",
+   "dominator_cost": 8,
    "best_score": 0.1811,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6777,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; miltank alone covers 18/23",
+   "best_set": [
+    "feint",
+    "poison-jab",
+    "night-slash",
+    "fire-blast"
+   ]
   },
   {
    "species": "slowbro",
    "cost": 8,
-   "dominated_by": "ludicolo",
+   "dominated_by": "hariyama",
    "dominator_cost": 8,
    "best_score": 0.5766,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 18/23",
+   "best_set": [
+    "surf",
+    "ice-beam",
+    "psychic",
+    "fire-blast"
+   ]
   },
   {
    "species": "slowking",
    "cost": 8,
-   "dominated_by": "ludicolo",
+   "dominated_by": "slowbro",
    "dominator_cost": 8,
    "best_score": 0.527,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.5766,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; slowbro alone covers 18/23",
+   "best_set": [
+    "surf",
+    "ice-beam",
+    "psychic",
+    "fire-blast"
+   ]
   },
   {
    "species": "spiritomb",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "kangaskhan",
+   "dominator_cost": 8,
    "best_score": -0.2161,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6962,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kangaskhan alone covers 21/23",
+   "best_set": [
+    "shadow-sneak",
+    "dark-pulse",
+    "psychic",
+    "silver-wind"
+   ]
   },
   {
    "species": "stantler",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": -0.1025,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 21/23",
+   "best_set": [
+    "thunderbolt",
+    "earthquake",
+    "energy-ball",
+    "megahorn"
+   ]
   },
   {
    "species": "staraptor",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.1302,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 20/23",
+   "best_set": [
+    "quick-attack",
+    "u-turn",
+    "brave-bird",
+    "heat-wave"
+   ]
   },
   {
    "species": "swalot",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": 0.0191,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 22/23",
+   "best_set": [
+    "fire-punch",
+    "seed-bomb",
+    "earthquake",
+    "ice-beam"
+   ]
   },
   {
    "species": "tauros",
@@ -14565,304 +16185,508 @@
    "dominator_cost": 8,
    "best_score": 0.6267,
    "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 16/23",
+   "best_set": [
+    "strength",
+    "earthquake",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "torkoal",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": -0.1389,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 21/23",
+   "best_set": [
+    "fire-blast",
+    "earthquake",
+    "stone-edge",
+    "fissure"
+   ]
   },
   {
    "species": "toxicroak",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hitmonchan",
+   "dominator_cost": 8,
    "best_score": 0.1572,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.2381,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hitmonchan alone covers 22/23",
+   "best_set": [
+    "vacuum-wave",
+    "thunder-punch",
+    "earthquake",
+    "focus-blast"
+   ]
   },
   {
    "species": "tropius",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.0442,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 21/23",
+   "best_set": [
+    "leaf-blade",
+    "earthquake",
+    "energy-ball",
+    "air-slash"
+   ]
   },
   {
    "species": "venomoth",
    "cost": 8,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "kangaskhan",
+   "dominator_cost": 8,
    "best_score": -0.2708,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6962,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kangaskhan alone covers 22/23",
+   "best_set": [
+    "bug-buzz",
+    "energy-ball",
+    "psychic",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "vespiquen",
    "cost": 8,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "skuntank",
+   "dominator_cost": 8,
    "best_score": -0.322,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1811,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; skuntank alone covers 23/23",
+   "best_set": [
+    "aerial-ace",
+    "power-gem",
+    "attack-order",
+    "air-cutter"
+   ]
   },
   {
    "species": "victreebel",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": -0.0721,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 23/23",
+   "best_set": [
+    "giga-drain",
+    "leaf-blade",
+    "seed-bomb",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "vileplume",
    "cost": 8,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": -0.1566,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 23/23",
+   "best_set": [
+    "seed-bomb",
+    "energy-ball",
+    "sludge-bomb",
+    "drain-punch"
+   ]
   },
   {
    "species": "weezing",
    "cost": 8,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "machoke",
+   "dominator_cost": 6,
    "best_score": -0.4165,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": -0.0098,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machoke alone covers 22/23",
+   "best_set": [
+    "dark-pulse",
+    "thunderbolt",
+    "sludge-bomb",
+    "fire-blast"
+   ]
   },
   {
    "species": "whiscash",
    "cost": 8,
-   "dominated_by": "ludicolo",
+   "dominated_by": "gastrodon",
    "dominator_cost": 8,
    "best_score": 0.6153,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.622,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gastrodon alone covers 19/23",
+   "best_set": [
+    "ice-beam",
+    "surf",
+    "fissure",
+    "earthquake"
+   ]
   },
   {
    "species": "xatu",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "primeape",
+   "dominator_cost": 8,
    "best_score": 0.2222,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6064,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; primeape alone covers 19/23",
+   "best_set": [
+    "night-shade",
+    "giga-drain",
+    "psychic",
+    "heat-wave"
+   ]
   },
   {
    "species": "zangoose",
    "cost": 8,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.2937,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 19/23",
+   "best_set": [
+    "quick-attack",
+    "ice-punch",
+    "thunder-punch",
+    "fire-blast"
+   ]
   },
   {
    "species": "abomasnow",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.4541,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 20/23",
+   "best_set": [
+    "ice-shard",
+    "seed-bomb",
+    "energy-ball",
+    "focus-blast"
+   ]
   },
   {
    "species": "aerodactyl",
    "cost": 9,
-   "dominated_by": "ludicolo",
+   "dominated_by": "tauros",
    "dominator_cost": 8,
    "best_score": 0.515,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6267,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; tauros alone covers 20/23",
+   "best_set": [
+    "earthquake",
+    "ice-fang",
+    "fire-blast",
+    "stone-edge"
+   ]
   },
   {
    "species": "ampharos",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": 0.347,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 21/23",
+   "best_set": [
+    "power-gem",
+    "fire-punch",
+    "thunderbolt",
+    "focus-blast"
+   ]
   },
   {
    "species": "armaldo",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": -0.0281,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 22/23",
+   "best_set": [
+    "earthquake",
+    "aqua-tail",
+    "stone-edge",
+    "x-scissor"
+   ]
   },
   {
    "species": "bastiodon",
    "cost": 9,
-   "dominated_by": "seel",
-   "dominator_cost": 4,
+   "dominated_by": "skuntank",
+   "dominator_cost": 8,
    "best_score": -0.4015,
-   "dominator_score": -0.3909,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1811,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; skuntank alone covers 23/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "fire-blast",
+    "stone-edge"
+   ]
   },
   {
    "species": "bronzong",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "drapion",
+   "dominator_cost": 9,
    "best_score": 0.0211,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3332,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; drapion alone covers 22/23",
+   "best_set": [
+    "iron-head",
+    "earthquake",
+    "zen-headbutt",
+    "charge-beam"
+   ]
   },
   {
    "species": "claydol",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.199,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 21/23",
+   "best_set": [
+    "earthquake",
+    "earth-power",
+    "ice-beam",
+    "zen-headbutt"
+   ]
   },
   {
    "species": "cloyster",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.0457,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 21/23",
+   "best_set": [
+    "poison-jab",
+    "signal-beam",
+    "blizzard",
+    "surf"
+   ]
   },
   {
    "species": "cradily",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.3579,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 22/23",
+   "best_set": [
+    "seed-bomb",
+    "earth-power",
+    "energy-ball",
+    "stone-edge"
+   ]
   },
   {
    "species": "donphan",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "hippowdon",
+   "dominator_cost": 9,
    "best_score": 0.566,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.8605,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hippowdon alone covers 21/23",
+   "best_set": [
+    "seed-bomb",
+    "earthquake",
+    "fire-fang",
+    "stone-edge"
+   ]
   },
   {
    "species": "drapion",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "vaporeon",
+   "dominator_cost": 9,
    "best_score": 0.3332,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9146,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 20/23",
+   "best_set": [
+    "brick-break",
+    "crunch",
+    "earthquake",
+    "fire-fang"
+   ]
   },
   {
    "species": "drifblim",
    "cost": 9,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "starmie",
+   "dominator_cost": 9,
    "best_score": -0.3337,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.8471,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; starmie alone covers 23/23",
+   "best_set": [
+    "shadow-ball",
+    "thunderbolt",
+    "psychic",
+    "silver-wind"
+   ]
   },
   {
    "species": "dusknoir",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.4041,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 21/23",
+   "best_set": [
+    "shadow-sneak",
+    "fire-punch",
+    "earthquake",
+    "ice-beam"
+   ]
   },
   {
    "species": "espeon",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.5957,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 20/23",
+   "best_set": [
+    "headbutt",
+    "signal-beam",
+    "psychic",
+    "shadow-ball"
+   ]
   },
   {
    "species": "exeggutor",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": -0.0317,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 22/23",
+   "best_set": [
+    "psychic",
+    "ancient-power",
+    "wood-hammer",
+    "energy-ball"
+   ]
   },
   {
    "species": "flareon",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "flygon",
+   "dominator_cost": 9,
    "best_score": 0.086,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7318,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; flygon alone covers 22/23",
+   "best_set": [
+    "quick-attack",
+    "strength",
+    "fire-fang",
+    "fire-blast"
+   ]
   },
   {
    "species": "floatzel",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.4183,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 20/23",
+   "best_set": [
+    "brick-break",
+    "ice-beam",
+    "ice-punch",
+    "surf"
+   ]
   },
   {
    "species": "flygon",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.7318,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 19/23",
+   "best_set": [
+    "dragon-pulse",
+    "earthquake",
+    "giga-drain",
+    "fire-blast"
+   ]
   },
   {
    "species": "gallade",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.7009,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 17/23",
+   "best_set": [
+    "psycho-cut",
+    "fire-punch",
+    "ice-punch",
+    "leaf-blade"
+   ]
   },
   {
    "species": "gardevoir",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "gallade",
+   "dominator_cost": 9,
    "best_score": 0.6411,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7009,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gallade alone covers 20/23",
+   "best_set": [
+    "thunderbolt",
+    "energy-ball",
+    "psychic",
+    "focus-blast"
+   ]
   },
   {
    "species": "gengar",
    "cost": 9,
-   "dominated_by": "ludicolo",
+   "dominated_by": "primeape",
    "dominator_cost": 8,
    "best_score": 0.428,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6064,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; primeape alone covers 21/23",
+   "best_set": [
+    "ice-punch",
+    "thunderbolt",
+    "energy-ball",
+    "focus-blast"
+   ]
   },
   {
    "species": "glaceon",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "vaporeon",
+   "dominator_cost": 9,
    "best_score": 0.5459,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9146,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 19/23",
+   "best_set": [
+    "ice-shard",
+    "shadow-ball",
+    "signal-beam",
+    "ice-beam"
+   ]
   },
   {
    "species": "gliscor",
@@ -14871,502 +16695,838 @@
    "dominator_cost": 9,
    "best_score": 0.934,
    "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 13/23",
+   "best_set": [
+    "earthquake",
+    "fire-fang",
+    "ice-fang",
+    "aqua-tail"
+   ]
   },
   {
    "species": "golduck",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "vaporeon",
+   "dominator_cost": 9,
    "best_score": 0.7043,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9146,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 22/23",
+   "best_set": [
+    "aqua-jet",
+    "strength",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "hippowdon",
    "cost": 9,
-   "dominated_by": "lickilicky",
+   "dominated_by": "gliscor",
    "dominator_cost": 9,
    "best_score": 0.8605,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 20/23",
+   "best_set": [
+    "earthquake",
+    "crunch",
+    "fire-fang",
+    "ice-fang"
+   ]
   },
   {
    "species": "honchkrow",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.2149,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 20/23",
+   "best_set": [
+    "aerial-ace",
+    "night-slash",
+    "dark-pulse",
+    "heat-wave"
+   ]
   },
   {
    "species": "jolteon",
    "cost": 9,
-   "dominated_by": "ludicolo",
+   "dominated_by": "electabuzz",
    "dominator_cost": 8,
    "best_score": 0.3848,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3868,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; electabuzz alone covers 19/23",
+   "best_set": [
+    "shadow-ball",
+    "signal-beam",
+    "strength",
+    "thunderbolt"
+   ]
   },
   {
    "species": "kabutops",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "golduck",
+   "dominator_cost": 9,
    "best_score": 0.0505,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7043,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; golduck alone covers 22/23",
+   "best_set": [
+    "aqua-jet",
+    "aqua-tail",
+    "stone-edge",
+    "ice-beam"
+   ]
   },
   {
    "species": "lucario",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "heracross",
+   "dominator_cost": 9,
    "best_score": 0.3805,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.8998,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; heracross alone covers 22/23",
+   "best_set": [
+    "extreme-speed",
+    "aura-sphere",
+    "thunder-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "luxray",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "lanturn",
+   "dominator_cost": 8,
    "best_score": 0.0278,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.2815,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lanturn alone covers 22/23",
+   "best_set": [
+    "crunch",
+    "signal-beam",
+    "thunderbolt",
+    "iron-tail"
+   ]
   },
   {
    "species": "machamp",
    "cost": 9,
-   "dominated_by": "lickilicky",
+   "dominated_by": "gliscor",
    "dominator_cost": 9,
    "best_score": 0.9208,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 15/23",
+   "best_set": [
+    "vacuum-wave",
+    "ice-punch",
+    "thunder-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "magmar",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "flygon",
+   "dominator_cost": 9,
    "best_score": 0.1651,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7318,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; flygon alone covers 22/23",
+   "best_set": [
+    "thunder-punch",
+    "psychic",
+    "fire-blast",
+    "focus-blast"
+   ]
   },
   {
    "species": "meganium",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "gallade",
+   "dominator_cost": 9,
    "best_score": 0.323,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7009,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gallade alone covers 21/23",
+   "best_set": [
+    "seed-bomb",
+    "earthquake",
+    "energy-ball",
+    "ancient-power"
+   ]
   },
   {
    "species": "mismagius",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.4077,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 21/23",
+   "best_set": [
+    "shadow-ball",
+    "thunderbolt",
+    "energy-ball",
+    "psychic"
+   ]
   },
   {
    "species": "muk",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "kangaskhan",
+   "dominator_cost": 8,
    "best_score": 0.1116,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6962,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; kangaskhan alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "ice-punch",
+    "thunder-punch",
+    "fire-blast"
+   ]
   },
   {
    "species": "nidoking",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "flygon",
+   "dominator_cost": 9,
    "best_score": 0.3479,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7318,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; flygon alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "earthquake",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "nidoqueen",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.3689,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 19/23",
+   "best_set": [
+    "thunder-punch",
+    "earthquake",
+    "ice-beam",
+    "fire-blast"
+   ]
   },
   {
    "species": "ninetales",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "flygon",
+   "dominator_cost": 9,
    "best_score": 0.2595,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7318,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; flygon alone covers 21/23",
+   "best_set": [
+    "quick-attack",
+    "dark-pulse",
+    "zen-headbutt",
+    "fire-blast"
+   ]
   },
   {
    "species": "omastar",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "vaporeon",
+   "dominator_cost": 9,
    "best_score": 0.272,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9146,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 21/23",
+   "best_set": [
+    "hydro-pump",
+    "earth-power",
+    "ice-beam",
+    "stone-edge"
+   ]
   },
   {
    "species": "pinsir",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": 0.3654,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 21/23",
+   "best_set": [
+    "feint",
+    "seismic-toss",
+    "x-scissor",
+    "earthquake"
+   ]
   },
   {
    "species": "politoed",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "vaporeon",
+   "dominator_cost": 9,
    "best_score": 0.7277,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9146,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 21/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "surf",
+    "blizzard"
+   ]
   },
   {
    "species": "poliwrath",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "vaporeon",
+   "dominator_cost": 9,
    "best_score": 0.5576,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9146,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 20/23",
+   "best_set": [
+    "waterfall",
+    "earthquake",
+    "ice-beam",
+    "surf"
+   ]
   },
   {
    "species": "porygon2",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.5409,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 21/23",
+   "best_set": [
+    "thunderbolt",
+    "ice-beam",
+    "psychic",
+    "tri-attack"
+   ]
   },
   {
    "species": "probopass",
    "cost": 9,
-   "dominated_by": "magby",
-   "dominator_cost": 5,
+   "dominated_by": "skuntank",
+   "dominator_cost": 8,
    "best_score": -0.3178,
-   "dominator_score": -0.258,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.1811,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; skuntank alone covers 23/23",
+   "best_set": [
+    "fire-punch",
+    "thunderbolt",
+    "earthquake",
+    "flash-cannon"
+   ]
   },
   {
    "species": "rampardos",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": -0.0698,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 22/23",
+   "best_set": [
+    "brick-break",
+    "earthquake",
+    "fire-blast",
+    "stone-edge"
+   ]
   },
   {
    "species": "rapidash",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.2098,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 21/23",
+   "best_set": [
+    "quick-attack",
+    "megahorn",
+    "fire-blast",
+    "flare-blitz"
+   ]
   },
   {
    "species": "roserade",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "ambipom",
+   "dominator_cost": 8,
    "best_score": 0.1449,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.655,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ambipom alone covers 22/23",
+   "best_set": [
+    "bullet-seed",
+    "shadow-ball",
+    "energy-ball",
+    "sludge-bomb"
+   ]
   },
   {
    "species": "scizor",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "hariyama",
+   "dominator_cost": 8,
    "best_score": 0.2009,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6434,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hariyama alone covers 20/23",
+   "best_set": [
+    "bullet-punch",
+    "brick-break",
+    "iron-head",
+    "x-scissor"
+   ]
   },
   {
    "species": "scyther",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "primeape",
+   "dominator_cost": 8,
    "best_score": 0.0736,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6064,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; primeape alone covers 21/23",
+   "best_set": [
+    "aerial-ace",
+    "brick-break",
+    "night-slash",
+    "x-scissor"
+   ]
   },
   {
    "species": "shuckle",
    "cost": 9,
-   "dominated_by": "marill",
-   "dominator_cost": 2,
+   "dominated_by": "munchlax",
+   "dominator_cost": 6,
    "best_score": -0.7507,
-   "dominator_score": -0.7054,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.0358,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; munchlax alone covers 23/23",
+   "best_set": [
+    "bug-bite",
+    "earth-power",
+    "earthquake",
+    "stone-edge"
+   ]
   },
   {
    "species": "steelix",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.0895,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 22/23",
+   "best_set": [
+    "earthquake",
+    "fire-fang",
+    "ice-fang",
+    "aqua-tail"
+   ]
   },
   {
    "species": "tentacruel",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "flygon",
+   "dominator_cost": 9,
    "best_score": 0.3522,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7318,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; flygon alone covers 19/23",
+   "best_set": [
+    "poison-jab",
+    "giga-drain",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "torterra",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.6218,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 20/23",
+   "best_set": [
+    "earthquake",
+    "crunch",
+    "energy-ball",
+    "stone-edge"
+   ]
   },
   {
    "species": "umbreon",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "hippowdon",
+   "dominator_cost": 9,
    "best_score": -0.1571,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.8605,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; hippowdon alone covers 23/23",
+   "best_set": [
+    "quick-attack",
+    "dark-pulse",
+    "psychic",
+    "iron-tail"
+   ]
   },
   {
    "species": "ursaring",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": 0.4539,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 21/23",
+   "best_set": [
+    "brick-break",
+    "ice-punch",
+    "seed-bomb",
+    "earthquake"
+   ]
   },
   {
    "species": "vaporeon",
    "cost": 9,
-   "dominated_by": "lickilicky",
+   "dominated_by": "machamp",
    "dominator_cost": 9,
    "best_score": 0.9146,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 17/23",
+   "best_set": [
+    "quick-attack",
+    "shadow-ball",
+    "ice-beam",
+    "hydro-pump"
+   ]
   },
   {
    "species": "venusaur",
    "cost": 9,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "ludicolo",
+   "dominator_cost": 8,
    "best_score": 0.2894,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7837,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; ludicolo alone covers 21/23",
+   "best_set": [
+    "seed-bomb",
+    "earthquake",
+    "energy-ball",
+    "double-edge"
+   ]
   },
   {
    "species": "wailord",
    "cost": 9,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "golduck",
+   "dominator_cost": 9,
    "best_score": 0.3978,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7043,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; golduck alone covers 23/23",
+   "best_set": [
+    "astonish",
+    "ice-beam",
+    "hydro-pump",
+    "earthquake"
+   ]
   },
   {
    "species": "yanmega",
    "cost": 9,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "drapion",
+   "dominator_cost": 9,
    "best_score": 0.0569,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.3332,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; drapion alone covers 22/23",
+   "best_set": [
+    "feint",
+    "bug-buzz",
+    "giga-drain",
+    "air-slash"
+   ]
   },
   {
    "species": "aggron",
    "cost": 10,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "infernape",
+   "dominator_cost": 10,
    "best_score": -0.1597,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.5594,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; infernape alone covers 23/23",
+   "best_set": [
+    "brick-break",
+    "ice-punch",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "arcanine",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.3944,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 19/23",
+   "best_set": [
+    "extreme-speed",
+    "rock-smash",
+    "thunder-fang",
+    "fire-blast"
+   ]
   },
   {
    "species": "blastoise",
    "cost": 10,
-   "dominated_by": "lickilicky",
-   "dominator_cost": 9,
+   "dominated_by": "feraligatr",
+   "dominator_cost": 10,
    "best_score": 0.7992,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.8661,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; feraligatr alone covers 22/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "ice-punch",
+    "hydro-pump"
+   ]
   },
   {
    "species": "blaziken",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "infernape",
+   "dominator_cost": 10,
    "best_score": 0.5475,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.5594,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; infernape alone covers 20/23",
+   "best_set": [
+    "quick-attack",
+    "earthquake",
+    "sky-uppercut",
+    "fire-blast"
+   ]
   },
   {
    "species": "blissey",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "swampert",
+   "dominator_cost": 10,
    "best_score": 0.4618,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.0857,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; swampert alone covers 19/23",
+   "best_set": [
+    "thunderbolt",
+    "ice-beam",
+    "fire-blast",
+    "focus-blast"
+   ]
   },
   {
    "species": "charizard",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "typhlosion",
+   "dominator_cost": 10,
    "best_score": 0.4551,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.5096,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; typhlosion alone covers 22/23",
+   "best_set": [
+    "thunder-punch",
+    "dragon-pulse",
+    "fire-blast",
+    "focus-blast"
+   ]
   },
   {
    "species": "crobat",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": 0.3793,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 22/23",
+   "best_set": [
+    "cross-poison",
+    "giga-drain",
+    "zen-headbutt",
+    "heat-wave"
+   ]
   },
   {
    "species": "electivire",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.5787,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 19/23",
+   "best_set": [
+    "quick-attack",
+    "earthquake",
+    "thunder",
+    "flamethrower"
+   ]
   },
   {
    "species": "empoleon",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "snorlax",
+   "dominator_cost": 10,
    "best_score": 0.6851,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.0773,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; snorlax alone covers 20/23",
+   "best_set": [
+    "aqua-jet",
+    "earthquake",
+    "hydro-pump",
+    "ice-beam"
+   ]
   },
   {
    "species": "gyarados",
    "cost": 10,
-   "dominated_by": "lickilicky",
+   "dominated_by": "machamp",
    "dominator_cost": 9,
    "best_score": 0.8093,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 17/23",
+   "best_set": [
+    "ice-fang",
+    "aqua-tail",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "infernape",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "gliscor",
+   "dominator_cost": 9,
    "best_score": 0.5594,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.934,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; gliscor alone covers 17/23",
+   "best_set": [
+    "fire-blast",
+    "brick-break",
+    "earthquake",
+    "stone-edge"
+   ]
   },
   {
    "species": "kingdra",
    "cost": 10,
-   "dominated_by": "lickilicky",
-   "dominator_cost": 9,
+   "dominated_by": "milotic",
+   "dominator_cost": 10,
    "best_score": 0.8151,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9278,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; milotic alone covers 21/23",
+   "best_set": [
+    "ice-beam",
+    "dragon-pulse",
+    "hydro-pump",
+    "waterfall"
+   ]
   },
   {
    "species": "lapras",
    "cost": 10,
-   "dominated_by": "lickilicky",
-   "dominator_cost": 9,
+   "dominated_by": "snorlax",
+   "dominator_cost": 10,
    "best_score": 0.9097,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.0773,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; snorlax alone covers 19/23",
+   "best_set": [
+    "ice-shard",
+    "thunderbolt",
+    "hydro-pump",
+    "fissure"
+   ]
   },
   {
    "species": "magmortar",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": 0.4903,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 18/23",
+   "best_set": [
+    "fire-blast",
+    "thunderbolt",
+    "earthquake",
+    "focus-blast"
+   ]
   },
   {
    "species": "magnezone",
    "cost": 10,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "empoleon",
+   "dominator_cost": 10,
    "best_score": -0.0472,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.6851,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; empoleon alone covers 22/23",
+   "best_set": [
+    "iron-head",
+    "signal-beam",
+    "thunderbolt",
+    "flash-cannon"
+   ]
   },
   {
    "species": "mamoswine",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "vaporeon",
+   "dominator_cost": 9,
    "best_score": 0.4949,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9146,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; vaporeon alone covers 21/23",
+   "best_set": [
+    "earthquake",
+    "earth-power",
+    "ice-fang",
+    "blizzard"
+   ]
   },
   {
    "species": "porygon-z",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "snorlax",
+   "dominator_cost": 10,
    "best_score": 0.7124,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.0773,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; snorlax alone covers 19/23",
+   "best_set": [
+    "thunderbolt",
+    "ice-beam",
+    "psychic",
+    "tri-attack"
+   ]
   },
   {
    "species": "rhyperior",
    "cost": 10,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "flygon",
+   "dominator_cost": 9,
    "best_score": 0.3334,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.7318,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; flygon alone covers 21/23",
+   "best_set": [
+    "ice-punch",
+    "earthquake",
+    "megahorn",
+    "fire-blast"
+   ]
   },
   {
    "species": "sceptile",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.7694,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 19/23",
+   "best_set": [
+    "dragon-pulse",
+    "earthquake",
+    "energy-ball",
+    "focus-blast"
+   ]
   },
   {
    "species": "snorlax",
@@ -15375,79 +17535,133 @@
    "dominator_cost": 10,
    "best_score": 1.0773,
    "dominator_score": 1.0857,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; swampert alone covers 16/23",
+   "best_set": [
+    "ice-punch",
+    "seed-bomb",
+    "earthquake",
+    "fire-blast"
+   ]
   },
   {
    "species": "tangrowth",
    "cost": 10,
-   "dominated_by": "marshtomp",
-   "dominator_cost": 6,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.1279,
-   "dominator_score": 0.1933,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 21/23",
+   "best_set": [
+    "earthquake",
+    "rock-slide",
+    "focus-blast",
+    "power-whip"
+   ]
   },
   {
    "species": "togekiss",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": 0.7036,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 18/23",
+   "best_set": [
+    "extreme-speed",
+    "aura-sphere",
+    "air-slash",
+    "fire-blast"
+   ]
   },
   {
    "species": "typhlosion",
    "cost": 10,
-   "dominated_by": "ludicolo",
-   "dominator_cost": 8,
+   "dominated_by": "machamp",
+   "dominator_cost": 9,
    "best_score": 0.5096,
-   "dominator_score": 0.7837,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9208,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; machamp alone covers 18/23",
+   "best_set": [
+    "thunder-punch",
+    "fire-blast",
+    "earthquake",
+    "focus-blast"
+   ]
   },
   {
    "species": "walrein",
    "cost": 10,
-   "dominated_by": "lickilicky",
-   "dominator_cost": 9,
+   "dominated_by": "swampert",
+   "dominator_cost": 10,
    "best_score": 0.845,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.0857,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; swampert alone covers 20/23",
+   "best_set": [
+    "surf",
+    "earthquake",
+    "ice-beam",
+    "aqua-tail"
+   ]
   },
   {
    "species": "dragonite",
    "cost": 11,
-   "dominated_by": "lickilicky",
-   "dominator_cost": 9,
+   "dominated_by": "garchomp",
+   "dominator_cost": 11,
    "best_score": 0.8543,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.2335,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; garchomp alone covers 22/23",
+   "best_set": [
+    "earthquake",
+    "ice-beam",
+    "dragon-claw",
+    "fire-blast"
+   ]
   },
   {
    "species": "metagross",
    "cost": 11,
-   "dominated_by": "swampert",
-   "dominator_cost": 10,
+   "dominated_by": "garchomp",
+   "dominator_cost": 11,
    "best_score": 0.9636,
-   "dominator_score": 1.0857,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.2335,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; garchomp alone covers 19/23",
+   "best_set": [
+    "bullet-punch",
+    "ice-punch",
+    "thunder-punch",
+    "earthquake"
+   ]
   },
   {
    "species": "salamence",
    "cost": 11,
-   "dominated_by": "lickilicky",
-   "dominator_cost": 9,
+   "dominated_by": "garchomp",
+   "dominator_cost": 11,
    "best_score": 0.7912,
-   "dominator_score": 0.9524,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 1.2335,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; garchomp alone covers 22/23",
+   "best_set": [
+    "earthquake",
+    "dragon-claw",
+    "dragon-pulse",
+    "fire-blast"
+   ]
   },
   {
    "species": "tyranitar",
    "cost": 11,
-   "dominated_by": "quagsire",
-   "dominator_cost": 7,
+   "dominated_by": "lickilicky",
+   "dominator_cost": 9,
    "best_score": 0.3235,
-   "dominator_score": 0.3684,
-   "note": "within 0.15 of a cheaper/equal species on every opponent"
+   "dominator_score": 0.9524,
+   "note": "epsilon-covered on all 23 criteria by cheaper/equal species; lickilicky alone covers 21/23",
+   "best_set": [
+    "crunch",
+    "earthquake",
+    "ice-beam",
+    "fire-blast"
+   ]
   }
  ],
  "no_legal_set": [
