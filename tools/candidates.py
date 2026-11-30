@@ -404,16 +404,23 @@ def prune(entries: Dict[str, Dict], pool: List[Dict], d_opp: float = 0.15, d_agg
     for a in sp:
         if entries[a]["frontier"] or entries[a].get("protected"):
             continue
-        doms = [b for b in sp if b != a and beats(b, a) and tot[b] >= tot[a]]
-        b = min(doms, key=lambda b: (cost[b], -tot[b])) if doms else \
-            min((b for b in sp if b != a and beats(b, a)), key=lambda b: (cost[b], -tot[b]))
-        pruned[a] = (b, f"within {d_opp} of a cheaper/equal species on every opponent")
+        # report the single species that epsilon-covers A on the most criteria (ties: cheaper, higher total)
+        cov = []
+        for b in sp:
+            if b == a or not beats(b, a):
+                continue
+            n = sum(1 for vals, delta, _ in crits if vals[b] >= vals[a] - delta)
+            cov.append((n, -cost[b], tot[b], b))
+        n, _, _, b = max(cov)
+        pruned[a] = (b, f"epsilon-covered on all {len(crits)} criteria by cheaper/equal species; "
+                        f"{b} alone covers {n}/{len(crits)}")
     return pruned
 
 
 def main():
     t0 = time.time()
     load_cache()
+    n_cache = len(_ED)
     pool = opponent_pool()
     w = np.array([o["w"] for o in pool])
     species = legal_species()
@@ -439,8 +446,8 @@ def main():
         entries[s] = e
         if n % 50 == 0:
             print(f"  {n}/{len(species)} {s} {time.time()-t0:.0f}s", flush=True)
-            save_cache()
-    save_cache()
+    if len(_ED) != n_cache:
+        save_cache()
     # protection: best fixed-damage/OHKO/priority specialist per cost (<=4) and the top-3 1-2 point fillers
     for c in range(1, 5):
         for tag in ("special", "priority"):
@@ -479,7 +486,8 @@ def main():
         },
         "candidates": sorted(kept.values(), key=lambda e: (e["cost"], -e["best_score"])),
         "pruned": [{"species": a, "cost": entries[a]["cost"], "dominated_by": b, "dominator_cost": entries[b]["cost"],
-                    "best_score": entries[a]["best_score"], "dominator_score": entries[b]["best_score"], "note": note}
+                    "best_score": entries[a]["best_score"], "dominator_score": entries[b]["best_score"], "note": note,
+                    "best_set": max(entries[a]["sets"], key=lambda x: x["duel_score"])["moves"]}
                    for a, (b, note) in sorted(pruned.items(), key=lambda kv: (entries[kv[0]]["cost"], kv[0]))],
         "no_legal_set": no_sets,
     }
