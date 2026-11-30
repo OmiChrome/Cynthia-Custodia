@@ -32,6 +32,8 @@ r = run_battle(team, seed=s, variant="public")   # NEVER pass policy=
 - Local machine: 4 cores, 15 GB RAM, CPython 3.13. No PyPy installed.
 - Stock sim speed (CPython 3.13, 1 core): 0.05–0.10 s/battle (MEOMEOW/DataSage, 20 seeds × 3 variants).
 - Kaggle CLI is authenticated (user `omichrome`) through `KAGGLE_API_TOKEN`. Colab CLI is present.
+- **`engine.data.load_all()` reads `cynthia_data` relative to the CWD**: chdir to `vendor/sim` (or pass an absolute `data_dir`) before running battles.
+- Kaggle: `kaggle/pack.sh` uploads code to the PRIVATE dataset `omichrome/cynthia-code`; `kaggle/launch.sh <slug> none|TpuV5E8 "<cmd>"` runs a job; fetch with `kaggle kernels output omichrome/<slug> -p <dir>`.
 - Checkpointing: `tools/checkpoint.sh "msg"` (flock-serialized, pull --rebase --autostash, 4 push retries, privacy guard).
 
 ## Workstreams (each agent edits ONLY its own section below)
