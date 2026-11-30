@@ -45,7 +45,10 @@ status: not started
 status: not started
 
 ### C. Candidates & 1v1 matchups
-status: not started
+status: running (1v1 table, Tier-1 + Giratina, N=40, vendor engine, 1 worker)
+- `tools/candidates.py` -> `data/candidates.json`: 458 legal species, 443 can field 4 legal moves, 74 kept (257 sets) after epsilon-frontier pruning on a deterministic expected-damage duel model.
+- `tools/onevone.py` (1v1 mode, vendor or fastsim), `tools/matchups.py` (resumable, `--shard i/k`, cells in `checkpoints/C_1v1/*.jsonl`, `build` -> `data/matchups_1v1.parquet`).
+- Engine facts used (verified in code): all 201 supported moves are damaging (no status move is legal); secondary effects/stat changes/healing are never applied; pilot models the opponent as 100 HP so all moves with ED >= ~99.5 tie and the LOWEST MOVE INDEX wins (move order matters; e.g. Slaking [double-edge, ..., ice-punch] uses Double-Edge on Garchomp, ice-punch-first uses Ice Punch).
 
 ### D. Opponent pool & objective
 status: pool built + loader verified; baseline measurements running (vendor, 1 worker)

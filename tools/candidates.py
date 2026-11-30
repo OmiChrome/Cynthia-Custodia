@@ -372,24 +372,42 @@ def build_sets(species: str, pool: List[Dict], w: np.ndarray) -> List[Dict]:
 
 
 # ---------------------------------------------------------------- pruning
-def prune(entries: Dict[str, Dict], pool: List[Dict], eps: float = 0.0) -> Dict[str, str]:
-    """A is dominated by B if cost_B <= cost_A and B's best single set scores >= A's per-opponent
-    envelope (max over A's sets) on EVERY pool opponent, strictly better on at least one, and A is not
-    protected. Returns {pruned_species: dominating_species}."""
-    env = {s: np.max(np.array([st["duel_vec"] for st in e["sets"]]), axis=0) for s, e in entries.items()}
-    best = {s: np.array(max(e["sets"], key=lambda st: st["duel_score"])["duel_vec"]) for s, e in entries.items()}
+def prune(entries: Dict[str, Dict], pool: List[Dict], d_opp: float = 0.15, d_agg: float = 0.05) -> Dict[str, Tuple[str, str]]:
+    """epsilon-frontier pruning on the expected-duel scores.
+
+    Criteria: each of the 19 pool opponents (value = A's best set vs that opponent), each Tier-1 team
+    (mean over its 6 mons), and the weighted total. Species A survives a criterion if NO other species
+    B with (cost_B < cost_A, or same cost and higher total) reaches value_B >= value_A - delta
+    (delta = d_opp per opponent, d_agg for aggregates). A is kept if it survives at least one
+    criterion or is protected. The pruned species' dominator is the cheapest B that beats it on the
+    weighted total within its cost. Returns {pruned_species: (dominator, note)}."""
+    sp = list(entries)
+    cost = {s: entries[s]["cost"] for s in sp}
+    tot = {s: entries[s]["best_score"] for s in sp}
+    env = {s: np.max(np.array([st["duel_vec"] for st in entries[s]["sets"]]), axis=0) for s in sp}
+    crits = [({s: env[s][o] for s in sp}, d_opp, f"vs {pool[o]['variant']}/{pool[o]['species']}") for o in range(len(pool))]
+    for t in ("public", "aggressive", "patient"):
+        m = np.array([1.0 if o["variant"] == t else 0.0 for o in pool]) / 6.0
+        crits.append(({s: max(float(np.array(x["duel_vec"]) @ m) for x in entries[s]["sets"]) for s in sp}, d_agg, f"{t} team mean"))
+    crits.append((tot, d_agg, "weighted total"))
+
+    def beats(b, a):
+        return cost[b] < cost[a] or (cost[b] == cost[a] and tot[b] > tot[a])
+
+    for s in sp:
+        entries[s]["frontier"] = []
+    for vals, delta, label in crits:
+        for a in sp:
+            if not any(beats(b, a) and vals[b] >= vals[a] - delta for b in sp if b != a):
+                entries[a]["frontier"].append(label)
     pruned = {}
-    specs = sorted(entries, key=lambda s: (entries[s]["cost"], -entries[s]["best_score"]))
-    for a in specs:
-        if entries[a].get("protected"):
+    for a in sp:
+        if entries[a]["frontier"] or entries[a].get("protected"):
             continue
-        ca = entries[a]["cost"]
-        for b in specs:
-            if b == a or entries[b]["cost"] > ca or b in pruned:
-                continue
-            if np.all(best[b] >= env[a] - eps) and np.any(best[b] > env[a] + 1e-9):
-                pruned[a] = b
-                break
+        doms = [b for b in sp if b != a and beats(b, a) and tot[b] >= tot[a]]
+        b = min(doms, key=lambda b: (cost[b], -tot[b])) if doms else \
+            min((b for b in sp if b != a and beats(b, a)), key=lambda b: (cost[b], -tot[b]))
+        pruned[a] = (b, f"within {d_opp} of a cheaper/equal species on every opponent")
     return pruned
 
 
@@ -433,9 +451,23 @@ def main():
     for c in (1, 2):
         for s in sorted([s for s, e in entries.items() if e["cost"] == c], key=lambda s: -entries[s]["best_score"])[:3]:
             entries[s]["protected"] = entries[s].get("protected", []) + [f"top-3 filler at cost {c}"]
+    for bf in ("meomeow", "datasage"):
+        with open(REPO / "baselines" / f"{bf}.json") as f:
+            bt = json.load(f)
+        for mon in bt["pokemon"]:
+            s, mvs = mon["species"], [m.lower() for m in mon["moves"]]
+            e = entries.get(s)
+            if e is None:
+                continue
+            e["protected"] = e.get("protected", []) + [f"member of baseline {bf}"]
+            if not any(sorted(x["moves"]) == sorted(mvs) for x in e["sets"]):
+                vec = np.array([duel(s, mvs, o)[0] for o in pool])
+                e["sets"].append({"name": f"{s}:baseline_{bf}", "tags": [f"baseline_{bf}"], "moves": mvs,
+                                  "rationale": f"exact set used by baseline team {bf} (its order)",
+                                  "duel_vec": [round(float(x), 3) for x in vec], "duel_score": round(float(vec @ w), 4)})
     pruned = prune(entries, pool)
     kept = {s: e for s, e in entries.items() if s not in pruned}
-    print(f"kept after strict dominance: {len(kept)}", flush=True)
+    print(f"kept after epsilon-frontier pruning: {len(kept)}", flush=True)
     out = {
         "meta": {
             "generated_by": "tools/candidates.py", "engine": "vendor/sim",
@@ -446,8 +478,9 @@ def main():
             "secs": round(time.time() - t0, 1),
         },
         "candidates": sorted(kept.values(), key=lambda e: (e["cost"], -e["best_score"])),
-        "pruned": [{"species": a, "cost": entries[a]["cost"], "dominated_by": b, "best_score": entries[a]["best_score"]}
-                   for a, b in sorted(pruned.items(), key=lambda kv: (entries[kv[0]]["cost"], kv[0]))],
+        "pruned": [{"species": a, "cost": entries[a]["cost"], "dominated_by": b, "dominator_cost": entries[b]["cost"],
+                    "best_score": entries[a]["best_score"], "dominator_score": entries[b]["best_score"], "note": note}
+                   for a, (b, note) in sorted(pruned.items(), key=lambda kv: (entries[kv[0]]["cost"], kv[0]))],
         "no_legal_set": no_sets,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
