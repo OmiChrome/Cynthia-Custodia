@@ -1,0 +1,14 @@
+# Render.com blueprint — deploy as a persistent Python web service.
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: cynthia-gauntlet
+    runtime: python
+    plan: free
+    # Rebuild the static data bundle (engine_bundle.json, pokedex, sprites)
+    buildCommand: pip install -r requirements.txt; python tools/build_static.py
+    startCommand: python -m ui.server
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"

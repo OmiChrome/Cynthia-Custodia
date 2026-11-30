@@ -1,0 +1,89 @@
+/* ==========================================================================
+   CUSTODIA DESIGN TOKENS
+   Core Palette: Ink #1b1b1b, Accent #e9204f (crimson), Paper #f3f3f3
+   Dark Stage: Navy-Black #030c16
+   Light Pages: Cool Grey-Blue #f4f6f8, Pure White Card #ffffff
+   ========================================================================== */
+
+:root {
+  /* --- Core Palette --- */
+  --color-ink: #1b1b1b;
+  --color-paper: #f3f3f3;
+  --color-accent: #e9204f;
+  --color-accent-hover: #d01542;
+  --color-accent-subtle: rgba(233, 32, 79, 0.08);
+  --color-accent-border: rgba(233, 32, 79, 0.28);
+
+  /* --- Light Theme (Pages: Team, Evaluate, Log, Rules) --- */
+  --bg-page-light: #f4f6f8;
+  --bg-card-light: #ffffff;
+  --bg-input-light: #ffffff;
+  --text-ink: #1b1b1b;
+  --text-muted: rgba(27, 27, 27, 0.60);
+  --text-faint: rgba(27, 27, 27, 0.40);
+  --border-muted: rgba(27, 27, 27, 0.12);
+  --border-subtle: rgba(27, 27, 27, 0.06);
+  --shadow-soft: 0 4px 24px rgba(27, 27, 27, 0.04);
+  --shadow-hover: 0 10px 32px rgba(27, 27, 27, 0.08);
+
+  /* --- Dark Stage (Arena Section) --- */
+  --bg-stage-dark: #030c16;
+  --bg-stage-surface: #071526;
+  --bg-stage-elevated: #0d1e33;
+  --text-dark-main: #f3f3f3;
+  --text-dark-muted: rgba(243, 243, 243, 0.65);
+  --text-dark-faint: rgba(243, 243, 243, 0.40);
+  --border-dark: rgba(243, 243, 243, 0.12);
+  --border-dark-subtle: rgba(243, 243, 243, 0.06);
+
+  /* --- Muted / Desaturated Mechanics & Status --- */
+  --color-win: #2d6a4f;
+  --color-win-subtle: rgba(45, 106, 79, 0.10);
+  --color-loss: #b8324f;
+  --color-loss-subtle: rgba(184, 50, 79, 0.10);
+
+  /* HP Bar Colors (Desaturated, calm) */
+  --hp-green: #3b7a57;
+  --hp-yellow: #b58900;
+  --hp-red: #b8324f;
+
+  /* Stat Colors (Muted editorial bars) */
+  --stat-hp: #4a78a6;
+  --stat-atk: #b85042;
+  --stat-def: #b58900;
+  --stat-spa: #6b5b95;
+  --stat-spd: #3b7a57;
+  --stat-spe: #c85a32;
+
+  /* Desaturated Pokémon Type Badges */
+  --type-normal: #9e9e9e;
+  --type-fire: #c85a32;
+  --type-water: #4a78a6;
+  --type-grass: #4e8051;
+  --type-electric: #b58900;
+  --type-ice: #558b9e;
+  --type-fighting: #8a3c33;
+  --type-poison: #724c7a;
+  --type-ground: #947a47;
+  --type-flying: #6d7ea8;
+  --type-psychic: #a64766;
+  --type-bug: #6e8233;
+  --type-rock: #7d7249;
+  --type-ghost: #544b75;
+  --type-dragon: #4f4296;
+  --type-steel: #717b87;
+  --type-dark: #423b37;
+
+  /* --- Typography --- */
+  --font-display: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-pixel: 'Press Start 2P', monospace;
+
+  /* --- Transitions & Geometry --- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+  --transition-fast: 0.18s ease;
+  --transition-smooth: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
