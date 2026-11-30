@@ -62,12 +62,14 @@ status: running. Vendor 1v1 table DONE (4,883 cells x N=40, seeds 300000-300039)
 - Engine facts used (verified in code): all 201 supported moves are damaging (no status move is legal); secondary effects/stat changes/healing are never applied; pilot models the opponent as 100 HP so all moves with ED >= ~99.5 tie and the LOWEST MOVE INDEX wins (move order matters; e.g. Slaking [double-edge, ..., ice-punch] uses Double-Edge on Garchomp, ice-punch-first uses Ice Punch).
 
 ### D. Opponent pool & objective
-status: pool built + loader verified; baseline measurements running (vendor, 1 worker)
-- `tools/custom_variant.py`: `run_battle_cfg(team, seed, cfg_path_or_dict)` = copy of runner.run_battle with `CynthiaBot(config_path=...)`. Selftest vs `run_battle` on 8 official variants x 50 seeds x 2 teams: **800/800 identical** (winner, turns, end_reason, full-log hash).
-- `pool/`: tier1 (3) + tier2 (5) official copies, tier3 = 30 synthetic configs (`tools/pool_build.py`, sampler seed 20261130, deterministic). `pool/manifest.json`, `pool/README.md`.
-- `tools/pool_eval.py` (resumable pool runner, vendor or fast), `tools/objective.py` (J, tier means, CVaR25, bootstrap CIs).
-- Code facts: Cynthia's `level`, `switch_threshold`, `time_budget_ms` are inert; only `aggressive`/`patient` styles have code paths; `search_depth=1` works (SearchAgent, ~1.3x slower). Policy boss mode is 30% of seeds (code default GAUNTLET_BOSS_FREQ=3), not 60% as the comment says.
-- Baselines → `results/D_baselines.jsonl` (Tier1 seeds 50000-50999, Tier2/3 50000-50299).
-
+status: DONE (session 1). Report: `reports/pool.md`.
+- `tools/custom_variant.py`: `run_battle_cfg(team, seed, cfg_path_or_dict)` = copy of runner.run_battle with `CynthiaBot(config_path=...)`. Selftest vs `run_battle`, 8 official variants x 50 seeds x 2 teams: **800/800 identical** (winner, turns, end_reason, full-log hash).
+- `pool/`: tier1 (3) + tier2 (5) official copies, tier3 = 30 synthetic configs from 18 archetypes (`tools/pool_build.py`, sampler seed 20261130, deterministic). `pool/manifest.json` (result_variant: official name or `file:t3_*`), `pool/README.md`.
+- `tools/pool_eval.py` (resumable, `--engine vendor|fast`, `--skip-scope all|out`, `--hash-v1`), `tools/objective.py` (J, tier means, CVaR25, bootstrap CIs; `--glob 'D_*.jsonl' --seeds ...` for clean numbers; `--v1`), `tools/pool_report.py`.
+- Baselines (`results/D_baselines.jsonl`, **v1 hashes, awaiting tools/migrate_hash.py**). T1 seeds 50000-50999, T2/T3 50000-50299:
+  MEOMEOW T1 69.2 [67.9,70.5] (33.3/100/74.3), T2 28.9, T3 mean 34.3, CVaR25 4.1, **J 53.4**;
+  DataSage T1 66.3 [64.6,67.9] (54.8/71.0/73.0), T2 47.8, T3 mean 40.9, CVaR25 1.2, **J 53.7**.
+- Findings: CVaR25 floors near 0 (ubers, ubers_d1, dpp_ou_bulky = 0% for both) -> consider a separate stretch bucket; Cynthia fixed leads swing the same team 6%..39% (MEOMEOW) / 64%..93% (DataSage); level/switch_threshold/time_budget_ms are inert; policy boss mode = 30% of seeds.
+- Next: adversarial `t3_adv_*` configs once Phase 3 has a best team.
 ## Next
 Phase 1/2 workstreams A–D in parallel, then `reports/SESSION1.md`, then STOP for user review.
