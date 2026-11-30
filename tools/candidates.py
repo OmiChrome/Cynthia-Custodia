@@ -113,8 +113,7 @@ def move_base_value(m, atk: int, spa: int, types) -> float:
     stat = atk if m.category == "physical" else spa
     stab = 1.5 if m.type in types else 1.0
     acc = (m.accuracy or 100) / 100.0
-    return (pw * stat / 100.0 + 2 * hits) * hits ** 0 * hits * stab * acc * crit * (1 - 0.5 * recoil(m)) if False else \
-        (pw * stat / 100.0 * hits + 2 * hits) * stab * acc * crit * (1 - 0.5 * recoil(m))
+    return (pw * stat / 100.0 * hits + 2 * hits) * stab * acc * crit * (1 - 0.5 * recoil(m))
 
 
 def prefilter_moves(species: str, moves: List[str]) -> List[str]:
