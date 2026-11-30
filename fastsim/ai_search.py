@@ -205,6 +205,27 @@ def _tree_copy(x: Any) -> Any:
     return copy.deepcopy(x)
 
 
+def _mon_copy(m: Any) -> Any:
+    """Copy-on-write replacement for copy.deepcopy(mon_dict) in simulate_turn_outcome.
+
+    simulate_turn_outcome only ever mutates, on the new state: the top-level keys of the two
+    active mon dicts ("current_hp", "fainted"), the "pp" of entries of active_pokemon["moves"],
+    and slots of the "bench" list (switch). So we copy exactly those containers: the mon dict,
+    its "moves" list and each move dict; the bench list is copied shallowly and the mon that is
+    switched in is copied before it is mutated. Nested values that are never mutated anywhere
+    (types, stats, stat_stages, known_moves) are shared with the input state. Every reader
+    (position_value, expected_damage, ...) is read-only. Non-dict input falls back to deepcopy."""
+    if m.__class__ is not dict:
+        return copy.deepcopy(m)
+    c = dict(m)
+    mv = c.get("moves")
+    if mv.__class__ is list:
+        c["moves"] = [dict(x) if x.__class__ is dict else copy.deepcopy(x) for x in mv]
+    elif mv is not None:
+        c["moves"] = copy.deepcopy(mv)
+    return c
+
+
 def simulate_turn_outcome(
     state: Dict[str, Any],
     action_me: Dict[str, Any],
@@ -216,9 +237,9 @@ def simulate_turn_outcome(
     # Shallow copy structure with deepcopy for mutated mon dictionaries
     new_state = {
         "turn": state.get("turn", 1) + 1,
-        "active_pokemon": _tree_copy(state.get("active_pokemon", {})),
-        "opponent_active": _tree_copy(state.get("opponent_active", {})),
-        "bench": _tree_copy(state.get("bench", [])),
+        "active_pokemon": _mon_copy(state.get("active_pokemon", {})),
+        "opponent_active": _mon_copy(state.get("opponent_active", {})),
+        "bench": list(state.get("bench", [])),
         "opponent_remaining_count": state.get("opponent_remaining_count", 6),
     }
 
@@ -231,6 +252,7 @@ def simulate_turn_outcome(
         bench = new_state["bench"]
         for i, mon in enumerate(bench):
             if mon.get("index") == idx and not mon.get("fainted", False):
+                mon = _mon_copy(mon)  # fastsim: copy-on-write (this mon is mutated below)
                 old_active = me_act
                 new_state["active_pokemon"] = mon
                 bench[i] = old_active

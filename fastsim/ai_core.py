@@ -18,10 +18,10 @@ from fastsim.damage import (
     calculate_damage,
 )
 from fastsim.data import GameData, Move, Pokemon, TypeChart, is_move_supported, load_all, get_data
-from fastsim.stats import STAT_TO_STAGE, accuracy_stage_multiplier, calc_stats, stage_multiplier
+from fastsim.stats import STAT_TO_STAGE, accuracy_stage_multiplier, calc_stats, calc_stats_ro, stage_multiplier
 from fastsim.keys import mkey, pkey
 
-_DATA: Optional[GameData] = None
+_DATA: Optional[GameData] = get_data()  # fastsim: shared instance, loaded once per process
 
 
 def _get_data() -> GameData:
@@ -125,7 +125,13 @@ def resolve_move(m: Any, data: Optional[GameData] = None) -> Move | DummyMove:
     m_id = ""
     if isinstance(m, dict):
         m_id = m.get("identifier") or m.get("name") or ""
+        if m_id.__class__ is str and data is _DATA:
+            hit = _MOVE_BY_RAW_ID.get(m_id)
+            if hit is not None:
+                return hit
         m_obj = data.moves.get(m_id.strip().lower()) if m_id else None
+        if m_obj and data is _DATA and m_id.__class__ is str:
+            _MOVE_BY_RAW_ID[m_id] = m_obj
         if m_obj:
             return m_obj
         # Synthesize from dict fields
@@ -142,11 +148,42 @@ def resolve_move(m: Any, data: Optional[GameData] = None) -> Move | DummyMove:
         )
     elif isinstance(m, str):
         m_id = m
+        if data is _DATA and m.__class__ is str:
+            hit = _MOVE_BY_RAW_ID.get(m)
+            if hit is not None:
+                return hit
         m_obj = data.moves.get(m_id.strip().lower())
         if m_obj:
+            if data is _DATA and m.__class__ is str:
+                _MOVE_BY_RAW_ID[m] = m_obj
             return m_obj
 
     return DummyMove(identifier=m_id or "synthetic")
+
+
+# fastsim: raw identifier string -> data Move (only successful lookups in the shared GameData)
+_MOVE_BY_RAW_ID: Dict[str, Move] = {}
+
+
+def _speed_stat(p: Any, data: GameData, config: MechanicsConfig) -> int:
+    """resolve_pokemon(p)[1].get("spe", 100) without building the stats dict copy."""
+    if isinstance(p, Pokemon):
+        return calc_stats_ro(p, level=50, iv=config.iv, ev=config.ev).get("spe", 100)
+    species = ""
+    custom_stats = None
+    if isinstance(p, dict):
+        species = p.get("species") or p.get("identifier") or p.get("pokemon") or ""
+        custom_stats = p.get("stats")
+    elif isinstance(p, str):
+        species = p
+    elif hasattr(p, "species"):
+        species = getattr(p, "species", "")
+    pkmn = data.pokemon.get(species.strip().lower())
+    if pkmn is None:
+        return resolve_pokemon(p, data=data, config=config)[1].get("spe", 100)  # original fallback path
+    if custom_stats and isinstance(custom_stats, dict) and "hp" in custom_stats:
+        return custom_stats.get("spe", 100)
+    return calc_stats_ro(pkmn, level=50, iv=config.iv, ev=config.ev).get("spe", 100)
 
 
 def expected_damage(
@@ -381,8 +418,7 @@ def get_effective_speed(
     if config is None:
         config = get_mechanics()
 
-    _, stats = resolve_pokemon(pokemon_info, data=data, config=config)
-    base_spe = stats.get("spe", 100)
+    base_spe = _speed_stat(pokemon_info, data, config)
     spe_stage = (stages or {}).get(STAT_TO_STAGE.get("spe", "spe"), (stages or {}).get("spe", 0))
     eff_spe = math.floor(base_spe * stage_multiplier(spe_stage))
 

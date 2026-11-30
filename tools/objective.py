@@ -96,16 +96,25 @@ def compute_objective(th: str, seeds: Optional[Iterable[int]] = None, n_boot: in
     for v in per_variant:
         rates[v["tier"]].append(v["win_rate"])
     point = _tier_stats(rates)
-    # bootstrap (resample battles within each variant)
-    rng = random.Random(boot_seed)
+    # bootstrap: resampling n battles with replacement within a variant == Binomial(n, p_hat)/n
     boots: Dict[str, List[float]] = defaultdict(list)
-    for _ in range(n_boot if per_variant else 0):
-        br: Dict[int, List[float]] = defaultdict(list)
-        for rv, w in wins.items():
-            n = len(w)
-            br[tier_of[rv]].append(sum(w[int(rng.random() * n)] for _ in range(n)) / n)
-        for k, v in _tier_stats(br).items():
-            boots[k].append(v)
+    if per_variant and n_boot > 0:
+        try:
+            import numpy as np
+            g = np.random.default_rng(boot_seed)
+            draws = {rv: g.binomial(len(w), sum(w) / len(w), size=n_boot) / len(w) for rv, w in wins.items()}
+            get = lambda rv, b: float(draws[rv][b])  # noqa: E731
+        except ImportError:
+            rng = random.Random(boot_seed)
+            draws = {rv: [rng.binomialvariate(len(w), sum(w) / len(w)) / len(w) for _ in range(n_boot)]
+                     for rv, w in wins.items()}
+            get = lambda rv, b: draws[rv][b]  # noqa: E731
+        for b in range(n_boot):
+            br: Dict[int, List[float]] = defaultdict(list)
+            for rv in wins:
+                br[tier_of[rv]].append(get(rv, b))
+            for k, v in _tier_stats(br).items():
+                boots[k].append(v)
     ci = {}
     for k, vals in boots.items():
         vals = sorted(x for x in vals if not math.isnan(x))

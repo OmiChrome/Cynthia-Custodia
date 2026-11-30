@@ -67,6 +67,16 @@ def calc_stats(
 _STATS_MEMO: Dict[tuple, Dict[str, int]] = {}
 
 
+def calc_stats_ro(pokemon: Pokemon, level: int = 50, iv: int = 31, ev: int = 0) -> Dict[str, int]:
+    """fastsim: calc_stats returning the shared cached dict. Callers MUST NOT mutate it."""
+    key = (pkey(pokemon), level, iv, ev)
+    cached = _STATS_MEMO.get(key)
+    if cached is None:
+        cached = _calc_stats_uncached(pokemon, level, iv, ev)
+        _STATS_MEMO[key] = cached
+    return cached
+
+
 def _calc_stats_uncached(pokemon: Pokemon, level: int, iv: int, ev: int) -> Dict[str, int]:
     ev_term = ev // 4
 
