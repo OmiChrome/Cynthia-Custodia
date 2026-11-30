@@ -316,12 +316,16 @@ def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: i
         for res in pool.imap_unordered(_job, jobs):
             for k, r_ref, r_fast, a, b, vdig in res:
                 if k not in ref:
-                    fr.write(json.dumps(dict(r_ref, k=k), separators=(",", ":")) + "\n")
+                    slim = {kk: vv for kk, vv in r_ref.items() if kk != "f"}  # compact on disk
+                    fr.write(json.dumps(dict(slim, k=k), separators=(",", ":")) + "\n")
                     ref[k] = r_ref
                 if vdig is not None:
                     tv += a
                     nv += 1
-                diff = [f for f in r_ref["f"] if r_ref["f"][f] != r_fast["f"].get(f)]
+                if "f" in r_ref:
+                    diff = [f for f in r_ref["f"] if r_ref["f"][f] != r_fast["f"].get(f)]
+                else:  # stored refs keep only res/log/w/t/e
+                    diff = [f for f in ("w", "t", "e") if r_ref[f] != r_fast[f]]
                 if r_ref["log"] != r_fast["log"]:
                     diff.append("log")
                 if r_ref["res"] != r_fast["res"]:
@@ -329,7 +333,7 @@ def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: i
                 if vdig is not None and vdig["res"] != r_ref["res"]:
                     diff.append("vendor_vs_ref")
                 ok = not diff
-                fc.write(json.dumps({"k": k, "ok": ok, "diff": diff}, separators=(",", ":")) + "\n")
+                fc.write(json.dumps({"k": k, "ok": ok, **({} if ok else {"diff": diff})}, separators=(",", ":")) + "\n")
                 n += 1
                 tf += b
                 if not ok:

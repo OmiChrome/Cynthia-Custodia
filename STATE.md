@@ -45,7 +45,11 @@ status: in progress. **fastsim parity: PASS (prelim, N=8,000 = seeds 0-199 x 5 t
 - Parity: `tools/parity.py run --seeds A:B` (vendor ref hashes in checkpoints/parity/vendor_ref.jsonl). Tests: `pytest tests/test_fastsim.py`.
 
 ### B. Exploit auditor
-status: in progress (code audit done; experiments running). Scripts in tools/exploits/, report reports/exploits.md.
+status: DONE (vendor/sim, seeds 0-299) -> reports/exploits.md, scripts tools/exploits/, results/B_*.jsonl
+- Pilot is HP-blind (Cynthia mons = 100-HP dummies): picks argmax min(E,100), ties -> lowest move slot. Move order matters (Slaking slots reversed in DS: -3.3 pp mean, -10.7 pp patient, z=-4.9).
+- Phantom-KO bug (missing current_hp -> 0): the pilot DOES tactically switch (no cooldown) and skips non-KO priority when doomed. What-if no-switch: MEO patient 75%->38%, DS patient 77%->83% => bench/pivot design is a big lever.
+- No secondary effects exist (no status/stages/flinch); 201 supported moves, 0 status moves. E-Speed is +2 (data), Feint = 50BP +2. Patient Cynthia's switching costs DS 13 pp (z=+4.0); public switching ~ns.
+- CAUTION for A/E: common.team_hash ignores move order inside a mon -> caches must also key on exact order (paired.py uses order_key).
 
 ### C. Candidates & 1v1 matchups
 status: running. Vendor 1v1 table DONE (4,883 cells x N=40, seeds 300000-300039). Fastsim 1v1 parity vs vendor: 150 random cells x 40 seeds, 0 mismatches (wins, turns, HP, pilot move counts), 8.6x faster. Now running on fastsim, 2 workers: Tier-1+Giratina N=200, pruned-validation N=200, Tier-2 N=200.

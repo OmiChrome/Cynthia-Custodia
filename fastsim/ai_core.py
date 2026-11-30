@@ -228,7 +228,7 @@ def expected_damage(
     if r is None:
         r = _expected_damage_uncached(atk_pkmn, m_obj, def_pkmn, data, config, attacker_stages,
                                       defender_stages, attacker_burned, attacker_crit_stage, level)
-        if len(_EXP_MEMO) >= 1_000_000:
+        if len(_EXP_MEMO) >= 300_000:
             _EXP_MEMO.clear()
         _EXP_MEMO[key] = r
     return r
