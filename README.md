@@ -2,7 +2,7 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 12,927,381** (S1: 4,335,980 reconstructed, a lower bound + S2: 8,591,401 counted by `tools/simcount.py`).
+**Battles simulated: 12,947,421** (S1: 4,335,980 reconstructed, a lower bound + S2: 8,611,441 counted by `tools/simcount.py`).
 
 **Best L so far:** 95.0%
 
@@ -92,7 +92,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S1_B_cyn_noswitch_meo | 600 |
 | search | S1_B_moveorder_ds | 900 |
 | search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_adv | 754,320 |
+| search | S2_adv | 770,460 |
 | search | S2_adv_val | 30,000 |
 | search | S2_analysis_best_gen1 | 2,820 |
 | search | S2_analysis_datasage_slot0 | 3,000 |
