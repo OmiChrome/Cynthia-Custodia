@@ -41,3 +41,5 @@
 {"ev": "add", "id": "1201051851-6c2925", "name": "infra-bench-evaluator-meo", "cmd": "python tools/simapi.py bench --seeds 0:3000 --workers 4 --run S2_bench_on3 --dir /tmp/claude-0/-home-user-Cynthia-Custodia/7bc0bb81-9a68-5610-928b-dd3d13be670b/scratchpad/bench3 --team baselines/meomeow.json", "prio": 0, "ts": "2026-12-01T05:18:51"}
 {"ev": "start", "id": "1201051851-6c2925", "ts": "2026-12-01T05:18:52"}
 {"ev": "done", "id": "1201051851-6c2925", "rc": 0, "sec": 15.7, "ts": "2026-12-01T05:19:08"}
+{"ev": "add", "id": "1201051938-050a8b", "name": "mech-orderlead-eval", "cmd": "python3 tools/eval.py $(cat checkpoints/mech/lead/orderlead_args.txt) --variants tier1 --n 1000 --seed-start 100000 --workers 4 --out results/S2_mech_lead.jsonl --src mech/lead", "prio": 0, "ts": "2026-12-01T05:19:38"}
+{"ev": "start", "id": "1201051938-050a8b", "ts": "2026-12-01T05:19:43"}

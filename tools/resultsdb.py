@@ -327,13 +327,15 @@ class ResultsDB:
             self.conn.execute("DELETE FROM team_telem")
             for fp in sorted(glob.glob(str(Path(results_dir) / "*.jsonl"))):
                 stem = Path(fp).stem
+                rows = [r for r in _iter_jsonl(fp) if is_battle_row(r) or counts.__setitem__(
+                    f"skipped_non_battle:{stem}", counts.get(f"skipped_non_battle:{stem}", 0) + 1)]
                 if stem == D_BASELINE_FILE:
                     run = D_BASELINE_RUN
                 elif stem.startswith(("S2_", "official_")):
                     run = stem  # later JSONL outputs keep their own run name (class from the prefix)
                 else:
                     run = f"S1_{stem}"
-                self._insert_rebuild(_iter_jsonl(fp), run, owner, counts)
+                self._insert_rebuild(rows, run, owner, counts)
             for fp in sorted(glob.glob(str(Path(runs_dir) / "*" / "part-*.parquet"))):
                 import pyarrow.parquet as pq
                 run = Path(fp).parent.name
@@ -366,6 +368,14 @@ class ResultsDB:
             if cur.rowcount:
                 owner[key] = run
                 counts[run] += 1
+
+
+BATTLE_KEYS = ("team_hash", "variant", "seed", "win", "turns")
+
+
+def is_battle_row(r: Dict[str, Any]) -> bool:
+    """True for a battle result row. Analysis logs in results/ (e.g. switch-decision traces) are skipped."""
+    return all(k in r for k in BATTLE_KEYS)
 
 
 def _iter_jsonl(fp: str) -> Iterable[Dict[str, Any]]:
