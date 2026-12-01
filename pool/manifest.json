@@ -1,0 +1,340 @@
+{
+  "sampler_seed": 20261130,
+  "objective": "J = 0.70*mean(tier1) + 0.15*mean(tier2) + 0.15*CVaR25(tier3)",
+  "entries": [
+    {
+      "name": "public",
+      "tier": 1,
+      "file": "pool/tier1/public.json",
+      "official": true,
+      "result_variant": "public",
+      "weight": 0.233333
+    },
+    {
+      "name": "aggressive",
+      "tier": 1,
+      "file": "pool/tier1/aggressive.json",
+      "official": true,
+      "result_variant": "aggressive",
+      "weight": 0.233333
+    },
+    {
+      "name": "patient",
+      "tier": 1,
+      "file": "pool/tier1/patient.json",
+      "official": true,
+      "result_variant": "patient",
+      "weight": 0.233333
+    },
+    {
+      "name": "offensive",
+      "tier": 2,
+      "file": "pool/tier2/offensive.json",
+      "official": true,
+      "result_variant": "offensive",
+      "weight": 0.03
+    },
+    {
+      "name": "defensive",
+      "tier": 2,
+      "file": "pool/tier2/defensive.json",
+      "official": true,
+      "result_variant": "defensive",
+      "weight": 0.03
+    },
+    {
+      "name": "speed",
+      "tier": 2,
+      "file": "pool/tier2/speed.json",
+      "official": true,
+      "result_variant": "speed",
+      "weight": 0.03
+    },
+    {
+      "name": "status",
+      "tier": 2,
+      "file": "pool/tier2/status.json",
+      "official": true,
+      "result_variant": "status",
+      "weight": 0.03
+    },
+    {
+      "name": "policy",
+      "tier": 2,
+      "file": "pool/tier2/policy.json",
+      "official": true,
+      "result_variant": "policy",
+      "weight": 0.03
+    },
+    {
+      "name": "t3_cyn_public_a",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_public_a.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_public_a",
+      "archetype": "cyn_public",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_public_b",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_public_b.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_public_b",
+      "archetype": "cyn_public",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_public_c",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_public_c.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_public_c",
+      "archetype": "cyn_public",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_public_d1",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_public_d1.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_public_d1",
+      "archetype": "cyn_public",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_aggressive_a",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_aggressive_a.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_aggressive_a",
+      "archetype": "cyn_aggressive",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_aggressive_b",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_aggressive_b.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_aggressive_b",
+      "archetype": "cyn_aggressive",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_patient_a",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_patient_a.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_patient_a",
+      "archetype": "cyn_patient",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_patient_b",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_patient_b.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_patient_b",
+      "archetype": "cyn_patient",
+      "weight": null
+    },
+    {
+      "name": "t3_cyn_giratina",
+      "tier": 3,
+      "file": "pool/tier3/t3_cyn_giratina.json",
+      "official": false,
+      "result_variant": "file:t3_cyn_giratina",
+      "archetype": "cyn_giratina",
+      "weight": null
+    },
+    {
+      "name": "t3_dpp_ou_bulky",
+      "tier": 3,
+      "file": "pool/tier3/t3_dpp_ou_bulky.json",
+      "official": false,
+      "result_variant": "file:t3_dpp_ou_bulky",
+      "archetype": "dpp_ou_bulky",
+      "weight": null
+    },
+    {
+      "name": "t3_dpp_ou_offense",
+      "tier": 3,
+      "file": "pool/tier3/t3_dpp_ou_offense.json",
+      "official": false,
+      "result_variant": "file:t3_dpp_ou_offense",
+      "archetype": "dpp_ou_offense",
+      "weight": null
+    },
+    {
+      "name": "t3_dpp_ou_offense_d1",
+      "tier": 3,
+      "file": "pool/tier3/t3_dpp_ou_offense_d1.json",
+      "official": false,
+      "result_variant": "file:t3_dpp_ou_offense_d1",
+      "archetype": "dpp_ou_offense",
+      "weight": null
+    },
+    {
+      "name": "t3_ubers",
+      "tier": 3,
+      "file": "pool/tier3/t3_ubers.json",
+      "official": false,
+      "result_variant": "file:t3_ubers",
+      "archetype": "ubers",
+      "weight": null
+    },
+    {
+      "name": "t3_ubers_d1",
+      "tier": 3,
+      "file": "pool/tier3/t3_ubers_d1.json",
+      "official": false,
+      "result_variant": "file:t3_ubers_d1",
+      "archetype": "ubers",
+      "weight": null
+    },
+    {
+      "name": "t3_mono_dragon",
+      "tier": 3,
+      "file": "pool/tier3/t3_mono_dragon.json",
+      "official": false,
+      "result_variant": "file:t3_mono_dragon",
+      "archetype": "mono_dragon",
+      "weight": null
+    },
+    {
+      "name": "t3_mono_dragon_aggr",
+      "tier": 3,
+      "file": "pool/tier3/t3_mono_dragon_aggr.json",
+      "official": false,
+      "result_variant": "file:t3_mono_dragon_aggr",
+      "archetype": "mono_dragon",
+      "weight": null
+    },
+    {
+      "name": "t3_mono_steel",
+      "tier": 3,
+      "file": "pool/tier3/t3_mono_steel.json",
+      "official": false,
+      "result_variant": "file:t3_mono_steel",
+      "archetype": "mono_steel",
+      "weight": null
+    },
+    {
+      "name": "t3_fast_special",
+      "tier": 3,
+      "file": "pool/tier3/t3_fast_special.json",
+      "official": false,
+      "result_variant": "file:t3_fast_special",
+      "archetype": "fast_special",
+      "weight": null
+    },
+    {
+      "name": "t3_bulky_stall",
+      "tier": 3,
+      "file": "pool/tier3/t3_bulky_stall.json",
+      "official": false,
+      "result_variant": "file:t3_bulky_stall",
+      "archetype": "bulky_stall",
+      "weight": null
+    },
+    {
+      "name": "t3_ghost_heavy",
+      "tier": 3,
+      "file": "pool/tier3/t3_ghost_heavy.json",
+      "official": false,
+      "result_variant": "file:t3_ghost_heavy",
+      "archetype": "ghost_heavy",
+      "weight": null
+    },
+    {
+      "name": "t3_priority_heavy",
+      "tier": 3,
+      "file": "pool/tier3/t3_priority_heavy.json",
+      "official": false,
+      "result_variant": "file:t3_priority_heavy",
+      "archetype": "priority_heavy",
+      "weight": null
+    },
+    {
+      "name": "t3_no_weakness",
+      "tier": 3,
+      "file": "pool/tier3/t3_no_weakness.json",
+      "official": false,
+      "result_variant": "file:t3_no_weakness",
+      "archetype": "no_weakness",
+      "weight": null
+    },
+    {
+      "name": "t3_physical_brutes",
+      "tier": 3,
+      "file": "pool/tier3/t3_physical_brutes.json",
+      "official": false,
+      "result_variant": "file:t3_physical_brutes",
+      "archetype": "physical_brutes",
+      "weight": null
+    },
+    {
+      "name": "t3_ohko_gamble",
+      "tier": 3,
+      "file": "pool/tier3/t3_ohko_gamble.json",
+      "official": false,
+      "result_variant": "file:t3_ohko_gamble",
+      "archetype": "ohko_gamble",
+      "weight": null
+    },
+    {
+      "name": "t3_fire_electric",
+      "tier": 3,
+      "file": "pool/tier3/t3_fire_electric.json",
+      "official": false,
+      "result_variant": "file:t3_fire_electric",
+      "archetype": "fire_electric",
+      "weight": null
+    },
+    {
+      "name": "t3_fighting_heavy",
+      "tier": 3,
+      "file": "pool/tier3/t3_fighting_heavy.json",
+      "official": false,
+      "result_variant": "file:t3_fighting_heavy",
+      "archetype": "fighting_heavy",
+      "weight": null
+    },
+    {
+      "name": "t3_fast_physical",
+      "tier": 3,
+      "file": "pool/tier3/t3_fast_physical.json",
+      "official": false,
+      "result_variant": "file:t3_fast_physical",
+      "archetype": "fast_physical",
+      "weight": null
+    },
+    {
+      "name": "t3_legend_mixed",
+      "tier": 3,
+      "file": "pool/tier3/t3_legend_mixed.json",
+      "official": false,
+      "result_variant": "file:t3_legend_mixed",
+      "archetype": "legend_mixed",
+      "weight": null
+    },
+    {
+      "name": "t3_fixed_damage",
+      "tier": 3,
+      "file": "pool/tier3/t3_fixed_damage.json",
+      "official": false,
+      "result_variant": "file:t3_fixed_damage",
+      "archetype": "fixed_damage",
+      "weight": null
+    },
+    {
+      "name": "t3_legend_mixed_d1",
+      "tier": 3,
+      "file": "pool/tier3/t3_legend_mixed_d1.json",
+      "official": false,
+      "result_variant": "file:t3_legend_mixed_d1",
+      "archetype": "legend_mixed",
+      "weight": null
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+ "impl": "PyPy",
+ "version": "3.11.13",
+ "n": 15,
+ "seed_start": 50000,
+ "teams": [
+  "baselines/meomeow.json",
+  "baselines/datasage.json"
+ ],
+ "rows": [
+  {
+   "variant": "public",
+   "n": 30,
+   "vendor_ms": 53.29642200000156,
+   "fast_ms": 20.05279376666446,
+   "ratio": 2.657805322298828
+  },
+  {
+   "variant": "offensive",
+   "n": 30,
+   "vendor_ms": 46.95481796665414,
+   "fast_ms": 17.01842930002992,
+   "ratio": 2.7590570868118593
+  },
+  {
+   "variant": "defensive",
+   "n": 30,
+   "vendor_ms": 56.72060476667866,
+   "fast_ms": 14.93393499999153,
+   "ratio": 3.798101757287067
+  },
+  {
+   "variant": "speed",
+   "n": 30,
+   "vendor_ms": 43.736689133379514,
+   "fast_ms": 12.018546233290786,
+   "ratio": 3.639099794967799
+  },
+  {
+   "variant": "status",
+   "n": 30,
+   "vendor_ms": 40.3851142333148,
+   "fast_ms": 12.671771399997548,
+   "ratio": 3.187014108644875
+  },
+  {
+   "variant": "policy",
+   "n": 30,
+   "vendor_ms": 48.23299103331161,
+   "fast_ms": 16.55961783330137,
+   "ratio": 2.912687449604974
+  },
+  {
+   "variant": "aggressive",
+   "n": 30,
+   "vendor_ms": 41.91063793334706,
+   "fast_ms": 12.062599633365304,
+   "ratio": 3.474428332796664
+  },
+  {
+   "variant": "patient",
+   "n": 30,
+   "vendor_ms": 56.953299266660906,
+   "fast_ms": 14.093995333322104,
+   "ratio": 4.040961978468061
+  }
+ ],
+ "all": {
+  "vendor_ms": 48.52382204166853,
+  "fast_ms": 14.926461062495378
+ },
+ "ratio": 3.2508591178113058
+}

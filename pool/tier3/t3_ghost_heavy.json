@@ -1,0 +1,86 @@
+{
+  "variant": "t3_ghost_heavy",
+  "archetype": "ghost_heavy",
+  "description": "Ghost-heavy (Normal/Fighting immune): Gengar/Dusknoir/Mismagius/Froslass/Giratina/Drifblim",
+  "team": [
+    {
+      "species": "gengar",
+      "moves": [
+        "shadow-ball",
+        "sludge-bomb",
+        "thunderbolt",
+        "focus-blast"
+      ]
+    },
+    {
+      "species": "dusknoir",
+      "moves": [
+        "shadow-sneak",
+        "shadow-punch",
+        "earthquake",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "mismagius",
+      "moves": [
+        "shadow-ball",
+        "thunderbolt",
+        "psychic",
+        "energy-ball"
+      ]
+    },
+    {
+      "species": "froslass",
+      "moves": [
+        "ice-beam",
+        "shadow-ball",
+        "ice-shard",
+        "thunderbolt"
+      ]
+    },
+    {
+      "species": "giratina-altered",
+      "moves": [
+        "shadow-ball",
+        "dragon-claw",
+        "aura-sphere",
+        "earth-power"
+      ]
+    },
+    {
+      "species": "drifblim",
+      "moves": [
+        "shadow-ball",
+        "thunderbolt",
+        "psychic",
+        "silver-wind"
+      ]
+    }
+  ],
+  "shuffle_lead": true,
+  "level": 6,
+  "style": "speed",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 3.29,
+  "danger_threshold": 0.55,
+  "weak_offense_threshold": 0.41,
+  "aggression": 1.5,
+  "status_weight": 0.86,
+  "priority_weight": 1.19,
+  "endgame_closer_weight": 1.29,
+  "stall_penalty": 0.62,
+  "switch_cooldown": 6,
+  "closer_species": "giratina-altered",
+  "lead_order": [
+    4,
+    2,
+    1,
+    3,
+    5,
+    0
+  ]
+}

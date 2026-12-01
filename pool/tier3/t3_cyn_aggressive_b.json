@@ -1,0 +1,86 @@
+{
+  "variant": "t3_cyn_aggressive_b",
+  "archetype": "cyn_aggressive",
+  "description": "The private 'aggressive' team (Salamence/Infernape/Electivire/Tyranitar/Metagross/Gengar)",
+  "team": [
+    {
+      "species": "salamence",
+      "moves": [
+        "earthquake",
+        "stone-edge",
+        "flamethrower",
+        "dragon-claw"
+      ]
+    },
+    {
+      "species": "infernape",
+      "moves": [
+        "flare-blitz",
+        "brick-break",
+        "earthquake",
+        "stone-edge"
+      ]
+    },
+    {
+      "species": "electivire",
+      "moves": [
+        "thunderbolt",
+        "earthquake",
+        "flamethrower",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "tyranitar",
+      "moves": [
+        "stone-edge",
+        "earthquake",
+        "crunch",
+        "fire-blast"
+      ]
+    },
+    {
+      "species": "metagross",
+      "moves": [
+        "meteor-mash",
+        "earthquake",
+        "psychic",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "gengar",
+      "moves": [
+        "shadow-ball",
+        "sludge-bomb",
+        "thunderbolt",
+        "focus-blast"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 1,
+  "style": "speed",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 2.68,
+  "danger_threshold": 0.71,
+  "weak_offense_threshold": 0.5,
+  "aggression": 1.44,
+  "status_weight": 1.78,
+  "priority_weight": 1.47,
+  "endgame_closer_weight": 1.29,
+  "stall_penalty": 0.53,
+  "switch_cooldown": 5,
+  "closer_species": "salamence",
+  "lead_order": [
+    0,
+    1,
+    5,
+    3,
+    2,
+    4
+  ]
+}

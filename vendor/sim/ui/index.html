@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cynthia's Gauntlet — Gen 4 Battle Simulator</title>
+  <link rel="stylesheet" href="static/css/tokens.css?v=28">
+  <link rel="stylesheet" href="static/css/app.css?v=28">
+</head>
+<body>
+
+  <!-- Main Views Container -->
+  <main class="app-container">
+
+    <!-- 1. ARENA VIEW -->
+    <section id="arena" class="view-section">
+      <div class="arena-view-container">
+
+        <!-- Arena Hero Container -->
+        <div id="arenaHero3D" class="arena-hero-3d">
+          <!-- Authentic Battle Arena Screen (Matches Images 1 & 2) -->
+          <div id="arenaScreen" class="arena-screen arena-grass">
+            <!-- Diamond & Pearl Background Crossfade Layer -->
+            <div id="arenaBgContainer" class="arena-bg-container">
+              <img id="arenaBgCurrent" class="arena-bg-img current" src="static/dp_battle/bg_grassland_day.png" alt="Arena Background">
+              <img id="arenaBgNext" class="arena-bg-img next" src="" alt="Arena Background Next">
+            </div>
+
+            <!-- Parallax Stars Layer (for night arena) -->
+            <div class="stars-layer"></div>
+
+            <!-- Screen Crit Shake & Flash Overlay -->
+            <div class="crit-flash-overlay"></div>
+
+            <!-- Inner Stage Wrapper (holding only sprites and platforms for GPU screen-shake) -->
+            <div id="arenaStage" class="arena-stage-layer">
+              <!-- Opponent (Cynthia) Side: Top-Right Platform -->
+              <div id="platformOpponent" class="battle-platform platform-opponent">
+                <img id="imgPlatOpponent" class="dp-platform-img" src="static/dp_battle/platform_grass_day_enemy.png" alt="Opponent Platform">
+              </div>
+              <div id="spriteOpponentWrapper" class="sprite-wrapper sprite-opponent-wrapper">
+                <img id="spriteOpponent" class="battle-sprite sprite-opponent" src="static/sprites/442.png" alt="Opponent Pokémon">
+              </div>
+
+              <!-- Challenger (Player) Side: Bottom-Left Platform -->
+              <div id="platformPlayer" class="battle-platform platform-player">
+                <img id="imgPlatPlayer" class="dp-platform-img" src="static/dp_battle/platform_grass_day_player.png" alt="Player Platform">
+              </div>
+              <div id="spritePlayerWrapper" class="sprite-wrapper sprite-player-wrapper">
+                <img id="spritePlayer" class="battle-sprite sprite-player" src="static/sprites/back/297.png" alt="Player Pokémon">
+              </div>
+            </div>
+
+            <!-- Cynthia Opponent HP Plate (Top-Left) -->
+            <div id="plateOpponent" class="pokemon-plate plate-opponent">
+              <div class="plate-top-row">
+                <span id="nameOpponent" class="plate-name">SPIRITOMB</span>
+                <span class="plate-level">Lv50</span>
+              </div>
+              <div class="plate-hp-row">
+                <div class="hp-badge-pill">HP</div>
+                <div class="plate-hp-track">
+                  <div id="hpFillOpponent" class="plate-hp-fill" style="width: 100%;"></div>
+                </div>
+              </div>
+              <div class="plate-numbers-row">
+                <div class="exp-bar-group">
+                  <span class="exp-label">EXP</span>
+                  <div class="exp-track">
+                    <div id="expFillOpponent" class="exp-fill" style="width: 75%;"></div>
+                  </div>
+                </div>
+                <div id="numericHpOpponent" class="numeric-hp">125 / 125</div>
+              </div>
+              <div id="oppBalls" class="team-balls-row"></div>
+            </div>
+
+            <!-- Challenger Player HP Plate (Bottom-Right) -->
+            <div id="platePlayer" class="pokemon-plate plate-player">
+              <div class="plate-top-row">
+                <span id="namePlayer" class="plate-name">LUCARIO</span>
+                <span class="plate-level">Lv50</span>
+              </div>
+              <div class="plate-hp-row">
+                <div class="hp-badge-pill">HP</div>
+                <div class="plate-hp-track">
+                  <div id="hpFillPlayer" class="plate-hp-fill" style="width: 100%;"></div>
+                </div>
+              </div>
+              <div class="plate-numbers-row">
+                <div class="exp-bar-group">
+                  <span class="exp-label">EXP</span>
+                  <div class="exp-track">
+                    <div id="expFillPlayer" class="exp-fill" style="width: 82%;"></div>
+                  </div>
+                </div>
+                <div id="numericHpPlayer" class="numeric-hp">145 / 145</div>
+              </div>
+              <div id="playerBalls" class="team-balls-row"></div>
+            </div>
+
+            <!-- Classic Bottom Battle Console: Split Dialogue + Command -->
+            <div class="battle-bottom-console">
+              <!-- Left: Classic Dialogue Box -->
+              <div class="battle-dialog-box">
+                <div class="dialog-inner-border">
+                  <div id="dialogText" class="dialog-text">Cynthia leads with Spiritomb. Your lead: Lucario. Press RUN.</div>
+                  <div id="dialogSpeedToggle" class="dialog-speed-toggle">
+                    <button class="dialog-speed-btn active-speed" data-speed="1.0">1x</button>
+                    <span class="dialog-speed-sep">·</span>
+                    <button class="dialog-speed-btn" data-speed="2.0">2x</button>
+                    <span class="dialog-speed-sep">·</span>
+                    <button class="dialog-speed-btn" data-speed="4.0">4x</button>
+                    <span class="dialog-speed-sep">·</span>
+                    <button class="dialog-speed-btn" data-speed="100.0">Skip</button>
+                  </div>
+                  <div class="dialog-prompt-arrow">▼</div>
+                </div>
+              </div>
+
+              <!-- Right: Classic Command Menu Box (RUN, PLAY/PAUSE, STEP, RESET) -->
+              <div class="battle-command-menu">
+                <div class="command-inner-border">
+                  <div class="command-grid">
+                    <button id="cmdRun" class="cmd-item" data-action="run" title="Run Battle (Enter)">
+                      <span class="cmd-arrow">▶</span>
+                      <span class="cmd-label">RUN</span>
+                    </button>
+                    <button id="cmdPlay" class="cmd-item" data-action="play" title="Play / Pause Replay (Space)">
+                      <span class="cmd-arrow">▶</span>
+                      <span class="cmd-label" id="cmdPlayLabel">PLAY</span>
+                    </button>
+                    <button id="cmdStep" class="cmd-item" data-action="step" title="Next Event (Right Arrow)">
+                      <span class="cmd-arrow">▶</span>
+                      <span class="cmd-label">STEP</span>
+                    </button>
+                    <button id="cmdReset" class="cmd-item" data-action="reset" title="Restart Replay (R)">
+                      <span class="cmd-arrow">▶</span>
+                      <span class="cmd-label">RESET</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Result Overlay: Minimal white card with "Victory." or "Defeat." and "x" to close -->
+            <div id="endOverlay" class="end-overlay hidden">
+              <div class="end-card" id="endCard">
+                <button id="endCloseBtn" class="end-close-x" aria-label="Close">&times;</button>
+                <div id="endTitle" class="end-headline">Victory.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custodia Wavy SVG Section Divider (Arena to Team) -->
+        <div class="custodia-wave-divider wave-arena-to-team" aria-hidden="true">
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,64 C240,110 480,20 720,50 C960,80 1200,20 1440,64 L1440,120 L0,120 Z" fill="var(--bg-card-light)"></path>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Battle Policy Drawer (Slide in from right) -->
+    <div id="policyDrawer" class="edit-drawer-overlay">
+      <div class="drawer-header">
+        <h2 class="drawer-title">Battle Policy (policy.py)</h2>
+        <button id="btnClosePolicyDrawer" class="drawer-close-btn">&times;</button>
+      </div>
+      <p class="drawer-subtitle">Optional. Paste Python source defining <code>choose_move(state) -&gt; dict</code> to play your team instead of the built-in baseline policy. Returns <code>{"action":"move","index":0-3}</code>, <code>{"action":"switch","index":0-5}</code>, or <code>{"action":"struggle"}</code>. Crashes, &gt;1s timeouts, or illegal actions fall back to the baseline for that turn.</p>
+      <textarea id="policyCodeEditor" class="drawer-textarea" spellcheck="false" placeholder="def choose_move(state):
+    ..."></textarea>
+      <div id="policyDrawerStatus" class="error-box"></div>
+      <div class="drawer-actions-row">
+        <button id="btnLoadPolicyExample" class="btn-pill-secondary">Load Example</button>
+        <button id="btnClearPolicy" class="btn-pill-secondary">Clear Policy</button>
+        <button id="btnCheckPolicy" class="btn-pill-secondary">Check Policy</button>
+        <button id="btnSavePolicy" class="btn-pill-primary">Save &amp; Apply</button>
+      </div>
+    </div>
+
+    <!-- 2. YOUR TEAM (White Roster) -->
+    <section id="team" class="view-section full-bleed-section">
+      <div class="fullbleed-header">
+        <div class="fullbleed-header-left">
+          <h2 class="fullbleed-title">Your Team.</h2>
+        </div>
+        <div class="fullbleed-header-right fullbleed-team-controls">
+          <div class="budget-meter-wrap">
+            <span id="budgetLargeVal" class="budget-meter-val">35</span>
+            <span class="budget-meter-cap">/ 40 pts</span>
+            <div class="budget-meter-bar">
+              <div id="budgetBarFill" class="budget-meter-fill" style="width: 87.5%;"></div>
+            </div>
+          </div>
+          <div id="budgetLegalBadge" class="budget-status-pill legal">Legal Team</div>
+          <div id="policyStatusBadge" class="budget-status-pill" style="display: none;"></div>
+          <button id="btnOpenPolicyDrawer" class="btn-text-minimal">Battle Policy</button>
+          <button id="btnOpenEditDrawer" class="btn-text-minimal">Edit JSON</button>
+        </div>
+      </div>
+      <div id="teamGrid" class="fullbleed-grid"></div>
+
+      <!-- POKEMON SELECTOR COMPONENT -->
+      <div id="teamSelector" class="team-selector-section">
+        <!-- Team Slots Row & Replace hint -->
+        <div class="selector-slots-header">
+          <div class="selector-slots-title-row">
+            <h3 class="selector-subtitle">Draft Roster &amp; Slots</h3>
+            <span id="selectorSlotHint" class="selector-slot-hint">Click any slot to swap/replace, or select a Pokémon below.</span>
+          </div>
+          <div id="selectorTeamSlots" class="selector-team-slots"></div>
+        </div>
+
+        <!-- Filter bar: Gen tabs + Search input -->
+        <div class="selector-filter-bar">
+          <div id="selectorGenTabs" class="selector-gen-tabs">
+            <button class="selector-gen-tab active" data-gen="all">All Generations</button>
+            <button class="selector-gen-tab" data-gen="1">Gen 1</button>
+            <button class="selector-gen-tab" data-gen="2">Gen 2</button>
+            <button class="selector-gen-tab" data-gen="3">Gen 3</button>
+            <button class="selector-gen-tab" data-gen="4">Gen 4</button>
+          </div>
+          <div class="selector-search-box">
+            <input id="selectorSearchInput" type="text" placeholder="Search Pokémon by name..." maxlength="30" autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+
+        <!-- Main body: Infinite list + Move Picker Detail panel -->
+        <div class="selector-body-wrap">
+          <div id="selectorListContainer" class="selector-list-container" data-lenis-prevent>
+            <div id="selectorList" class="selector-list"></div>
+            <div id="selectorSentinel" class="selector-sentinel"></div>
+          </div>
+
+          <!-- Detail Panel (Move Picker) -->
+          <div id="selectorDetailPanel" class="selector-detail-panel" data-lenis-prevent>
+            <div id="detailPanelContent" class="detail-panel-content">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Edit JSON Drawer (Slide in from right) -->
+      <div id="editTeamDrawer" class="edit-drawer-overlay">
+        <div class="drawer-header">
+          <h2 class="drawer-title">Edit Team JSON (team.json)</h2>
+          <button id="btnCloseEditDrawer" class="drawer-close-btn">&times;</button>
+        </div>
+        <p class="drawer-subtitle">Paste or edit your custom 6-Pokémon JSON team below. Must comply with Gen 4 legal moves and costs.csv budget.</p>
+        <textarea id="teamJsonEditor" class="drawer-textarea" spellcheck="false"></textarea>
+        <div id="teamDrawerErrors" class="error-box"></div>
+        <div class="drawer-actions-row">
+          <button id="btnValidateDrawer" class="btn-pill-secondary">Validate</button>
+          <button id="btnSaveTeam" class="btn-pill-primary">Save &amp; Apply</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CYNTHIA ROSTER (White Roster) -->
+    <section id="cynthia" class="view-section full-bleed-section">
+      <div class="fullbleed-header">
+        <div class="fullbleed-header-left">
+          <h2 class="fullbleed-title">Cynthia.</h2>
+        </div>
+      </div>
+      <div id="cynthiaGrid" class="fullbleed-grid"></div>
+
+      <!-- Custodia Wavy SVG Section Divider (Cynthia Roster to Results) -->
+      <div class="custodia-wave-divider wave-cynthia-to-eval" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,64 C240,110 480,20 720,50 C960,80 1200,20 1440,64 L1440,120 L0,120 Z" fill="var(--bg-page-light)"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 4. EVALUATE VIEW (Light Page #f4f6f8) -->
+    <section id="evaluate" class="view-section light-page">
+      <div class="editorial-view-container">
+
+        <!-- Editorial Header -->
+        <div class="editorial-header" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px;">
+          <div>
+            <h1 class="custodia-title">The results.</h1>
+          </div>
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 24px;">
+            <span id="evalSpinner" class="eval-spinner-text" style="display: none;">Simulating 1,000 battles...</span>
+            <select id="evalSeedCount" class="custodia-input-select" style="padding: 8px 12px; font-size: 0.85rem;">
+              <option value="100">100 seeds</option>
+              <option value="250" selected>250 seeds</option>
+              <option value="500">500 seeds</option>
+              <option value="1000">1000 seeds</option>
+            </select>
+            <button id="btnRunEval100" class="btn-minimal-accent">Run 250 Seeds</button>
+          </div>
+        </div>
+
+        <!-- Huge Win Rate Stat Hero -->
+        <div class="eval-hero-stat-card">
+          <div class="huge-rate-group">
+            <span class="custodia-label">TOURNAMENT WIN RATE</span>
+            <div id="evalHugeWinRate" class="huge-win-rate">--%</div>
+          </div>
+          <div class="plain-stats-row">
+            <div class="stat-plain-item">
+              <span class="stat-plain-label">RECORD</span>
+              <span id="evalWinsLosses" class="stat-plain-val">-- / --</span>
+            </div>
+            <div class="stat-plain-divider"></div>
+            <div class="stat-plain-item">
+              <span class="stat-plain-label">AVG TURNS IN WINS</span>
+              <span id="evalAvgTurns" class="stat-plain-val">--</span>
+            </div>
+            <div class="stat-plain-divider"></div>
+            <div class="stat-plain-item">
+              <span class="stat-plain-label">OUTLIERS</span>
+              <span id="evalBestWorst" class="stat-plain-val" style="font-size: 0.95rem;">Run evaluation first</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10x10 Seed Matrix -->
+        <div class="editorial-card-block">
+          <div class="eval-block-header" style="margin-bottom: 16px;">
+            <h3 id="evalGridTitle" class="eval-block-title" style="font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; color: var(--text-primary);">Battles Grid (1,000 Seeds)</h3>
+            <p class="eval-block-subtitle" style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Green indicates victory, red indicates defeat. Click any seed tile to load its turn-by-turn battle log below.</p>
+          </div>
+          <div class="matrix-scroll-wrapper" data-lenis-prevent>
+            <div id="evalMatrixGrid" class="matrix-grid-calm">
+              <!-- 1000 tiles generated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- First to Faint Summary Banner -->
+        <div id="evalFirstFaintBanner" class="summary-banner-box" style="display: none;"></div>
+
+        <!-- Cynthia's Most Common KO'd Pokémon / Attrition Context -->
+        <div class="editorial-card-block">
+          <div class="eval-block-header" style="margin-bottom: 20px;">
+            <h3 class="eval-block-title" style="font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; color: var(--text-primary);">Opponent Attrition</h3>
+            <p class="eval-block-subtitle" style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Knockout rate of each Cynthia Pokémon across simulated battles. Shows how deep your team penetrates into her roster before fainting.</p>
+          </div>
+          <div id="evalKoList" class="ko-list-calm">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- 100-Seed Detailed Battle Roster -->
+        <div class="editorial-card-block">
+          <div class="eval-block-header" style="margin-bottom: 20px;">
+            <h3 id="evalTableTitle" class="eval-block-title" style="font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; color: var(--text-primary);">Match Records (1,000 Seeds)</h3>
+            <p class="eval-block-subtitle" style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Click any row to load its combat log below or jump into the Arena replay.</p>
+          </div>
+          <div class="eval-table-wrapper" data-lenis-prevent>
+            <table class="eval-sortable-table">
+              <thead>
+                <tr>
+                  <th data-sort="seed">Seed ▲▼</th>
+                  <th data-sort="result">Result ▲▼</th>
+                  <th data-sort="turns">Turns ▲▼</th>
+                  <th data-sort="winner">Winner ▲▼</th>
+                  <th data-sort="first_faint_a">Player 1st Faint ▲▼</th>
+                  <th data-sort="first_faint_b">Cynthia 1st Faint ▲▼</th>
+                  <th>Player Survivors HP</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="evalTableBody">
+                <tr><td colspan="8" style="text-align: center; color: var(--text-muted); padding: 32px;">Run 100 seeds evaluation to populate table.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. LOG VIEW (Light Page #f4f6f8) -->
+    <section id="log" class="view-section light-page">
+      <div class="editorial-view-container">
+
+        <!-- Editorial Header -->
+        <div class="editorial-header">
+          <h1 class="custodia-title">The battle log.</h1>
+        </div>
+
+        <!-- Header Summary Bar -->
+        <div class="log-header-bar">
+          <div>
+            <div id="logSummarySeed" class="log-summary-title">Seed #42 (public)</div>
+            <div id="logSummaryOutcome" class="log-summary-outcome">Run battle to populate log</div>
+            <div id="logSummaryMeta" class="log-summary-meta">End Reason: - | Total Events: 0</div>
+          </div>
+          <div class="log-action-buttons">
+            <button id="btnCopyTextLog" class="btn-text-minimal">Copy Text</button>
+            <button id="btnDownloadTxt" class="btn-text-minimal">Download .txt</button>
+            <button id="btnDownloadJson" class="btn-minimal-accent" style="padding: 6px 14px; font-size: 0.8rem;">Download .json</button>
+          </div>
+        </div>
+
+        <!-- Filters Bar -->
+        <div class="log-filters-bar">
+          <div class="log-filter-item">
+            <label for="filterSide">Side:</label>
+            <select id="filterSide" class="custodia-input-select">
+              <option value="all">All Sides</option>
+              <option value="a">Player (A)</option>
+              <option value="b">Cynthia (B)</option>
+            </select>
+          </div>
+          <div class="log-filter-item">
+            <label for="filterMon">Pokémon:</label>
+            <select id="filterMon" class="custodia-input-select">
+              <option value="all">All Pokémon</option>
+            </select>
+          </div>
+          <label class="filter-check-label"><input type="checkbox" id="checkOnlyKOs"> Only KOs</label>
+          <label class="filter-check-label"><input type="checkbox" id="checkOnlyCrits"> Only Crits &amp; Misses</label>
+        </div>
+
+        <!-- Table Split Layout -->
+        <div class="log-layout-split">
+          <div class="log-table-wrapper" style="width: 100%;">
+            <table class="log-table">
+              <thead>
+                <tr>
+                  <th>Turn</th>
+                  <th>Side</th>
+                  <th>Mon</th>
+                  <th>Action</th>
+                  <th>Move</th>
+                  <th>Hit</th>
+                  <th>Crit</th>
+                  <th>Dmg</th>
+                  <th>HP</th>
+                  <th>Eff</th>
+                  <th>Note</th>
+                </tr>
+              </thead>
+              <tbody id="logTableBody">
+                <tr><td colspan="11" style="text-align: center; color: var(--text-muted); padding: 32px;">No battle events loaded yet. Run a battle in Arena to inspect log!</td></tr>
+              </tbody>
+            </table>
+            <div id="logShowMoreContainer" class="log-show-more-container" style="display: none;">
+              <button id="btnLogShowMore" class="btn-text-minimal">Show more</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. RULES VIEW (Light Page #f4f6f8) -->
+    <section id="rules" class="view-section light-page">
+      <div class="editorial-view-container">
+
+        <!-- Editorial Header -->
+        <div class="editorial-header" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px;">
+          <h1 class="custodia-title" style="margin-bottom: 0;">The rules.</h1>
+          <a href="static/cynthia_data.zip" download="cynthia_data.zip" class="btn-minimal-accent" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; padding: 10px 20px; border-radius: 999px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Data Package (.zip)
+          </a>
+        </div>
+
+        <!-- Numbered Rules Editorial List -->
+        <div id="rulesList" class="rules-editorial-grid"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Script Modules -->
+  <script src="static/js/lenis.min.js"></script>
+  <script src="static/js/data_cache.js?v=29"></script>
+  <script src="static/js/pyodide_runner.js?v=30"></script>
+  <script src="static/js/rules.js?v=29"></script>
+  <script src="static/js/team.js?v=29"></script>
+  <script src="static/js/selector.js?v=29"></script>
+  <script src="static/js/arena.js?v=29"></script>
+  <script src="static/js/evaluate.js?v=29"></script>
+  <script src="static/js/log_view.js?v=29"></script>
+  <script src="static/js/app.js?v=29"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "variant": "t3_priority_heavy",
+  "archetype": "priority_heavy",
+  "description": "Priority-heavy: Lucario/Scizor/Infernape/Empoleon/Dusknoir/Togekiss",
+  "team": [
+    {
+      "species": "lucario",
+      "moves": [
+        "aura-sphere",
+        "flash-cannon",
+        "extreme-speed",
+        "vacuum-wave"
+      ]
+    },
+    {
+      "species": "scizor",
+      "moves": [
+        "bullet-punch",
+        "x-scissor",
+        "iron-head",
+        "aerial-ace"
+      ]
+    },
+    {
+      "species": "infernape",
+      "moves": [
+        "mach-punch",
+        "flare-blitz",
+        "stone-edge",
+        "earthquake"
+      ]
+    },
+    {
+      "species": "empoleon",
+      "moves": [
+        "aqua-jet",
+        "surf",
+        "ice-beam",
+        "flash-cannon"
+      ]
+    },
+    {
+      "species": "dusknoir",
+      "moves": [
+        "shadow-sneak",
+        "shadow-punch",
+        "earthquake",
+        "ice-punch"
+      ]
+    },
+    {
+      "species": "togekiss",
+      "moves": [
+        "extreme-speed",
+        "air-slash",
+        "aura-sphere",
+        "flamethrower"
+      ]
+    }
+  ],
+  "shuffle_lead": true,
+  "level": 6,
+  "style": "speed",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 2.04,
+  "danger_threshold": 0.77,
+  "weak_offense_threshold": 0.22,
+  "aggression": 1.68,
+  "status_weight": 0.68,
+  "priority_weight": 1.63,
+  "endgame_closer_weight": 1.54,
+  "stall_penalty": 0.87,
+  "switch_cooldown": 5,
+  "closer_species": "infernape",
+  "lead_order": [
+    2,
+    3,
+    4,
+    0,
+    5,
+    1
+  ]
+}

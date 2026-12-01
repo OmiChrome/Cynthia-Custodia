@@ -1,0 +1,84 @@
+{
+ "variant": "synth_dict",
+ "team": [
+  {
+   "species": "dragonite",
+   "moves": [
+    "outrage",
+    "extreme-speed",
+    "earthquake",
+    "fire-punch"
+   ]
+  },
+  {
+   "species": "salamence",
+   "moves": [
+    "dragon-claw",
+    "earthquake",
+    "flamethrower",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "flygon",
+   "moves": [
+    "dragon-claw",
+    "earthquake",
+    "stone-edge",
+    "fire-punch"
+   ]
+  },
+  {
+   "species": "kingdra",
+   "moves": [
+    "dragon-pulse",
+    "surf",
+    "ice-beam",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "altaria",
+   "moves": [
+    "dragon-pulse",
+    "flamethrower",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "garchomp",
+   "moves": [
+    "earthquake",
+    "dragon-claw",
+    "stone-edge",
+    "brick-break"
+   ]
+  }
+ ],
+ "lead_order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "shuffle_lead": true,
+ "level": 6,
+ "style": "defensive",
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.5,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.5,
+ "weak_offense_threshold": 0.4,
+ "aggression": 1.0,
+ "status_weight": 1.0,
+ "priority_weight": 1.0,
+ "endgame_closer_weight": 1.0,
+ "closer_species": "dragonite",
+ "stall_penalty": 0.5
+}
