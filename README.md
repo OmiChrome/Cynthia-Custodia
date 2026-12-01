@@ -92,7 +92,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S1_B_cyn_noswitch_meo | 600 |
 | search | S1_B_moveorder_ds | 900 |
 | search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_adv | 632,040 |
+| search | S2_adv | 638,580 |
 | search | S2_adv_val | 30,000 |
 | search | S2_analysis_best_gen1 | 2,820 |
 | search | S2_analysis_datasage_slot0 | 3,000 |
