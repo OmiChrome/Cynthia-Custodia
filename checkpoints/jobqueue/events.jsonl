@@ -62,3 +62,6 @@
 {"ev": "done", "id": "1201070156-dc5e02", "rc": 0, "sec": 20.7, "ts": "2026-12-01T07:33:56"}
 {"ev": "start", "id": "1201073335-e8a0bc", "ts": "2026-12-01T07:33:56"}
 {"ev": "add", "id": "1201073924-75736b", "name": "adv-r1", "cmd": "python3 tools/adversary.py round --round 1 --gens 15 --pop 60 --minutes 15 --workers 4", "prio": 0, "ts": "2026-12-01T07:39:24"}
+{"ev": "add", "id": "1201082639-ff7584", "name": "S2-race-S2_race1", "cmd": "bash search/race_chunk.sh S2_race1 --archive checkpoints/S2_me1/state.json --train-runs S2_me1 --workers 4", "prio": 0, "ts": "2026-12-01T08:26:39"}
+{"ev": "done", "id": "1201073335-e8a0bc", "rc": 0, "sec": 3162.8, "ts": "2026-12-01T08:26:39"}
+{"ev": "start", "id": "1201073924-75736b", "ts": "2026-12-01T08:26:39"}

@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_53",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "charmander",
+   "moves": [
+    "fire-blast",
+    "fire-fang",
+    "ember",
+    "metal-claw"
+   ]
+  },
+  {
+   "species": "magneton",
+   "moves": [
+    "flash-cannon",
+    "swift",
+    "discharge",
+    "mirror-shot"
+   ]
+  },
+  {
+   "species": "kadabra",
+   "moves": [
+    "confusion",
+    "drain-punch",
+    "iron-tail",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "chimecho",
+   "moves": [
+    "psychic",
+    "astonish",
+    "take-down",
+    "confusion"
+   ]
+  },
+  {
+   "species": "kabuto",
+   "moves": [
+    "surf",
+    "rock-slide",
+    "water-pulse",
+    "ancient-power"
+   ]
+  },
+  {
+   "species": "swampert",
+   "moves": [
+    "take-down",
+    "aqua-tail",
+    "earthquake",
+    "surf"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 3.7,
+ "danger_threshold": 0.77,
+ "weak_offense_threshold": 0.34,
+ "aggression": 1.52,
+ "status_weight": 1.39,
+ "priority_weight": 0.93,
+ "endgame_closer_weight": 1.57,
+ "stall_penalty": 0.66,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  5,
+  4,
+  2,
+  3,
+  0
+ ],
+ "closer_species": "kabuto",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

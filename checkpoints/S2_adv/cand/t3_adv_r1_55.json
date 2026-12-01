@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_55",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "gliscor",
+   "moves": [
+    "feint-attack",
+    "quick-attack",
+    "strength",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "seedot",
+   "moves": [
+    "seed-bomb",
+    "secret-power",
+    "energy-ball",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "bibarel",
+   "moves": [
+    "rock-climb",
+    "hyper-fang",
+    "rock-smash",
+    "surf"
+   ]
+  },
+  {
+   "species": "ponyta",
+   "moves": [
+    "headbutt",
+    "ember",
+    "flare-blitz",
+    "double-edge"
+   ]
+  },
+  {
+   "species": "lickilicky",
+   "moves": [
+    "flamethrower",
+    "zen-headbutt",
+    "secret-power",
+    "strength"
+   ]
+  },
+  {
+   "species": "finneon",
+   "moves": [
+    "surf",
+    "waterfall",
+    "u-turn",
+    "water-gun"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 3.28,
+ "danger_threshold": 0.51,
+ "weak_offense_threshold": 0.48,
+ "aggression": 0.69,
+ "status_weight": 1.29,
+ "priority_weight": 1.24,
+ "endgame_closer_weight": 1.31,
+ "stall_penalty": 0.6,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  3,
+  5,
+  4,
+  1,
+  2,
+  0
+ ],
+ "closer_species": "finneon",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

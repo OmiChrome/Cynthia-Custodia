@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_2",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "typhlosion",
+   "moves": [
+    "quick-attack",
+    "fire-blast",
+    "heat-wave",
+    "flamethrower"
+   ]
+  },
+  {
+   "species": "mudkip",
+   "moves": [
+    "iron-tail",
+    "surf",
+    "hydro-pump",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "medicham",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "force-palm",
+    "confusion"
+   ]
+  },
+  {
+   "species": "victreebel",
+   "moves": [
+    "leaf-blade",
+    "razor-leaf",
+    "giga-drain",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "nidoran-f",
+   "moves": [
+    "double-kick",
+    "poison-jab",
+    "scratch",
+    "poison-fang"
+   ]
+  },
+  {
+   "species": "psyduck",
+   "moves": [
+    "swift",
+    "psychic",
+    "brick-break",
+    "secret-power"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 3.85,
+ "danger_threshold": 0.52,
+ "weak_offense_threshold": 0.31,
+ "aggression": 1.65,
+ "status_weight": 0.51,
+ "priority_weight": 1.04,
+ "endgame_closer_weight": 1.36,
+ "stall_penalty": 0.64,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  0,
+  3,
+  2,
+  1,
+  4,
+  5
+ ],
+ "closer_species": "nidoran-f",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

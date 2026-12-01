@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_39",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "luxray",
+   "moves": [
+    "charge-beam",
+    "thunderbolt",
+    "tackle",
+    "spark"
+   ]
+  },
+  {
+   "species": "lumineon",
+   "moves": [
+    "water-gun",
+    "waterfall",
+    "aqua-tail",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "electivire",
+   "moves": [
+    "thunderbolt",
+    "iron-tail",
+    "focus-blast",
+    "thunder"
+   ]
+  },
+  {
+   "species": "minun",
+   "moves": [
+    "iron-tail",
+    "signal-beam",
+    "discharge",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "spinarak",
+   "moves": [
+    "secret-power",
+    "poison-sting",
+    "leech-life",
+    "sonic-boom"
+   ]
+  },
+  {
+   "species": "sealeo",
+   "moves": [
+    "water-gun",
+    "blizzard",
+    "aurora-beam",
+    "surf"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 2.78,
+ "danger_threshold": 0.59,
+ "weak_offense_threshold": 0.4,
+ "aggression": 1.72,
+ "status_weight": 0.94,
+ "priority_weight": 1.7,
+ "endgame_closer_weight": 1.21,
+ "stall_penalty": 0.75,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  4,
+  2,
+  5,
+  1,
+  3
+ ],
+ "closer_species": "electivire",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

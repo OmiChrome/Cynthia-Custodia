@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_58",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "spiritomb",
+   "moves": [
+    "silver-wind",
+    "dark-pulse",
+    "secret-power",
+    "shadow-sneak"
+   ]
+  },
+  {
+   "species": "dusknoir",
+   "moves": [
+    "earthquake",
+    "shadow-ball",
+    "rock-smash",
+    "fire-punch"
+   ]
+  },
+  {
+   "species": "milotic",
+   "moves": [
+    "water-pulse",
+    "ice-beam",
+    "swift",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "whismur",
+   "moves": [
+    "secret-power",
+    "water-pulse",
+    "take-down",
+    "blizzard"
+   ]
+  },
+  {
+   "species": "doduo",
+   "moves": [
+    "drill-peck",
+    "double-hit",
+    "air-cutter",
+    "brave-bird"
+   ]
+  },
+  {
+   "species": "rampardos",
+   "moves": [
+    "shock-wave",
+    "brick-break",
+    "ancient-power",
+    "rock-climb"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 3.71,
+ "danger_threshold": 0.67,
+ "weak_offense_threshold": 0.21,
+ "aggression": 1.18,
+ "status_weight": 1.02,
+ "priority_weight": 1.01,
+ "endgame_closer_weight": 1.27,
+ "stall_penalty": 0.55,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "closer_species": "doduo",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

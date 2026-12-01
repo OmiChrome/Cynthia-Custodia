@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_40",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "paras",
+   "moves": [
+    "bug-bite",
+    "seed-bomb",
+    "secret-power",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "roselia",
+   "moves": [
+    "razor-leaf",
+    "magical-leaf",
+    "seed-bomb",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "bellsprout",
+   "moves": [
+    "vine-whip",
+    "seed-bomb",
+    "razor-leaf",
+    "acid"
+   ]
+  },
+  {
+   "species": "gengar",
+   "moves": [
+    "shadow-ball",
+    "shadow-punch",
+    "thunderbolt",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "natu",
+   "moves": [
+    "zen-headbutt",
+    "shadow-ball",
+    "steel-wing",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "staryu",
+   "moves": [
+    "hydro-pump",
+    "power-gem",
+    "ice-beam",
+    "waterfall"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 2.15,
+ "danger_threshold": 0.5,
+ "weak_offense_threshold": 0.53,
+ "aggression": 1.28,
+ "status_weight": 1.49,
+ "priority_weight": 1.68,
+ "endgame_closer_weight": 1.16,
+ "stall_penalty": 0.6,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  4,
+  3,
+  5,
+  1,
+  2
+ ],
+ "closer_species": "natu",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

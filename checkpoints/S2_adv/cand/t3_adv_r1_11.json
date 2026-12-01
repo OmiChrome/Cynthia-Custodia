@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_11",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "spiritomb",
+   "moves": [
+    "dark-pulse",
+    "shadow-ball",
+    "ominous-wind",
+    "psychic"
+   ]
+  },
+  {
+   "species": "manectric",
+   "moves": [
+    "shock-wave",
+    "bite",
+    "thunder",
+    "discharge"
+   ]
+  },
+  {
+   "species": "linoone",
+   "moves": [
+    "secret-power",
+    "headbutt",
+    "swift",
+    "charge-beam"
+   ]
+  },
+  {
+   "species": "steelix",
+   "moves": [
+    "dragon-pulse",
+    "iron-tail",
+    "earth-power",
+    "rock-climb"
+   ]
+  },
+  {
+   "species": "magby",
+   "moves": [
+    "brick-break",
+    "lava-plume",
+    "dynamic-punch",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "trapinch",
+   "moves": [
+    "giga-drain",
+    "fissure",
+    "gust",
+    "earthquake"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 2.84,
+ "danger_threshold": 0.53,
+ "weak_offense_threshold": 0.23,
+ "aggression": 1.08,
+ "status_weight": 1.52,
+ "priority_weight": 1.52,
+ "endgame_closer_weight": 1.04,
+ "stall_penalty": 0.74,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  4,
+  3,
+  5,
+  2,
+  0,
+  1
+ ],
+ "closer_species": "linoone",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
