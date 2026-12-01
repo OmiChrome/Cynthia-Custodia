@@ -20,6 +20,7 @@ def best_records(pattern):
     recs = {}
     for f in glob.glob(str(REPO / pattern)):
         for r in json.load(open(f)):
+            r.setdefault("L", (r["public"] + r["aggressive"] + r["patient"]) / 3)  # boards before the L field
             if r["rung"] >= 5 and (r["hash"] not in recs or r["n"] > recs[r["hash"]]["n"]):
                 recs[r["hash"]] = r
     return recs
