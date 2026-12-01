@@ -137,5 +137,12 @@ status: PARTIAL (Stage 7, first pass). Baseline pipeline ran (losses, cf, luck, 
 - Outputs: `checkpoints/analysis/<name>/{losses.md,losses.json,cf.jsonl,luck.md,luck.json,slots.md,slots.json}`, plots in `notebooks/plots/analysis_<name>_*.png`.
 - Run names: `S2_analysis_<name>` (battles and summaries), `S2_analysis_<name>_slot<i>` (swaps).
 
+### S2 adversary
+status: IN PROGRESS (Stage 6). Tool `tools/adversary.py` and tests `tests/test_adversary.py` (4 pass, 1 skip until a validation file exists).
+- Round k is resumable: `python3 tools/adversary.py round --round k --gens 15 --pop 60 --minutes 15 --workers 4` (exit 0 = done, 3 = time budget spent, re-queue). Each job is queued as `adv-r<k>` through `tools/jobqueue.py`.
+- Opponent genome: 6 legal species (validator rules + Gen 1-4, any cost), 4 supported non-status moves each, AI params from the official variant files' ranges. Fitness = 1 - our top-5 mean win rate on block 70 (7,000,000+). Our top 5 are snapshot at round start (`checkpoints/S2_adv/round<k>/our_top5.json`).
+- Outputs: `checkpoints/S2_adv/round<k>/` (gen_XXXX.json, archive.json, final.json, validation.json), candidate configs `checkpoints/S2_adv/cand/`, winners `pool/tier3/t3_adv_r<k>_<id>.json`.
+- Report: `reports/adversary.md` (pending numbers). Giratina of our top 5: `python3 tools/adversary.py giratina`.
+
 ## Next
 Stage 0 (infra) + Stage 1 (mechanics) in parallel; search code by the orchestrator.
