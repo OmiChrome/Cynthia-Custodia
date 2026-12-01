@@ -1,0 +1,334 @@
+{
+ "base": {
+  "aggressive": {
+   "n": 1000,
+   "wins": 706
+  },
+  "patient": {
+   "n": 1000,
+   "wins": 719
+  },
+  "public": {
+   "n": 1000,
+   "wins": 527
+  }
+ },
+ "name": "datasage",
+ "seeds": [
+  100000,
+  101000
+ ],
+ "slots": {
+  "0": {
+   "filler": "feebas",
+   "filler_set": [
+    "secret-power",
+    "surf",
+    "waterfall",
+    "blizzard"
+   ],
+   "filler_set_name": "feebas:pool",
+   "paired": {
+    "aggressive": {
+     "alt_win": 0.001,
+     "b_base_only": 706,
+     "base_win": 0.706,
+     "c_alt_only": 1,
+     "delta_ci_pp": [
+      -73.34156190748575,
+      -67.65843809251425
+     ],
+     "delta_pp": -70.5,
+     "n": 1000,
+     "z_alt_minus_base": -26.514253859172204
+    },
+    "patient": {
+     "alt_win": 0.001,
+     "b_base_only": 719,
+     "base_win": 0.719,
+     "c_alt_only": 1,
+     "delta_ci_pp": [
+      -74.60410645821962,
+      -68.99589354178038
+     ],
+     "delta_pp": -71.8,
+     "n": 1000,
+     "z_alt_minus_base": -26.758280130747483
+    },
+    "public": {
+     "alt_win": 0.001,
+     "b_base_only": 526,
+     "base_win": 0.527,
+     "c_alt_only": 0,
+     "delta_ci_pp": [
+      -55.69638796057639,
+      -49.503612039423615
+     ],
+     "delta_pp": -52.6,
+     "n": 1000,
+     "z_alt_minus_base": -22.934689882359432
+    }
+   },
+   "replaced": "slaking",
+   "role": "physical",
+   "telemetry": {
+    "dmg_per_battle": 440.7,
+    "faint_share": 0.864,
+    "first_faint_share": 0.804,
+    "kos_per_battle": 2.393,
+    "species": "slaking",
+    "top_killers": [
+     [
+      "gastrodon surf",
+      494
+     ],
+     [
+      "hippowdon earthquake",
+      409
+     ],
+     [
+      "gengar sludge-bomb",
+      262
+     ]
+    ],
+    "turns_active_per_battle": 6.09
+   }
+  },
+  "1": {
+   "filler": "feebas",
+   "filler_set": [
+    "secret-power",
+    "surf",
+    "waterfall",
+    "blizzard"
+   ],
+   "filler_set_name": "feebas:pool",
+   "paired": {
+    "aggressive": {
+     "alt_win": 0.007,
+     "b_base_only": 699,
+     "base_win": 0.706,
+     "c_alt_only": 0,
+     "delta_ci_pp": [
+      -72.74442942657447,
+      -67.05557057342553
+     ],
+     "delta_pp": -69.89999999999999,
+     "n": 1000,
+     "z_alt_minus_base": -26.43860813280457
+    },
+    "patient": {
+     "alt_win": 0.091,
+     "b_base_only": 628,
+     "base_win": 0.719,
+     "c_alt_only": 0,
+     "delta_ci_pp": [
+      -65.79726138863994,
+      -59.80273861136006
+     ],
+     "delta_pp": -62.8,
+     "n": 1000,
+     "z_alt_minus_base": -25.059928172283335
+    },
+    "public": {
+     "alt_win": 0.13,
+     "b_base_only": 398,
+     "base_win": 0.527,
+     "c_alt_only": 1,
+     "delta_ci_pp": [
+      -42.74672926516539,
+      -36.653270734834614
+     ],
+     "delta_pp": -39.7,
+     "n": 1000,
+     "z_alt_minus_base": -19.874859120573827
+    }
+   },
+   "replaced": "weavile",
+   "role": "physical",
+   "telemetry": {
+    "dmg_per_battle": 230.2,
+    "faint_share": 0.596,
+    "first_faint_share": 0.191,
+    "kos_per_battle": 1.309,
+    "species": "weavile",
+    "top_killers": [
+     [
+      "lucario aura-sphere",
+      380
+     ],
+     [
+      "umbreon iron-tail",
+      372
+     ],
+     [
+      "vaporeon surf",
+      323
+     ]
+    ],
+    "turns_active_per_battle": 3.05
+   }
+  },
+  "2": {
+   "error": "no filler"
+  },
+  "3": {
+   "error": "no filler"
+  },
+  "4": {
+   "filler": "feebas",
+   "filler_set": [
+    "secret-power",
+    "surf",
+    "waterfall",
+    "blizzard"
+   ],
+   "filler_set_name": "feebas:pool",
+   "paired": {
+    "aggressive": {
+     "alt_win": 0.707,
+     "b_base_only": 1,
+     "base_win": 0.706,
+     "c_alt_only": 2,
+     "delta_ci_pp": [
+      -0.2395952133186051,
+      0.43959521331860507
+     ],
+     "delta_pp": 0.1,
+     "n": 1000,
+     "z_alt_minus_base": 0.5773502691896258
+    },
+    "patient": {
+     "alt_win": 0.573,
+     "b_base_only": 157,
+     "base_win": 0.719,
+     "c_alt_only": 11,
+     "delta_ci_pp": [
+      -16.97500593624462,
+      -12.224994063755377
+     ],
+     "delta_pp": -14.6,
+     "n": 1000,
+     "z_alt_minus_base": -11.264144547232709
+    },
+    "public": {
+     "alt_win": 0.529,
+     "b_base_only": 2,
+     "base_win": 0.527,
+     "c_alt_only": 4,
+     "delta_ci_pp": [
+      -0.28018007966689834,
+      0.6801800796668983
+     ],
+     "delta_pp": 0.2,
+     "n": 1000,
+     "z_alt_minus_base": 0.8164965809277261
+    }
+   },
+   "replaced": "swinub",
+   "role": "physical",
+   "telemetry": {
+    "dmg_per_battle": 11.4,
+    "faint_share": 0.414,
+    "first_faint_share": 0.0,
+    "kos_per_battle": 0.078,
+    "species": "swinub",
+    "top_killers": [
+     [
+      "hippowdon iron-head",
+      286
+     ],
+     [
+      "garchomp earthquake",
+      249
+     ],
+     [
+      "gengar shadow-ball",
+      161
+     ]
+    ],
+    "turns_active_per_battle": 0.53
+   }
+  },
+  "5": {
+   "filler": "ralts",
+   "filler_set": [
+    "shadow-sneak",
+    "magical-leaf",
+    "shock-wave",
+    "thunderbolt"
+   ],
+   "filler_set_name": "ralts:public",
+   "paired": {
+    "aggressive": {
+     "alt_win": 0.706,
+     "b_base_only": 0,
+     "base_win": 0.706,
+     "c_alt_only": 0,
+     "delta_ci_pp": [
+      0.0,
+      0.0
+     ],
+     "delta_pp": 0.0,
+     "n": 1000,
+     "z_alt_minus_base": 0.0
+    },
+    "patient": {
+     "alt_win": 0.719,
+     "b_base_only": 1,
+     "base_win": 0.719,
+     "c_alt_only": 1,
+     "delta_ci_pp": [
+      -0.2773245551856325,
+      0.2773245551856325
+     ],
+     "delta_pp": 0.0,
+     "n": 1000,
+     "z_alt_minus_base": 0.0
+    },
+    "public": {
+     "alt_win": 0.527,
+     "b_base_only": 0,
+     "base_win": 0.527,
+     "c_alt_only": 0,
+     "delta_ci_pp": [
+      0.0,
+      0.0
+     ],
+     "delta_pp": 0.0,
+     "n": 1000,
+     "z_alt_minus_base": 0.0
+    }
+   },
+   "replaced": "ralts",
+   "role": "special",
+   "telemetry": {
+    "dmg_per_battle": 0.2,
+    "faint_share": 0.393,
+    "first_faint_share": 0.0,
+    "kos_per_battle": 0.002,
+    "species": "ralts",
+    "top_killers": [
+     [
+      "hippowdon earthquake",
+      256
+     ],
+     [
+      "garchomp earthquake",
+      248
+     ],
+     [
+      "gengar shadow-ball",
+      169
+     ]
+    ],
+    "turns_active_per_battle": 0.39
+   }
+  }
+ },
+ "variants": [
+  "public",
+  "aggressive",
+  "patient"
+ ]
+}
