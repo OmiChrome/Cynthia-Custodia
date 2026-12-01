@@ -10,36 +10,26 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 
 | name | L (Tier-1 mean) | R (all-rounder) | T2 | T3 core | stretch |
 |---|---|---|---|---|---|
-| best-L #1 | 95.1% | 83.8% | 75.7% | 52.0% | 17.3% |
-| best-L #2 | 95.0% | 83.6% | 75.9% | 50.7% | 18.7% |
-| best-L #3 | 94.8% | 83.1% | 74.5% | 50.6% | 18.6% |
+| submission/team.json (best L) | 95.1% | 83.2% | 74.3% | 50.4% | 19.1% |
+| submission/team_allrounder.json (best R) | 94.9% | 83.7% | 75.7% | 52.3% | 17.8% |
 
-**best-L #1**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["brick-break","double-edge","ice-beam","surf"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","aqua-tail"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
-
-| variant | win rate | 95% CI | N | seeds |
-|---|---|---|---|---|
-| public | 85.9% | [84.8%, 86.9%] | 4000 | 6100000-6103999 |
-| aggressive | 99.9% | [99.8%, 100.0%] | 4000 | 6100000-6103999 |
-| patient | 99.5% | [99.2%, 99.6%] | 4000 | 6100000-6103999 |
-| policy | 32.7% | [27.6%, 38.2%] | 300 | 6100000-6100299 |
-
-**best-L #2**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]}]`
+**submission/team.json (best L)**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
 
 | variant | win rate | 95% CI | N | seeds |
 |---|---|---|---|---|
-| public | 85.5% | [84.4%, 86.6%] | 4000 | 6100000-6103999 |
-| aggressive | 99.9% | [99.8%, 100.0%] | 4000 | 6100000-6103999 |
-| patient | 99.6% | [99.4%, 99.8%] | 4000 | 6100000-6103999 |
-| policy | 36.3% | [31.1%, 41.9%] | 300 | 6100000-6100299 |
+| public | 85.5% | [84.8%, 86.1%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
+| aggressive | 100.0% | [99.9%, 100.0%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
+| patient | 99.8% | [99.6%, 99.8%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
+| policy | 34.2% | [32.2%, 36.3%] | 2000 | 10000000-10001999 (HOLDOUT) |
 
-**best-L #3**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"bidoof","moves":["quick-attack","rock-smash","thunderbolt","thunder"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["ice-fang","fire-fang","earthquake","guillotine"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]}]`
+**submission/team_allrounder.json (best R)**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["brick-break","double-edge","ice-beam","surf"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","aqua-tail"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
 
 | variant | win rate | 95% CI | N | seeds |
 |---|---|---|---|---|
-| public | 85.0% | [83.9%, 86.1%] | 4000 | 6100000-6103999 |
-| aggressive | 99.9% | [99.8%, 100.0%] | 4000 | 6100000-6103999 |
-| patient | 99.6% | [99.3%, 99.7%] | 4000 | 6100000-6103999 |
-| policy | 34.7% | [29.5%, 40.2%] | 300 | 6100000-6100299 |
+| public | 85.6% | [84.9%, 86.3%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
+| aggressive | 100.0% | [99.9%, 100.0%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
+| patient | 99.1% | [98.9%, 99.3%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
+| policy | 32.4% | [30.4%, 34.5%] | 2000 | 10000000-10001999 (HOLDOUT) |
 
 
 ## Key findings and exploits
@@ -80,6 +70,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | 2026-12-01 | CP-SAT warm start (1v1-coverage, Slaking core, Ludicolo lead) jumps L from 69.2 to 90.6 | best known L = 69.2 (MEOMEOW, N=1000/variant, seeds 50000-50999) | L = 90.6 (public 83.7 [81.3,85.9], aggressive 94.2 [92.6,95.5], patient 93.9 [92.2,95.2]); N=1000/variant, search seeds 5,000,000-5,000,999 (fastsim; not yet holdout-verified) | search/warmstart.py src cpsat:thr0.75:force:1:lead2; checkpoints/S2_me1/evaluated.jsonl (rung-1 0.967 on 60/variant); orchestrator check 3,000 battles |
 | 2026-12-01 | Racing gen 0: Slaking+Garchomp+Gliscor core with cheap fillers reaches L = 92.6 (past the 92% stretch, search seeds) | L = 90.6 (CP-SAT Ludicolo/Slaking/Hippowdon, N=1000/variant) | L = 92.60 +/- 0.22 (public 78.6, aggressive 100.0, patient 99.2), R = 81.3; N=4000/variant, search seeds 200000-203999 (fastsim; holdout pending) | checkpoints/S2_race1/board_gen000.json (team 17511408a96e9a55: slaking, marill, garchomp, hoppip, gliscor, togepi) |
 | 2026-12-01 | Move-order exploit: Slaking with Ice Punch in slot 0 (tie-break) lifts L to 95.1 | L = 92.6 (Slaking [earthquake, ice-punch, ...]; public 78.6) | L = 95.12 +/- 0.19 (public 85.6, aggressive 100.0, patient 99.8), R = 83.1; N=4000/variant, search seeds 200000-203999. Best R: 83.9 (Marill variant, L 94.95) | checkpoints/S2_race1/board_gen002.json (0dc6e70ef1bf0935; d92ee6b7a6961744); racing gen 2 (surrogate-guided) |
+| 2026-12-01 | Holdout verification on the original simulator: L = 95.07 (best L) / R = 83.72 (best R) | search estimates L 95.0-95.1 (fastsim, search seeds) | 0dc6e70ef1bf0935: L 95.07 [94.83,95.30] (public 85.46, aggressive 99.99, patient 99.75); d92ee6b7a6961744: L 94.91, R 83.72. N=10,000/variant, seeds 10,000,000-10,009,999, vendor/sim | reports/FINAL.md; results/official_S2_verify_*.jsonl |
 
 ## Progress
 

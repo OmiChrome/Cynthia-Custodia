@@ -1,6 +1,104 @@
 [
  {
-  "name": "best-L #1",
+  "name": "submission/team.json (best L)",
+  "hash": "0dc6e70ef1bf0935",
+  "team": [
+   {
+    "species": "slaking",
+    "moves": [
+     "ice-punch",
+     "earthquake",
+     "fire-punch",
+     "strength"
+    ]
+   },
+   {
+    "species": "hoothoot",
+    "moves": [
+     "aerial-ace",
+     "night-shade",
+     "air-cutter",
+     "heat-wave"
+    ]
+   },
+   {
+    "species": "garchomp",
+    "moves": [
+     "surf",
+     "earthquake",
+     "dragon-claw",
+     "fire-blast"
+    ]
+   },
+   {
+    "species": "hoppip",
+    "moves": [
+     "bullet-seed",
+     "confusion",
+     "aerial-ace",
+     "seed-bomb"
+    ]
+   },
+   {
+    "species": "gliscor",
+    "moves": [
+     "earthquake",
+     "fire-fang",
+     "ice-fang",
+     "guillotine"
+    ]
+   },
+   {
+    "species": "togepi",
+    "moves": [
+     "water-pulse",
+     "signal-beam",
+     "double-edge",
+     "fire-blast"
+    ]
+   }
+  ],
+  "L": 0.9507,
+  "R": 0.8318,
+  "T2": 0.7432,
+  "T3core": 0.5043,
+  "stretch": 0.1908,
+  "adv": 0.008,
+  "per_variant": {
+   "public": {
+    "win_rate": 0.8546,
+    "ci_lo": 0.8475547418603855,
+    "ci_hi": 0.8613729164903825,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "aggressive": {
+    "win_rate": 0.9999,
+    "ci_lo": 0.9994337165442557,
+    "ci_hi": 0.999982347780473,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "patient": {
+    "win_rate": 0.9975,
+    "ci_lo": 0.9963118932274996,
+    "ci_hi": 0.9983060143571229,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "policy": {
+    "win_rate": 0.342,
+    "ci_lo": 0.32153003218599674,
+    "ci_hi": 0.36307577697576543,
+    "n": 2000,
+    "seeds": "10000000-10001999 (HOLDOUT)"
+   }
+  },
+  "engine": "vendor/sim (PyPy, verified identical)",
+  "status": "VERIFIED on holdout (Stage 8, reports/FINAL.md)"
+ },
+ {
+  "name": "submission/team_allrounder.json (best R)",
   "hash": "d92ee6b7a6961744",
   "team": [
    {
@@ -58,245 +156,43 @@
     ]
    }
   ],
-  "L": 0.95092,
-  "L_se": 0.00188,
-  "R": 0.83785,
-  "T2": 0.75733,
-  "T3core": 0.51975,
-  "stretch": 0.17333,
-  "adv": 0.01778,
+  "L": 0.9491,
+  "R": 0.8372,
+  "T2": 0.757,
+  "T3core": 0.5231,
+  "stretch": 0.1782,
+  "adv": 0.0152,
   "per_variant": {
    "public": {
-    "win_rate": 0.859,
-    "ci_lo": 0.8478699213055811,
-    "ci_hi": 0.869441173119333,
-    "n": 4000,
-    "seeds": "6100000-6103999"
+    "win_rate": 0.8561,
+    "ci_lo": 0.8490838441537053,
+    "ci_hi": 0.8628426621596293,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
    },
    "aggressive": {
-    "win_rate": 0.99925,
-    "ci_lo": 0.9977970558125356,
-    "ci_hi": 0.999744904888407,
-    "n": 4000,
-    "seeds": "6100000-6103999"
+    "win_rate": 0.9999,
+    "ci_lo": 0.9994337165442557,
+    "ci_hi": 0.999982347780473,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
    },
    "patient": {
-    "win_rate": 0.9945,
-    "ci_lo": 0.9916860460638667,
-    "ci_hi": 0.9963650296829861,
-    "n": 4000,
-    "seeds": "6100000-6103999"
+    "win_rate": 0.9914,
+    "ci_lo": 0.9893920340981358,
+    "ci_hi": 0.993030558438715,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
    },
    "policy": {
-    "win_rate": 0.32666666666666666,
-    "ci_lo": 0.27607755922349825,
-    "ci_hi": 0.38163882984238345,
-    "n": 300,
-    "seeds": "6100000-6100299"
+    "win_rate": 0.324,
+    "ci_lo": 0.30384330103937957,
+    "ci_hi": 0.344831524356001,
+    "n": 2000,
+    "seeds": "10000000-10001999 (HOLDOUT)"
    }
   },
-  "engine": "fastsim",
-  "src": "checkpoints/S2_final/board.json",
-  "status": "search seeds (not holdout); Stage 8 verification pending"
- },
- {
-  "name": "best-L #2",
-  "hash": "87407795dd7a6146",
-  "team": [
-   {
-    "species": "slaking",
-    "moves": [
-     "ice-punch",
-     "earthquake",
-     "fire-punch",
-     "strength"
-    ]
-   },
-   {
-    "species": "garchomp",
-    "moves": [
-     "surf",
-     "earthquake",
-     "dragon-claw",
-     "fire-blast"
-    ]
-   },
-   {
-    "species": "togepi",
-    "moves": [
-     "water-pulse",
-     "signal-beam",
-     "double-edge",
-     "fire-blast"
-    ]
-   },
-   {
-    "species": "hoppip",
-    "moves": [
-     "bullet-seed",
-     "confusion",
-     "aerial-ace",
-     "seed-bomb"
-    ]
-   },
-   {
-    "species": "gliscor",
-    "moves": [
-     "earthquake",
-     "fire-fang",
-     "ice-fang",
-     "guillotine"
-    ]
-   },
-   {
-    "species": "hoothoot",
-    "moves": [
-     "aerial-ace",
-     "night-shade",
-     "air-cutter",
-     "heat-wave"
-    ]
-   }
-  ],
-  "L": 0.95025,
-  "L_se": 0.00189,
-  "R": 0.83598,
-  "T2": 0.75933,
-  "T3core": 0.50667,
-  "stretch": 0.18667,
-  "adv": 0.01556,
-  "per_variant": {
-   "public": {
-    "win_rate": 0.8555,
-    "ci_lo": 0.8442627207377646,
-    "ci_hi": 0.8660550900367676,
-    "n": 4000,
-    "seeds": "6100000-6103999"
-   },
-   "aggressive": {
-    "win_rate": 0.99925,
-    "ci_lo": 0.9977970558125356,
-    "ci_hi": 0.999744904888407,
-    "n": 4000,
-    "seeds": "6100000-6103999"
-   },
-   "patient": {
-    "win_rate": 0.996,
-    "ci_lo": 0.9935118748856361,
-    "ci_hi": 0.997536322425666,
-    "n": 4000,
-    "seeds": "6100000-6103999"
-   },
-   "policy": {
-    "win_rate": 0.36333333333333334,
-    "ci_lo": 0.31095311702886,
-    "ci_hi": 0.41916942050385436,
-    "n": 300,
-    "seeds": "6100000-6100299"
-   }
-  },
-  "engine": "fastsim",
-  "src": "checkpoints/S2_final/board.json",
-  "status": "search seeds (not holdout); Stage 8 verification pending"
- },
- {
-  "name": "best-L #3",
-  "hash": "5e8eee85c33df87a",
-  "team": [
-   {
-    "species": "slaking",
-    "moves": [
-     "ice-punch",
-     "earthquake",
-     "fire-punch",
-     "strength"
-    ]
-   },
-   {
-    "species": "bidoof",
-    "moves": [
-     "quick-attack",
-     "rock-smash",
-     "thunderbolt",
-     "thunder"
-    ]
-   },
-   {
-    "species": "garchomp",
-    "moves": [
-     "surf",
-     "earthquake",
-     "dragon-claw",
-     "fire-blast"
-    ]
-   },
-   {
-    "species": "hoppip",
-    "moves": [
-     "bullet-seed",
-     "confusion",
-     "aerial-ace",
-     "seed-bomb"
-    ]
-   },
-   {
-    "species": "gliscor",
-    "moves": [
-     "ice-fang",
-     "fire-fang",
-     "earthquake",
-     "guillotine"
-    ]
-   },
-   {
-    "species": "hoothoot",
-    "moves": [
-     "aerial-ace",
-     "night-shade",
-     "air-cutter",
-     "heat-wave"
-    ]
-   }
-  ],
-  "L": 0.94825,
-  "L_se": 0.00192,
-  "R": 0.83102,
-  "T2": 0.74467,
-  "T3core": 0.50605,
-  "stretch": 0.18556,
-  "adv": 0.01889,
-  "per_variant": {
-   "public": {
-    "win_rate": 0.85,
-    "ci_lo": 0.838598637603624,
-    "ci_hi": 0.8607297274345932,
-    "n": 4000,
-    "seeds": "6100000-6103999"
-   },
-   "aggressive": {
-    "win_rate": 0.99925,
-    "ci_lo": 0.9977970558125356,
-    "ci_hi": 0.999744904888407,
-    "n": 4000,
-    "seeds": "6100000-6103999"
-   },
-   "patient": {
-    "win_rate": 0.9955,
-    "ci_lo": 0.9928975500480446,
-    "ci_hi": 0.9971516067417745,
-    "n": 4000,
-    "seeds": "6100000-6103999"
-   },
-   "policy": {
-    "win_rate": 0.3466666666666667,
-    "ci_lo": 0.29505763866563084,
-    "ci_hi": 0.40215301320034147,
-    "n": 300,
-    "seeds": "6100000-6100299"
-   }
-  },
-  "engine": "fastsim",
-  "src": "checkpoints/S2_final/board.json",
-  "status": "search seeds (not holdout); Stage 8 verification pending"
+  "engine": "vendor/sim (PyPy, verified identical)",
+  "status": "VERIFIED on holdout (Stage 8, reports/FINAL.md)"
  }
 ]
