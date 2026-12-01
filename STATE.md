@@ -130,5 +130,12 @@ status: DONE (stage 1). Report: `reports/mechanics.md`. Tests: `tests/test_mecha
 - Obs dumps `checkpoints/mech/*.pkl` are local only (gitignored).
 - Corrections to earlier notes: none to CLAUDE.md. The pilot's search budget never binds, and it uses the candidate order's tie-break.
 
+### S2 analyst
+status: IN PROGRESS (Stage 7, first pass). Built: `tools/analysis/{telem,losses,counterfactual,slots,common}.py`, `tests/test_analysis.py` (11 pass). Baseline pipeline queued as `analyst-baselines` (job 1201052730-491c7c, waits behind MAP-Elites). Report: `reports/analysis.md` (pending numbers).
+- Counterfactual (analysis-only): patch = `fastsim.battle.BattleRNG` swapped for `CFRNG` inside a `with` block; always consumes the draw, overrides only the crit, accuracy and damage-roll draw sites (found by text, asserted 2+2+2). Patch off = identical to fastsim and to vendor/sim (100 battles spot-check vs vendor: 0 mismatches; tests). Fixed roll 92. Limit: one stream, so a flip after an intervention is one realization of the same distribution.
+- `telem.ensure` makes summary rows for cached battles too (the Evaluator writes summaries only for new battles); recomputed wins are checked against the store.
+- Outputs: `checkpoints/analysis/<name>/{losses.md,losses.json,cf.jsonl,luck.md,luck.json,slots.md,slots.json}`, plots in `notebooks/plots/analysis_<name>_*.png`.
+- Run names: `S2_analysis_<name>` (battles and summaries), `S2_analysis_<name>_slot<i>` (swaps).
+
 ## Next
 Stage 0 (infra) + Stage 1 (mechanics) in parallel; search code by the orchestrator.
