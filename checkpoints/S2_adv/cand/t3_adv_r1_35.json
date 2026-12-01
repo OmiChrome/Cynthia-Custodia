@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_35",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "gastrodon",
+   "moves": [
+    "ice-beam",
+    "mud-bomb",
+    "earthquake",
+    "body-slam"
+   ]
+  },
+  {
+   "species": "zigzagoon",
+   "moves": [
+    "swift",
+    "headbutt",
+    "water-pulse",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "tangrowth",
+   "moves": [
+    "strength",
+    "absorb",
+    "constrict",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "venomoth",
+   "moves": [
+    "confusion",
+    "u-turn",
+    "bug-buzz",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "chimecho",
+   "moves": [
+    "confusion",
+    "extrasensory",
+    "shadow-ball",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "riolu",
+   "moves": [
+    "focus-blast",
+    "thunder-punch",
+    "blaze-kick",
+    "poison-jab"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 2.87,
+ "danger_threshold": 0.72,
+ "weak_offense_threshold": 0.45,
+ "aggression": 0.88,
+ "status_weight": 0.73,
+ "priority_weight": 1.7,
+ "endgame_closer_weight": 1.59,
+ "stall_penalty": 0.82,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  0,
+  4,
+  2,
+  3,
+  1
+ ],
+ "closer_species": "tangrowth",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

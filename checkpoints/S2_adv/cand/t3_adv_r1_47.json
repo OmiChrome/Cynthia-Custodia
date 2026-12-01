@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_47",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "finneon",
+   "moves": [
+    "surf",
+    "water-pulse",
+    "waterfall",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "minun",
+   "moves": [
+    "discharge",
+    "thunderbolt",
+    "quick-attack",
+    "thunder"
+   ]
+  },
+  {
+   "species": "seadra",
+   "moves": [
+    "bubble-beam",
+    "signal-beam",
+    "headbutt",
+    "bubble"
+   ]
+  },
+  {
+   "species": "blaziken",
+   "moves": [
+    "earthquake",
+    "blaze-kick",
+    "swift",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "ariados",
+   "moves": [
+    "poison-sting",
+    "pin-missile",
+    "night-shade",
+    "bug-bite"
+   ]
+  },
+  {
+   "species": "rotom",
+   "moves": [
+    "thunder",
+    "ominous-wind",
+    "charge-beam",
+    "shadow-ball"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 4.16,
+ "danger_threshold": 0.79,
+ "weak_offense_threshold": 0.54,
+ "aggression": 0.9,
+ "status_weight": 1.59,
+ "priority_weight": 1.48,
+ "endgame_closer_weight": 1.15,
+ "stall_penalty": 0.84,
+ "switch_cooldown": 6,
+ "shuffle_lead": true,
+ "lead_order": [
+  3,
+  1,
+  4,
+  2,
+  5,
+  0
+ ],
+ "closer_species": "blaziken",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

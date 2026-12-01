@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_48",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "vespiquen",
+   "moves": [
+    "silver-wind",
+    "air-cutter",
+    "x-scissor",
+    "attack-order"
+   ]
+  },
+  {
+   "species": "spiritomb",
+   "moves": [
+    "dark-pulse",
+    "shadow-ball",
+    "feint-attack",
+    "shadow-sneak"
+   ]
+  },
+  {
+   "species": "mr-mime",
+   "moves": [
+    "psybeam",
+    "psychic",
+    "thunder",
+    "confusion"
+   ]
+  },
+  {
+   "species": "octillery",
+   "moves": [
+    "water-pulse",
+    "flash-cannon",
+    "constrict",
+    "energy-ball"
+   ]
+  },
+  {
+   "species": "remoraid",
+   "moves": [
+    "waterfall",
+    "ice-beam",
+    "aurora-beam",
+    "octazooka"
+   ]
+  },
+  {
+   "species": "porygon",
+   "moves": [
+    "swift",
+    "psychic",
+    "aerial-ace",
+    "secret-power"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 3.85,
+ "danger_threshold": 0.73,
+ "weak_offense_threshold": 0.41,
+ "aggression": 1.09,
+ "status_weight": 0.81,
+ "priority_weight": 1.5,
+ "endgame_closer_weight": 1.55,
+ "stall_penalty": 0.77,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  3,
+  1,
+  5,
+  4,
+  0,
+  2
+ ],
+ "closer_species": "octillery",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
