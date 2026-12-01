@@ -48,7 +48,9 @@ def main():
                 rec["rates"][lab] = {"k": k, "n": a.n, "p": p, "ci": [lo, hi], "turns_in_wins": sum(turns) / max(1, len(turns))}
             fl = [rec["rates"][f"public_lead:{m}"]["p"] for m in CYNTHIA_PUBLIC]
             rec["uniform_avg"] = sum(fl) / 6
-            se = math.sqrt(sum(x * (1 - x) for x in fl) / a.n) / 6
+            pp = rec["rates"]["public"]["p"]
+            # SE of (uniform avg - public): both sides' sampling variance (conservative; ignores positive correlation)
+            se = math.sqrt(sum(x * (1 - x) for x in fl) / a.n / 36 + pp * (1 - pp) / a.n)
             rec["uniform_vs_public"] = {"diff": rec["uniform_avg"] - rec["rates"]["public"]["p"], "se": se}
             out["teams"].append(rec)
             print(f"{rec['name'][:22]:22s} public {100*rec['rates']['public']['p']:5.2f} | " +
