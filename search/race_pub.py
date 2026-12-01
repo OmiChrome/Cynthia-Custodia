@@ -64,7 +64,11 @@ def main():
     with Evaluator(workers=a.workers, run=a.run) as ev:
         for ri, n in enumerate(rungs):
             seeds = list(range(a.block * 100_000, a.block * 100_000 + n))
-            need = len(alive) * len(LABELS) * n
+            need = 0
+            for i in alive:  # battles not yet in the results index (Actions results are ingested there)
+                th = team_hash(cands[i]["team"])
+                for lab in LABELS:
+                    need += n - len(ev.db.have(th, lab, seeds))
             if a.actions_min and need >= a.actions_min:
                 try:
                     from actions_prefetch import prefetch
