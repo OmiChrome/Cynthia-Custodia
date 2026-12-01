@@ -12,7 +12,7 @@ fastsim battles (`tools/mech_collect.py`).
 | set | seeds / teams | N decisions | agreement |
 |---|---|---|---|
 | smoke | seeds 0-19, MEO/DS/example + 3 random legal teams, 8 official variants | 16,722 (4,390 forced) | **100.0%** (16,722/16,722) |
-| held-out | seeds 200000-200029, 3 baselines + 20 random legal teams, 8 variants | see Task 1b | see below |
+| held-out | seeds 200000-200029, 3 baselines + 20 random legal teams, 8 variants (first 20,000 of `obs_B`) | 20,000 | **100.0%** (20,000/20,000); fastsim == vendor 20,000/20,000 |
 fastsim-recorded action equals vendor on 16,722/16,722 of the smoke set.
 
 ## Task 2: Cynthia switch replica (`tools/cynthia_model.py`)
@@ -151,5 +151,5 @@ no-switch ablation at MEO patient 75% -> 38%).
 - Local only (gitignored): `checkpoints/mech/obs_smoke.pkl`, `checkpoints/mech/obs_B.pkl`.
 
 ## Open items
-- Held-out oracle (`obs_B`, seeds 200000-200029, 20 random teams): queued as `mech-oracle-B`; numbers are added below when it finishes.
+- Held-out Cynthia oracle on all of `obs_B`: 87,443/87,443 (switch, target and cooldown); 17,382 vendor switches.
 - Not done: a 6v6 test of the ordering rules on the 5 teams at >=4000 seeds (only the 1000-seed run above).
