@@ -1,24 +1,24 @@
 [
  {
   "name": "best-L #1",
-  "hash": "17511408a96e9a55",
+  "hash": "0dc6e70ef1bf0935",
   "team": [
    {
     "species": "slaking",
     "moves": [
-     "earthquake",
      "ice-punch",
+     "earthquake",
      "fire-punch",
      "strength"
     ]
    },
    {
-    "species": "marill",
+    "species": "hoothoot",
     "moves": [
-     "brick-break",
-     "ice-beam",
-     "hydro-pump",
-     "double-edge"
+     "aerial-ace",
+     "night-shade",
+     "air-cutter",
+     "heat-wave"
     ]
    },
    {
@@ -58,18 +58,18 @@
     ]
    }
   ],
-  "L": 0.926,
-  "L_se": 0.00221,
-  "R": 0.81291,
-  "T2": 0.71667,
-  "T3core": 0.52099,
-  "stretch": 0.22111,
-  "adv": null,
+  "L": 0.95125,
+  "L_se": 0.00187,
+  "R": 0.83097,
+  "T2": 0.73867,
+  "T3core": 0.5037,
+  "stretch": 0.19111,
+  "adv": 0.05567,
   "per_variant": {
    "public": {
-    "win_rate": 0.786,
-    "ci_lo": 0.7730187631926325,
-    "ci_hi": 0.7984324150957393,
+    "win_rate": 0.85625,
+    "ci_lo": 0.84503550672869,
+    "ci_hi": 0.8667808648280667,
     "n": 4000,
     "seeds": "200000-203999"
    },
@@ -81,26 +81,126 @@
     "seeds": "200000-203999"
    },
    "patient": {
-    "win_rate": 0.99225,
-    "ci_lo": 0.9890206330022141,
-    "ci_hi": 0.9945347603979643,
+    "win_rate": 0.99775,
+    "ci_lo": 0.9957290296720521,
+    "ci_hi": 0.9988158094644412,
     "n": 4000,
     "seeds": "200000-203999"
    },
    "policy": {
-    "win_rate": 0.25,
-    "ci_lo": 0.20436911491211526,
-    "ci_hi": 0.30195260008675257,
+    "win_rate": 0.33,
+    "ci_lo": 0.27923357997608433,
+    "ci_hi": 0.3850651862231458,
     "n": 300,
     "seeds": "200000-200299"
    }
   },
   "engine": "fastsim",
-  "src": "checkpoints/S2_race1/board_gen001.json",
+  "src": "checkpoints/S2_race1/board_gen002.json",
   "status": "search seeds (not holdout); Stage 8 verification pending"
  },
  {
   "name": "best-L #2",
+  "hash": "d92ee6b7a6961744",
+  "team": [
+   {
+    "species": "slaking",
+    "moves": [
+     "ice-punch",
+     "earthquake",
+     "fire-punch",
+     "strength"
+    ]
+   },
+   {
+    "species": "marill",
+    "moves": [
+     "brick-break",
+     "double-edge",
+     "ice-beam",
+     "surf"
+    ]
+   },
+   {
+    "species": "garchomp",
+    "moves": [
+     "surf",
+     "earthquake",
+     "dragon-claw",
+     "fire-blast"
+    ]
+   },
+   {
+    "species": "hoppip",
+    "moves": [
+     "bullet-seed",
+     "confusion",
+     "aerial-ace",
+     "seed-bomb"
+    ]
+   },
+   {
+    "species": "gliscor",
+    "moves": [
+     "earthquake",
+     "fire-fang",
+     "ice-fang",
+     "aqua-tail"
+    ]
+   },
+   {
+    "species": "togepi",
+    "moves": [
+     "water-pulse",
+     "signal-beam",
+     "double-edge",
+     "fire-blast"
+    ]
+   }
+  ],
+  "L": 0.9495,
+  "L_se": 0.00191,
+  "R": 0.83857,
+  "T2": 0.75867,
+  "T3core": 0.52802,
+  "stretch": 0.19111,
+  "adv": 0.07567,
+  "per_variant": {
+   "public": {
+    "win_rate": 0.8575,
+    "ci_lo": 0.8463237073179213,
+    "ci_hi": 0.8679902655425435,
+    "n": 4000,
+    "seeds": "200000-203999"
+   },
+   "aggressive": {
+    "win_rate": 0.99975,
+    "ci_lo": 0.9985851325891636,
+    "ci_hi": 0.9999558686332625,
+    "n": 4000,
+    "seeds": "200000-203999"
+   },
+   "patient": {
+    "win_rate": 0.99125,
+    "ci_lo": 0.9878556197528484,
+    "ci_hi": 0.9937016926043635,
+    "n": 4000,
+    "seeds": "200000-203999"
+   },
+   "policy": {
+    "win_rate": 0.3,
+    "ci_lo": 0.2509388173002686,
+    "ci_hi": 0.35411855469882564,
+    "n": 300,
+    "seeds": "200000-200299"
+   }
+  },
+  "engine": "fastsim",
+  "src": "checkpoints/S2_race1/board_gen002.json",
+  "status": "search seeds (not holdout); Stage 8 verification pending"
+ },
+ {
+  "name": "best-L #3",
   "hash": "00567c9bc398fbb8",
   "team": [
    {
@@ -164,7 +264,7 @@
   "T2": 0.69733,
   "T3core": 0.52654,
   "stretch": 0.18667,
-  "adv": null,
+  "adv": 0.04833,
   "per_variant": {
    "public": {
     "win_rate": 0.781,
@@ -196,107 +296,7 @@
    }
   },
   "engine": "fastsim",
-  "src": "checkpoints/S2_race1/board_gen001.json",
-  "status": "search seeds (not holdout); Stage 8 verification pending"
- },
- {
-  "name": "best-L #3",
-  "hash": "fa35d22fae0eddba",
-  "team": [
-   {
-    "species": "slaking",
-    "moves": [
-     "earthquake",
-     "ice-punch",
-     "fire-punch",
-     "strength"
-    ]
-   },
-   {
-    "species": "feebas",
-    "moves": [
-     "dragon-breath",
-     "secret-power",
-     "surf",
-     "waterfall"
-    ]
-   },
-   {
-    "species": "garchomp",
-    "moves": [
-     "surf",
-     "earthquake",
-     "dragon-claw",
-     "fire-blast"
-    ]
-   },
-   {
-    "species": "hoppip",
-    "moves": [
-     "confusion",
-     "bullet-seed",
-     "aerial-ace",
-     "seed-bomb"
-    ]
-   },
-   {
-    "species": "gliscor",
-    "moves": [
-     "ice-fang",
-     "fire-fang",
-     "earthquake",
-     "guillotine"
-    ]
-   },
-   {
-    "species": "hoothoot",
-    "moves": [
-     "aerial-ace",
-     "night-shade",
-     "air-cutter",
-     "heat-wave"
-    ]
-   }
-  ],
-  "L": 0.92458,
-  "L_se": 0.00222,
-  "R": 0.80186,
-  "T2": 0.69533,
-  "T3core": 0.48852,
-  "stretch": 0.18667,
-  "adv": null,
-  "per_variant": {
-   "public": {
-    "win_rate": 0.77875,
-    "ci_lo": 0.7656222117267163,
-    "ci_hi": 0.7913428790001497,
-    "n": 4000,
-    "seeds": "200000-203999"
-   },
-   "aggressive": {
-    "win_rate": 0.99975,
-    "ci_lo": 0.9985851325891636,
-    "ci_hi": 0.9999558686332625,
-    "n": 4000,
-    "seeds": "200000-203999"
-   },
-   "patient": {
-    "win_rate": 0.99525,
-    "ci_lo": 0.9925926926030255,
-    "ci_hi": 0.9969569439260517,
-    "n": 4000,
-    "seeds": "200000-203999"
-   },
-   "policy": {
-    "win_rate": 0.26666666666666666,
-    "ci_lo": 0.21980519258939787,
-    "ci_hi": 0.31942840807621214,
-    "n": 300,
-    "seeds": "200000-200299"
-   }
-  },
-  "engine": "fastsim",
-  "src": "checkpoints/S2_race1/board_gen001.json",
+  "src": "checkpoints/S2_race1/board_gen002.json",
   "status": "search seeds (not holdout); Stage 8 verification pending"
  }
 ]

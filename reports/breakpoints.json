@@ -26,5 +26,12 @@
   "before": "L = 90.6 (CP-SAT Ludicolo/Slaking/Hippowdon, N=1000/variant)",
   "after": "L = 92.60 +/- 0.22 (public 78.6, aggressive 100.0, patient 99.2), R = 81.3; N=4000/variant, search seeds 200000-203999 (fastsim; holdout pending)",
   "evidence": "checkpoints/S2_race1/board_gen000.json (team 17511408a96e9a55: slaking, marill, garchomp, hoppip, gliscor, togepi)"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Move-order exploit: Slaking with Ice Punch in slot 0 (tie-break) lifts L to 95.1",
+  "before": "L = 92.6 (Slaking [earthquake, ice-punch, ...]; public 78.6)",
+  "after": "L = 95.12 +/- 0.19 (public 85.6, aggressive 100.0, patient 99.8), R = 83.1; N=4000/variant, search seeds 200000-203999. Best R: 83.9 (Marill variant, L 94.95)",
+  "evidence": "checkpoints/S2_race1/board_gen002.json (0dc6e70ef1bf0935; d92ee6b7a6961744); racing gen 2 (surrogate-guided)"
  }
 ]

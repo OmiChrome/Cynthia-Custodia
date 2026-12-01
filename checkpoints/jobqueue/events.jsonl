@@ -70,3 +70,6 @@
 {"ev": "start", "id": "1201082639-ff7584", "ts": "2026-12-01T08:34:29"}
 {"ev": "add", "id": "1201083443-d275e2", "name": "adv-val1", "cmd": "python3 tools/adversary.py validate --round 1 --workers 4", "prio": 0, "ts": "2026-12-01T08:34:43"}
 {"ev": "add", "id": "1201083448-5c2854", "name": "adv-r2", "cmd": "python3 tools/adversary.py round --round 2 --gens 15 --pop 60 --minutes 15 --workers 4", "prio": 0, "ts": "2026-12-01T08:34:48"}
+{"ev": "add", "id": "1201084730-81e80b", "name": "S2-race-S2_race1", "cmd": "bash search/race_chunk.sh S2_race1 --archive checkpoints/S2_me1/state.json --train-runs S2_me1 --workers 4", "prio": 0, "ts": "2026-12-01T08:47:30"}
+{"ev": "done", "id": "1201082639-ff7584", "rc": 0, "sec": 781.0, "ts": "2026-12-01T08:47:30"}
+{"ev": "start", "id": "1201082719-6e7cd9", "ts": "2026-12-01T08:47:30"}
