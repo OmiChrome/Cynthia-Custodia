@@ -1,0 +1,19 @@
+{
+  "name": "example_inline",
+  "description": "Template: teams given inline (a list of teams, each 6 mons with 4 moves, slot order = lead first). Here: MEOMEOW (baselines/meomeow.json) vs the public and aggressive labels.",
+  "engine": "fast",
+  "teams": [
+    [
+      {"species": "slaking", "moves": ["earthquake", "fire-punch", "ice-punch", "strength"]},
+      {"species": "gliscor", "moves": ["earthquake", "fire-fang", "ice-fang", "guillotine"]},
+      {"species": "garchomp", "moves": ["surf", "earthquake", "dragon-claw", "fire-blast"]},
+      {"species": "hoothoot", "moves": ["aerial-ace", "night-shade", "air-cutter", "heat-wave"]},
+      {"species": "hoppip", "moves": ["bullet-seed", "confusion", "aerial-ace", "seed-bomb"]},
+      {"species": "togepi", "moves": ["water-pulse", "signal-beam", "double-edge", "fire-blast"]}
+    ]
+  ],
+  "variants": ["public", "aggressive"],
+  "seed_start": 40000000,
+  "n": 50,
+  "shards": 2
+}
