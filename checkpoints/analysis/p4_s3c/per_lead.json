@@ -1,0 +1,544 @@
+{
+ "name": "p4_s3c",
+ "overall": {
+  "ci": [
+   0.8909375037757226,
+   0.9017291628909441
+  ],
+  "pooled_cm_win_rate": 0.94025,
+  "pooled_losses": 1244,
+  "pooled_luck_losses": 784,
+  "pooled_luck_share_of_losses": 0.6302250803858521,
+  "pooled_structural_losses": 460,
+  "uniform_ceiling": 0.9616666666666666,
+  "uniform_public_win_rate": 0.8963333333333333
+ },
+ "per_lead": {
+  "public_lead:garchomp": {
+   "N": 2000,
+   "ci": [
+    0.8191308990416238,
+    0.851580845185374
+   ],
+   "first_faint_species_losses": {
+    "slaking": 328
+   },
+   "first_faint_turn_losses": {
+    "mean": 4.2,
+    "median": 5.0
+   },
+   "label": "public_lead:garchomp",
+   "losses": 328,
+   "luck": {
+    "ceiling": 0.8735,
+    "ceiling_ci": [
+     0.8582120203166588,
+     0.8873559453642452
+    ],
+    "cm_win_rate": 0.808,
+    "cm_wins": 1616,
+    "losses_gained": 75,
+    "luck_losses": 75,
+    "luck_share_of_losses": 0.22865853658536586,
+    "structural_losses": 253,
+    "wins_lost": 131
+   },
+   "mon_fainted_share_in_losses": {
+    "azurill": 1.0,
+    "delibird": 1.0,
+    "garchomp": 1.0,
+    "gliscor": 1.0,
+    "marill": 1.0,
+    "slaking": 1.0
+   },
+   "phantom_switches_per_battle": {
+    "losses": 0.0,
+    "wins": 0.022
+   },
+   "pp_exhausted_battles": 0,
+   "struggle_battles": 0,
+   "ties_per_battle": {
+    "losses": 2.54,
+    "wins": 2.202
+   },
+   "timeouts": 0,
+   "top_killers": [
+    {
+     "killer": "roserade sludge-bomb",
+     "per_loss": 2.122,
+     "per_win": 0.473
+    },
+    {
+     "killer": "spiritomb dark-pulse",
+     "per_loss": 0.936,
+     "per_win": 0.841
+    },
+    {
+     "killer": "roserade energy-ball",
+     "per_loss": 0.744,
+     "per_win": 0.081
+    },
+    {
+     "killer": "gastrodon surf",
+     "per_loss": 0.677,
+     "per_win": 0.401
+    },
+    {
+     "killer": "lucario aura-sphere",
+     "per_loss": 0.494,
+     "per_win": 0.0
+    },
+    {
+     "killer": "milotic surf",
+     "per_loss": 0.296,
+     "per_win": 0.194
+    }
+   ],
+   "voluntary_switches_per_battle": {
+    "losses": 0.006,
+    "wins": 0.028
+   },
+   "win_rate": 0.836,
+   "wins": 1672
+  },
+  "public_lead:gastrodon": {
+   "N": 2000,
+   "ci": [
+    0.8934795252227157,
+    0.9189599982903445
+   ],
+   "first_faint_species_losses": {
+    "slaking": 186
+   },
+   "first_faint_turn_losses": {
+    "mean": 5.08,
+    "median": 5.0
+   },
+   "label": "public_lead:gastrodon",
+   "losses": 186,
+   "luck": {
+    "ceiling": 0.986,
+    "ceiling_ci": [
+     0.9798404131888422,
+     0.9902962168537798
+    ],
+    "cm_win_rate": 0.9785,
+    "cm_wins": 1957,
+    "losses_gained": 158,
+    "luck_losses": 158,
+    "luck_share_of_losses": 0.8494623655913979,
+    "structural_losses": 28,
+    "wins_lost": 15
+   },
+   "mon_fainted_share_in_losses": {
+    "azurill": 1.0,
+    "delibird": 1.0,
+    "garchomp": 1.0,
+    "gliscor": 1.0,
+    "marill": 1.0,
+    "slaking": 1.0
+   },
+   "phantom_switches_per_battle": {
+    "losses": 0.156,
+    "wins": 0.202
+   },
+   "pp_exhausted_battles": 0,
+   "struggle_battles": 0,
+   "ties_per_battle": {
+    "losses": 2.065,
+    "wins": 0.903
+   },
+   "timeouts": 0,
+   "top_killers": [
+    {
+     "killer": "garchomp earthquake",
+     "per_loss": 1.78,
+     "per_win": 0.743
+    },
+    {
+     "killer": "milotic hydro-pump",
+     "per_loss": 0.785,
+     "per_win": 0.383
+    },
+    {
+     "killer": "lucario aura-sphere",
+     "per_loss": 0.656,
+     "per_win": 0.0
+    },
+    {
+     "killer": "roserade sludge-bomb",
+     "per_loss": 0.613,
+     "per_win": 0.277
+    },
+    {
+     "killer": "garchomp dragon-claw",
+     "per_loss": 0.554,
+     "per_win": 0.053
+    },
+    {
+     "killer": "garchomp stone-edge",
+     "per_loss": 0.419,
+     "per_win": 0.004
+    }
+   ],
+   "voluntary_switches_per_battle": {
+    "losses": 0.269,
+    "wins": 0.209
+   },
+   "win_rate": 0.907,
+   "wins": 1814
+  },
+  "public_lead:lucario": {
+   "N": 2000,
+   "ci": [
+    0.8310791389176261,
+    0.8625885132219032
+   ],
+   "first_faint_species_losses": {
+    "slaking": 305
+   },
+   "first_faint_turn_losses": {
+    "mean": 5.12,
+    "median": 5.0
+   },
+   "label": "public_lead:lucario",
+   "losses": 305,
+   "luck": {
+    "ceiling": 0.944,
+    "ceiling_ci": [
+     0.9330459959530119,
+     0.9532516660612355
+    ],
+    "cm_win_rate": 0.909,
+    "cm_wins": 1818,
+    "losses_gained": 193,
+    "luck_losses": 193,
+    "luck_share_of_losses": 0.6327868852459017,
+    "structural_losses": 112,
+    "wins_lost": 70
+   },
+   "mon_fainted_share_in_losses": {
+    "azurill": 1.0,
+    "delibird": 1.0,
+    "garchomp": 1.0,
+    "gliscor": 1.0,
+    "marill": 1.0,
+    "slaking": 1.0
+   },
+   "phantom_switches_per_battle": {
+    "losses": 0.0,
+    "wins": 0.0
+   },
+   "pp_exhausted_battles": 0,
+   "struggle_battles": 0,
+   "ties_per_battle": {
+    "losses": 2.951,
+    "wins": 1.979
+   },
+   "timeouts": 0,
+   "top_killers": [
+    {
+     "killer": "garchomp earthquake",
+     "per_loss": 1.892,
+     "per_win": 0.36
+    },
+    {
+     "killer": "roserade sludge-bomb",
+     "per_loss": 1.085,
+     "per_win": 0.149
+    },
+    {
+     "killer": "spiritomb dark-pulse",
+     "per_loss": 1.007,
+     "per_win": 0.727
+    },
+    {
+     "killer": "garchomp dragon-claw",
+     "per_loss": 0.672,
+     "per_win": 0.471
+    },
+    {
+     "killer": "garchomp stone-edge",
+     "per_loss": 0.534,
+     "per_win": 0.0
+    },
+    {
+     "killer": "gastrodon surf",
+     "per_loss": 0.472,
+     "per_win": 0.058
+    }
+   ],
+   "voluntary_switches_per_battle": {
+    "losses": 0.0,
+    "wins": 0.0
+   },
+   "win_rate": 0.8475,
+   "wins": 1695
+  },
+  "public_lead:milotic": {
+   "N": 2000,
+   "ci": [
+    0.8934795252227157,
+    0.9189599982903445
+   ],
+   "first_faint_species_losses": {
+    "slaking": 186
+   },
+   "first_faint_turn_losses": {
+    "mean": 5.08,
+    "median": 5.0
+   },
+   "label": "public_lead:milotic",
+   "losses": 186,
+   "luck": {
+    "ceiling": 0.986,
+    "ceiling_ci": [
+     0.9798404131888422,
+     0.9902962168537798
+    ],
+    "cm_win_rate": 0.9785,
+    "cm_wins": 1957,
+    "losses_gained": 158,
+    "luck_losses": 158,
+    "luck_share_of_losses": 0.8494623655913979,
+    "structural_losses": 28,
+    "wins_lost": 15
+   },
+   "mon_fainted_share_in_losses": {
+    "azurill": 1.0,
+    "delibird": 1.0,
+    "garchomp": 1.0,
+    "gliscor": 1.0,
+    "marill": 1.0,
+    "slaking": 1.0
+   },
+   "phantom_switches_per_battle": {
+    "losses": 0.156,
+    "wins": 0.202
+   },
+   "pp_exhausted_battles": 0,
+   "struggle_battles": 0,
+   "ties_per_battle": {
+    "losses": 2.065,
+    "wins": 0.903
+   },
+   "timeouts": 0,
+   "top_killers": [
+    {
+     "killer": "garchomp earthquake",
+     "per_loss": 1.78,
+     "per_win": 0.743
+    },
+    {
+     "killer": "milotic hydro-pump",
+     "per_loss": 0.785,
+     "per_win": 0.383
+    },
+    {
+     "killer": "lucario aura-sphere",
+     "per_loss": 0.656,
+     "per_win": 0.0
+    },
+    {
+     "killer": "roserade sludge-bomb",
+     "per_loss": 0.613,
+     "per_win": 0.277
+    },
+    {
+     "killer": "garchomp dragon-claw",
+     "per_loss": 0.554,
+     "per_win": 0.053
+    },
+    {
+     "killer": "garchomp stone-edge",
+     "per_loss": 0.419,
+     "per_win": 0.004
+    }
+   ],
+   "voluntary_switches_per_battle": {
+    "losses": 0.269,
+    "wins": 0.209
+   },
+   "win_rate": 0.907,
+   "wins": 1814
+  },
+  "public_lead:roserade": {
+   "N": 2000,
+   "ci": [
+    0.9610172880930726,
+    0.9761826045098309
+   ],
+   "first_faint_species_losses": {
+    "slaking": 61
+   },
+   "first_faint_turn_losses": {
+    "mean": 5.51,
+    "median": 5.0
+   },
+   "label": "public_lead:roserade",
+   "losses": 61,
+   "luck": {
+    "ceiling": 0.994,
+    "ceiling_ci": [
+     0.9895415516630582,
+     0.9965644056230637
+    ],
+    "cm_win_rate": 0.989,
+    "cm_wins": 1978,
+    "losses_gained": 49,
+    "luck_losses": 49,
+    "luck_share_of_losses": 0.8032786885245902,
+    "structural_losses": 12,
+    "wins_lost": 10
+   },
+   "mon_fainted_share_in_losses": {
+    "azurill": 1.0,
+    "delibird": 1.0,
+    "garchomp": 1.0,
+    "gliscor": 1.0,
+    "marill": 1.0,
+    "slaking": 1.0
+   },
+   "phantom_switches_per_battle": {
+    "losses": 0.0,
+    "wins": 0.0
+   },
+   "pp_exhausted_battles": 0,
+   "struggle_battles": 0,
+   "ties_per_battle": {
+    "losses": 3.197,
+    "wins": 2.151
+   },
+   "timeouts": 0,
+   "top_killers": [
+    {
+     "killer": "garchomp earthquake",
+     "per_loss": 2.393,
+     "per_win": 0.468
+    },
+    {
+     "killer": "spiritomb dark-pulse",
+     "per_loss": 1.066,
+     "per_win": 0.743
+    },
+    {
+     "killer": "garchomp stone-edge",
+     "per_loss": 0.918,
+     "per_win": 0.12
+    },
+    {
+     "killer": "gastrodon surf",
+     "per_loss": 0.803,
+     "per_win": 0.099
+    },
+    {
+     "killer": "garchomp dragon-claw",
+     "per_loss": 0.574,
+     "per_win": 0.086
+    },
+    {
+     "killer": "gastrodon ice-beam",
+     "per_loss": 0.213,
+     "per_win": 0.029
+    }
+   ],
+   "voluntary_switches_per_battle": {
+    "losses": 0.0,
+    "wins": 0.0
+   },
+   "win_rate": 0.9695,
+   "wins": 1939
+  },
+  "public_lead:spiritomb": {
+   "N": 2000,
+   "ci": [
+    0.897719973128375,
+    0.9227042140064351
+   ],
+   "first_faint_species_losses": {
+    "slaking": 178
+   },
+   "first_faint_turn_losses": {
+    "mean": 4.12,
+    "median": 4.0
+   },
+   "label": "public_lead:spiritomb",
+   "losses": 178,
+   "luck": {
+    "ceiling": 0.9865,
+    "ceiling_ci": [
+     0.9804292069930002,
+     0.9907055060023408
+    ],
+    "cm_win_rate": 0.9785,
+    "cm_wins": 1957,
+    "losses_gained": 151,
+    "luck_losses": 151,
+    "luck_share_of_losses": 0.848314606741573,
+    "structural_losses": 27,
+    "wins_lost": 16
+   },
+   "mon_fainted_share_in_losses": {
+    "azurill": 1.0,
+    "delibird": 1.0,
+    "garchomp": 1.0,
+    "gliscor": 1.0,
+    "marill": 1.0,
+    "slaking": 1.0
+   },
+   "phantom_switches_per_battle": {
+    "losses": 0.174,
+    "wins": 0.195
+   },
+   "pp_exhausted_battles": 0,
+   "struggle_battles": 0,
+   "ties_per_battle": {
+    "losses": 2.124,
+    "wins": 0.899
+   },
+   "timeouts": 0,
+   "top_killers": [
+    {
+     "killer": "garchomp earthquake",
+     "per_loss": 1.882,
+     "per_win": 0.733
+    },
+    {
+     "killer": "milotic hydro-pump",
+     "per_loss": 0.68,
+     "per_win": 0.394
+    },
+    {
+     "killer": "lucario aura-sphere",
+     "per_loss": 0.618,
+     "per_win": 0.0
+    },
+    {
+     "killer": "garchomp dragon-claw",
+     "per_loss": 0.584,
+     "per_win": 0.049
+    },
+    {
+     "killer": "roserade sludge-bomb",
+     "per_loss": 0.545,
+     "per_win": 0.261
+    },
+    {
+     "killer": "garchomp stone-edge",
+     "per_loss": 0.449,
+     "per_win": 0.003
+    }
+   ],
+   "voluntary_switches_per_battle": {
+    "losses": 0.315,
+    "wins": 0.2
+   },
+   "win_rate": 0.911,
+   "wins": 1822
+  }
+ },
+ "seeds": [
+  100000,
+  101999
+ ]
+}

@@ -15,7 +15,281 @@
  ],
  "teams": [
   {
-   "name": "best-L (submitted)",
+   "name": "S3 best (submitted) e96a49",
+   "hash": "e96a4919c79cee4d",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "marill",
+     "moves": [
+      "double-edge",
+      "surf",
+      "ice-beam",
+      "aqua-jet"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "delibird",
+     "moves": [
+      "ice-shard",
+      "water-pulse",
+      "brick-break",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "azurill",
+     "moves": [
+      "body-slam",
+      "headbutt",
+      "surf",
+      "blizzard"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 9011,
+     "n": 10000,
+     "p": 0.9011,
+     "ci": [
+      0.8950939257904255,
+      0.9067980193999102
+     ],
+     "turns_in_wins": 12.256908223282654
+    },
+    "public_lead:spiritomb": {
+     "k": 9028,
+     "n": 10000,
+     "p": 0.9028,
+     "ci": [
+      0.8968382679950153,
+      0.908452371552896
+     ],
+     "turns_in_wins": 12.487815684536995
+    },
+    "public_lead:roserade": {
+     "k": 9738,
+     "n": 10000,
+     "p": 0.9738,
+     "ci": [
+      0.9704826714320574,
+      0.9767534383440111
+     ],
+     "turns_in_wins": 10.895050318340521
+    },
+    "public_lead:gastrodon": {
+     "k": 9035,
+     "n": 10000,
+     "p": 0.9035,
+     "ci": [
+      0.8975566839146818,
+      0.9091334180157604
+     ],
+     "turns_in_wins": 13.476923076923077
+    },
+    "public_lead:lucario": {
+     "k": 8623,
+     "n": 10000,
+     "p": 0.8623,
+     "ci": [
+      0.8554068732597192,
+      0.8689148712988911
+     ],
+     "turns_in_wins": 12.46341180563609
+    },
+    "public_lead:milotic": {
+     "k": 9035,
+     "n": 10000,
+     "p": 0.9035,
+     "ci": [
+      0.8975566839146818,
+      0.9091334180157604
+     ],
+     "turns_in_wins": 13.476923076923077
+    },
+    "public_lead:garchomp": {
+     "k": 8391,
+     "n": 10000,
+     "p": 0.8391,
+     "ci": [
+      0.8317681885942689,
+      0.8461713741433097
+     ],
+     "turns_in_wins": 10.904421403885115
+    }
+   },
+   "uniform_avg": 0.8975,
+   "uniform_vs_public": {
+    "diff": -0.0036000000000000476,
+    "se": 0.0032273430592706163
+   }
+  },
+  {
+   "name": "no-Slaking fallback 85b340",
+   "hash": "85b34023d2756e64",
+   "team": [
+    {
+     "species": "alakazam",
+     "moves": [
+      "focus-blast",
+      "energy-ball",
+      "psychic",
+      "shadow-ball"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "earthquake",
+      "dragon-claw",
+      "stone-edge",
+      "flamethrower"
+     ]
+    },
+    {
+     "species": "starmie",
+     "moves": [
+      "surf",
+      "thunderbolt",
+      "psychic",
+      "blizzard"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "quick-attack",
+      "earthquake",
+      "fire-fang",
+      "ice-fang"
+     ]
+    },
+    {
+     "species": "marill",
+     "moves": [
+      "aqua-jet",
+      "surf",
+      "ice-beam",
+      "double-edge"
+     ]
+    },
+    {
+     "species": "feebas",
+     "moves": [
+      "blizzard",
+      "secret-power",
+      "dragon-breath",
+      "waterfall"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 6984,
+     "n": 10000,
+     "p": 0.6984,
+     "ci": [
+      0.6893297466662722,
+      0.7073178771825501
+     ],
+     "turns_in_wins": 13.751575028636884
+    },
+    "public_lead:spiritomb": {
+     "k": 7862,
+     "n": 10000,
+     "p": 0.7862,
+     "ci": [
+      0.7780551365503686,
+      0.7941250547073578
+     ],
+     "turns_in_wins": 14.141694225387942
+    },
+    "public_lead:roserade": {
+     "k": 8797,
+     "n": 10000,
+     "p": 0.8797,
+     "ci": [
+      0.8731776319580089,
+      0.8859307489663752
+     ],
+     "turns_in_wins": 14.221439126975104
+    },
+    "public_lead:gastrodon": {
+     "k": 9773,
+     "n": 10000,
+     "p": 0.9773,
+     "ci": [
+      0.9741921937269207,
+      0.9800412279618032
+     ],
+     "turns_in_wins": 12.157065384221836
+    },
+    "public_lead:lucario": {
+     "k": 6823,
+     "n": 10000,
+     "p": 0.6823,
+     "ci": [
+      0.6731060687161523,
+      0.6913539203344541
+     ],
+     "turns_in_wins": 14.166642239484098
+    },
+    "public_lead:milotic": {
+     "k": 7910,
+     "n": 10000,
+     "p": 0.791,
+     "ci": [
+      0.7829197489746726,
+      0.7988567557632673
+     ],
+     "turns_in_wins": 14.57888748419722
+    },
+    "public_lead:garchomp": {
+     "k": 1198,
+     "n": 10000,
+     "p": 0.1198,
+     "ci": [
+      0.11358088969539161,
+      0.12631111339270207
+     ],
+     "turns_in_wins": 11.974123539232053
+    }
+   },
+   "uniform_avg": 0.70605,
+   "uniform_vs_public": {
+    "diff": 0.007649999999999935,
+    "se": 0.004820841238829588
+   }
+  },
+  {
+   "name": "S2 best-L 0dc6e7 (old submission)",
    "hash": "0dc6e70ef1bf0935",
    "team": [
     {
@@ -148,11 +422,11 @@
    "uniform_avg": 0.8531166666666667,
    "uniform_vs_public": {
     "diff": 0.0010166666666667767,
-    "se": 0.0014170605628867417
+    "se": 0.003822384025564267
    }
   },
   {
-   "name": "best-R (allrounder)",
+   "name": "S2 best-R d92ee6 (old allrounder)",
    "hash": "d92ee6b7a6961744",
    "team": [
     {
@@ -285,7 +559,7 @@
    "uniform_avg": 0.85615,
    "uniform_vs_public": {
     "diff": -0.00495000000000001,
-    "se": 0.0014134024845504315
+    "se": 0.0037360922878501455
    }
   },
   {
@@ -422,7 +696,7 @@
    "uniform_avg": 0.8560500000000001,
    "uniform_vs_public": {
     "diff": -0.004949999999999899,
-    "se": 0.0014138365751072898
+    "se": 0.003737222747055775
    }
   },
   {
@@ -559,7 +833,7 @@
    "uniform_avg": 0.8560500000000001,
    "uniform_vs_public": {
     "diff": -0.004949999999999899,
-    "se": 0.0014138365751072898
+    "se": 0.003737222747055775
    }
   },
   {
@@ -696,7 +970,7 @@
    "uniform_avg": 0.8531166666666667,
    "uniform_vs_public": {
     "diff": 0.0010166666666667767,
-    "se": 0.0014170605628867417
+    "se": 0.003822384025564267
    }
   },
   {
@@ -833,7 +1107,7 @@
    "uniform_avg": 0.8500666666666667,
    "uniform_vs_public": {
     "diff": 0.0007666666666666933,
-    "se": 0.001429241815322609
+    "se": 0.003852490514805541
    }
   },
   {
@@ -970,7 +1244,7 @@
    "uniform_avg": 0.8480166666666666,
    "uniform_vs_public": {
     "diff": 0.0005166666666666098,
-    "se": 0.001438425267436581
+    "se": 0.003872136651772507
    }
   },
   {
@@ -1107,7 +1381,7 @@
    "uniform_avg": 0.8468166666666667,
    "uniform_vs_public": {
     "diff": -0.0006833333333333691,
-    "se": 0.0014434063588146847
+    "se": 0.0038739897930514305
    }
   },
   {
@@ -1244,7 +1518,7 @@
    "uniform_avg": 0.84635,
    "uniform_vs_public": {
     "diff": -0.0009500000000000064,
-    "se": 0.0014433352097755316
+    "se": 0.003875756381376127
    }
   },
   {
@@ -1381,7 +1655,7 @@
    "uniform_avg": 0.84635,
    "uniform_vs_public": {
     "diff": -0.0009500000000000064,
-    "se": 0.0014433352097755316
+    "se": 0.003875756381376127
    }
   },
   {
@@ -1518,7 +1792,7 @@
    "uniform_avg": 0.8347333333333333,
    "uniform_vs_public": {
     "diff": -0.002566666666666717,
-    "se": 0.0014877803190584888
+    "se": 0.003979492590491629
    }
   },
   {
@@ -1655,7 +1929,7 @@
    "uniform_avg": 0.7911,
    "uniform_vs_public": {
     "diff": 0.0008000000000000229,
-    "se": 0.0015846530114402542
+    "se": 0.004368491291815364
    }
   }
  ]

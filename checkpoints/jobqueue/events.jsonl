@@ -201,3 +201,50 @@
 {"ev": "start", "id": "1201125800-450ea3", "ts": "2026-12-01T15:14:22"}
 {"ev": "add", "id": "1201151546-7422b1", "name": "S3-B3-fillers", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_C/fillers_gen0.json --run S3_C --block 82 --workers 4", "prio": 0, "ts": "2026-12-01T15:15:46"}
 {"ev": "add", "id": "1201152048-57fc1d", "name": "S3-infra-tests", "cmd": "python3 -m pytest -q -m 'not slow' -p no:cacheprovider tests/test_infra.py tests/test_shards.py tests/test_fastsim.py tests/test_variants_ext.py", "prio": -1, "ts": "2026-12-01T15:20:48"}
+{"ev": "done", "id": "1201125800-450ea3", "rc": 0, "sec": 1760.9, "ts": "2026-12-01T15:43:42"}
+{"ev": "start", "id": "1201152048-57fc1d", "ts": "2026-12-01T15:43:42"}
+{"ev": "done", "id": "1201152048-57fc1d", "rc": 0, "sec": 16.0, "ts": "2026-12-01T15:43:58"}
+{"ev": "start", "id": "1201151546-7422b1", "ts": "2026-12-01T15:43:58"}
+{"ev": "fail", "id": "1201151546-7422b1", "rc": -15, "sec": 640.5, "ts": "2026-12-01T15:54:39"}
+{"ev": "start", "id": "1201151546-7422b1", "ts": "2026-12-01T15:54:39"}
+{"ev": "fail", "id": "1201151546-7422b1", "rc": 137, "sec": 1582.3, "ts": "2026-12-01T16:21:01"}
+{"ev": "add", "id": "1201164427-d6089c", "name": "S3-B3-fillers-resume", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_C/fillers_gen0.json --run S3_C --block 82 --workers 4", "prio": 0, "ts": "2026-12-01T16:44:27"}
+{"ev": "start", "id": "1201164427-d6089c", "ts": "2026-12-01T16:44:32"}
+{"ev": "done", "id": "1201164427-d6089c", "rc": 0, "sec": 2355.3, "ts": "2026-12-01T17:23:47"}
+{"ev": "add", "id": "1201172401-a61165", "name": "S3-C-gen1", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_C/cands_gen1.json --run S3_C --block 83 --workers 4", "prio": 0, "ts": "2026-12-01T17:24:01"}
+{"ev": "start", "id": "1201172401-a61165", "ts": "2026-12-01T17:24:02"}
+{"ev": "add", "id": "1201172436-d04516", "name": "S3-D1-noslaking", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_D1/cands_gen0.json --run S3_D1 --block 84 --objective L --workers 4", "prio": 0, "ts": "2026-12-01T17:24:36"}
+{"ev": "fail", "id": "1201172401-a61165", "rc": -15, "sec": 1942.3, "ts": "2026-12-01T17:56:24"}
+{"ev": "start", "id": "1201172401-a61165", "ts": "2026-12-01T17:56:24"}
+{"ev": "done", "id": "1201172401-a61165", "rc": 0, "sec": 1694.6, "ts": "2026-12-01T18:24:39"}
+{"ev": "start", "id": "1201172436-d04516", "ts": "2026-12-01T18:24:39"}
+{"ev": "add", "id": "1201182452-85261d", "name": "S3-C-gen2", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_C/cands_gen2.json --run S3_C --block 85 --workers 4", "prio": 0, "ts": "2026-12-01T18:24:52"}
+{"ev": "add", "id": "1201182624-06f591", "name": "analyst-p4-s3c", "cmd": "python3 tools/analysis/per_lead.py run --team checkpoints/S3_C/best_gen1.json --name p4_s3c --seeds 100000:102000 --workers 4 > checkpoints/analysis/per_lead_p4_s3c.log 2>&1", "prio": 0, "ts": "2026-12-01T18:26:24"}
+{"ev": "add", "id": "1201182624-6fc5a0", "name": "analyst-p4-base", "cmd": "python3 tools/analysis/per_lead.py run --team submission/team.json --name p4_base --seeds 100000:102000 --workers 4 > checkpoints/analysis/per_lead_p4_base.log 2>&1", "prio": 0, "ts": "2026-12-01T18:26:24"}
+{"ev": "done", "id": "1201172436-d04516", "rc": 0, "sec": 3949.4, "ts": "2026-12-01T19:30:28"}
+{"ev": "start", "id": "1201182452-85261d", "ts": "2026-12-01T19:30:28"}
+{"ev": "add", "id": "1201193041-09ce30", "name": "S3-D1-gen1", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_D1/cands_gen1.json --run S3_D1 --block 86 --objective L --workers 4", "prio": 0, "ts": "2026-12-01T19:30:41"}
+{"ev": "done", "id": "1201182452-85261d", "rc": 0, "sec": 1891.0, "ts": "2026-12-01T20:01:59"}
+{"ev": "start", "id": "1201182624-06f591", "ts": "2026-12-01T20:01:59"}
+{"ev": "add", "id": "1201200228-7eae62", "name": "S3-D2-pareto", "cmd": "python3 search/pareto.py --boards checkpoints/S3_C/race_fillers_gen0.json,checkpoints/S3_C/race_cands_gen1.json,checkpoints/S3_C/race_cands_gen2.json --top 20 --n 1000 --block 87 --workers 4", "prio": 0, "ts": "2026-12-01T20:02:28"}
+{"ev": "done", "id": "1201182624-06f591", "rc": 0, "sec": 105.8, "ts": "2026-12-01T20:03:45"}
+{"ev": "start", "id": "1201182624-6fc5a0", "ts": "2026-12-01T20:03:45"}
+{"ev": "done", "id": "1201182624-6fc5a0", "rc": 0, "sec": 105.1, "ts": "2026-12-01T20:05:30"}
+{"ev": "start", "id": "1201193041-09ce30", "ts": "2026-12-01T20:05:30"}
+{"ev": "done", "id": "1201193041-09ce30", "rc": 0, "sec": 4434.7, "ts": "2026-12-01T21:19:25"}
+{"ev": "start", "id": "1201200228-7eae62", "ts": "2026-12-01T21:19:25"}
+{"ev": "fail", "id": "1201200228-7eae62", "rc": 1, "sec": 0.3, "ts": "2026-12-01T21:19:25"}
+{"ev": "start", "id": "1201200228-7eae62", "ts": "2026-12-01T21:19:25"}
+{"ev": "fail", "id": "1201200228-7eae62", "rc": 1, "sec": 0.2, "ts": "2026-12-01T21:19:25"}
+{"ev": "add", "id": "1201211936-0cd956", "name": "S3-D2-pareto", "cmd": "python3 search/pareto.py --boards checkpoints/S3_C/race_fillers_gen0.json,checkpoints/S3_C/race_cands_gen1.json,checkpoints/S3_C/race_cands_gen2.json --top 20 --n 1000 --block 87 --workers 4", "prio": 0, "ts": "2026-12-01T21:19:36"}
+{"ev": "start", "id": "1201211936-0cd956", "ts": "2026-12-01T21:19:40"}
+{"ev": "done", "id": "1201211936-0cd956", "rc": 0, "sec": 347.1, "ts": "2026-12-01T21:25:27"}
+{"ev": "add", "id": "1201212936-269830", "name": "verify3-t1", "cmd": "python3 tools/verify_final_v2.py run --part t1", "prio": 0, "ts": "2026-12-01T21:29:36"}
+{"ev": "add", "id": "1201212936-a6237c", "name": "verify3-rest", "cmd": "python3 tools/verify_final_v2.py run --part rest", "prio": 0, "ts": "2026-12-01T21:29:36"}
+{"ev": "start", "id": "1201212936-269830", "ts": "2026-12-01T21:29:37"}
+{"ev": "done", "id": "1201212936-269830", "rc": 0, "sec": 2675.4, "ts": "2026-12-01T22:14:13"}
+{"ev": "start", "id": "1201212936-a6237c", "ts": "2026-12-01T22:14:13"}
+{"ev": "done", "id": "1201212936-a6237c", "rc": 0, "sec": 1646.4, "ts": "2026-12-01T22:41:39"}
+{"ev": "add", "id": "1201224339-b1cb0b", "name": "S3-A-dashboard-new", "cmd": "python3 tools/lead_dashboard.py --teams checkpoints/S3_A_teams_new.json --seed-start 8000000 --n 10000 --run S3_leadA --out checkpoints/lead_dashboard_new.json --workers 4", "prio": 0, "ts": "2026-12-01T22:43:39"}
+{"ev": "start", "id": "1201224339-b1cb0b", "ts": "2026-12-01T22:43:44"}
+{"ev": "done", "id": "1201224339-b1cb0b", "rc": 0, "sec": 210.8, "ts": "2026-12-01T22:47:15"}

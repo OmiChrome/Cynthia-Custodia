@@ -20,13 +20,11 @@ HEAD_SHA="$(git ls-remote origin "refs/heads/$BRANCH" | cut -f1)"
 [ -n "$HEAD_SHA" ] || fail "branch $BRANCH is not on origin; push it with tools/checkpoint.sh first"
 git fetch -q origin "$BRANCH" main
 
-# 1. find the open PR, or skip if it was already merged, or open one
+# 1. find the open PR; if there is none, open one unless the head commit is already in main
 PR_NUM="$(gh api "repos/$SLUG/pulls?state=open&base=main&head=${SLUG%%/*}:$BRANCH" --jq '.[0].number // empty')"
 if [ -z "$PR_NUM" ]; then
-  MERGED_NUM="$(gh api "repos/$SLUG/pulls?state=closed&base=main&head=${SLUG%%/*}:$BRANCH&per_page=5" \
-    --jq '[.[] | select(.merged_at != null)][0].number // empty')"
-  if [ -n "$MERGED_NUM" ]; then
-    log "PR #$MERGED_NUM already merged; syncing only"
+  if git merge-base --is-ancestor "$HEAD_SHA" origin/main 2>/dev/null; then
+    log "head $HEAD_SHA is already contained in origin/main; nothing to merge"
   else
     TITLE="$(git log -1 --format=%s "origin/$BRANCH")"
     BODY="$(printf '%s\n\n%s\n\n%s\n' \
@@ -70,7 +68,9 @@ fi
 
 # 4. bring the local branch up to main (fast-forward when possible, else a merge commit; never a rewrite)
 git fetch -q origin main
-if git merge --ff-only -q origin/main 2>/dev/null; then
+if git merge-base --is-ancestor origin/main HEAD 2>/dev/null; then
+  log "local $BRANCH already contains origin/main"
+elif git merge --ff-only -q origin/main 2>/dev/null; then
   log "local $BRANCH fast-forwarded to origin/main"
 else
   git merge --no-edit -q origin/main || fail "local merge of origin/main needs manual resolution"

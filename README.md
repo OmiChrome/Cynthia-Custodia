@@ -4,30 +4,30 @@ Find the 6-Pokemon team (4 moves each, total cost at most 40) with the highest w
 
 ## Best team and holdout scores
 
-| | `0dc6e70ef1bf0935` | `d92ee6b7a6961744` |
+| | `e96a4919c79cee4d` | `85b34023d2756e64` |
 |---|---|---|
-| **Role** | team.json (best L) | team_allrounder.json (best R) |
-| **L** (mean of public, aggressive, patient) | **95.07%** | **94.91%** |
-| **R** (all-rounder) | 83.18% | 83.72% |
-| T2 (offensive, defensive, speed, status, policy) | 74.32% | 75.70% |
-| T3 core (27 synthetic Cynthias) | 50.43% | 52.31% |
-| stretch (ubers, dpp_ou_bulky) | 19.08% | 17.82% |
-| public (95% CI, N) | 85.46 [84.76, 86.14] (N 10000) | 85.61 [84.91, 86.28] (N 10000) |
-| aggressive (95% CI, N) | 99.99 [99.94, 100.00] (N 10000) | 99.99 [99.94, 100.00] (N 10000) |
-| patient (95% CI, N) | 99.75 [99.63, 99.83] (N 10000) | 99.14 [98.94, 99.30] (N 10000) |
-| policy (95% CI, N) | 34.20 [32.15, 36.31] (N 2000) | 32.40 [30.38, 34.48] (N 2000) |
+| **Role** | team.json = team_allrounder.json (best L and best R) | team_no_slaking.json (fallback; FAILS public gate) |
+| **L** (mean of public, aggressive, patient) | **96.51%** | **88.27%** |
+| **R** (all-rounder) | 86.12% | 74.75% |
+| T2 (offensive, defensive, speed, status, policy) | 79.62% | 60.03% |
+| T3 core (27 synthetic Cynthias) | 55.41% | 45.21% |
+| stretch (ubers, dpp_ou_bulky) | 20.87% | 1.75% |
+| public (95% CI, N) | 89.86 [89.59, 90.12] (N 50000) | 70.81 [70.41, 71.21] (N 50000) |
+| aggressive (95% CI, N) | 99.98 [99.97, 99.99] (N 50000) | 99.18 [99.09, 99.25] (N 50000) |
+| patient (95% CI, N) | 99.67 [99.62, 99.72] (N 50000) | 94.81 [94.62, 95.00] (N 50000) |
+| policy (95% CI, N) | 37.05 [34.96, 39.19] (N 2000) | 21.25 [19.51, 23.10] (N 2000) |
 
-- **submission/team.json (best L)** (VERIFIED on holdout (Stage 8, reports/FINAL.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
-- **submission/team_allrounder.json (best R)** (VERIFIED on holdout (Stage 8, reports/FINAL.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["brick-break","double-edge","ice-beam","surf"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","aqua-tail"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
+- **submission/team.json = team_allrounder.json (best L and best R)** (VERIFIED on holdout 20M+ (Stage F, reports/FINAL_v2.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["double-edge","surf","ice-beam","aqua-jet"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"delibird","moves":["ice-shard","water-pulse","brick-break","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"azurill","moves":["body-slam","headbutt","surf","blizzard"]}]`
+- **submission/team_no_slaking.json (fallback; FAILS public gate)** (VERIFIED on holdout 20M+; public 70.8 < 75 gate): `[{"species":"alakazam","moves":["focus-blast","energy-ball","psychic","shadow-ball"]},{"species":"garchomp","moves":["earthquake","dragon-claw","stone-edge","flamethrower"]},{"species":"starmie","moves":["surf","thunderbolt","psychic","blizzard"]},{"species":"gliscor","moves":["quick-attack","earthquake","fire-fang","ice-fang"]},{"species":"marill","moves":["aqua-jet","surf","ice-beam","double-edge"]},{"species":"feebas","moves":["blizzard","secret-power","dragon-breath","waterfall"]}]`
 
-Holdout = seeds 10,000,000+ on the ORIGINAL `vendor/sim` (never used in the search). Tier 1 is 10,000 battles per variant; T2 and T3 are 2,000 per config.
+Holdout = seeds 20,000,000+ on the ORIGINAL `vendor/sim` (Phase 4 holdout, never used in the search; the Session 2 holdout at 10,000,000+ is retired). Tier 1 is 50,000 battles per variant; T2 and T3 are 2,000 per config.
 
-**Best L so far:** 95.07%
+**Best L so far:** 96.51%
 
 ## Battles and compute
 
-- **Battles simulated: 18,500,177** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 14,164,197 + GitHub Actions 0 (`tools/simcount.py total`).
-- **Actions minutes used: 0.0** over 0 run(s). The repo is public, so standard runners are free; minutes are logged for the record.
+- **Battles simulated: 65,638,015** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 16,356,615 + GitHub Actions 44,945,420 (`tools/simcount.py total`).
+- **Actions minutes used: 3,628.5** over 29 run(s). The repo is public, so standard runners are free; minutes are logged for the record.
 
 ## Per-lead public dashboard
 
@@ -35,18 +35,20 @@ Public Cynthia leads with one of her six Pokemon, uniformly at random. Each colu
 
 | team | public | vs spiritomb | vs roserade | vs gastrodon | vs lucario | vs milotic | vs garchomp | avg of 6 leads | avg - public |
 |---|---|---|---|---|---|---|---|---|---|
-| `best-L (submitted)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.14) |
-| `best-R (allrounder)` | 86.11% | 80.92% | 96.15% | 80.55% | 86.32% | 80.55% | 89.20% | 85.61% | -0.50 pp (SE 0.14) |
-| `S2 top 1 (569730)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.14) |
-| `S2 top 2 (cc4083)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.14) |
-| `S2 top 3 (874077)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.14) |
-| `S2 top 4 (de8184)` | 84.93% | 85.44% | 92.90% | 84.50% | 71.11% | 84.96% | 91.13% | 85.01% | +0.08 pp (SE 0.14) |
-| `S2 top 5 (5e8eee)` | 84.75% | 84.94% | 92.95% | 84.69% | 71.14% | 84.69% | 90.40% | 84.80% | +0.05 pp (SE 0.14) |
-| `S2 top 6 (586ad9)` | 84.75% | 84.84% | 92.92% | 84.57% | 71.07% | 84.57% | 90.12% | 84.68% | -0.07 pp (SE 0.14) |
-| `S2 top 7 (378d7e)` | 84.73% | 84.34% | 93.15% | 84.30% | 70.82% | 84.30% | 90.90% | 84.64% | -0.10 pp (SE 0.14) |
-| `S2 top 8 (260f1f)` | 84.73% | 84.34% | 93.15% | 84.30% | 70.82% | 84.30% | 90.90% | 84.64% | -0.10 pp (SE 0.14) |
-| `S2 top 9 (c528e2)` | 83.73% | 77.31% | 95.90% | 77.04% | 84.36% | 77.04% | 89.19% | 83.47% | -0.26 pp (SE 0.15) |
-| `S2 top 10 (e6fa0d)` | 79.03% | 85.49% | 55.68% | 85.26% | 71.51% | 85.26% | 91.46% | 79.11% | +0.08 pp (SE 0.16) |
+| `S3 best (submitted) e96a49` | 90.11% | 90.28% | 97.38% | 90.35% | 86.23% | 90.35% | 83.91% | 89.75% | -0.36 pp (SE 0.32) |
+| `no-Slaking fallback 85b340` | 69.84% | 78.62% | 87.97% | 97.73% | 68.23% | 79.10% | 11.98% | 70.60% | +0.76 pp (SE 0.48) |
+| `S2 best-L 0dc6e7 (old submission)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.38) |
+| `S2 best-R d92ee6 (old allrounder)` | 86.11% | 80.92% | 96.15% | 80.55% | 86.32% | 80.55% | 89.20% | 85.61% | -0.50 pp (SE 0.37) |
+| `S2 top 1 (569730)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.37) |
+| `S2 top 2 (cc4083)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.37) |
+| `S2 top 3 (874077)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.38) |
+| `S2 top 4 (de8184)` | 84.93% | 85.44% | 92.90% | 84.50% | 71.11% | 84.96% | 91.13% | 85.01% | +0.08 pp (SE 0.39) |
+| `S2 top 5 (5e8eee)` | 84.75% | 84.94% | 92.95% | 84.69% | 71.14% | 84.69% | 90.40% | 84.80% | +0.05 pp (SE 0.39) |
+| `S2 top 6 (586ad9)` | 84.75% | 84.84% | 92.92% | 84.57% | 71.07% | 84.57% | 90.12% | 84.68% | -0.07 pp (SE 0.39) |
+| `S2 top 7 (378d7e)` | 84.73% | 84.34% | 93.15% | 84.30% | 70.82% | 84.30% | 90.90% | 84.64% | -0.10 pp (SE 0.39) |
+| `S2 top 8 (260f1f)` | 84.73% | 84.34% | 93.15% | 84.30% | 70.82% | 84.30% | 90.90% | 84.64% | -0.10 pp (SE 0.39) |
+| `S2 top 9 (c528e2)` | 83.73% | 77.31% | 95.90% | 77.04% | 84.36% | 77.04% | 89.19% | 83.47% | -0.26 pp (SE 0.40) |
+| `S2 top 10 (e6fa0d)` | 79.03% | 85.49% | 55.68% | 85.26% | 71.51% | 85.26% | 91.46% | 79.11% | +0.08 pp (SE 0.44) |
 
 Each cell is a win rate over N = 10,000 seeds 8000000-8009999 (common random numbers, fastsim). Columns vs X = Cynthia's team is forced to lead with X (the rest keep their shuffled order). The uniform average of the six forced leads should match plain public within the SE.
 
@@ -78,6 +80,9 @@ Each cell is a win rate over N = 10,000 seeds 8000000-8009999 (common random num
 24. **Finalist d92ee6: public losses are 70% crit/miss luck; crit+miss ceiling 95.5%, structural losses sit in the Gastrodon, Spiritomb and Milotic leads.** checkpoints/S2_final/finalist_d92ee6.json, public, N=2000, seeds 100000-101999 (fastsim, Wilson 95%). Public 84.9% [83.2, 86.4], 303 losses. Crit+miss removed (roll random): 213 losses flip, 90 stay; ceiling 95.5% [94.5, 96.3]. Structural public losses: Gastrodon 23, Spiritomb 22, Milotic 18. (checkpoints/analysis/final_d92ee6/luck_cm.md)
 25. **Finalist d92ee6: Slaking and Garchomp carry the team (-59 to -93 pp when swapped); Gliscor is public and patient only; Togepi and Marill add a few points on public.** Leave-one-out, filler of the same role, 1000 seeds per variant (seeds 100000-100999), paired. Swap deltas (pp, public/aggressive/patient): Slaking -82.7/-80.4/-92.1; Garchomp -59.0/-41.8/-51.8; Gliscor -51.4/-4.7/-15.4; Togepi -10.9/0.0/-0.6; Marill -3.9/0.0/-0.3; Hoppip -1.7/0.0/+1.0. Slaking faints first in 99.6% of battles. (checkpoints/analysis/final_d92ee6/slots.md)
 26. **Finalist d92ee6: public losses always lose slaking first and carry about three pilot ties; no PP exhaustion, Struggle or timeouts in 6000 battles.** Finalist d92ee6, Tier 1, N=2000 per variant, seeds 100000-101999. Slaking is the first faint in 303/303 public losses (median turn 5). Public losses average 2.93 pilot ties per battle vs 1.83 in wins. Killers per public loss: Garchomp Earthquake 1.04, Roserade Sludge Bomb 0.90, Garchomp Dragon Claw 0.87. 0 PP exhaustion, Struggle or timeouts in 6000 battles. (checkpoints/analysis/final_d92ee6/losses.md)
+27. **Cheap filler slots, not the pillars, decide public: Marill/Delibird/Azurill (or Ralts) lifts public by about 4 pp.** Filler race (3,000 candidates, 5 rungs, GitHub Actions): public 85.36 -> 89.43 (rung 5, 10,000 per forced lead, seeds 8,200,000+); gen1 Azurill variant public 89.90, L 96.51. Priority Ice moves (Ice Shard, Aqua Jet, Ice Beam) on 1-4 point mons finish a weakened Garchomp. (reports/levers.md)
+28. **Every structural re-split and scout lead loses; the three pillars are indispensable.** Lever battery 1 (10,000 per forced lead, seeds 8,100,000+): dropping Gliscor -24.5 to -38.3 pp public; dropping Garchomp -24.6 to -34.8 pp (aggressive 60-68%); scout leads -23 to -42 pp; Slaking Fire Punch in slot 1 -28.5 pp. (reports/levers.md)
+29. **Public decomposes exactly by Cynthia's lead; the weak lead moved from Lucario to Garchomp.** Forced-lead variants reproduce public exactly on natural-lead seeds (tests/test_variants_ext.py); the 6-lead mean matches public within 1.35 SE for 12 teams (10,000 each). Base: Lucario lead 71.4%; new best: Lucario 85, Garchomp 83.6 (23% luck share; Roserade Sludge Bomb sweeps). (checkpoints/lead_dashboard.json, reports/analysis.md)
 
 ## Major breaking points
 
@@ -89,6 +94,8 @@ Each cell is a win rate over N = 10,000 seeds 8000000-8009999 (common random num
 | 2026-12-01 | Racing gen 0: Slaking+Garchomp+Gliscor core with cheap fillers reaches L = 92.6 (past the 92% stretch, search seeds) | L = 90.6 (CP-SAT Ludicolo/Slaking/Hippowdon, N=1000/variant) | L = 92.60 +/- 0.22 (public 78.6, aggressive 100.0, patient 99.2), R = 81.3; N=4000/variant, search seeds 200000-203999 (fastsim; holdout pending) | checkpoints/S2_race1/board_gen000.json (team 17511408a96e9a55: slaking, marill, garchomp, hoppip, gliscor, togepi) |
 | 2026-12-01 | Move-order exploit: Slaking with Ice Punch in slot 0 (tie-break) lifts L to 95.1 | L = 92.6 (Slaking [earthquake, ice-punch, ...]; public 78.6) | L = 95.12 +/- 0.19 (public 85.6, aggressive 100.0, patient 99.8), R = 83.1; N=4000/variant, search seeds 200000-203999. Best R: 83.9 (Marill variant, L 94.95) | checkpoints/S2_race1/board_gen002.json (0dc6e70ef1bf0935; d92ee6b7a6961744); racing gen 2 (surrogate-guided) |
 | 2026-12-01 | Holdout verification on the original simulator: L = 95.07 (best L) / R = 83.72 (best R) | search estimates L 95.0-95.1 (fastsim, search seeds) | 0dc6e70ef1bf0935: L 95.07 [94.83,95.30] (public 85.46, aggressive 99.99, patient 99.75); d92ee6b7a6961744: L 94.91, R 83.72. N=10,000/variant, seeds 10,000,000-10,009,999, vendor/sim | reports/FINAL.md; results/official_S2_verify_*.jsonl |
+| 2026-12-01 | Phase 4 filler race: fillers Marill/Delibird/Ralts lift public to 89.4 (+4.1 pp), implied L about 96.3 | best L 0dc6e7: public 85.36, aggressive 99.98, patient 99.77 (same protocol) | 99f94344497f54e5: public 89.43, aggressive 99.95, patient 99.45; implied L 96.28. N=10,000 per forced lead (60k public) + 10k agg/pat, search seeds 8,200,000-8,209,999 (fastsim; holdout pending) | checkpoints/S3_C/race_fillers_gen0.json; search/race_pub.py (3,000 filler candidates, 5 rungs, rungs 1-5 on GitHub Actions) |
+| 2026-12-01 | Phase 4 holdout verification: L = 96.51, R = 86.12 (filler repurposing: Marill/Delibird/Azurill) | S2 best 0dc6e7 on the same holdout: L 94.97, public 85.23, R 83.38 | e96a4919c79cee4d: L 96.51 (public 89.86, aggressive 99.98, patient 99.67), R 86.12, Giratina 37.05; paired vs old best: public +4.63 pp (z=+31.3), L +1.54 pp (z=+30.4). N=50,000 per Tier-1 variant, seeds 20,000,000-20,049,999, original vendor/sim on GitHub Actions | reports/FINAL_v2.md; checkpoints/S3_verify/stats.json; Actions runs 46749463999, 46757584140 |
 
 ## Progress
 
