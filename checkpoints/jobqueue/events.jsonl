@@ -66,3 +66,7 @@
 {"ev": "done", "id": "1201073335-e8a0bc", "rc": 0, "sec": 3162.8, "ts": "2026-12-01T08:26:39"}
 {"ev": "start", "id": "1201073924-75736b", "ts": "2026-12-01T08:26:39"}
 {"ev": "add", "id": "1201082719-6e7cd9", "name": "analyst-best-gen1", "cmd": "python3 tools/analysis/losses.py --team checkpoints/S2_race1/best_gen1.json --name best_gen1 --seeds 100000:101000 --workers 4 > checkpoints/analysis/losses_best_gen1.log 2>&1 && python3 tools/analysis/counterfactual.py run --name best_gen1 --team checkpoints/S2_race1/best_gen1.json --seeds 100000:101000 --workers 4 && python3 tools/analysis/counterfactual.py summarize-cm --name best_gen1 --team checkpoints/S2_race1/best_gen1.json --seeds 100000:101000", "prio": 0, "ts": "2026-12-01T08:27:19"}
+{"ev": "done", "id": "1201073924-75736b", "rc": 0, "sec": 470.3, "ts": "2026-12-01T08:34:29"}
+{"ev": "start", "id": "1201082639-ff7584", "ts": "2026-12-01T08:34:29"}
+{"ev": "add", "id": "1201083443-d275e2", "name": "adv-val1", "cmd": "python3 tools/adversary.py validate --round 1 --workers 4", "prio": 0, "ts": "2026-12-01T08:34:43"}
+{"ev": "add", "id": "1201083448-5c2854", "name": "adv-r2", "cmd": "python3 tools/adversary.py round --round 2 --gens 15 --pop 60 --minutes 15 --workers 4", "prio": 0, "ts": "2026-12-01T08:34:48"}
