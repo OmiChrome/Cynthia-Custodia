@@ -138,7 +138,10 @@ status: DONE for the baselines (Stage 7, first pass; job 1201070156-dc5e02 done)
 - Run names: `S2_analysis_<name>` (battles and summaries), `S2_analysis_<name>_slot<i>` (swaps).
 
 ### S2 adversary
-status: IN PROGRESS (Stage 6). Tool `tools/adversary.py` and tests `tests/test_adversary.py` (4 pass, 1 skip until a validation file exists).
+status: DONE for 3 rounds (Stage 6). 30 winners in `pool/tier3/t3_adv_r{1,2,3}_*.json` (adv bucket). Report `reports/adversary.md`. Tests `tests/test_adversary.py`: 4 pass, 1 FAIL by design (fresh-seed criterion: 12 of 30 winners are not strictly below their reported rate; see report section 3).
+- Fresh-seed (block 71) pass count: r1 9/10, r2 8/10, r3 1/10. Round 3 winners are within noise of the reported rate (winner's curse); treat the adv bucket as threat families, not a ranking.
+- Families: r1 Absol/Gardevoir/Froslass/Gengar core; r2 Spiritomb/Slaking/Sneasel core; r3 Espeon/Floatzel/Exeggcute/Charizard core.
+- Giratina (policy) of our top 5: 25-36% wins/300 (r1 snapshot 25-27%, r3 snapshot 28-36%).
 - Round k is resumable: `python3 tools/adversary.py round --round k --gens 15 --pop 60 --minutes 15 --workers 4` (exit 0 = done, 3 = time budget spent, re-queue). Each job is queued as `adv-r<k>` through `tools/jobqueue.py`.
 - Opponent genome: 6 legal species (validator rules + Gen 1-4, any cost), 4 supported non-status moves each, AI params from the official variant files' ranges. Fitness = 1 - our top-5 mean win rate on block 70 (7,000,000+). Our top 5 are snapshot at round start (`checkpoints/S2_adv/round<k>/our_top5.json`).
 - Outputs: `checkpoints/S2_adv/round<k>/` (gen_XXXX.json, archive.json, final.json, validation.json), candidate configs `checkpoints/S2_adv/cand/`, winners `pool/tier3/t3_adv_r<k>_<id>.json`.
