@@ -49,6 +49,8 @@ def main():
     ap.add_argument("--rungs", default="60,240,1000,4000,10000")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--keep-frac", type=float, default=1 / 3)
+    ap.add_argument("--actions-min", type=int, default=150_000,
+                    help="prefetch a rung on GitHub Actions when it needs >= this many battles (0 = never)")
     a = ap.parse_args()
     from simapi import Evaluator
     cands = json.load(open(a.cands))
@@ -62,6 +64,13 @@ def main():
     with Evaluator(workers=a.workers, run=a.run) as ev:
         for ri, n in enumerate(rungs):
             seeds = list(range(a.block * 100_000, a.block * 100_000 + n))
+            need = len(alive) * len(LABELS) * n
+            if a.actions_min and need >= a.actions_min:
+                try:
+                    from actions_prefetch import prefetch
+                    prefetch(f"{a.run}_{Path(a.cands).stem}_r{ri+1}", [cands[i]["team"] for i in alive], LABELS, seeds[0], n)
+                except Exception as exc:  # fall back to local simulation
+                    print(f"[race_pub] actions prefetch failed ({exc}); simulating locally", flush=True)
             res = evaluate(ev, [cands[i]["team"] for i in alive], seeds)
             stats = []
             for i, (o, t) in zip(alive, res):
