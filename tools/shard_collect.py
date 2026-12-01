@@ -81,7 +81,11 @@ def list_artifacts(run_id: int) -> List[Dict[str, Any]]:
 
 def fetch_spec(path: str, sha: str) -> Dict[str, Any]:
     data = api_json(repo_path(f"contents/{path}?ref={sha}"))
-    return json.loads(base64.b64decode(data["content"]).decode("utf-8"))
+    raw = data.get("content") or ""
+    if not raw.strip():  # contents API omits content for files > 1 MB: use the git blob API (up to 100 MB)
+        blob = api_json(repo_path(f"git/blobs/{data['sha']}"))
+        raw = blob["content"]
+    return json.loads(base64.b64decode(raw).decode("utf-8"))
 
 
 # ---------------------------------------------------------------------------- artifacts

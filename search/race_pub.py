@@ -28,7 +28,17 @@ LEADS = [f"public_lead:{m}" for m in CYNTHIA_PUBLIC]
 LABELS = LEADS + ["aggressive", "patient"]
 
 
-def evaluate(ev, teams, seeds):
+def evaluate(ev, teams, seeds, chunk_battles=400_000):
+    """Evaluate in chunks of teams (memory: rows are dicts; 3M+ rows at once got the process OOM-killed)."""
+    n, per = len(seeds), len(LABELS) * len(seeds)
+    step = max(1, chunk_battles // per)
+    out = []
+    for c0 in range(0, len(teams), step):
+        out += _evaluate_chunk(ev, teams[c0:c0 + step], seeds)
+    return out
+
+
+def _evaluate_chunk(ev, teams, seeds):
     tasks = [(t, lab, s) for t in teams for lab in LABELS for s in seeds]
     rows = ev.evaluate(tasks)
     n, per = len(seeds), len(LABELS) * len(seeds)
@@ -49,6 +59,10 @@ def main():
     ap.add_argument("--rungs", default="60,240,1000,4000,10000")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--keep-frac", type=float, default=1 / 3)
+    ap.add_argument("--objective", choices=["public", "L"], default="public",
+                    help="public (with agg/pat floors) or L = mean(public, aggressive, patient) with no floors (Stage D1)")
+    ap.add_argument("--actions-min", type=int, default=150_000,
+                    help="prefetch a rung on GitHub Actions when it needs >= this many battles (0 = never)")
     a = ap.parse_args()
     from simapi import Evaluator
     cands = json.load(open(a.cands))
@@ -62,6 +76,17 @@ def main():
     with Evaluator(workers=a.workers, run=a.run) as ev:
         for ri, n in enumerate(rungs):
             seeds = list(range(a.block * 100_000, a.block * 100_000 + n))
+            need = 0
+            for i in alive:  # battles not yet in the results index (Actions results are ingested there)
+                th = team_hash(cands[i]["team"])
+                for lab in LABELS:
+                    need += n - len(ev.db.have(th, lab, seeds))
+            if a.actions_min and need >= a.actions_min:
+                try:
+                    from actions_prefetch import prefetch
+                    prefetch(f"{a.run}_{Path(a.cands).stem}_r{ri+1}", [cands[i]["team"] for i in alive], LABELS, seeds[0], n)
+                except Exception as exc:  # fall back to local simulation
+                    print(f"[race_pub] actions prefetch failed ({exc}); simulating locally", flush=True)
             res = evaluate(ev, [cands[i]["team"] for i in alive], seeds)
             stats = []
             for i, (o, t) in zip(alive, res):
@@ -71,11 +96,16 @@ def main():
                        "n": n, "public": pub, "aggressive": agg, "patient": pat,
                        "leads": {l.split(":")[1]: float(o[l].mean()) for l in LEADS},
                        "turns_public": float(np.mean([t[l] for l in LEADS])), "seeds": [seeds[0], seeds[-1]]}
+                rec["L"] = (pub + agg + pat) / 3
+                rec["obj"] = pub if a.objective == "public" else rec["L"]
+                vec = np.concatenate([o[l] for l in LEADS]).astype(np.float32)
+                if a.objective == "L":  # paired vector for L: public part weighted 1/6 per lead, agg & pat 1 each
+                    vec = np.concatenate([np.mean([o[l] for l in LEADS], axis=0), o["aggressive"], o["patient"]]).astype(np.float32)
                 board[rec["hash"]] = rec
-                stats.append((i, rec, np.concatenate([o[l] for l in LEADS]).astype(np.float32), agg, pat))
+                stats.append((i, rec, vec, agg, pat))
             if ri == len(rungs) - 1:
                 break
-            floor = 0.97 if n < 1000 else 0.985
+            floor = (0.97 if n < 1000 else 0.985) if a.objective == "public" else 0.0
             stats = [s for s in stats if s[3] >= floor and s[4] >= floor]
             # behavioural duplicates
             if n >= 240:
@@ -87,7 +117,7 @@ def main():
                 dup = len(stats) - len(uniq); stats = uniq
             else:
                 dup = 0
-            stats.sort(key=lambda s: -s[1]["public"])
+            stats.sort(key=lambda s: -s[1]["obj"])
             if not stats:
                 alive = []
                 break
@@ -101,12 +131,12 @@ def main():
                     keep.append(s)
             alive = [s[0] for s in keep]
             print(f"[race_pub] rung {ri+1} n={n}: {len(res)} -> {len(alive)} (dups {dup}); best public "
-                  f"{100*stats[0][1]['public']:.2f} ({stats[0][1]['name']}) {time.time()-t0:.0f}s", flush=True)
-            json.dump(sorted(board.values(), key=lambda r: (-r["rung"], -r["public"])), open(out_p, "w"), indent=1)
-    final = sorted(board.values(), key=lambda r: (-r["rung"], -r["public"]))
+                  f"{100*stats[0][1]['public']:.2f} (obj {100*stats[0][1]['obj']:.2f}, {stats[0][1]['name']}) {time.time()-t0:.0f}s", flush=True)
+            json.dump(sorted(board.values(), key=lambda r: (-r["rung"], -r["obj"])), open(out_p, "w"), indent=1)
+    final = sorted(board.values(), key=lambda r: (-r["rung"], -r["obj"]))
     json.dump(final, open(out_p, "w"), indent=1)
     for r in final[:10]:
-        print(f"[race_pub] FINAL r{r['rung']} n={r['n']} public {100*r['public']:.2f} agg {100*r['aggressive']:.2f} "
+        print(f"[race_pub] FINAL r{r['rung']} n={r['n']} L {100*r['L']:.2f} public {100*r['public']:.2f} agg {100*r['aggressive']:.2f} "
               f"pat {100*r['patient']:.2f} {r['name']} " + " ".join(f"{m[:4]}{100*v:.1f}" for m, v in r["leads"].items()), flush=True)
 
 

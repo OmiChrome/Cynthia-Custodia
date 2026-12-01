@@ -1,0 +1,5392 @@
+{
+ "521380d562db258d": {
+  "team_hash": "521380d562db258d",
+  "variants": {
+   "public": {
+    "bucket": "t1",
+    "k": 44901,
+    "n": 50000,
+    "p": 0.89802,
+    "lo": 0.8953367484704021,
+    "hi": 0.9006420948831054,
+    "turns_win": 12.276474911471905,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "aggressive": {
+    "bucket": "t1",
+    "k": 49992,
+    "n": 50000,
+    "p": 0.99984,
+    "lo": 0.9996842756443782,
+    "hi": 0.9999189228426755,
+    "turns_win": 8.906865098415746,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "patient": {
+    "bucket": "t1",
+    "k": 49837,
+    "n": 50000,
+    "p": 0.99674,
+    "lo": 0.9962007456125797,
+    "hi": 0.9972029291962774,
+    "turns_win": 15.542348054658186,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "offensive": {
+    "bucket": "t2",
+    "k": 1759,
+    "n": 2000,
+    "p": 0.8795,
+    "lo": 0.864499928957565,
+    "hi": 0.8930449787836456,
+    "turns_win": 11.911313246162592,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "defensive": {
+    "bucket": "t2",
+    "k": 1788,
+    "n": 2000,
+    "p": 0.894,
+    "lo": 0.879744867616735,
+    "hi": 0.9067444437140608,
+    "turns_win": 12.654921700223714,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "speed": {
+    "bucket": "t2",
+    "k": 1840,
+    "n": 2000,
+    "p": 0.92,
+    "lo": 0.9072890059161609,
+    "hi": 0.9311006152994084,
+    "turns_win": 12.430978260869566,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "status": {
+    "bucket": "t2",
+    "k": 1831,
+    "n": 2000,
+    "p": 0.9155,
+    "lo": 0.9024992477870031,
+    "hi": 0.9269076274869708,
+    "turns_win": 12.335335882031677,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "policy": {
+    "bucket": "t2",
+    "k": 741,
+    "n": 2000,
+    "p": 0.3705,
+    "lo": 0.3496013876437585,
+    "hi": 0.39189514581477436,
+    "turns_win": 11.912280701754385,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_a": {
+    "bucket": "t3core",
+    "k": 1663,
+    "n": 2000,
+    "p": 0.8315,
+    "lo": 0.8144630449417345,
+    "hi": 0.8472659060891254,
+    "turns_win": 12.455201443174985,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_b": {
+    "bucket": "t3core",
+    "k": 1760,
+    "n": 2000,
+    "p": 0.88,
+    "lo": 0.8650244486811912,
+    "hi": 0.8935185419424191,
+    "turns_win": 11.878409090909091,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_c": {
+    "bucket": "t3core",
+    "k": 1854,
+    "n": 2000,
+    "p": 0.927,
+    "lo": 0.9147619605802373,
+    "hi": 0.9376008209889248,
+    "turns_win": 11.841963322545848,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_d1": {
+    "bucket": "t3core",
+    "k": 1808,
+    "n": 2000,
+    "p": 0.904,
+    "lo": 0.8903036035071562,
+    "hi": 0.9161473654716293,
+    "turns_win": 11.910951327433628,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_a": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 9.615967660434563,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_b": {
+    "bucket": "t3core",
+    "k": 1998,
+    "n": 2000,
+    "p": 0.999,
+    "lo": 0.9963609898107715,
+    "hi": 0.9997257268239166,
+    "turns_win": 8.97897897897898,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_a": {
+    "bucket": "t3core",
+    "k": 1870,
+    "n": 2000,
+    "p": 0.935,
+    "lo": 0.9233397761657081,
+    "hi": 0.9449923315218458,
+    "turns_win": 14.826737967914438,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_b": {
+    "bucket": "t3core",
+    "k": 1883,
+    "n": 2000,
+    "p": 0.9415,
+    "lo": 0.9303430674015107,
+    "hi": 0.9509641177572363,
+    "turns_win": 14.66648964418481,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_giratina": {
+    "bucket": "t3core",
+    "k": 1122,
+    "n": 2000,
+    "p": 0.561,
+    "lo": 0.5391538247889742,
+    "hi": 0.5826122868637633,
+    "turns_win": 11.954545454545455,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense": {
+    "bucket": "t3core",
+    "k": 45,
+    "n": 2000,
+    "p": 0.0225,
+    "lo": 0.016857786450721658,
+    "hi": 0.029973060857768196,
+    "turns_win": 12.644444444444444,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense_d1": {
+    "bucket": "t3core",
+    "k": 752,
+    "n": 2000,
+    "p": 0.376,
+    "lo": 0.35502785902965023,
+    "hi": 0.3974475861352769,
+    "turns_win": 15.542553191489361,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon": {
+    "bucket": "t3core",
+    "k": 466,
+    "n": 2000,
+    "p": 0.233,
+    "lo": 0.21499506681958855,
+    "hi": 0.2520286739790854,
+    "turns_win": 12.474248927038627,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon_aggr": {
+    "bucket": "t3core",
+    "k": 495,
+    "n": 2000,
+    "p": 0.2475,
+    "lo": 0.22908207502452704,
+    "hi": 0.266886069363732,
+    "turns_win": 12.597979797979798,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_steel": {
+    "bucket": "t3core",
+    "k": 2000,
+    "n": 2000,
+    "p": 1.0,
+    "lo": 0.9980828823994873,
+    "hi": 1.0000000000000002,
+    "turns_win": 8.914,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_special": {
+    "bucket": "t3core",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_bulky_stall": {
+    "bucket": "t3core",
+    "k": 52,
+    "n": 2000,
+    "p": 0.026,
+    "lo": 0.019881989983916163,
+    "hi": 0.0339354375013701,
+    "turns_win": 15.461538461538462,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ghost_heavy": {
+    "bucket": "t3core",
+    "k": 70,
+    "n": 2000,
+    "p": 0.035,
+    "lo": 0.027795451573697436,
+    "hi": 0.043987467794779606,
+    "turns_win": 14.314285714285715,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_priority_heavy": {
+    "bucket": "t3core",
+    "k": 1472,
+    "n": 2000,
+    "p": 0.736,
+    "lo": 0.7162419051167369,
+    "hi": 0.7548532153758211,
+    "turns_win": 10.750679347826088,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_no_weakness": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 13.575037897928247,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_physical_brutes": {
+    "bucket": "t3core",
+    "k": 453,
+    "n": 2000,
+    "p": 0.2265,
+    "lo": 0.20868994828744794,
+    "hi": 0.24535871504003268,
+    "turns_win": 14.582781456953642,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ohko_gamble": {
+    "bucket": "t3core",
+    "k": 1255,
+    "n": 2000,
+    "p": 0.6275,
+    "lo": 0.6060854469493802,
+    "hi": 0.648425688062489,
+    "turns_win": 15.737051792828685,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fire_electric": {
+    "bucket": "t3core",
+    "k": 1442,
+    "n": 2000,
+    "p": 0.721,
+    "lo": 0.7009338892917649,
+    "hi": 0.7402187447288084,
+    "turns_win": 11.260748959778086,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fighting_heavy": {
+    "bucket": "t3core",
+    "k": 1809,
+    "n": 2000,
+    "p": 0.9045,
+    "lo": 0.8908326098943614,
+    "hi": 0.9166164419668236,
+    "turns_win": 11.892205638474294,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_physical": {
+    "bucket": "t3core",
+    "k": 904,
+    "n": 2000,
+    "p": 0.452,
+    "lo": 0.43030049051092384,
+    "hi": 0.47388355277872546,
+    "turns_win": 14.358407079646017,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed": {
+    "bucket": "t3core",
+    "k": 26,
+    "n": 2000,
+    "p": 0.013,
+    "lo": 0.00888683405424848,
+    "hi": 0.01898043848865112,
+    "turns_win": 13.73076923076923,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fixed_damage": {
+    "bucket": "t3core",
+    "k": 718,
+    "n": 2000,
+    "p": 0.359,
+    "lo": 0.3382646416203931,
+    "hi": 0.38027598554295156,
+    "turns_win": 11.469359331476323,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed_d1": {
+    "bucket": "t3core",
+    "k": 35,
+    "n": 2000,
+    "p": 0.0175,
+    "lo": 0.0126096775369995,
+    "hi": 0.02424034094749549,
+    "turns_win": 14.371428571428572,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_bulky": {
+    "bucket": "stretch",
+    "k": 1252,
+    "n": 2000,
+    "p": 0.626,
+    "lo": 0.6045711453178447,
+    "hi": 0.6469457410468261,
+    "turns_win": 10.45926517571885,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers_d1": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_881": {
+    "bucket": "adv",
+    "k": 7,
+    "n": 2000,
+    "p": 0.0035,
+    "lo": 0.0016964100455623193,
+    "hi": 0.007207287731747025,
+    "turns_win": 16.285714285714285,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_942": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_827": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_858": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_847": {
+    "bucket": "adv",
+    "k": 58,
+    "n": 2000,
+    "p": 0.029,
+    "lo": 0.02250029695161516,
+    "hi": 0.03730562782806803,
+    "turns_win": 14.258620689655173,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_934": {
+    "bucket": "adv",
+    "k": 58,
+    "n": 2000,
+    "p": 0.029,
+    "lo": 0.02250029695161516,
+    "hi": 0.03730562782806803,
+    "turns_win": 14.258620689655173,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   }
+  },
+  "L": 0.9648666666666665,
+  "L_se": 0.00046075481707257785,
+  "T2": 0.7959,
+  "T2_se": 0.0036205177909433436,
+  "T3core": 0.5538888888888889,
+  "T3core_se": 0.0015152740462124235,
+  "stretch": 0.20866666666666667,
+  "adv": 0.013583333333333333,
+  "R": 0.8609783333333332,
+  "R_se": 0.0009733174019675706,
+  "policy": 0.3705,
+  "gate": true,
+  "complete": true,
+  "turns_T1": 12.241896021515279,
+  "n_t3core": 27,
+  "n_stretch": 3,
+  "n_adv": 6
+ },
+ "32d8cf3649a271c4": {
+  "team_hash": "32d8cf3649a271c4",
+  "variants": {
+   "public": {
+    "bucket": "t1",
+    "k": 44798,
+    "n": 50000,
+    "p": 0.89596,
+    "lo": 0.8932533284259444,
+    "hi": 0.898605831451084,
+    "turns_win": 12.272155006919952,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "aggressive": {
+    "bucket": "t1",
+    "k": 49992,
+    "n": 50000,
+    "p": 0.99984,
+    "lo": 0.9996842756443782,
+    "hi": 0.9999189228426755,
+    "turns_win": 8.906865098415746,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "patient": {
+    "bucket": "t1",
+    "k": 49904,
+    "n": 50000,
+    "p": 0.99808,
+    "lo": 0.9976561347338694,
+    "hi": 0.9984273341810469,
+    "turns_win": 15.546970182750881,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "offensive": {
+    "bucket": "t2",
+    "k": 1757,
+    "n": 2000,
+    "p": 0.8785,
+    "lo": 0.8634511256636677,
+    "hi": 0.8920976163127441,
+    "turns_win": 11.910073989755265,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "defensive": {
+    "bucket": "t2",
+    "k": 1785,
+    "n": 2000,
+    "p": 0.8925,
+    "lo": 0.8781643924974155,
+    "hi": 0.9053306701861817,
+    "turns_win": 12.653781512605041,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "speed": {
+    "bucket": "t2",
+    "k": 1840,
+    "n": 2000,
+    "p": 0.92,
+    "lo": 0.9072890059161609,
+    "hi": 0.9311006152994084,
+    "turns_win": 12.430978260869566,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "status": {
+    "bucket": "t2",
+    "k": 1825,
+    "n": 2000,
+    "p": 0.9125,
+    "lo": 0.8993118005361733,
+    "hi": 0.9241065774434034,
+    "turns_win": 12.32986301369863,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "policy": {
+    "bucket": "t2",
+    "k": 727,
+    "n": 2000,
+    "p": 0.3635,
+    "lo": 0.3426992160048865,
+    "hi": 0.38482415710005347,
+    "turns_win": 11.861072902338377,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_a": {
+    "bucket": "t3core",
+    "k": 1662,
+    "n": 2000,
+    "p": 0.831,
+    "lo": 0.813944692537607,
+    "hi": 0.8467861756108535,
+    "turns_win": 12.454271961492179,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_b": {
+    "bucket": "t3core",
+    "k": 1754,
+    "n": 2000,
+    "p": 0.877,
+    "lo": 0.8618785048769102,
+    "hi": 0.890675988452303,
+    "turns_win": 11.87115165336374,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_c": {
+    "bucket": "t3core",
+    "k": 1853,
+    "n": 2000,
+    "p": 0.9265,
+    "lo": 0.9142272217720009,
+    "hi": 0.9371374769147616,
+    "turns_win": 11.840798704803023,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_d1": {
+    "bucket": "t3core",
+    "k": 1808,
+    "n": 2000,
+    "p": 0.904,
+    "lo": 0.8903036035071562,
+    "hi": 0.9161473654716293,
+    "turns_win": 11.910951327433628,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_a": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 9.615967660434563,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_b": {
+    "bucket": "t3core",
+    "k": 1998,
+    "n": 2000,
+    "p": 0.999,
+    "lo": 0.9963609898107715,
+    "hi": 0.9997257268239166,
+    "turns_win": 8.97897897897898,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_a": {
+    "bucket": "t3core",
+    "k": 1862,
+    "n": 2000,
+    "p": 0.931,
+    "lo": 0.9190455395176288,
+    "hi": 0.9413019051107293,
+    "turns_win": 14.904940923737916,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_b": {
+    "bucket": "t3core",
+    "k": 1894,
+    "n": 2000,
+    "p": 0.947,
+    "lo": 0.936296403548334,
+    "hi": 0.9559896933168074,
+    "turns_win": 14.803590285110877,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_giratina": {
+    "bucket": "t3core",
+    "k": 1117,
+    "n": 2000,
+    "p": 0.5585,
+    "lo": 0.5366454678318769,
+    "hi": 0.5801302294088629,
+    "turns_win": 11.971351835273053,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense": {
+    "bucket": "t3core",
+    "k": 45,
+    "n": 2000,
+    "p": 0.0225,
+    "lo": 0.016857786450721658,
+    "hi": 0.029973060857768196,
+    "turns_win": 12.644444444444444,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense_d1": {
+    "bucket": "t3core",
+    "k": 211,
+    "n": 2000,
+    "p": 0.1055,
+    "lo": 0.09278448405749254,
+    "hi": 0.11972812172931216,
+    "turns_win": 13.696682464454977,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon": {
+    "bucket": "t3core",
+    "k": 411,
+    "n": 2000,
+    "p": 0.2055,
+    "lo": 0.1883635721088936,
+    "hi": 0.22376561015780855,
+    "turns_win": 12.170316301703163,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon_aggr": {
+    "bucket": "t3core",
+    "k": 456,
+    "n": 2000,
+    "p": 0.228,
+    "lo": 0.21014442445559814,
+    "hi": 0.24689848751908092,
+    "turns_win": 12.401315789473685,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_steel": {
+    "bucket": "t3core",
+    "k": 2000,
+    "n": 2000,
+    "p": 1.0,
+    "lo": 0.9980828823994873,
+    "hi": 1.0000000000000002,
+    "turns_win": 8.91,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_special": {
+    "bucket": "t3core",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_bulky_stall": {
+    "bucket": "t3core",
+    "k": 49,
+    "n": 2000,
+    "p": 0.0245,
+    "lo": 0.01858153622439221,
+    "hi": 0.032241642613695595,
+    "turns_win": 16.46938775510204,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ghost_heavy": {
+    "bucket": "t3core",
+    "k": 51,
+    "n": 2000,
+    "p": 0.0255,
+    "lo": 0.01944781933047656,
+    "hi": 0.03337152527241021,
+    "turns_win": 13.215686274509803,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_priority_heavy": {
+    "bucket": "t3core",
+    "k": 1480,
+    "n": 2000,
+    "p": 0.74,
+    "lo": 0.7203288239784692,
+    "hi": 0.7587509595732845,
+    "turns_win": 10.770945945945947,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_no_weakness": {
+    "bucket": "t3core",
+    "k": 1974,
+    "n": 2000,
+    "p": 0.987,
+    "lo": 0.9810195615113488,
+    "hi": 0.9911131659457515,
+    "turns_win": 13.603850050658561,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_physical_brutes": {
+    "bucket": "t3core",
+    "k": 415,
+    "n": 2000,
+    "p": 0.2075,
+    "lo": 0.19029639775636922,
+    "hi": 0.22582511603993086,
+    "turns_win": 14.359036144578313,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ohko_gamble": {
+    "bucket": "t3core",
+    "k": 1254,
+    "n": 2000,
+    "p": 0.627,
+    "lo": 0.6055806556007678,
+    "hi": 0.6479323965287019,
+    "turns_win": 15.812599681020734,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fire_electric": {
+    "bucket": "t3core",
+    "k": 1412,
+    "n": 2000,
+    "p": 0.706,
+    "lo": 0.6856531173700562,
+    "hi": 0.7255570301785323,
+    "turns_win": 10.704674220963172,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fighting_heavy": {
+    "bucket": "t3core",
+    "k": 1811,
+    "n": 2000,
+    "p": 0.9055,
+    "lo": 0.8918909444293617,
+    "hi": 0.9175542731966224,
+    "turns_win": 11.8961899503037,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_physical": {
+    "bucket": "t3core",
+    "k": 844,
+    "n": 2000,
+    "p": 0.422,
+    "lo": 0.4005245954639153,
+    "hi": 0.4437744748817647,
+    "turns_win": 14.235781990521327,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed": {
+    "bucket": "t3core",
+    "k": 15,
+    "n": 2000,
+    "p": 0.0075,
+    "lo": 0.004550336456172238,
+    "hi": 0.012338024380333004,
+    "turns_win": 12.666666666666666,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fixed_damage": {
+    "bucket": "t3core",
+    "k": 715,
+    "n": 2000,
+    "p": 0.3575,
+    "lo": 0.33678689460600203,
+    "hi": 0.3787594839101441,
+    "turns_win": 11.429370629370629,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed_d1": {
+    "bucket": "t3core",
+    "k": 42,
+    "n": 2000,
+    "p": 0.021,
+    "lo": 0.015573435706452522,
+    "hi": 0.028263162954838873,
+    "turns_win": 14.166666666666666,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_bulky": {
+    "bucket": "stretch",
+    "k": 1252,
+    "n": 2000,
+    "p": 0.626,
+    "lo": 0.6045711453178447,
+    "hi": 0.6469457410468261,
+    "turns_win": 10.45926517571885,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers_d1": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_881": {
+    "bucket": "adv",
+    "k": 29,
+    "n": 2000,
+    "p": 0.0145,
+    "lo": 0.010114610999973123,
+    "hi": 0.020746910190124937,
+    "turns_win": 16.448275862068964,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_942": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_827": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_858": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_847": {
+    "bucket": "adv",
+    "k": 55,
+    "n": 2000,
+    "p": 0.0275,
+    "lo": 0.02118839693860083,
+    "hi": 0.0356232791938839,
+    "turns_win": 14.181818181818182,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_934": {
+    "bucket": "adv",
+    "k": 55,
+    "n": 2000,
+    "p": 0.0275,
+    "lo": 0.02118839693860083,
+    "hi": 0.0356232791938839,
+    "turns_win": 14.181818181818182,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   }
+  },
+  "L": 0.9646266666666665,
+  "L_se": 0.00046096627499961714,
+  "T2": 0.7934000000000001,
+  "T2_se": 0.0036310896995534413,
+  "T3core": 0.5391111111111111,
+  "T3core_se": 0.0014741597369749347,
+  "stretch": 0.20866666666666667,
+  "adv": 0.014916666666666665,
+  "R": 0.8579926666666665,
+  "R_se": 0.0009743936307892603,
+  "policy": 0.3635,
+  "gate": true,
+  "complete": true,
+  "turns_T1": 12.241996762695527,
+  "n_t3core": 27,
+  "n_stretch": 3,
+  "n_adv": 6
+ },
+ "0c794f821bc182ea": {
+  "team_hash": "0c794f821bc182ea",
+  "variants": {
+   "public": {
+    "bucket": "t1",
+    "k": 44801,
+    "n": 50000,
+    "p": 0.89602,
+    "lo": 0.8933140059026303,
+    "hi": 0.8986651447552665,
+    "turns_win": 12.272426954755474,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "aggressive": {
+    "bucket": "t1",
+    "k": 49992,
+    "n": 50000,
+    "p": 0.99984,
+    "lo": 0.9996842756443782,
+    "hi": 0.9999189228426755,
+    "turns_win": 8.906865098415746,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "patient": {
+    "bucket": "t1",
+    "k": 49813,
+    "n": 50000,
+    "p": 0.99626,
+    "lo": 0.9956854895667566,
+    "hi": 0.996758258995154,
+    "turns_win": 15.64334611446811,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "offensive": {
+    "bucket": "t2",
+    "k": 1757,
+    "n": 2000,
+    "p": 0.8785,
+    "lo": 0.8634511256636677,
+    "hi": 0.8920976163127441,
+    "turns_win": 11.911212293682413,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "defensive": {
+    "bucket": "t2",
+    "k": 1782,
+    "n": 2000,
+    "p": 0.891,
+    "lo": 0.8765847407745588,
+    "hi": 0.9039160732618401,
+    "turns_win": 12.645903479236813,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "speed": {
+    "bucket": "t2",
+    "k": 1840,
+    "n": 2000,
+    "p": 0.92,
+    "lo": 0.9072890059161609,
+    "hi": 0.9311006152994084,
+    "turns_win": 12.430978260869566,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "status": {
+    "bucket": "t2",
+    "k": 1826,
+    "n": 2000,
+    "p": 0.913,
+    "lo": 0.8998427354074658,
+    "hi": 0.9245737254545106,
+    "turns_win": 12.331872946330778,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "policy": {
+    "bucket": "t2",
+    "k": 730,
+    "n": 2000,
+    "p": 0.365,
+    "lo": 0.34417784991769595,
+    "hi": 0.38633977183444246,
+    "turns_win": 11.856164383561644,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_a": {
+    "bucket": "t3core",
+    "k": 1662,
+    "n": 2000,
+    "p": 0.831,
+    "lo": 0.813944692537607,
+    "hi": 0.8467861756108535,
+    "turns_win": 12.458483754512635,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_b": {
+    "bucket": "t3core",
+    "k": 1754,
+    "n": 2000,
+    "p": 0.877,
+    "lo": 0.8618785048769102,
+    "hi": 0.890675988452303,
+    "turns_win": 11.87400228050171,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_c": {
+    "bucket": "t3core",
+    "k": 1853,
+    "n": 2000,
+    "p": 0.9265,
+    "lo": 0.9142272217720009,
+    "hi": 0.9371374769147616,
+    "turns_win": 11.841878035617917,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_d1": {
+    "bucket": "t3core",
+    "k": 1809,
+    "n": 2000,
+    "p": 0.9045,
+    "lo": 0.8908326098943614,
+    "hi": 0.9166164419668236,
+    "turns_win": 11.91487009397457,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_a": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 9.615967660434563,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_b": {
+    "bucket": "t3core",
+    "k": 1998,
+    "n": 2000,
+    "p": 0.999,
+    "lo": 0.9963609898107715,
+    "hi": 0.9997257268239166,
+    "turns_win": 8.97897897897898,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_a": {
+    "bucket": "t3core",
+    "k": 1839,
+    "n": 2000,
+    "p": 0.9195,
+    "lo": 0.9067562820442674,
+    "hi": 0.9306352562889022,
+    "turns_win": 14.824361065796628,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_b": {
+    "bucket": "t3core",
+    "k": 1859,
+    "n": 2000,
+    "p": 0.9295,
+    "lo": 0.9174379936309925,
+    "hi": 0.9399152023501668,
+    "turns_win": 14.686928456159226,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_giratina": {
+    "bucket": "t3core",
+    "k": 1117,
+    "n": 2000,
+    "p": 0.5585,
+    "lo": 0.5366454678318769,
+    "hi": 0.5801302294088629,
+    "turns_win": 11.947179946284692,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense": {
+    "bucket": "t3core",
+    "k": 120,
+    "n": 2000,
+    "p": 0.06,
+    "lo": 0.050411035471882915,
+    "hi": 0.07127602801656847,
+    "turns_win": 13.241666666666667,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense_d1": {
+    "bucket": "t3core",
+    "k": 788,
+    "n": 2000,
+    "p": 0.394,
+    "lo": 0.3728074213537382,
+    "hi": 0.41559900757757057,
+    "turns_win": 14.025380710659899,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon": {
+    "bucket": "t3core",
+    "k": 411,
+    "n": 2000,
+    "p": 0.2055,
+    "lo": 0.1883635721088936,
+    "hi": 0.22376561015780855,
+    "turns_win": 12.170316301703163,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon_aggr": {
+    "bucket": "t3core",
+    "k": 456,
+    "n": 2000,
+    "p": 0.228,
+    "lo": 0.21014442445559814,
+    "hi": 0.24689848751908092,
+    "turns_win": 12.399122807017545,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_steel": {
+    "bucket": "t3core",
+    "k": 2000,
+    "n": 2000,
+    "p": 1.0,
+    "lo": 0.9980828823994873,
+    "hi": 1.0000000000000002,
+    "turns_win": 8.914,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_special": {
+    "bucket": "t3core",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_bulky_stall": {
+    "bucket": "t3core",
+    "k": 34,
+    "n": 2000,
+    "p": 0.017,
+    "lo": 0.012190606557782523,
+    "hi": 0.02366132904431298,
+    "turns_win": 14.941176470588236,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ghost_heavy": {
+    "bucket": "t3core",
+    "k": 52,
+    "n": 2000,
+    "p": 0.026,
+    "lo": 0.019881989983916163,
+    "hi": 0.0339354375013701,
+    "turns_win": 13.25,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_priority_heavy": {
+    "bucket": "t3core",
+    "k": 1353,
+    "n": 2000,
+    "p": 0.6765,
+    "lo": 0.6556757465690735,
+    "hi": 0.6966475109179455,
+    "turns_win": 11.248337028824833,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_no_weakness": {
+    "bucket": "t3core",
+    "k": 1982,
+    "n": 2000,
+    "p": 0.991,
+    "lo": 0.9858178431626362,
+    "hi": 0.9942995473536601,
+    "turns_win": 13.512108980827447,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_physical_brutes": {
+    "bucket": "t3core",
+    "k": 384,
+    "n": 2000,
+    "p": 0.192,
+    "lo": 0.17533467280404028,
+    "hi": 0.2098462716378757,
+    "turns_win": 15.520833333333334,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ohko_gamble": {
+    "bucket": "t3core",
+    "k": 1238,
+    "n": 2000,
+    "p": 0.619,
+    "lo": 0.5975072646252354,
+    "hi": 0.6400364613858426,
+    "turns_win": 15.775444264943458,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fire_electric": {
+    "bucket": "t3core",
+    "k": 1409,
+    "n": 2000,
+    "p": 0.7045,
+    "lo": 0.6841264888827439,
+    "hi": 0.7240894100186464,
+    "turns_win": 11.024840312278211,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fighting_heavy": {
+    "bucket": "t3core",
+    "k": 1809,
+    "n": 2000,
+    "p": 0.9045,
+    "lo": 0.8908326098943614,
+    "hi": 0.9166164419668236,
+    "turns_win": 11.892205638474294,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_physical": {
+    "bucket": "t3core",
+    "k": 929,
+    "n": 2000,
+    "p": 0.4645,
+    "lo": 0.4427307505029326,
+    "hi": 0.4864053648467039,
+    "turns_win": 13.8740581270183,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed": {
+    "bucket": "t3core",
+    "k": 3,
+    "n": 2000,
+    "p": 0.0015,
+    "lo": 0.0005102543486519297,
+    "hi": 0.004401111899059467,
+    "turns_win": 12.333333333333334,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fixed_damage": {
+    "bucket": "t3core",
+    "k": 746,
+    "n": 2000,
+    "p": 0.373,
+    "lo": 0.35206760347129806,
+    "hi": 0.3944193443992322,
+    "turns_win": 11.636729222520108,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed_d1": {
+    "bucket": "t3core",
+    "k": 6,
+    "n": 2000,
+    "p": 0.003,
+    "lo": 0.0013756111462276122,
+    "hi": 0.006530003748682246,
+    "turns_win": 14.333333333333334,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_bulky": {
+    "bucket": "stretch",
+    "k": 1023,
+    "n": 2000,
+    "p": 0.5115,
+    "lo": 0.4895912826061602,
+    "hi": 0.5333646236890278,
+    "turns_win": 11.075268817204302,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers_d1": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_881": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_942": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_827": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.2,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_858": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.2,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_847": {
+    "bucket": "adv",
+    "k": 43,
+    "n": 2000,
+    "p": 0.0215,
+    "lo": 0.01600069407034465,
+    "hi": 0.02883398747334623,
+    "turns_win": 13.418604651162791,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_934": {
+    "bucket": "adv",
+    "k": 43,
+    "n": 2000,
+    "p": 0.0215,
+    "lo": 0.01600069407034465,
+    "hi": 0.02883398747334623,
+    "turns_win": 13.418604651162791,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   }
+  },
+  "L": 0.96404,
+  "L_se": 0.00046572251556563783,
+  "T2": 0.7935,
+  "T2_se": 0.0036325573273340347,
+  "T3core": 0.547962962962963,
+  "T3core_se": 0.001537081067792883,
+  "stretch": 0.1705,
+  "adv": 0.0105,
+  "R": 0.8589934444444444,
+  "R_se": 0.0009777315796610534,
+  "policy": 0.365,
+  "gate": true,
+  "complete": true,
+  "turns_T1": 12.274212722546444,
+  "n_t3core": 27,
+  "n_stretch": 3,
+  "n_adv": 6
+ },
+ "e96a4919c79cee4d": {
+  "team_hash": "e96a4919c79cee4d",
+  "variants": {
+   "public": {
+    "bucket": "t1",
+    "k": 44931,
+    "n": 50000,
+    "p": 0.89862,
+    "lo": 0.8959436325256218,
+    "hi": 0.9012351186365688,
+    "turns_win": 12.278048563352696,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "aggressive": {
+    "bucket": "t1",
+    "k": 49992,
+    "n": 50000,
+    "p": 0.99984,
+    "lo": 0.9996842756443782,
+    "hi": 0.9999189228426755,
+    "turns_win": 8.906865098415746,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "patient": {
+    "bucket": "t1",
+    "k": 49837,
+    "n": 50000,
+    "p": 0.99674,
+    "lo": 0.9962007456125797,
+    "hi": 0.9972029291962774,
+    "turns_win": 15.542348054658186,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "offensive": {
+    "bucket": "t2",
+    "k": 1761,
+    "n": 2000,
+    "p": 0.8805,
+    "lo": 0.865549047686269,
+    "hi": 0.8939920258197406,
+    "turns_win": 11.915388983532084,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "defensive": {
+    "bucket": "t2",
+    "k": 1788,
+    "n": 2000,
+    "p": 0.894,
+    "lo": 0.879744867616735,
+    "hi": 0.9067444437140608,
+    "turns_win": 12.654921700223714,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "speed": {
+    "bucket": "t2",
+    "k": 1841,
+    "n": 2000,
+    "p": 0.9205,
+    "lo": 0.9078218656421078,
+    "hi": 0.9315658384558609,
+    "turns_win": 12.43237370994025,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "status": {
+    "bucket": "t2",
+    "k": 1831,
+    "n": 2000,
+    "p": 0.9155,
+    "lo": 0.9024992477870031,
+    "hi": 0.9269076274869708,
+    "turns_win": 12.335335882031677,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "policy": {
+    "bucket": "t2",
+    "k": 741,
+    "n": 2000,
+    "p": 0.3705,
+    "lo": 0.3496013876437585,
+    "hi": 0.39189514581477436,
+    "turns_win": 11.912280701754385,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_a": {
+    "bucket": "t3core",
+    "k": 1669,
+    "n": 2000,
+    "p": 0.8345,
+    "lo": 0.8175742571088057,
+    "hi": 0.8501431912164511,
+    "turns_win": 12.461354104254044,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_b": {
+    "bucket": "t3core",
+    "k": 1761,
+    "n": 2000,
+    "p": 0.8805,
+    "lo": 0.865549047686269,
+    "hi": 0.8939920258197406,
+    "turns_win": 11.87961385576377,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_c": {
+    "bucket": "t3core",
+    "k": 1855,
+    "n": 2000,
+    "p": 0.9275,
+    "lo": 0.9152968533515413,
+    "hi": 0.9380640111000202,
+    "turns_win": 11.84366576819407,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_d1": {
+    "bucket": "t3core",
+    "k": 1809,
+    "n": 2000,
+    "p": 0.9045,
+    "lo": 0.8908326098943614,
+    "hi": 0.9166164419668236,
+    "turns_win": 11.917081260364842,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_a": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 9.615967660434563,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_b": {
+    "bucket": "t3core",
+    "k": 1998,
+    "n": 2000,
+    "p": 0.999,
+    "lo": 0.9963609898107715,
+    "hi": 0.9997257268239166,
+    "turns_win": 8.97897897897898,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_a": {
+    "bucket": "t3core",
+    "k": 1870,
+    "n": 2000,
+    "p": 0.935,
+    "lo": 0.9233397761657081,
+    "hi": 0.9449923315218458,
+    "turns_win": 14.826737967914438,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_b": {
+    "bucket": "t3core",
+    "k": 1883,
+    "n": 2000,
+    "p": 0.9415,
+    "lo": 0.9303430674015107,
+    "hi": 0.9509641177572363,
+    "turns_win": 14.66648964418481,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_giratina": {
+    "bucket": "t3core",
+    "k": 1124,
+    "n": 2000,
+    "p": 0.562,
+    "lo": 0.5401573239406752,
+    "hi": 0.5836049534768613,
+    "turns_win": 11.959964412811388,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense": {
+    "bucket": "t3core",
+    "k": 45,
+    "n": 2000,
+    "p": 0.0225,
+    "lo": 0.016857786450721658,
+    "hi": 0.029973060857768196,
+    "turns_win": 12.644444444444444,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense_d1": {
+    "bucket": "t3core",
+    "k": 752,
+    "n": 2000,
+    "p": 0.376,
+    "lo": 0.35502785902965023,
+    "hi": 0.3974475861352769,
+    "turns_win": 15.542553191489361,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon": {
+    "bucket": "t3core",
+    "k": 466,
+    "n": 2000,
+    "p": 0.233,
+    "lo": 0.21499506681958855,
+    "hi": 0.2520286739790854,
+    "turns_win": 12.474248927038627,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon_aggr": {
+    "bucket": "t3core",
+    "k": 495,
+    "n": 2000,
+    "p": 0.2475,
+    "lo": 0.22908207502452704,
+    "hi": 0.266886069363732,
+    "turns_win": 12.597979797979798,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_steel": {
+    "bucket": "t3core",
+    "k": 2000,
+    "n": 2000,
+    "p": 1.0,
+    "lo": 0.9980828823994873,
+    "hi": 1.0000000000000002,
+    "turns_win": 8.914,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_special": {
+    "bucket": "t3core",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_bulky_stall": {
+    "bucket": "t3core",
+    "k": 52,
+    "n": 2000,
+    "p": 0.026,
+    "lo": 0.019881989983916163,
+    "hi": 0.0339354375013701,
+    "turns_win": 15.461538461538462,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ghost_heavy": {
+    "bucket": "t3core",
+    "k": 70,
+    "n": 2000,
+    "p": 0.035,
+    "lo": 0.027795451573697436,
+    "hi": 0.043987467794779606,
+    "turns_win": 14.314285714285715,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_priority_heavy": {
+    "bucket": "t3core",
+    "k": 1472,
+    "n": 2000,
+    "p": 0.736,
+    "lo": 0.7162419051167369,
+    "hi": 0.7548532153758211,
+    "turns_win": 10.750679347826088,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_no_weakness": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 13.575037897928247,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_physical_brutes": {
+    "bucket": "t3core",
+    "k": 453,
+    "n": 2000,
+    "p": 0.2265,
+    "lo": 0.20868994828744794,
+    "hi": 0.24535871504003268,
+    "turns_win": 14.582781456953642,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ohko_gamble": {
+    "bucket": "t3core",
+    "k": 1255,
+    "n": 2000,
+    "p": 0.6275,
+    "lo": 0.6060854469493802,
+    "hi": 0.648425688062489,
+    "turns_win": 15.737051792828685,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fire_electric": {
+    "bucket": "t3core",
+    "k": 1442,
+    "n": 2000,
+    "p": 0.721,
+    "lo": 0.7009338892917649,
+    "hi": 0.7402187447288084,
+    "turns_win": 11.260748959778086,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fighting_heavy": {
+    "bucket": "t3core",
+    "k": 1809,
+    "n": 2000,
+    "p": 0.9045,
+    "lo": 0.8908326098943614,
+    "hi": 0.9166164419668236,
+    "turns_win": 11.892205638474294,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_physical": {
+    "bucket": "t3core",
+    "k": 903,
+    "n": 2000,
+    "p": 0.4515,
+    "lo": 0.4298035675091374,
+    "hi": 0.47338239289811235,
+    "turns_win": 14.361018826135105,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed": {
+    "bucket": "t3core",
+    "k": 26,
+    "n": 2000,
+    "p": 0.013,
+    "lo": 0.00888683405424848,
+    "hi": 0.01898043848865112,
+    "turns_win": 13.73076923076923,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fixed_damage": {
+    "bucket": "t3core",
+    "k": 718,
+    "n": 2000,
+    "p": 0.359,
+    "lo": 0.3382646416203931,
+    "hi": 0.38027598554295156,
+    "turns_win": 11.469359331476323,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed_d1": {
+    "bucket": "t3core",
+    "k": 35,
+    "n": 2000,
+    "p": 0.0175,
+    "lo": 0.0126096775369995,
+    "hi": 0.02424034094749549,
+    "turns_win": 14.371428571428572,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_bulky": {
+    "bucket": "stretch",
+    "k": 1252,
+    "n": 2000,
+    "p": 0.626,
+    "lo": 0.6045711453178447,
+    "hi": 0.6469457410468261,
+    "turns_win": 10.45926517571885,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers_d1": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_881": {
+    "bucket": "adv",
+    "k": 7,
+    "n": 2000,
+    "p": 0.0035,
+    "lo": 0.0016964100455623193,
+    "hi": 0.007207287731747025,
+    "turns_win": 16.285714285714285,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_942": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_827": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_858": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_847": {
+    "bucket": "adv",
+    "k": 58,
+    "n": 2000,
+    "p": 0.029,
+    "lo": 0.02250029695161516,
+    "hi": 0.03730562782806803,
+    "turns_win": 14.258620689655173,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_934": {
+    "bucket": "adv",
+    "k": 58,
+    "n": 2000,
+    "p": 0.029,
+    "lo": 0.02250029695161516,
+    "hi": 0.03730562782806803,
+    "turns_win": 14.258620689655173,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   }
+  },
+  "L": 0.9650666666666665,
+  "L_se": 0.0004595138986586382,
+  "T2": 0.7962,
+  "T2_se": 0.00361653420553849,
+  "T3core": 0.554074074074074,
+  "T3core_se": 0.0015144643341759784,
+  "stretch": 0.20866666666666667,
+  "adv": 0.013583333333333333,
+  "R": 0.8612011111111111,
+  "R_se": 0.0009721515401313138,
+  "policy": 0.3705,
+  "gate": true,
+  "complete": true,
+  "turns_T1": 12.242420572142208,
+  "n_t3core": 27,
+  "n_stretch": 3,
+  "n_adv": 6
+ },
+ "8fee6bbe79658b99": {
+  "team_hash": "8fee6bbe79658b99",
+  "variants": {
+   "public": {
+    "bucket": "t1",
+    "k": 44894,
+    "n": 50000,
+    "p": 0.89788,
+    "lo": 0.8951951462935841,
+    "hi": 0.9005037185712306,
+    "turns_win": 12.276718492448879,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "aggressive": {
+    "bucket": "t1",
+    "k": 49992,
+    "n": 50000,
+    "p": 0.99984,
+    "lo": 0.9996842756443782,
+    "hi": 0.9999189228426755,
+    "turns_win": 8.906865098415746,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "patient": {
+    "bucket": "t1",
+    "k": 49837,
+    "n": 50000,
+    "p": 0.99674,
+    "lo": 0.9962007456125797,
+    "hi": 0.9972029291962774,
+    "turns_win": 15.542348054658186,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "offensive": {
+    "bucket": "t2",
+    "k": 1761,
+    "n": 2000,
+    "p": 0.8805,
+    "lo": 0.865549047686269,
+    "hi": 0.8939920258197406,
+    "turns_win": 11.915388983532084,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "defensive": {
+    "bucket": "t2",
+    "k": 1785,
+    "n": 2000,
+    "p": 0.8925,
+    "lo": 0.8781643924974155,
+    "hi": 0.9053306701861817,
+    "turns_win": 12.64985994397759,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "speed": {
+    "bucket": "t2",
+    "k": 1841,
+    "n": 2000,
+    "p": 0.9205,
+    "lo": 0.9078218656421078,
+    "hi": 0.9315658384558609,
+    "turns_win": 12.43237370994025,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "status": {
+    "bucket": "t2",
+    "k": 1831,
+    "n": 2000,
+    "p": 0.9155,
+    "lo": 0.9024992477870031,
+    "hi": 0.9269076274869708,
+    "turns_win": 12.33424358274167,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "policy": {
+    "bucket": "t2",
+    "k": 738,
+    "n": 2000,
+    "p": 0.369,
+    "lo": 0.34812194891671083,
+    "hi": 0.39038033589462356,
+    "turns_win": 11.899728997289973,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_a": {
+    "bucket": "t3core",
+    "k": 1670,
+    "n": 2000,
+    "p": 0.835,
+    "lo": 0.8180929771812787,
+    "hi": 0.8506225540263775,
+    "turns_win": 12.462275449101796,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_b": {
+    "bucket": "t3core",
+    "k": 1761,
+    "n": 2000,
+    "p": 0.8805,
+    "lo": 0.865549047686269,
+    "hi": 0.8939920258197406,
+    "turns_win": 11.87961385576377,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_c": {
+    "bucket": "t3core",
+    "k": 1855,
+    "n": 2000,
+    "p": 0.9275,
+    "lo": 0.9152968533515413,
+    "hi": 0.9380640111000202,
+    "turns_win": 11.84366576819407,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_d1": {
+    "bucket": "t3core",
+    "k": 1809,
+    "n": 2000,
+    "p": 0.9045,
+    "lo": 0.8908326098943614,
+    "hi": 0.9166164419668236,
+    "turns_win": 11.917081260364842,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_a": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 9.615967660434563,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_b": {
+    "bucket": "t3core",
+    "k": 1998,
+    "n": 2000,
+    "p": 0.999,
+    "lo": 0.9963609898107715,
+    "hi": 0.9997257268239166,
+    "turns_win": 8.97897897897898,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_a": {
+    "bucket": "t3core",
+    "k": 1870,
+    "n": 2000,
+    "p": 0.935,
+    "lo": 0.9233397761657081,
+    "hi": 0.9449923315218458,
+    "turns_win": 14.826737967914438,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_b": {
+    "bucket": "t3core",
+    "k": 1883,
+    "n": 2000,
+    "p": 0.9415,
+    "lo": 0.9303430674015107,
+    "hi": 0.9509641177572363,
+    "turns_win": 14.66648964418481,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_giratina": {
+    "bucket": "t3core",
+    "k": 1123,
+    "n": 2000,
+    "p": 0.5615,
+    "lo": 0.5396555631873704,
+    "hi": 0.5831086313477666,
+    "turns_win": 11.959038290293856,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense": {
+    "bucket": "t3core",
+    "k": 45,
+    "n": 2000,
+    "p": 0.0225,
+    "lo": 0.016857786450721658,
+    "hi": 0.029973060857768196,
+    "turns_win": 12.644444444444444,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense_d1": {
+    "bucket": "t3core",
+    "k": 752,
+    "n": 2000,
+    "p": 0.376,
+    "lo": 0.35502785902965023,
+    "hi": 0.3974475861352769,
+    "turns_win": 15.549202127659575,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon": {
+    "bucket": "t3core",
+    "k": 473,
+    "n": 2000,
+    "p": 0.2365,
+    "lo": 0.2183926700920791,
+    "hi": 0.25561765088339117,
+    "turns_win": 12.488372093023257,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon_aggr": {
+    "bucket": "t3core",
+    "k": 495,
+    "n": 2000,
+    "p": 0.2475,
+    "lo": 0.22908207502452704,
+    "hi": 0.266886069363732,
+    "turns_win": 12.597979797979798,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_steel": {
+    "bucket": "t3core",
+    "k": 2000,
+    "n": 2000,
+    "p": 1.0,
+    "lo": 0.9980828823994873,
+    "hi": 1.0000000000000002,
+    "turns_win": 8.914,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_special": {
+    "bucket": "t3core",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_bulky_stall": {
+    "bucket": "t3core",
+    "k": 51,
+    "n": 2000,
+    "p": 0.0255,
+    "lo": 0.01944781933047656,
+    "hi": 0.03337152527241021,
+    "turns_win": 15.411764705882353,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ghost_heavy": {
+    "bucket": "t3core",
+    "k": 70,
+    "n": 2000,
+    "p": 0.035,
+    "lo": 0.027795451573697436,
+    "hi": 0.043987467794779606,
+    "turns_win": 14.314285714285715,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_priority_heavy": {
+    "bucket": "t3core",
+    "k": 1472,
+    "n": 2000,
+    "p": 0.736,
+    "lo": 0.7162419051167369,
+    "hi": 0.7548532153758211,
+    "turns_win": 10.750679347826088,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_no_weakness": {
+    "bucket": "t3core",
+    "k": 1979,
+    "n": 2000,
+    "p": 0.9895,
+    "lo": 0.984000976488557,
+    "hi": 0.993122165380541,
+    "turns_win": 13.575037897928247,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_physical_brutes": {
+    "bucket": "t3core",
+    "k": 453,
+    "n": 2000,
+    "p": 0.2265,
+    "lo": 0.20868994828744794,
+    "hi": 0.24535871504003268,
+    "turns_win": 14.582781456953642,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ohko_gamble": {
+    "bucket": "t3core",
+    "k": 1255,
+    "n": 2000,
+    "p": 0.6275,
+    "lo": 0.6060854469493802,
+    "hi": 0.648425688062489,
+    "turns_win": 15.737051792828685,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fire_electric": {
+    "bucket": "t3core",
+    "k": 1442,
+    "n": 2000,
+    "p": 0.721,
+    "lo": 0.7009338892917649,
+    "hi": 0.7402187447288084,
+    "turns_win": 11.260748959778086,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fighting_heavy": {
+    "bucket": "t3core",
+    "k": 1809,
+    "n": 2000,
+    "p": 0.9045,
+    "lo": 0.8908326098943614,
+    "hi": 0.9166164419668236,
+    "turns_win": 11.892205638474294,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_physical": {
+    "bucket": "t3core",
+    "k": 903,
+    "n": 2000,
+    "p": 0.4515,
+    "lo": 0.4298035675091374,
+    "hi": 0.47338239289811235,
+    "turns_win": 14.361018826135105,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed": {
+    "bucket": "t3core",
+    "k": 23,
+    "n": 2000,
+    "p": 0.0115,
+    "lo": 0.007675170935940397,
+    "hi": 0.017197852959760743,
+    "turns_win": 13.434782608695652,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fixed_damage": {
+    "bucket": "t3core",
+    "k": 718,
+    "n": 2000,
+    "p": 0.359,
+    "lo": 0.3382646416203931,
+    "hi": 0.38027598554295156,
+    "turns_win": 11.469359331476323,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed_d1": {
+    "bucket": "t3core",
+    "k": 37,
+    "n": 2000,
+    "p": 0.0185,
+    "lo": 0.013451271532792346,
+    "hi": 0.025394912716501614,
+    "turns_win": 14.54054054054054,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_bulky": {
+    "bucket": "stretch",
+    "k": 1252,
+    "n": 2000,
+    "p": 0.626,
+    "lo": 0.6045711453178447,
+    "hi": 0.6469457410468261,
+    "turns_win": 10.45926517571885,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers_d1": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_881": {
+    "bucket": "adv",
+    "k": 7,
+    "n": 2000,
+    "p": 0.0035,
+    "lo": 0.0016964100455623193,
+    "hi": 0.007207287731747025,
+    "turns_win": 16.285714285714285,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_942": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_827": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_858": {
+    "bucket": "adv",
+    "k": 20,
+    "n": 2000,
+    "p": 0.01,
+    "lo": 0.006482716966274172,
+    "hi": 0.015396058282228505,
+    "turns_win": 13.55,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_847": {
+    "bucket": "adv",
+    "k": 58,
+    "n": 2000,
+    "p": 0.029,
+    "lo": 0.02250029695161516,
+    "hi": 0.03730562782806803,
+    "turns_win": 14.258620689655173,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_934": {
+    "bucket": "adv",
+    "k": 58,
+    "n": 2000,
+    "p": 0.029,
+    "lo": 0.02250029695161516,
+    "hi": 0.03730562782806803,
+    "turns_win": 14.258620689655173,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   }
+  },
+  "L": 0.96482,
+  "L_se": 0.00046092472382377217,
+  "T2": 0.7956000000000001,
+  "T2_se": 0.003616193914769313,
+  "T3core": 0.5541666666666666,
+  "T3core_se": 0.0015119006946909637,
+  "stretch": 0.20866666666666667,
+  "adv": 0.013583333333333333,
+  "R": 0.860917,
+  "R_se": 0.0009722230771207287,
+  "policy": 0.369,
+  "gate": true,
+  "complete": true,
+  "turns_T1": 12.241977215174272,
+  "n_t3core": 27,
+  "n_stretch": 3,
+  "n_adv": 6
+ },
+ "85b34023d2756e64": {
+  "team_hash": "85b34023d2756e64",
+  "variants": {
+   "public": {
+    "bucket": "t1",
+    "k": 35405,
+    "n": 50000,
+    "p": 0.7081,
+    "lo": 0.7040990684597528,
+    "hi": 0.7120689565185521,
+    "turns_win": 13.694054512074565,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "aggressive": {
+    "bucket": "t1",
+    "k": 49589,
+    "n": 50000,
+    "p": 0.99178,
+    "lo": 0.9909499136291618,
+    "hi": 0.9925345232945805,
+    "turns_win": 10.893323116013631,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "patient": {
+    "bucket": "t1",
+    "k": 47407,
+    "n": 50000,
+    "p": 0.94814,
+    "lo": 0.9461616663026029,
+    "hi": 0.9500494760029115,
+    "turns_win": 16.242643491467504,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "offensive": {
+    "bucket": "t2",
+    "k": 1198,
+    "n": 2000,
+    "p": 0.599,
+    "lo": 0.5773503415990836,
+    "hi": 0.6202700691160149,
+    "turns_win": 12.398998330550919,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "defensive": {
+    "bucket": "t2",
+    "k": 1481,
+    "n": 2000,
+    "p": 0.7405,
+    "lo": 0.720839833722218,
+    "hi": 0.7592380327119354,
+    "turns_win": 14.4881836596894,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "speed": {
+    "bucket": "t2",
+    "k": 1498,
+    "n": 2000,
+    "p": 0.749,
+    "lo": 0.7295320066977402,
+    "hi": 0.7675132687372044,
+    "turns_win": 13.893858477970628,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "status": {
+    "bucket": "t2",
+    "k": 1401,
+    "n": 2000,
+    "p": 0.7005,
+    "lo": 0.6800567410110906,
+    "hi": 0.7201744948311039,
+    "turns_win": 13.962883654532476,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "policy": {
+    "bucket": "t2",
+    "k": 425,
+    "n": 2000,
+    "p": 0.2125,
+    "lo": 0.19513130975169882,
+    "hi": 0.23097103286859613,
+    "turns_win": 13.056470588235294,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_a": {
+    "bucket": "t3core",
+    "k": 754,
+    "n": 2000,
+    "p": 0.377,
+    "lo": 0.356014803316818,
+    "hi": 0.39845680761290814,
+    "turns_win": 12.905835543766578,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_b": {
+    "bucket": "t3core",
+    "k": 1357,
+    "n": 2000,
+    "p": 0.6785,
+    "lo": 0.6577050972666283,
+    "hi": 0.6986104917499887,
+    "turns_win": 12.800294767870302,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_c": {
+    "bucket": "t3core",
+    "k": 1209,
+    "n": 2000,
+    "p": 0.6045,
+    "lo": 0.582889753871346,
+    "hi": 0.6257095685501468,
+    "turns_win": 12.976013234077751,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_d1": {
+    "bucket": "t3core",
+    "k": 1416,
+    "n": 2000,
+    "p": 0.708,
+    "lo": 0.6876890263480684,
+    "hi": 0.7275134527301181,
+    "turns_win": 12.583333333333334,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_a": {
+    "bucket": "t3core",
+    "k": 1940,
+    "n": 2000,
+    "p": 0.97,
+    "lo": 0.9615756572620492,
+    "hi": 0.9766222521934685,
+    "turns_win": 11.154639175257731,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_b": {
+    "bucket": "t3core",
+    "k": 1974,
+    "n": 2000,
+    "p": 0.987,
+    "lo": 0.9810195615113488,
+    "hi": 0.9911131659457515,
+    "turns_win": 10.750253292806484,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_a": {
+    "bucket": "t3core",
+    "k": 1482,
+    "n": 2000,
+    "p": 0.741,
+    "lo": 0.7213508758627514,
+    "hi": 0.7597250734538015,
+    "turns_win": 16.197031039136302,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_b": {
+    "bucket": "t3core",
+    "k": 1441,
+    "n": 2000,
+    "p": 0.7205,
+    "lo": 0.7004240987506593,
+    "hi": 0.7397304523875147,
+    "turns_win": 16.25468424705066,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_giratina": {
+    "bucket": "t3core",
+    "k": 797,
+    "n": 2000,
+    "p": 0.3985,
+    "lo": 0.3772570819939158,
+    "hi": 0.4201320928789884,
+    "turns_win": 12.27603513174404,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense": {
+    "bucket": "t3core",
+    "k": 1,
+    "n": 2000,
+    "p": 0.0005,
+    "lo": 8.826546015058292e-05,
+    "hi": 0.0028269350227618393,
+    "turns_win": 11.0,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense_d1": {
+    "bucket": "t3core",
+    "k": 7,
+    "n": 2000,
+    "p": 0.0035,
+    "lo": 0.0016964100455623193,
+    "hi": 0.007207287731747025,
+    "turns_win": 12.142857142857142,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon": {
+    "bucket": "t3core",
+    "k": 789,
+    "n": 2000,
+    "p": 0.3945,
+    "lo": 0.3733017346653754,
+    "hi": 0.4161027771483329,
+    "turns_win": 11.670468948035488,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon_aggr": {
+    "bucket": "t3core",
+    "k": 1055,
+    "n": 2000,
+    "p": 0.5275,
+    "lo": 0.5055879023439728,
+    "hi": 0.549306656187999,
+    "turns_win": 11.046445497630332,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_steel": {
+    "bucket": "t3core",
+    "k": 1818,
+    "n": 2000,
+    "p": 0.909,
+    "lo": 0.8955985748851946,
+    "hi": 0.9208332229175861,
+    "turns_win": 10.233223322332233,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_special": {
+    "bucket": "t3core",
+    "k": 2,
+    "n": 2000,
+    "p": 0.001,
+    "lo": 0.000274273176083379,
+    "hi": 0.0036390101892285302,
+    "turns_win": 9.0,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_bulky_stall": {
+    "bucket": "t3core",
+    "k": 14,
+    "n": 2000,
+    "p": 0.007,
+    "lo": 0.004174307221708975,
+    "hi": 0.011715970732396778,
+    "turns_win": 15.428571428571429,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ghost_heavy": {
+    "bucket": "t3core",
+    "k": 124,
+    "n": 2000,
+    "p": 0.062,
+    "lo": 0.052247389777369,
+    "hi": 0.07343200524068033,
+    "turns_win": 14.838709677419354,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_priority_heavy": {
+    "bucket": "t3core",
+    "k": 991,
+    "n": 2000,
+    "p": 0.4955,
+    "lo": 0.47361706123498704,
+    "hi": 0.5174001928234175,
+    "turns_win": 11.132189707366297,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_no_weakness": {
+    "bucket": "t3core",
+    "k": 1682,
+    "n": 2000,
+    "p": 0.841,
+    "lo": 0.8243218309076294,
+    "hi": 0.8563706948888208,
+    "turns_win": 14.856718192627824,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_physical_brutes": {
+    "bucket": "t3core",
+    "k": 685,
+    "n": 2000,
+    "p": 0.3425,
+    "lo": 0.3220218095198641,
+    "hi": 0.3635820825242975,
+    "turns_win": 13.986861313868614,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ohko_gamble": {
+    "bucket": "t3core",
+    "k": 1379,
+    "n": 2000,
+    "p": 0.6895,
+    "lo": 0.6688742480669644,
+    "hi": 0.7093991643624412,
+    "turns_win": 13.179115300942712,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fire_electric": {
+    "bucket": "t3core",
+    "k": 1002,
+    "n": 2000,
+    "p": 0.501,
+    "lo": 0.47910567582684765,
+    "hi": 0.5228904899379512,
+    "turns_win": 13.49001996007984,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fighting_heavy": {
+    "bucket": "t3core",
+    "k": 1555,
+    "n": 2000,
+    "p": 0.7775,
+    "lo": 0.7587489881734946,
+    "hi": 0.7951870115582207,
+    "turns_win": 10.887459807073954,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_physical": {
+    "bucket": "t3core",
+    "k": 12,
+    "n": 2000,
+    "p": 0.006,
+    "lo": 0.0034355600294584893,
+    "hi": 0.01045855215984829,
+    "turns_win": 14.916666666666666,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed": {
+    "bucket": "t3core",
+    "k": 13,
+    "n": 2000,
+    "p": 0.0065,
+    "lo": 0.0038025598686868152,
+    "hi": 0.01108963520301945,
+    "turns_win": 13.846153846153847,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fixed_damage": {
+    "bucket": "t3core",
+    "k": 890,
+    "n": 2000,
+    "p": 0.445,
+    "lo": 0.4233455876704987,
+    "hi": 0.46686529526555776,
+    "turns_win": 12.97752808988764,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed_d1": {
+    "bucket": "t3core",
+    "k": 22,
+    "n": 2000,
+    "p": 0.011,
+    "lo": 0.00727537083731509,
+    "hi": 0.01659957017598656,
+    "turns_win": 14.772727272727273,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_bulky": {
+    "bucket": "stretch",
+    "k": 105,
+    "n": 2000,
+    "p": 0.0525,
+    "lo": 0.043554817327260305,
+    "hi": 0.06316100292519877,
+    "turns_win": 14.133333333333333,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers_d1": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_881": {
+    "bucket": "adv",
+    "k": 1547,
+    "n": 2000,
+    "p": 0.7735,
+    "lo": 0.7546412849599674,
+    "hi": 0.7913100517125521,
+    "turns_win": 11.639301874595992,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_942": {
+    "bucket": "adv",
+    "k": 1002,
+    "n": 2000,
+    "p": 0.501,
+    "lo": 0.47910567582684765,
+    "hi": 0.5228904899379512,
+    "turns_win": 10.616766467065869,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_827": {
+    "bucket": "adv",
+    "k": 485,
+    "n": 2000,
+    "p": 0.2425,
+    "lo": 0.22422117208537146,
+    "hi": 0.2617661434788927,
+    "turns_win": 16.575257731958764,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_858": {
+    "bucket": "adv",
+    "k": 485,
+    "n": 2000,
+    "p": 0.2425,
+    "lo": 0.22422117208537146,
+    "hi": 0.2617661434788927,
+    "turns_win": 16.575257731958764,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_847": {
+    "bucket": "adv",
+    "k": 810,
+    "n": 2000,
+    "p": 0.405,
+    "lo": 0.38368769471350234,
+    "hi": 0.42667655763059514,
+    "turns_win": 11.9679012345679,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_934": {
+    "bucket": "adv",
+    "k": 810,
+    "n": 2000,
+    "p": 0.405,
+    "lo": 0.38368769471350234,
+    "hi": 0.42667655763059514,
+    "turns_win": 11.9679012345679,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   }
+  },
+  "L": 0.8826733333333333,
+  "L_se": 0.0007711109317927426,
+  "T2": 0.6003,
+  "T2_se": 0.004876663400621523,
+  "T3core": 0.45205555555555554,
+  "T3core_se": 0.0018380471790218334,
+  "stretch": 0.0175,
+  "adv": 0.42825,
+  "R": 0.7474873333333333,
+  "R_se": 0.0013328316125073593,
+  "policy": 0.2125,
+  "gate": false,
+  "complete": true,
+  "turns_T1": 13.6100070398519,
+  "n_t3core": 27,
+  "n_stretch": 3,
+  "n_adv": 6
+ },
+ "0dc6e70ef1bf0935": {
+  "team_hash": "0dc6e70ef1bf0935",
+  "variants": {
+   "public": {
+    "bucket": "t1",
+    "k": 42617,
+    "n": 50000,
+    "p": 0.85234,
+    "lo": 0.8492033011607504,
+    "hi": 0.8554225610250062,
+    "turns_win": 12.457094586667292,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "aggressive": {
+    "bucket": "t1",
+    "k": 49992,
+    "n": 50000,
+    "p": 0.99984,
+    "lo": 0.9996842756443782,
+    "hi": 0.9999189228426755,
+    "turns_win": 8.649043847015523,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "patient": {
+    "bucket": "t1",
+    "k": 49848,
+    "n": 50000,
+    "p": 0.99696,
+    "lo": 0.9964377760690469,
+    "hi": 0.9974058649363272,
+    "turns_win": 16.05392392874338,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_t1"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "offensive": {
+    "bucket": "t2",
+    "k": 1606,
+    "n": 2000,
+    "p": 0.803,
+    "lo": 0.784994757435674,
+    "hi": 0.8198434692984152,
+    "turns_win": 11.9439601494396,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "defensive": {
+    "bucket": "t2",
+    "k": 1683,
+    "n": 2000,
+    "p": 0.8415,
+    "lo": 0.8248412592741987,
+    "hi": 0.856849349404651,
+    "turns_win": 12.908496732026144,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "speed": {
+    "bucket": "t2",
+    "k": 1723,
+    "n": 2000,
+    "p": 0.8615,
+    "lo": 0.8456667354281623,
+    "hi": 0.8759471885466671,
+    "turns_win": 12.629135229251306,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "status": {
+    "bucket": "t2",
+    "k": 1803,
+    "n": 2000,
+    "p": 0.9015,
+    "lo": 0.8876601509461544,
+    "hi": 0.9138004036206337,
+    "turns_win": 12.566278424847477,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "policy": {
+    "bucket": "t2",
+    "k": 712,
+    "n": 2000,
+    "p": 0.356,
+    "lo": 0.33530937083616535,
+    "hi": 0.3772427590327823,
+    "turns_win": 12.209269662921349,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_a": {
+    "bucket": "t3core",
+    "k": 1424,
+    "n": 2000,
+    "p": 0.712,
+    "lo": 0.6917622410283993,
+    "hi": 0.7314249011089832,
+    "turns_win": 12.417134831460674,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_b": {
+    "bucket": "t3core",
+    "k": 1628,
+    "n": 2000,
+    "p": 0.814,
+    "lo": 0.7963503962940377,
+    "hi": 0.8304456538528402,
+    "turns_win": 11.932432432432432,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_c": {
+    "bucket": "t3core",
+    "k": 1785,
+    "n": 2000,
+    "p": 0.8925,
+    "lo": 0.8781643924974155,
+    "hi": 0.9053306701861817,
+    "turns_win": 12.104761904761904,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_public_d1": {
+    "bucket": "t3core",
+    "k": 1618,
+    "n": 2000,
+    "p": 0.809,
+    "lo": 0.7911860538316398,
+    "hi": 0.8256291674912435,
+    "turns_win": 11.843634116192831,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_a": {
+    "bucket": "t3core",
+    "k": 1977,
+    "n": 2000,
+    "p": 0.9885,
+    "lo": 0.9828021470402394,
+    "hi": 0.9923248290640597,
+    "turns_win": 9.865452706120385,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_aggressive_b": {
+    "bucket": "t3core",
+    "k": 1998,
+    "n": 2000,
+    "p": 0.999,
+    "lo": 0.9963609898107715,
+    "hi": 0.9997257268239166,
+    "turns_win": 8.947947947947949,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_a": {
+    "bucket": "t3core",
+    "k": 1849,
+    "n": 2000,
+    "p": 0.9245,
+    "lo": 0.9120897778248941,
+    "hi": 0.9352825893322704,
+    "turns_win": 14.593293672255273,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_patient_b": {
+    "bucket": "t3core",
+    "k": 1864,
+    "n": 2000,
+    "p": 0.932,
+    "lo": 0.9201180659341153,
+    "hi": 0.9422255444590417,
+    "turns_win": 14.544527896995708,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_cyn_giratina": {
+    "bucket": "t3core",
+    "k": 1102,
+    "n": 2000,
+    "p": 0.551,
+    "lo": 0.5291237390656882,
+    "hi": 0.5726807149390596,
+    "turns_win": 12.351179673321234,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense": {
+    "bucket": "t3core",
+    "k": 11,
+    "n": 2000,
+    "p": 0.0055,
+    "lo": 0.003073865015608807,
+    "hi": 0.009822164291298487,
+    "turns_win": 11.272727272727273,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_offense_d1": {
+    "bucket": "t3core",
+    "k": 43,
+    "n": 2000,
+    "p": 0.0215,
+    "lo": 0.01600069407034465,
+    "hi": 0.02883398747334623,
+    "turns_win": 11.651162790697674,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon": {
+    "bucket": "t3core",
+    "k": 199,
+    "n": 2000,
+    "p": 0.0995,
+    "lo": 0.08713910485733177,
+    "hi": 0.11339650634067912,
+    "turns_win": 11.954773869346734,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_dragon_aggr": {
+    "bucket": "t3core",
+    "k": 170,
+    "n": 2000,
+    "p": 0.085,
+    "lo": 0.07355890462538317,
+    "hi": 0.09803230298304258,
+    "turns_win": 12.852941176470589,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_mono_steel": {
+    "bucket": "t3core",
+    "k": 2000,
+    "n": 2000,
+    "p": 1.0,
+    "lo": 0.9980828823994873,
+    "hi": 1.0000000000000002,
+    "turns_win": 8.912,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_special": {
+    "bucket": "t3core",
+    "k": 2,
+    "n": 2000,
+    "p": 0.001,
+    "lo": 0.000274273176083379,
+    "hi": 0.0036390101892285302,
+    "turns_win": 13.0,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_bulky_stall": {
+    "bucket": "t3core",
+    "k": 8,
+    "n": 2000,
+    "p": 0.004,
+    "lo": 0.002028222209821939,
+    "hi": 0.007873558449886893,
+    "turns_win": 14.625,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ghost_heavy": {
+    "bucket": "t3core",
+    "k": 137,
+    "n": 2000,
+    "p": 0.0685,
+    "lo": 0.05823619119113137,
+    "hi": 0.08041828129811131,
+    "turns_win": 14.554744525547445,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_priority_heavy": {
+    "bucket": "t3core",
+    "k": 1389,
+    "n": 2000,
+    "p": 0.6945,
+    "lo": 0.6739555217548096,
+    "hi": 0.7142987194985909,
+    "turns_win": 11.335493160547156,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_no_weakness": {
+    "bucket": "t3core",
+    "k": 1934,
+    "n": 2000,
+    "p": 0.967,
+    "lo": 0.9582320514487254,
+    "hi": 0.9739773607123955,
+    "turns_win": 13.598241985522234,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_physical_brutes": {
+    "bucket": "t3core",
+    "k": 433,
+    "n": 2000,
+    "p": 0.2165,
+    "lo": 0.19900211319268057,
+    "hi": 0.2350848924868103,
+    "turns_win": 14.07621247113164,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ohko_gamble": {
+    "bucket": "t3core",
+    "k": 1035,
+    "n": 2000,
+    "p": 0.5175,
+    "lo": 0.4955873871979689,
+    "hi": 0.5393455136860131,
+    "turns_win": 15.710144927536232,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fire_electric": {
+    "bucket": "t3core",
+    "k": 1418,
+    "n": 2000,
+    "p": 0.709,
+    "lo": 0.6887071548990193,
+    "hi": 0.7284914899439663,
+    "turns_win": 11.288434414668547,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fighting_heavy": {
+    "bucket": "t3core",
+    "k": 1802,
+    "n": 2000,
+    "p": 0.901,
+    "lo": 0.8871317713043408,
+    "hi": 0.9133307003800478,
+    "turns_win": 11.290788013318535,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fast_physical": {
+    "bucket": "t3core",
+    "k": 651,
+    "n": 2000,
+    "p": 0.3255,
+    "lo": 0.3053158965952811,
+    "hi": 0.34635317744729793,
+    "turns_win": 13.872503840245775,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed": {
+    "bucket": "t3core",
+    "k": 65,
+    "n": 2000,
+    "p": 0.0325,
+    "lo": 0.02558058647617193,
+    "hi": 0.041211918480307676,
+    "turns_win": 14.923076923076923,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_fixed_damage": {
+    "bucket": "t3core",
+    "k": 691,
+    "n": 2000,
+    "p": 0.3455,
+    "lo": 0.3249730091539288,
+    "hi": 0.3666193801846296,
+    "turns_win": 11.251808972503618,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_legend_mixed_d1": {
+    "bucket": "t3core",
+    "k": 66,
+    "n": 2000,
+    "p": 0.033,
+    "lo": 0.026022639287604506,
+    "hi": 0.04176794855127458,
+    "turns_win": 15.151515151515152,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_dpp_ou_bulky": {
+    "bucket": "stretch",
+    "k": 1151,
+    "n": 2000,
+    "p": 0.5755,
+    "lo": 0.5537133468718272,
+    "hi": 0.5969971683704953,
+    "turns_win": 10.297132927888793,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_ubers_d1": {
+    "bucket": "stretch",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_881": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r1_942": {
+    "bucket": "adv",
+    "k": 0,
+    "n": 2000,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0019171176005129348,
+    "turns_win": null,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_827": {
+    "bucket": "adv",
+    "k": 5,
+    "n": 2000,
+    "p": 0.0025,
+    "lo": 0.0010682929691057186,
+    "hi": 0.005839239043404651,
+    "turns_win": 11.6,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r2_858": {
+    "bucket": "adv",
+    "k": 5,
+    "n": 2000,
+    "p": 0.0025,
+    "lo": 0.0010682929691057186,
+    "hi": 0.005839239043404651,
+    "turns_win": 11.6,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_847": {
+    "bucket": "adv",
+    "k": 44,
+    "n": 2000,
+    "p": 0.022,
+    "lo": 0.01642882037110318,
+    "hi": 0.029403944054987183,
+    "turns_win": 14.318181818181818,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   },
+   "file:t3_adv_r3_934": {
+    "bucket": "adv",
+    "k": 44,
+    "n": 2000,
+    "p": 0.022,
+    "lo": 0.01642882037110318,
+    "hi": 0.029403944054987183,
+    "turns_win": 14.318181818181818,
+    "engines": [
+     "vendor"
+    ],
+    "runs": [
+     "official_S3_verify_rest"
+    ],
+    "missing": 0,
+    "seeds_ok": true
+   }
+  },
+  "L": 0.9497133333333333,
+  "L_se": 0.0005355450840588774,
+  "T2": 0.7527,
+  "T2_se": 0.004202402300178586,
+  "T3core": 0.505537037037037,
+  "T3core_se": 0.0015267053305395336,
+  "stretch": 0.19183333333333333,
+  "adv": 0.008166666666666666,
+  "R": 0.8338335555555555,
+  "R_se": 0.001122255005721654,
+  "policy": 0.356,
+  "gate": true,
+  "complete": true,
+  "turns_T1": 12.386687454142065,
+  "n_t3core": 27,
+  "n_stretch": 3,
+  "n_adv": 6
+ }
+}

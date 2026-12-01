@@ -34,7 +34,7 @@ git add -A -- "${EXIST[@]}" 2>/dev/null
 if git diff --cached --quiet; then
   echo "[ckpt] nothing to commit"
 else
-  git commit -q -m "$MSG" -m "Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+  git commit -q -m "$MSG" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01W6uR6n4TyoBw2gtwzAJf8Y" && echo "[ckpt] committed: $MSG"
 fi
 

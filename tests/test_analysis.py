@@ -174,3 +174,20 @@ def test_losses_taxonomy_on_handmade_rows():
     killers = dict((r[0], r[1]) for r in T["killers"]["rows"])
     assert killers["garchomp earthquake"] == 2
     assert T["phantom_switches"]["mean_phantom_losses"] == 1.0
+
+
+# ---------------------------------------------------------------------------- 5. forced-lead labels (Phase 4)
+@pytest.mark.parametrize("lead", ["garchomp", "lucario"])
+def test_patch_off_forced_lead_matches_run_any(lead):
+    """The counterfactual replay with no patch equals the normal forced-lead run (tools/variants_ext.run_any)."""
+    sys.path.insert(0, str(REPO / "tools"))
+    from variants_ext import run_any
+    label = f"public_lead:{lead}"
+    for s in SEEDS[:10]:
+        ref = run_any(MEO, label, s, "fast", debug=True)
+        with CF.counterfactual(()) as cnt:
+            got = run_any(MEO, label, s, "fast", debug=True)
+        assert got["log"] == ref["log"] and got["winner"] == ref["winner"], f"{label} seed {s}"
+        assert cnt == {"crit": 0, "miss": 0, "roll": 0}
+        r = CF.replay(MEO, s, label, ())
+        assert r["win"] == (1 if ref["winner"] == "a" else 0) and r["turns"] == ref["turns"]
