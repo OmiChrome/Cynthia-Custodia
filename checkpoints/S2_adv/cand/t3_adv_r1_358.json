@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_358",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "starmie",
+   "moves": [
+    "thunderbolt",
+    "waterfall",
+    "surf",
+    "rapid-spin"
+   ]
+  },
+  {
+   "species": "garchomp",
+   "moves": [
+    "slash",
+    "dragon-rush",
+    "secret-power",
+    "dragon-pulse"
+   ]
+  },
+  {
+   "species": "qwilfish",
+   "moves": [
+    "headbutt",
+    "blizzard",
+    "hydro-pump",
+    "tackle"
+   ]
+  },
+  {
+   "species": "metagross",
+   "moves": [
+    "metal-claw",
+    "brick-break",
+    "thunder-punch",
+    "confusion"
+   ]
+  },
+  {
+   "species": "wingull",
+   "moves": [
+    "aerial-ace",
+    "u-turn",
+    "wing-attack",
+    "air-slash"
+   ]
+  },
+  {
+   "species": "altaria",
+   "moves": [
+    "dragon-claw",
+    "iron-tail",
+    "air-cutter",
+    "peck"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 3.74,
+ "danger_threshold": 0.8,
+ "weak_offense_threshold": 0.22,
+ "aggression": 1.27,
+ "status_weight": 0.76,
+ "priority_weight": 1.26,
+ "endgame_closer_weight": 1.09,
+ "stall_penalty": 0.52,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  0,
+  3,
+  5,
+  4,
+  2,
+  1
+ ],
+ "closer_species": "garchomp",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
