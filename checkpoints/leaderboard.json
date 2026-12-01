@@ -1,0 +1,93 @@
+[
+ {
+  "name": "S2-warm-ludicolo-slaking",
+  "team": [
+   {
+    "species": "ludicolo",
+    "moves": [
+     "fire-punch",
+     "seed-bomb",
+     "ice-beam",
+     "surf"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "ice-punch",
+     "earthquake",
+     "fire-punch",
+     "strength"
+    ]
+   },
+   {
+    "species": "hippowdon",
+    "moves": [
+     "earthquake",
+     "fire-fang",
+     "ice-fang",
+     "fissure"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "focus-blast",
+     "energy-ball",
+     "shadow-ball"
+    ]
+   },
+   {
+    "species": "feebas",
+    "moves": [
+     "secret-power",
+     "surf",
+     "waterfall",
+     "blizzard"
+    ]
+   },
+   {
+    "species": "pichu",
+    "moves": [
+     "volt-tackle",
+     "iron-tail",
+     "signal-beam",
+     "thunderbolt"
+    ]
+   }
+  ],
+  "L": 0.906,
+  "per_variant": {
+   "public": {
+    "win_rate": 0.837,
+    "ci_lo": 0.813,
+    "ci_hi": 0.859,
+    "n": 1000,
+    "seeds": "5000000-5000999 (search block 50)"
+   },
+   "aggressive": {
+    "win_rate": 0.942,
+    "ci_lo": 0.926,
+    "ci_hi": 0.955,
+    "n": 1000,
+    "seeds": "5000000-5000999 (search block 50)"
+   },
+   "patient": {
+    "win_rate": 0.939,
+    "ci_lo": 0.922,
+    "ci_hi": 0.952,
+    "n": 1000,
+    "seeds": "5000000-5000999 (search block 50)"
+   }
+  },
+  "N": 1000,
+  "seeds": "5000000-5000999 (search block 50)",
+  "engine": "fastsim",
+  "R": null,
+  "T2": null,
+  "T3core": null,
+  "stretch": null,
+  "status": "provisional (search seeds; Stage 3 racing + Stage 8 holdout pending)"
+ }
+]

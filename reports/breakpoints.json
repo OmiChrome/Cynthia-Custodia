@@ -12,5 +12,12 @@
   "before": "MEOMEOW L 69.2 (best known)",
   "after": "Tier-1 mean L = 66.3 [64.5, 67.8]: public 54.8, aggressive 71.0, patient 73.0. Better public, worse aggressive. Public is the bottleneck.",
   "evidence": "results/D_baselines.jsonl (official_S1_baselines); reports/SESSION1.md section 4"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "CP-SAT warm start (1v1-coverage, Slaking core, Ludicolo lead) jumps L from 69.2 to 90.6",
+  "before": "best known L = 69.2 (MEOMEOW, N=1000/variant, seeds 50000-50999)",
+  "after": "L = 90.6 (public 83.7 [81.3,85.9], aggressive 94.2 [92.6,95.5], patient 93.9 [92.2,95.2]); N=1000/variant, search seeds 5,000,000-5,000,999 (fastsim; not yet holdout-verified)",
+  "evidence": "search/warmstart.py src cpsat:thr0.75:force:1:lead2; checkpoints/S2_me1/evaluated.jsonl (rung-1 0.967 on 60/variant); orchestrator check 3,000 battles"
  }
 ]
