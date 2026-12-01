@@ -1,0 +1,41 @@
+{
+ "by_kind": {
+  "analysis": {
+   "B_pilot_model_public_0_99_x2_teams": 200,
+   "B_priority_audit_public_0_149_x2_teams": 300,
+   "results_B_cyn_noswitch_ds": 600,
+   "results_B_cyn_noswitch_ds_pat": 600,
+   "results_B_cyn_noswitch_meo": 600,
+   "results_B_moveorder_ds": 2700,
+   "results_B_ohko_swinub_ds": 1800
+  },
+  "official": {
+   "results_D_baselines": 27000
+  },
+  "onevone": {
+   "matchups_fast": 3913400,
+   "matchups_vendor": 195320
+  },
+  "parity": {
+   "fast_checks_cpython": 84500,
+   "pypy_gate_fast_plus_vendor": 22000,
+   "spotcheck_720_pairs_reports_SESSION1": 1440,
+   "vendor_ref_cpython": 84500
+  },
+  "probe": {
+   "bench_cpython": 480,
+   "bench_pypy": 480,
+   "results_A_eval_smoke": 60
+  }
+ },
+ "label": "reconstructed, lower bound",
+ "method": "Counts recorded files only (results/*.jsonl, checkpoints/parity/*.jsonl, data/matchups_1v1.parquet N, reports/A_bench). Session-1 runs with no recorded output are NOT counted: probe_box.py timing runs (~60 s per setting), B's other ad-hoc scripts (move_usage, btrace, pilot_noswitch reruns), and agent-local smoke checks.",
+ "total": 4335980,
+ "totals_by_kind": {
+  "analysis": 6800,
+  "official": 27000,
+  "onevone": 4108720,
+  "parity": 192440,
+  "probe": 1020
+ }
+}

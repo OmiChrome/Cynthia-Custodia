@@ -1,0 +1,42 @@
+[
+ {
+  "title": "The pilot cannot see HP; move order is part of the team",
+  "evidence": "Pilot plays argmax min(E[dmg],100) with ties to the lowest move slot; model matches 94%/90% of 2,727 decisions. Reversing Slaking's moves in DataSage: mean -3.3 pp (z=-4.9), patient -10.7 pp (z=-5.3). (reports/exploits.md #1)"
+ },
+ {
+  "title": "Phantom-KO bug makes the pilot switch voluntarily",
+  "evidence": "49-113 voluntary switches per 100-200 battles. Switching off (analysis only): MEOMEOW vs patient 75% -> 38% (z=-8.8); DataSage patient +6 pp, public -2 pp. (reports/exploits.md #2)"
+ },
+ {
+  "title": "No secondary effects exist (no status, stat stages, flinch, recharge)",
+  "evidence": "All 201 supported moves are damage moves; 0 supported status moves. CLAUDE.md section 6 hypotheses on boosts, flinch and paralysis do not apply. (reports/exploits.md #3)"
+ },
+ {
+  "title": "Patient Cynthia's switching costs DataSage 13 pp",
+  "evidence": "DataSage vs patient: 76.7% -> 89.7% if she never switches (z=+4.0); public switching not significant. (reports/exploits.md #4)"
+ },
+ {
+  "title": "Her lead decides public; our slot 0 almost always faints",
+  "evidence": "Public lead is uniform over her 6. DataSage: 40/41 vs Roserade lead, 9/35 vs Gastrodon, 7/35 vs Spiritomb. Our slot 0 faints in 200/200 battles. (reports/exploits.md #5)"
+ },
+ {
+  "title": "Main killers on public: Garchomp EQ, Lucario Aura Sphere and E-Speed, Roserade Sludge Bomb",
+  "evidence": "MEOMEOW: Garchomp EQ 269 KOs and Aura Sphere 236 per 200 battles. Cynthia misses only 3-5 per 200 battles (her scorer counts accuracy twice). (reports/exploits.md #6)"
+ },
+ {
+  "title": "Extreme Speed is +2 in the data (Gen 4: +1); Feint is 50 BP +2",
+  "evidence": "moves.csv: Lucario's E-Speed beats all of our +1 moves. Feint is a plain 50-BP +2 move that always hits. (reports/exploits.md #7)"
+ },
+ {
+  "title": "Cost = max(1, round((BST-150)/40)) for all 458 legal species; Slaking is the outlier",
+  "evidence": "0 exceptions in 458/458 species. Slaking (13 points, 225 HP / 180 Atk / 120 Spe, no Truant) does about 2 KOs per DataSage battle. (reports/exploits.md #8)"
+ },
+ {
+  "title": "Fixed-damage moves and OHKO moves add little",
+  "evidence": "Seismic Toss/Night Shade 50 fixed, OHKO 30% at equal level. Swinub Blizzard to Fissure: 0.689 -> 0.691 over 900 battles (b=0, c=2). (reports/exploits.md #9-10)"
+ },
+ {
+  "title": "Slaking is the only answer to Giratina; it is >= 0.98 in 1v1 vs every Tier 1 mon",
+  "evidence": "1v1 table (fastsim N=200 per cell, seeds 300000-300199): Slaking 0.99 Tier-1 mean; Giratina best 0.62, Slaking only. (reports/SESSION1.md section 3)"
+ }
+]

@@ -250,6 +250,7 @@ def main() -> None:
     b.add_argument("--run", default="S2_bench")
     b.add_argument("--no-telemetry", action="store_true")
     b.add_argument("--team", action="append", default=None)
+    b.add_argument("--dir", default=None, help="scratch store dir (index + parquet); keeps bench rows out of results/")
     a = ap.parse_args()
     teams = a.team or [str(REPO / "baselines" / "meomeow.json")]
     variants = ["public", "aggressive", "patient"]
@@ -260,9 +261,13 @@ def main() -> None:
         for v in variants:
             for s in seeds:
                 tasks.append((tj, v, s))
-    with Evaluator(workers=a.workers, run=a.run, telemetry=not a.no_telemetry) as ev:
+    db = None
+    if a.dir:
+        d = Path(a.dir)
+        db = ResultsDB(path=d / "index.sqlite", runs_dir=d / "runs", summary_dir=d / "summary")
+    with Evaluator(workers=a.workers, run=a.run, telemetry=not a.no_telemetry, db=db) as ev:
         rows = ev.evaluate(tasks)
-        print(json.dumps({"rows": len(rows), **ev.last, "workers": a.workers,
+        print(json.dumps({"rows": len(rows), **ev.last, "workers": a.workers, "per_core_battles_per_s": round(ev.last["battles_per_s"] / a.workers, 1),
                           "telemetry": not a.no_telemetry, "run": a.run}, indent=1))
 
 
