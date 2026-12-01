@@ -84,7 +84,10 @@ status: DONE (session 1). Report: `reports/pool.md`.
 status: not started
 
 ### S2 mechanics
-status: not started
+status: PARTIAL (tasks 1-2 done, 3-6 not started; blocked on a denied collection run). Report: `reports/mechanics.md`.
+- `tools/pilot_model.py` pilot_decide: 16,722/16,722 agree with vendor baseline (seeds 0-19, 8 variants).
+- `tools/cynthia_model.py` her switch: 15,351/15,351 agree with vendor CynthiaBot (switch, target, cooldown).
+- Obs dumps: `checkpoints/mech/*.pkl` (gitignored, local only).
 
 ## Next
 Stage 0 (infra) + Stage 1 (mechanics) in parallel; search code by the orchestrator.
