@@ -120,10 +120,15 @@ status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q t
 - The `S2_bench_*` and `S2_test_*` runs are not in the repo store (they went to scratch dirs). Their battles are counted in the `search` kind, which means the counter includes benchmark battles as well as real search work. Use `tools/simcount.py total` for the exact figure, and subtract the benchmark battles when reporting search effort.
 
 ### S2 mechanics
-status: PARTIAL (tasks 1-2 done, 3-6 not started; blocked on a denied collection run). Report: `reports/mechanics.md`.
-- `tools/pilot_model.py` pilot_decide: 16,722/16,722 agree with vendor baseline (seeds 0-19, 8 variants).
-- `tools/cynthia_model.py` her switch: 15,351/15,351 agree with vendor CynthiaBot (switch, target, cooldown).
-- Obs dumps: `checkpoints/mech/*.pkl` (gitignored, local only).
+status: DONE (stage 1). Report: `reports/mechanics.md`. Tests: `tests/test_mechanics.py` (3 pass).
+- Task 1 pilot replica (`tools/pilot_model.py`): 100.0% vs vendor baseline: smoke 16,722/16,722, held-out `obs_B` 20,000/20,000.
+- Task 2 Cynthia switch replica (`tools/cynthia_model.py`): 100.0% (switch, target, cooldown): 15,351/15,351 smoke, 87,443/87,443 held-out.
+- Task 3 phantom-KO (`results/S2_mech_phantom.jsonl`, 10,800 battles, 5,879 voluntary switches): free KO 56%, KO 43%. Switch-in offense >=1.0 gives 96% KO; <0.5 gives 79% free KO. Garchomp bench 95% KO.
+- Task 4 move order: the candidates' stored pilot order (`given`) is best or tied. No analytic rule (mean/cap/prio/acc/ko/pp) beats it globally. The one large gain: DS Slaking Ice Punch first (+16 pp patient, z=+12). Treat order as a permutation mutation.
+- Task 5 leads: order-only test (`results/S2_mech_lead.jsonl`). Patient is most lead-sensitive (DS Weavile lead 97.7 vs Slaking 71.9). Replacement-design results are confounded and not used. Ice hypothesis REJECTED: no-Ice MEO aggressive 99.9% vs 100.0%.
+- Task 6 +2 priority: Makuhita Feint slot 4 vs no-+2 control: aggressive +1.4 pp (z=+3.74), mean +0.5 pp. Small.
+- Obs dumps `checkpoints/mech/*.pkl` are local only (gitignored).
+- Corrections to earlier notes: none to CLAUDE.md. The pilot's search budget never binds, and it uses the candidate order's tie-break.
 
 ## Next
 Stage 0 (infra) + Stage 1 (mechanics) in parallel; search code by the orchestrator.

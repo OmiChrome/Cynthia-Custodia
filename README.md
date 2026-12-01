@@ -45,7 +45,7 @@ _No team has passed the Stage 6/7 gates yet. The leaderboard is written by the s
 | search | S1_B_cyn_noswitch_meo | 600 |
 | search | S1_B_moveorder_ds | 900 |
 | search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_me1 | 4,500 |
+| search | S2_me1 | 6,420 |
 | search | S2_mech_lead | 97,550 |
 | search | S2_mech_order | 105,000 |
 
