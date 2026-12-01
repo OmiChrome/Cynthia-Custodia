@@ -356,8 +356,13 @@ def cmd_select(a):
     picks = {}
     picks["best_L"] = select_pick(_eligible(g["top5_L"], S), S, A, C, "L")
     picks["best_R"] = select_pick(_eligible(g["top3_R"], S), S, A, C, "R")
-    picks["no_slaking"] = select_pick(_eligible(g["no_slaking"], S), S, A, C, "L")
+    ns_pool = _eligible(g["no_slaking"], S)
+    picks["no_slaking"] = select_pick(ns_pool, S, A, C, "L") if ns_pool else None
+    if picks["no_slaking"] is None:
+        print("[select] no_slaking: NO eligible team (group fails the Tier-1 gate); team_no_slaking.json not written")
     for k, p in picks.items():
+        if p is None:
+            continue
         print(f"[select] {k}: leader {p['leader']} ({p['metric']} {100 * p['leader_value']:.3f}); "
               f"tied {p['tied']}; winner {p['winner']} ({p['metric']} {100 * p['winner_value']:.3f}, "
               f"turns in wins {p['winner_turns']:.3f})")
@@ -370,13 +375,16 @@ def cmd_select(a):
     ref_cmp = {"best_L": best, "reference": ref, "L_diff": Ld, "L_se": Lse,
                "per_variant": per_variant_paired(A, C, best, ref)}
     for k, (d, se) in ref_cmp["per_variant"].items():
-        print(f"[select] best L {best} vs reference {ref}: {k} diff {100 * d:+.3f} pp SE {100 * se:.3f} z={d / se:+.2f}")
+        z = f"{d / se:+.2f}" if se > 0 else "n/a (no discordant seeds)"
+        print(f"[select] best L {best} vs reference {ref}: {k} diff {100 * d:+.3f} pp SE {100 * se:.3f} z={z}")
     print(f"[select] best L vs reference: L diff {100 * ref_cmp['L_diff']:+.3f} pp SE {100 * ref_cmp['L_se']:.3f} "
           f"z={ref_cmp['L_diff'] / ref_cmp['L_se']:+.2f}")
     SUBMISSION.mkdir(exist_ok=True)
     names = {"best_L": "Cynthia S3 verified (best L)", "best_R": "Cynthia S3 verified (best R)",
              "no_slaking": "Cynthia S3 verified (best without Slaking)"}
     for k, fname in FILES.items():
+        if picks[k] is None:
+            continue
         th = picks[k]["winner"]
         obj = {"team_name": names[k], "pokemon": [{"species": p["species"], "moves": list(p["moves"])}
                                                  for p in teams[th]]}
