@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_839",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "venonat",
+   "moves": [
+    "poison-fang",
+    "leech-life",
+    "secret-power",
+    "psychic"
+   ]
+  },
+  {
+   "species": "hoppip",
+   "moves": [
+    "giga-drain",
+    "secret-power",
+    "bullet-seed",
+    "energy-ball"
+   ]
+  },
+  {
+   "species": "lucario",
+   "moves": [
+    "shadow-claw",
+    "flash-cannon",
+    "thunder-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "riolu",
+   "moves": [
+    "bullet-punch",
+    "rock-smash",
+    "focus-blast",
+    "cross-chop"
+   ]
+  },
+  {
+   "species": "raticate",
+   "moves": [
+    "headbutt",
+    "hyper-fang",
+    "cut",
+    "strength"
+   ]
+  },
+  {
+   "species": "wooper",
+   "moves": [
+    "ancient-power",
+    "earthquake",
+    "waterfall",
+    "earth-power"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 3.07,
+ "danger_threshold": 0.51,
+ "weak_offense_threshold": 0.33,
+ "aggression": 1.46,
+ "status_weight": 1.41,
+ "priority_weight": 1.28,
+ "endgame_closer_weight": 1.01,
+ "stall_penalty": 0.51,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  2,
+  5,
+  3,
+  1,
+  0,
+  4
+ ],
+ "closer_species": "venonat",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

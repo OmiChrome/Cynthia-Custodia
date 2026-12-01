@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_778",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "crobat",
+   "moves": [
+    "pluck",
+    "wing-attack",
+    "air-slash",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "pidgey",
+   "moves": [
+    "brave-bird",
+    "pluck",
+    "gust",
+    "air-cutter"
+   ]
+  },
+  {
+   "species": "ninjask",
+   "moves": [
+    "u-turn",
+    "aerial-ace",
+    "air-cutter",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "toxicroak",
+   "moves": [
+    "dark-pulse",
+    "ice-punch",
+    "poison-sting",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "stantler",
+   "moves": [
+    "zen-headbutt",
+    "stomp",
+    "take-down",
+    "swift"
+   ]
+  },
+  {
+   "species": "magnemite",
+   "moves": [
+    "flash-cannon",
+    "magnet-bomb",
+    "mirror-shot",
+    "zap-cannon"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 1.83,
+ "danger_threshold": 0.6,
+ "weak_offense_threshold": 0.44,
+ "aggression": 1.41,
+ "status_weight": 1.77,
+ "priority_weight": 1.03,
+ "endgame_closer_weight": 1.13,
+ "stall_penalty": 0.66,
+ "switch_cooldown": 3,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  2,
+  0,
+  5,
+  3,
+  1
+ ],
+ "closer_species": "ninjask",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

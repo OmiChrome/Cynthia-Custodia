@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_600",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "haunter",
+   "moves": [
+    "night-shade",
+    "sludge-bomb",
+    "ice-punch",
+    "psychic"
+   ]
+  },
+  {
+   "species": "nuzleaf",
+   "moves": [
+    "giga-drain",
+    "feint-attack",
+    "razor-leaf",
+    "bullet-seed"
+   ]
+  },
+  {
+   "species": "beedrill",
+   "moves": [
+    "sludge-bomb",
+    "poison-jab",
+    "twineedle",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "butterfree",
+   "moves": [
+    "bug-bite",
+    "twister",
+    "u-turn",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "starly",
+   "moves": [
+    "wing-attack",
+    "pluck",
+    "take-down",
+    "brave-bird"
+   ]
+  },
+  {
+   "species": "linoone",
+   "moves": [
+    "shadow-claw",
+    "headbutt",
+    "slash",
+    "fury-swipes"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 4.22,
+ "danger_threshold": 0.57,
+ "weak_offense_threshold": 0.46,
+ "aggression": 0.87,
+ "status_weight": 0.53,
+ "priority_weight": 1.01,
+ "endgame_closer_weight": 1.26,
+ "stall_penalty": 0.56,
+ "switch_cooldown": 3,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  4,
+  0,
+  5,
+  2,
+  3
+ ],
+ "closer_species": "butterfree",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

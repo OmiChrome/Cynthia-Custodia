@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_838",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "haunter",
+   "moves": [
+    "shadow-ball",
+    "lick",
+    "dark-pulse",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "starmie",
+   "moves": [
+    "water-gun",
+    "twister",
+    "signal-beam",
+    "waterfall"
+   ]
+  },
+  {
+   "species": "growlithe",
+   "moves": [
+    "fire-blast",
+    "ember",
+    "flamethrower",
+    "fire-fang"
+   ]
+  },
+  {
+   "species": "dragonair",
+   "moves": [
+    "dragon-rush",
+    "blizzard",
+    "dragon-pulse",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "altaria",
+   "moves": [
+    "aerial-ace",
+    "dragon-pulse",
+    "peck",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "nidorino",
+   "moves": [
+    "horn-attack",
+    "cut",
+    "poison-jab",
+    "horn-drill"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 2.52,
+ "danger_threshold": 0.6,
+ "weak_offense_threshold": 0.39,
+ "aggression": 1.09,
+ "status_weight": 1.69,
+ "priority_weight": 1.49,
+ "endgame_closer_weight": 1.09,
+ "stall_penalty": 0.79,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  3,
+  1,
+  5,
+  2,
+  0,
+  4
+ ],
+ "closer_species": "haunter",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

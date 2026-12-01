@@ -1,7 +1,7 @@
 [
  {
   "name": "best-L #1",
-  "hash": "0dc6e70ef1bf0935",
+  "hash": "de8184cf273fd2e9",
   "team": [
    {
     "species": "slaking",
@@ -26,8 +26,8 @@
     "moves": [
      "surf",
      "earthquake",
-     "dragon-claw",
-     "fire-blast"
+     "fire-blast",
+     "dragon-claw"
     ]
    },
    {
@@ -51,52 +51,52 @@
    {
     "species": "togepi",
     "moves": [
+     "shock-wave",
      "water-pulse",
-     "signal-beam",
-     "double-edge",
-     "fire-blast"
+     "flamethrower",
+     "signal-beam"
     ]
    }
   ],
-  "L": 0.95125,
-  "L_se": 0.00187,
-  "R": 0.83097,
-  "T2": 0.73867,
-  "T3core": 0.5037,
-  "stretch": 0.19111,
-  "adv": 0.05567,
+  "L": 0.94975,
+  "L_se": 0.00189,
+  "R": 0.82985,
+  "T2": 0.73933,
+  "T3core": 0.50111,
+  "stretch": 0.19,
+  "adv": 0.0395,
   "per_variant": {
    "public": {
-    "win_rate": 0.85625,
-    "ci_lo": 0.84503550672869,
-    "ci_hi": 0.8667808648280667,
+    "win_rate": 0.85225,
+    "ci_lo": 0.8409151285462418,
+    "ci_hi": 0.8629089188386495,
     "n": 4000,
-    "seeds": "200000-203999"
+    "seeds": "300000-303999"
    },
    "aggressive": {
     "win_rate": 0.99975,
     "ci_lo": 0.9985851325891636,
     "ci_hi": 0.9999558686332625,
     "n": 4000,
-    "seeds": "200000-203999"
+    "seeds": "300000-303999"
    },
    "patient": {
-    "win_rate": 0.99775,
-    "ci_lo": 0.9957290296720521,
-    "ci_hi": 0.9988158094644412,
+    "win_rate": 0.99725,
+    "ci_lo": 0.9950820607771347,
+    "ci_hi": 0.9984637378378753,
     "n": 4000,
-    "seeds": "200000-203999"
+    "seeds": "300000-303999"
    },
    "policy": {
-    "win_rate": 0.33,
-    "ci_lo": 0.27923357997608433,
-    "ci_hi": 0.3850651862231458,
+    "win_rate": 0.3566666666666667,
+    "ci_lo": 0.3045865042894623,
+    "ci_hi": 0.41237127897655523,
     "n": 300,
-    "seeds": "200000-200299"
+    "seeds": "300000-300299"
    }
   },
   "engine": "fastsim",
-  "src": "checkpoints/S2_race1/board_gen002.json",
+  "src": "checkpoints/S2_race1/board_gen003.json",
   "status": "search seeds (not holdout); Stage 8 verification pending"
  },
  {
@@ -158,45 +158,45 @@
     ]
    }
   ],
-  "L": 0.9495,
-  "L_se": 0.00191,
-  "R": 0.83857,
-  "T2": 0.75867,
-  "T3core": 0.52802,
-  "stretch": 0.19111,
-  "adv": 0.07567,
+  "L": 0.94842,
+  "L_se": 0.00192,
+  "R": 0.83803,
+  "T2": 0.76333,
+  "T3core": 0.52099,
+  "stretch": 0.18,
+  "adv": 0.045,
   "per_variant": {
    "public": {
-    "win_rate": 0.8575,
-    "ci_lo": 0.8463237073179213,
-    "ci_hi": 0.8679902655425435,
+    "win_rate": 0.85375,
+    "ci_lo": 0.842459941113587,
+    "ci_hi": 0.8643612278357541,
     "n": 4000,
-    "seeds": "200000-203999"
+    "seeds": "300000-303999"
    },
    "aggressive": {
     "win_rate": 0.99975,
     "ci_lo": 0.9985851325891636,
     "ci_hi": 0.9999558686332625,
     "n": 4000,
-    "seeds": "200000-203999"
+    "seeds": "300000-303999"
    },
    "patient": {
-    "win_rate": 0.99125,
-    "ci_lo": 0.9878556197528484,
-    "ci_hi": 0.9937016926043635,
+    "win_rate": 0.99175,
+    "ci_lo": 0.9884368720329698,
+    "ci_hi": 0.9941194808457255,
     "n": 4000,
-    "seeds": "200000-203999"
+    "seeds": "300000-303999"
    },
    "policy": {
-    "win_rate": 0.3,
-    "ci_lo": 0.2509388173002686,
-    "ci_hi": 0.35411855469882564,
+    "win_rate": 0.34,
+    "ci_lo": 0.2887193090239354,
+    "ci_hi": 0.3953265885753401,
     "n": 300,
-    "seeds": "200000-200299"
+    "seeds": "300000-300299"
    }
   },
   "engine": "fastsim",
-  "src": "checkpoints/S2_race1/board_gen002.json",
+  "src": "checkpoints/S2_race1/board_gen003.json",
   "status": "search seeds (not holdout); Stage 8 verification pending"
  },
  {

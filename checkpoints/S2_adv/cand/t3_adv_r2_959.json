@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_959",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "meowth",
+   "moves": [
+    "secret-power",
+    "fury-swipes",
+    "aerial-ace",
+    "cut"
+   ]
+  },
+  {
+   "species": "venusaur",
+   "moves": [
+    "cut",
+    "razor-leaf",
+    "headbutt",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "cradily",
+   "moves": [
+    "bullet-seed",
+    "headbutt",
+    "strength",
+    "energy-ball"
+   ]
+  },
+  {
+   "species": "raichu",
+   "moves": [
+    "thunder-punch",
+    "brick-break",
+    "focus-blast",
+    "thunder-shock"
+   ]
+  },
+  {
+   "species": "mamoswine",
+   "moves": [
+    "peck",
+    "ice-beam",
+    "double-hit",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "aggron",
+   "moves": [
+    "metal-claw",
+    "flash-cannon",
+    "dragon-pulse",
+    "earthquake"
+   ]
+  }
+ ],
+ "style": "patient",
+ "switch_threshold": 3.18,
+ "danger_threshold": 0.7,
+ "weak_offense_threshold": 0.47,
+ "aggression": 1.54,
+ "status_weight": 1.33,
+ "priority_weight": 1.51,
+ "endgame_closer_weight": 1.49,
+ "stall_penalty": 0.53,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  2,
+  3,
+  4,
+  1,
+  0
+ ],
+ "closer_species": "raichu",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

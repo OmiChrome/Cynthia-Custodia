@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_420",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "zubat",
+   "moves": [
+    "air-cutter",
+    "pluck",
+    "zen-headbutt",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "krabby",
+   "moves": [
+    "bubble",
+    "water-pulse",
+    "ancient-power",
+    "surf"
+   ]
+  },
+  {
+   "species": "cyndaquil",
+   "moves": [
+    "flare-blitz",
+    "flamethrower",
+    "lava-plume",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "pelipper",
+   "moves": [
+    "gunk-shot",
+    "water-gun",
+    "aerial-ace",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "gorebyss",
+   "moves": [
+    "shadow-ball",
+    "hydro-pump",
+    "waterfall",
+    "psychic"
+   ]
+  },
+  {
+   "species": "granbull",
+   "moves": [
+    "rock-climb",
+    "strength",
+    "ice-fang",
+    "headbutt"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 1.46,
+ "danger_threshold": 0.63,
+ "weak_offense_threshold": 0.28,
+ "aggression": 1.58,
+ "status_weight": 1.32,
+ "priority_weight": 1.01,
+ "endgame_closer_weight": 1.45,
+ "stall_penalty": 0.54,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  2,
+  0,
+  5,
+  4,
+  3
+ ],
+ "closer_species": "granbull",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

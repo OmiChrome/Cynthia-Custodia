@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_217",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "exeggutor",
+   "moves": [
+    "giga-drain",
+    "zen-headbutt",
+    "bullet-seed",
+    "stomp"
+   ]
+  },
+  {
+   "species": "stunky",
+   "moves": [
+    "iron-tail",
+    "headbutt",
+    "crunch",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "mudkip",
+   "moves": [
+    "sludge",
+    "surf",
+    "bite",
+    "water-gun"
+   ]
+  },
+  {
+   "species": "sceptile",
+   "moves": [
+    "giga-drain",
+    "energy-ball",
+    "dragon-claw",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "umbreon",
+   "moves": [
+    "dark-pulse",
+    "psychic",
+    "quick-attack",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "bellossom",
+   "moves": [
+    "sludge-bomb",
+    "giga-drain",
+    "seed-bomb",
+    "leaf-blade"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 4.09,
+ "danger_threshold": 0.62,
+ "weak_offense_threshold": 0.51,
+ "aggression": 1.58,
+ "status_weight": 1.56,
+ "priority_weight": 1.06,
+ "endgame_closer_weight": 1.23,
+ "stall_penalty": 0.87,
+ "switch_cooldown": 6,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  4,
+  2,
+  0,
+  3,
+  5
+ ],
+ "closer_species": "umbreon",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_900",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "mudkip",
+   "moves": [
+    "water-gun",
+    "hydro-pump",
+    "blizzard",
+    "waterfall"
+   ]
+  },
+  {
+   "species": "porygon",
+   "moves": [
+    "zen-headbutt",
+    "shock-wave",
+    "secret-power",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "wailmer",
+   "moves": [
+    "body-slam",
+    "water-pulse",
+    "double-edge",
+    "waterfall"
+   ]
+  },
+  {
+   "species": "pachirisu",
+   "moves": [
+    "swift",
+    "thunder-punch",
+    "charge-beam",
+    "spark"
+   ]
+  },
+  {
+   "species": "rattata",
+   "moves": [
+    "quick-attack",
+    "hyper-fang",
+    "headbutt",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "dugtrio",
+   "moves": [
+    "aerial-ace",
+    "sludge-bomb",
+    "slash",
+    "earthquake"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 4.29,
+ "danger_threshold": 0.64,
+ "weak_offense_threshold": 0.35,
+ "aggression": 1.57,
+ "status_weight": 0.85,
+ "priority_weight": 1.19,
+ "endgame_closer_weight": 1.43,
+ "stall_penalty": 0.8,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  2,
+  0,
+  3,
+  5,
+  1
+ ],
+ "closer_species": "dugtrio",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

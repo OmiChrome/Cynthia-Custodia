@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_419",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "treecko",
+   "moves": [
+    "aerial-ace",
+    "crunch",
+    "thunder-punch",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "meditite",
+   "moves": [
+    "feint",
+    "secret-power",
+    "rock-smash",
+    "vacuum-wave"
+   ]
+  },
+  {
+   "species": "corsola",
+   "moves": [
+    "shadow-ball",
+    "surf",
+    "headbutt",
+    "rock-blast"
+   ]
+  },
+  {
+   "species": "mantine",
+   "moves": [
+    "waterfall",
+    "headbutt",
+    "ice-beam",
+    "gunk-shot"
+   ]
+  },
+  {
+   "species": "totodile",
+   "moves": [
+    "aqua-tail",
+    "iron-tail",
+    "water-gun",
+    "water-pulse"
+   ]
+  },
+  {
+   "species": "doduo",
+   "moves": [
+    "swift",
+    "air-cutter",
+    "double-hit",
+    "steel-wing"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 4.35,
+ "danger_threshold": 0.51,
+ "weak_offense_threshold": 0.5,
+ "aggression": 1.78,
+ "status_weight": 1.25,
+ "priority_weight": 1.44,
+ "endgame_closer_weight": 1.08,
+ "stall_penalty": 0.66,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  4,
+  1,
+  0,
+  3,
+  2
+ ],
+ "closer_species": "totodile",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
