@@ -26,7 +26,7 @@ Holdout = seeds 20,000,000+ on the ORIGINAL `vendor/sim` (Phase 4 holdout, never
 
 ## Battles and compute
 
-- **Battles simulated: 65,558,015** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 16,276,615 + GitHub Actions 44,945,420 (`tools/simcount.py total`).
+- **Battles simulated: 65,638,015** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 16,356,615 + GitHub Actions 44,945,420 (`tools/simcount.py total`).
 - **Actions minutes used: 3,628.5** over 29 run(s). The repo is public, so standard runners are free; minutes are logged for the record.
 
 ## Per-lead public dashboard
@@ -35,8 +35,10 @@ Public Cynthia leads with one of her six Pokemon, uniformly at random. Each colu
 
 | team | public | vs spiritomb | vs roserade | vs gastrodon | vs lucario | vs milotic | vs garchomp | avg of 6 leads | avg - public |
 |---|---|---|---|---|---|---|---|---|---|
-| `best-L (submitted)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.38) |
-| `best-R (allrounder)` | 86.11% | 80.92% | 96.15% | 80.55% | 86.32% | 80.55% | 89.20% | 85.61% | -0.50 pp (SE 0.37) |
+| `S3 best (submitted) e96a49` | 90.11% | 90.28% | 97.38% | 90.35% | 86.23% | 90.35% | 83.91% | 89.75% | -0.36 pp (SE 0.32) |
+| `no-Slaking fallback 85b340` | 69.84% | 78.62% | 87.97% | 97.73% | 68.23% | 79.10% | 11.98% | 70.60% | +0.76 pp (SE 0.48) |
+| `S2 best-L 0dc6e7 (old submission)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.38) |
+| `S2 best-R d92ee6 (old allrounder)` | 86.11% | 80.92% | 96.15% | 80.55% | 86.32% | 80.55% | 89.20% | 85.61% | -0.50 pp (SE 0.37) |
 | `S2 top 1 (569730)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.37) |
 | `S2 top 2 (cc4083)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.37) |
 | `S2 top 3 (874077)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.38) |

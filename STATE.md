@@ -179,7 +179,8 @@ Plan: `reports/PHASE4_PLAN.md`. The repo is PUBLIC (user's decision); Actions sh
 - [x] Stage C: gen1 best `521380` (Marill/Delibird/Azurill) public 89.90, L 96.51; gen2 +0.04 pp -> STOP (< 0.5 pp over 2 gens).
 - [x] D1 non-Slaking best L 88.06; D2 front = `521380` (L 96.51, R 85.85; Giratina 35.2, best 36.5 within 0.5 pp); D3 turns flat (12.28).
 - [x] Stage E per-lead analysis (reports/analysis.md, Phase 4 section).
-- [~] Stage F verifier (fresh agent): 7 candidates `checkpoints/S3_final/verifier_candidates.json`, ORIGINAL vendor/sim on Actions, holdout seeds 20,000,000+ (50k per T1 variant, 2k per T2/T3 config).
+- [x] Stage F (fresh verifier): holdout 20M+ on vendor/sim (50k per T1 variant): `e96a49` L 96.51, R 86.12 -> submission/team.json = team_allrounder.json; no-Slaking fallback `85b340` (L 88.27, fails public gate) -> submission/team_no_slaking.json. reports/FINAL_v2.md.
+- [x] reports/SESSION3.md written.
 Resume: runner `setsid nohup python3 tools/jobqueue.py run --forever --poll 5 >> checkpoints/jobqueue/runner.log 2>&1 &`; jobs are resumable (Evaluator cache + Actions ingest).
 
 ## Next
