@@ -81,7 +81,38 @@ status: DONE (session 1). Report: `reports/pool.md`.
 - [ ] Stage 0 infra  - [ ] Stage 1 mechanics  - [ ] Stage 2 MAP-Elites  - [ ] Stage 3 racing  - [ ] Stage 4 surrogate  - [ ] Stage 5 fine-tune  - [ ] Stage 6 adversary  - [ ] Stage 7 analysis  - [ ] Stage 8 verify
 
 ### S2 infra
-status: not started
+status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q tests/test_infra.py`: 18 passed). Throughput re-measure on an idle box is queued (see below).
+
+**What is built**
+- `tools/resultsdb.py`: durable store `results/runs/<run>/part-*.parquet` (zstd, 200k rows per shard) plus rebuildable index `results/index.sqlite` (WAL, gitignored). Tables: `battles` (PK team_hash, variant, seed, run_class), `teams`, `team_telem`. Run class is `official` for `official_*` runs, else `search`. CLI: `rebuild | stats`.
+- `fastsim/telemetry.py`: recording-only side-channel. `recording()` context, `summarize(res, rec, th, variant, seed, run)` (one row per battle), `log_jsonl_line`, `sampled_for_log` (2% deterministic). Hooks: 2 lines in `fastsim/battle.py` (battle start, step switches) and a `select_action` wrapper plus candidate capture in `fastsim/ai_search.py`. `baseline_policy` sets `agent.tel_side='a'`, so only our pilot records ties and phantom flags. Inactive by default.
+- `tools/simapi.py`: `Evaluator(workers=4, run="S2_x", telemetry=True, db=None)`, a context manager with a persistent pool. `evaluate(tasks, full_log_teams=())` takes (team, variant, seed) and returns rows in task order. `winrates(team, variants, seeds) -> {variant: (k, n)}`. Cached rows are never rerun. Variants are official names or `file:<path>`.
+- `tools/simcount.py`: per-process shards in `checkpoints/simcount/`. `add(kind, n)`, `total`. Kinds: search, official, parity, onevone, analysis, probe, adversary. Evaluator, eval.py, onevone.py, pool_eval.py and parity.py count the battles they actually run.
+- `tools/update_readme.py`: regenerates README.md and `notebooks/plots/progress.png`. Idempotent (no timestamps). Never fails. `tools/checkpoint.sh` calls it before staging.
+- Seeds: `reports/findings.json` (10 findings from SESSION1 section 2), `reports/breakpoints.json` (MEOMEOW and DataSage baselines), `checkpoints/progress.jsonl`.
+- Telemetry storage: summary rows go to `telemetry/summary/<run>/` (gitignored, about 83 bytes per battle on disk, so 40M battles is about 3.3 GB). Per-run aggregates go to `telemetry/agg/<run>.parquet` (git-tracked). Full logs for the 2% sample go to `telemetry/logs/<run>/*.jsonl.zst` (git-tracked).
+
+**Acceptance results (output pasted in the infra report)**
+1. Index vs JSONL rescan, per run class: 91 (team, variant, class) pairs, **0 differences**. Global union differs by 20 battles: `A_eval_smoke` and `D_baselines` hold the same 20 battles (identical results) under different classes. The index keeps them once per class, as intended.
+2. Telemetry parity: `python tools/parity.py run --seeds 0:500 --workers 4 --telemetry` (job 1201050703-41c22d): **20,000 battles, 0 mismatches**, recorded to `checkpoints/parity/check_telem.jsonl` (`parity.py summary --tag telem`). RNG `getstate()` is identical with telemetry on and off. Results (full debug log included) are equal on and off for 2 teams x 4 variants x 3 seeds (in tests).
+3. Evaluator resume: re-evaluating the same tasks runs 0 battles (test). Throughput (4 workers, MEOMEOW + DataSage, public/aggressive/patient, seeds 0:3000): with telemetry 489 battles/s, without 544 battles/s. **Both measured while another agent's job held a core** (`mech_*`). In-process telemetry overhead is about 2.5% (single core, 198 vs 193 battles/s). Target 650/s: re-measure on an idle box queued as job `1201051225-cf9320` (log `checkpoints/jobqueue/logs/1201051225-cf9320.log`).
+4. Counter: `total` matches the Evaluator's ran count exactly (test). Session 1 reconstructed (lower bound): **4,335,980** (official 27,000; parity 192,440; onevone 4,108,720; analysis 6,800; probe 1,020) in `checkpoints/simcount/S1_reconstructed.json`.
+5. `tools/verify_vendor.sh` OK. `pytest -q tests/test_fastsim.py`: 29 passed. `checkpoint.sh` syntax OK and the README hook is in place. README regenerates identically.
+
+**Commands**
+- `python tools/resultsdb.py rebuild` (or `stats`)
+- `python tools/simcount.py total`
+- `python tools/simapi.py bench --seeds 0:3000 --workers 4 --dir <scratch>`: throughput probe, queue it.
+- `python tools/parity.py run --seeds 0:500 --workers 4 --telemetry`: queue it. Then `python tools/parity.py summary --tag telem`.
+- `python tools/update_readme.py`
+
+**Open issues (for the orchestrator)**
+- Move-order rows: `B_moveorder_ds` (2,700 rows) and `B_ohko_swinub_ds` (900 v1 rows) have v1 hashes (no `hv`). The index collapses reordered teams into one key (900 unique keys of 2,700 rows). The same happens in `objective.py`. Do not use these rows for move-order questions. Use `paired.py`'s order_key.
+- `checkpoint.sh` still adds `Co-Authored-By: Claude Opus 5.5`. My instructions say Haiku 5.5. I did not change it (outside my edit list). Decide the attribution line.
+- Git: `.git/rebase-merge/` exists and is empty, so `git status` reports "rebasing". `checkpoint.sh` may need `rm -r .git/rebase-merge` (orchestrator call; I did not touch git).
+- `results/*.jsonl` from S2 agents are now kept under their own run name (S2_*), so rebuild does not label them S1.
+- Counter: `mech_*` jobs write JSONL but do not call simcount, so they are not counted.
+- The `S2_bench_*` and `S2_test_*` runs are not in the repo store (they went to scratch dirs). Their battles are in the counter (`search`): 36,000 bench battles plus about 50 test battles.
 
 ### S2 mechanics
 status: PARTIAL (tasks 1-2 done, 3-6 not started; blocked on a denied collection run). Report: `reports/mechanics.md`.

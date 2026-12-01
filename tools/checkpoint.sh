@@ -22,6 +22,9 @@ if command -v gh >/dev/null 2>&1 && [ -z "${CKPT_NO_PUSH:-}" ]; then
   fi
 fi
 
+# README (counter, best teams, findings, breaking points, progress PNG). Never fails the checkpoint.
+python3 tools/update_readme.py || echo "[ckpt] README update failed (ignored)"
+
 PATHS=(results checkpoints reports STATE.md fastsim tools pool data baselines submission kaggle tests search notebooks telemetry README.md .claude .gitignore)
 EXIST=()
 for p in "${PATHS[@]}"; do [ -e "$p" ] && EXIST+=("$p"); done
