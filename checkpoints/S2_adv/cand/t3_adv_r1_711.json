@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_711",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "gastly",
+   "moves": [
+    "ominous-wind",
+    "ice-punch",
+    "sludge-bomb",
+    "astonish"
+   ]
+  },
+  {
+   "species": "seadra",
+   "moves": [
+    "waterfall",
+    "blizzard",
+    "flash-cannon",
+    "surf"
+   ]
+  },
+  {
+   "species": "gardevoir",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "charge-beam",
+    "psychic"
+   ]
+  },
+  {
+   "species": "porygon2",
+   "moves": [
+    "tri-attack",
+    "swift",
+    "ice-beam",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "froslass",
+   "moves": [
+    "blizzard",
+    "powder-snow",
+    "ominous-wind",
+    "ice-shard"
+   ]
+  },
+  {
+   "species": "gengar",
+   "moves": [
+    "poison-jab",
+    "shadow-ball",
+    "sludge-bomb",
+    "psychic"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 2.81,
+ "danger_threshold": 0.83,
+ "weak_offense_threshold": 0.46,
+ "aggression": 1.24,
+ "status_weight": 1.7,
+ "priority_weight": 1.48,
+ "endgame_closer_weight": 1.28,
+ "stall_penalty": 0.84,
+ "switch_cooldown": 3,
+ "shuffle_lead": false,
+ "lead_order": [
+  0,
+  3,
+  2,
+  4,
+  1,
+  5
+ ],
+ "closer_species": "froslass",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

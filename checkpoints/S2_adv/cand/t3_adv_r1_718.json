@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_718",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "pachirisu",
+   "moves": [
+    "thunder",
+    "cut",
+    "quick-attack",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "elekid",
+   "moves": [
+    "ice-punch",
+    "discharge",
+    "headbutt",
+    "dynamic-punch"
+   ]
+  },
+  {
+   "species": "spheal",
+   "moves": [
+    "water-gun",
+    "powder-snow",
+    "ice-beam",
+    "blizzard"
+   ]
+  },
+  {
+   "species": "honchkrow",
+   "moves": [
+    "wing-attack",
+    "dark-pulse",
+    "aerial-ace",
+    "night-slash"
+   ]
+  },
+  {
+   "species": "lombre",
+   "moves": [
+    "giga-drain",
+    "surf",
+    "seed-bomb",
+    "bubble-beam"
+   ]
+  },
+  {
+   "species": "shelgon",
+   "moves": [
+    "flamethrower",
+    "headbutt",
+    "ember",
+    "double-edge"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 2.75,
+ "danger_threshold": 0.47,
+ "weak_offense_threshold": 0.59,
+ "aggression": 0.72,
+ "status_weight": 1.47,
+ "priority_weight": 1.06,
+ "endgame_closer_weight": 1.31,
+ "stall_penalty": 0.86,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  5,
+  3,
+  1,
+  4,
+  2,
+  0
+ ],
+ "closer_species": "honchkrow",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
