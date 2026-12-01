@@ -1,0 +1,86 @@
+{
+  "variant": "t3_cyn_public_a",
+  "archetype": "cyn_public",
+  "description": "Cynthia's public team (Spiritomb/Roserade/Gastrodon/Lucario/Milotic/Garchomp)",
+  "team": [
+    {
+      "species": "spiritomb",
+      "moves": [
+        "dark-pulse",
+        "shadow-ball",
+        "silver-wind",
+        "psychic"
+      ]
+    },
+    {
+      "species": "roserade",
+      "moves": [
+        "sludge-bomb",
+        "energy-ball",
+        "shadow-ball",
+        "extrasensory"
+      ]
+    },
+    {
+      "species": "gastrodon",
+      "moves": [
+        "earthquake",
+        "surf",
+        "ice-beam",
+        "sludge-bomb"
+      ]
+    },
+    {
+      "species": "lucario",
+      "moves": [
+        "aura-sphere",
+        "dragon-pulse",
+        "flash-cannon",
+        "extreme-speed"
+      ]
+    },
+    {
+      "species": "milotic",
+      "moves": [
+        "hydro-pump",
+        "surf",
+        "ice-beam",
+        "dragon-pulse"
+      ]
+    },
+    {
+      "species": "garchomp",
+      "moves": [
+        "earthquake",
+        "dragon-claw",
+        "stone-edge",
+        "brick-break"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 1,
+  "style": "defensive",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 4.11,
+  "danger_threshold": 0.84,
+  "weak_offense_threshold": 0.24,
+  "aggression": 1.41,
+  "status_weight": 1.46,
+  "priority_weight": 1.68,
+  "endgame_closer_weight": 1.48,
+  "stall_penalty": 0.57,
+  "switch_cooldown": 2,
+  "closer_species": "garchomp",
+  "lead_order": [
+    4,
+    3,
+    2,
+    0,
+    1,
+    5
+  ]
+}

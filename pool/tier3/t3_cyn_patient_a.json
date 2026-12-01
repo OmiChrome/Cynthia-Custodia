@@ -1,0 +1,86 @@
+{
+  "variant": "t3_cyn_patient_a",
+  "archetype": "cyn_patient",
+  "description": "The private 'patient' team (Gliscor/Skarmory/Vaporeon/Umbreon/Forretress/Hippowdon)",
+  "team": [
+    {
+      "species": "gliscor",
+      "moves": [
+        "earthquake",
+        "stone-edge",
+        "x-scissor",
+        "aerial-ace"
+      ]
+    },
+    {
+      "species": "skarmory",
+      "moves": [
+        "brave-bird",
+        "steel-wing",
+        "rock-slide",
+        "x-scissor"
+      ]
+    },
+    {
+      "species": "vaporeon",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "shadow-ball",
+        "signal-beam"
+      ]
+    },
+    {
+      "species": "umbreon",
+      "moves": [
+        "dark-pulse",
+        "shadow-ball",
+        "iron-tail",
+        "headbutt"
+      ]
+    },
+    {
+      "species": "forretress",
+      "moves": [
+        "earthquake",
+        "signal-beam",
+        "rock-slide",
+        "flash-cannon"
+      ]
+    },
+    {
+      "species": "hippowdon",
+      "moves": [
+        "earthquake",
+        "stone-edge",
+        "crunch",
+        "iron-head"
+      ]
+    }
+  ],
+  "shuffle_lead": true,
+  "level": 6,
+  "style": "defensive",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 3.11,
+  "danger_threshold": 0.63,
+  "weak_offense_threshold": 0.33,
+  "aggression": 1.56,
+  "status_weight": 1.21,
+  "priority_weight": 1.18,
+  "endgame_closer_weight": 1.29,
+  "stall_penalty": 0.64,
+  "switch_cooldown": 6,
+  "closer_species": "gliscor",
+  "lead_order": [
+    0,
+    4,
+    3,
+    5,
+    2,
+    1
+  ]
+}

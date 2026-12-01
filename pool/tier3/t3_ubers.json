@@ -1,0 +1,86 @@
+{
+  "variant": "t3_ubers",
+  "archetype": "ubers",
+  "description": "Uber legendaries: Dialga/Palkia/Darkrai/Mewtwo/Groudon/Rayquaza",
+  "team": [
+    {
+      "species": "dialga",
+      "moves": [
+        "dragon-pulse",
+        "flash-cannon",
+        "fire-blast",
+        "thunderbolt"
+      ]
+    },
+    {
+      "species": "palkia",
+      "moves": [
+        "spacial-rend",
+        "hydro-pump",
+        "thunderbolt",
+        "fire-blast"
+      ]
+    },
+    {
+      "species": "darkrai",
+      "moves": [
+        "dark-pulse",
+        "ice-beam",
+        "thunderbolt",
+        "focus-blast"
+      ]
+    },
+    {
+      "species": "mewtwo",
+      "moves": [
+        "psychic",
+        "aura-sphere",
+        "ice-beam",
+        "fire-blast"
+      ]
+    },
+    {
+      "species": "groudon",
+      "moves": [
+        "earthquake",
+        "stone-edge",
+        "fire-punch",
+        "dragon-claw"
+      ]
+    },
+    {
+      "species": "rayquaza",
+      "moves": [
+        "extreme-speed",
+        "dragon-claw",
+        "earthquake",
+        "fire-blast"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 6,
+  "style": "aggressive",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 1.93,
+  "danger_threshold": 0.64,
+  "weak_offense_threshold": 0.48,
+  "aggression": 1.75,
+  "status_weight": 0.73,
+  "priority_weight": 1.01,
+  "endgame_closer_weight": 1.57,
+  "stall_penalty": 0.68,
+  "switch_cooldown": 5,
+  "closer_species": "rayquaza",
+  "lead_order": [
+    2,
+    5,
+    4,
+    0,
+    1,
+    3
+  ]
+}

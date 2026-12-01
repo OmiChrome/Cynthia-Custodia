@@ -1,0 +1,78 @@
+# STATE.md: single source of truth
+
+Last update: 2026-11-30 (session 1, orchestrator)
+
+## Session 1 scope
+Phases 0, 1 and 2 only. **No Phase 3 (team search) until the user reviews `reports/SESSION1.md`.**
+
+## Provenance
+| Item | SHA256 |
+|---|---|
+| Upload `Cynthia_X_Custodia.zip.zst` | `6812dc4e5119890e6e77d94fbf137f915dbc1772b3ff93da05a600083959ddf2` |
+| `CynthiaXCustodia.zip` (decompressed, extracted to `vendor/sim/`) | `174d4596c7f96a5293733397bc8ad329e95683642a032ee57b365ddd47df5562` |
+| Upload `cynthia_data.zip` (newer data, in `data/cynthia_data_v2/`) | `7f712d1feda67af17113281c447dfb7076a5590a4d2de005b25d18414781eb9e` |
+
+- `vendor/sim/` holds 35,578 files, committed with `git add -f` because its own `.gitignore` would hide `variants_private/` etc. Per-file hashes are in `vendor/SIM_MANIFEST.sha256`. Run `tools/verify_vendor.sh` to check that it is unchanged.
+- `data/cynthia_data_v2/` differs from `vendor/sim/cynthia_data/` only in `learnsets.csv` and `DATA_NOTES.md`. v2 is pre-filtered to supported moves: it drops 19,450 rows, **all of them unsupported moves (verified)**, so team legality is unchanged.
+- Baselines: `baselines/meomeow.json` (shiroanon/meomeow @ 17f0e67), `baselines/datasage.json` (DataSage-Parth/cynthia-gauntlet @ 1614264), `baselines/example_best_team.json`.
+
+## How to run (ground truth)
+```python
+import sys; sys.path.insert(0, "vendor/sim")
+from engine.runner import run_battle
+r = run_battle(team, seed=s, variant="public")   # NEVER pass policy=
+```
+
+## Corrections to CLAUDE.md (trust the code)
+- `variants_private/aggressive.json` and `patient.json` have **no `level`, `search_depth` or `node_budget`**, so `CynthiaBot` uses the defaults `level=1`, `search_depth=0`, `node_budget=500` (not level 6). `style="aggressive"` **never tactically switches** (`cynthia.py`: `self.style != "aggressive"`). Both have `shuffle_lead=false`.
+- The rulebook in the zip says 100 battles (34/33/33) per final evaluation. The brief's 1000×3 is our measurement protocol; the score is the same expectation (mean win rate).
+- The repo `OmiChrome/Cynthia-Custodia` was **public** at session start. The proxy refuses settings writes, so the user was asked to make it private. `tools/checkpoint.sh` refuses to push while it is public.
+
+## Infra
+- Local machine: 4 cores, 15 GB RAM, CPython 3.13. No PyPy installed.
+- Stock sim speed (CPython 3.13, 1 core): 0.05–0.10 s/battle (MEOMEOW/DataSage, 20 seeds × 3 variants).
+- Kaggle CLI is authenticated (user `omichrome`) through `KAGGLE_API_TOKEN`. Colab CLI is present.
+- **`engine.data.load_all()` reads `cynthia_data` relative to the CWD**: chdir to `vendor/sim` (or pass an absolute `data_dir`) before running battles.
+- Kaggle: `kaggle/pack.sh` uploads code to the PRIVATE dataset `omichrome/cynthia-code`; `kaggle/launch.sh <slug> none|TpuV5E8 "<cmd>"` runs a job; fetch with `kaggle kernels output omichrome/<slug> -p <dir>`.
+- Kaggle CPU kernel (probe 2026-11-30): 4 vCPU = 2 physical cores (HT), 31 GB RAM, Xeon 2.20GHz, py3.13. Stock vendor sim (MEOMEOW, T1 mix): 6.1 battles/s on 1 worker, **11.9/s on 4 workers (~43k/h)** vs 45/s (~160k/h) on this 4-core box. A Kaggle CPU session ≈ 1/4 of local throughput.
+- Kaggle CPU + fastsim: 96 battles/s (1 worker), 225/s (4 workers) ≈ 810k/h per session. This box + fastsim (idle): 179/s per core, **751/s on 4 workers ≈ 2.7M/h**.
+- Kaggle TPU v5e-8 probe (`omichrome/probe-tpu`): still QUEUED after 5+ h; no data, 0 TPU hours used.
+- 2026-11-30: results/*.jsonl re-keyed to order-sensitive team_hash v2 (`tools/migrate_hash.py`, rows carry "hv":2). J recomputed on v2: identical to D's v1 numbers.
+- Checkpointing: `tools/checkpoint.sh "msg"` (flock-serialized, pull --rebase --autostash, 4 push retries, privacy guard).
+
+## Workstreams (each agent edits ONLY its own section below)
+
+### A. Speed & parity
+status: DONE. **fastsim parity: PASS (FULL, N=84,500 = seeds 0-1999 x 5 teams x 8 official + 0-299 x 3 synthetic, 0 mismatches; orchestrator spot-check 720 more, 0 mismatches)**. Earlier prelim: (N=11,000 = seeds 0-199 x 5 teams x (8 official + 3 synthetic dict/path configs), 0 mismatches on the full debug log + all result fields)**. Also PASS under PyPy 3.11 (vendor AND fastsim vs the CPython reference, 11,000, 0 mismatches). Full gate finished 2026-12-01 (`checkpoints/parity_full.log`, `python tools/parity.py summary`).
+- Use: `from fastsim.runner import run_battle` (same API as vendor; `variant` may also be a JSON path or a dict), `run_battle_teams(team_a, team_b, seed, variant_cfg)` for unvalidated 1v1/2v2. Docs: `fastsim/README.md`. Works from any CWD.
+- Speed: 13.8x vs stock on CPython (7.3 vs 101 ms/battle on a loaded box; about 490k battles/h/core). PyPy: stock 2x faster, fastsim slower -> use CPython+fastsim. Report: `reports/parity.md`.
+- Eval CLI: `tools/eval.py --team X.json --variants tier1 --n 1000 --seed-start S --workers 2 --out results/<agent>_<run>.jsonl` (resumable via common.done_keys, CRN, Wilson CI; `file:path.json` variants; `--engine vendor` for ground truth).
+- Tests: `pytest tests/test_fastsim.py`. Memo keys never involve move lists (move-slot order preserved).
+
+### B. Exploit auditor
+status: DONE (vendor/sim, seeds 0-299) -> reports/exploits.md, scripts tools/exploits/, results/B_*.jsonl
+- Pilot is HP-blind (Cynthia mons = 100-HP dummies): picks argmax min(E,100), ties -> lowest move slot. Move order matters (Slaking slots reversed in DS: -3.3 pp mean, -10.7 pp patient, z=-4.9).
+- Phantom-KO bug (missing current_hp -> 0): the pilot DOES tactically switch (no cooldown) and skips non-KO priority when doomed. What-if no-switch: MEO patient 75%->38%, DS patient 77%->83% => bench/pivot design is a big lever.
+- No secondary effects exist (no status/stages/flinch); 201 supported moves, 0 status moves. E-Speed is +2 (data), Feint = 50BP +2. Patient Cynthia's switching costs DS 13 pp (z=+4.0); public switching ~ns.
+- CAUTION for A/E: common.team_hash ignores move order inside a mon -> caches must also key on exact order (paired.py uses order_key).
+
+### C. Candidates & 1v1 matchups
+status: DONE (session 1). Report: `reports/candidates.md`.
+- `data/candidates.json`: 458 legal species (validator rules), 15 cannot field 4 legal moves (Magikarp, Ditto, Unown, Wobbuffet, Smeargle, ...). **83 kept species / 292 sets** (2-5 per species, stored in PILOT ORDER: keep the move order). 360 pruned, each with its best set and the species that covers it. Pruning = epsilon-frontier on a deterministic expected-duel model (Spearman 0.87 vs the real 1v1), then every pruned species was re-checked in real 1v1 and 9 were rescued (`tools/candidates.py:RESCUED`).
+- `data/matchups_1v1.parquet` (+ `.csv.gz`, `data/matchups_1v1_setsummary.csv`): fastsim N=200 per cell, seeds 300000-300199 (CRN), 292 sets x 43 opponent mons (public, aggressive, patient, Giratina, and the Tier-2 public-team variants) + 369 pruned-validation sets x 19. There is also a vendor N=40 ground-truth block for the first 257 sets (`engine == "vendor"`). 1v1 fastsim vs vendor parity: 150 cells x 40, 0 mismatches.
+- Tools: `tools/onevone.py` (1v1 on vendor or fast), `tools/matchups.py run|build|report` (resumable, `--shard i/k`, `--workers`, `--source pruned`). Live cells go to `checkpoints/C_1v1_live/` and are merged into `checkpoints/C_1v1/` when a run ends.
+- Top 1v1 (Tier-1 mean P(win), best set): Slaking(13) 0.99, Garchomp(11) 0.88, Swampert(10) 0.82, Milotic(10) 0.79, Gliscor(9) 0.77, Hippowdon(9) 0.76, Snorlax(10) 0.75 (public 0.87), Lickilicky(9) 0.71, Gyarados(10) public 0.84. Hardest: Giratina (best 0.62, Slaking only), then Metagross, Garchomp, Milotic, Electivire.
+- Engine facts used: there are no status moves or secondary effects; the pilot uses a 100-HP opponent model where the lowest index wins among saturated moves (move order matters); the pilot switches voluntarily; Feint and Extreme Speed are +2; in 1v1, Tier-2 variants equal public except vs Lucario.
+
+### D. Opponent pool & objective
+status: DONE (session 1). Report: `reports/pool.md`.
+- `tools/custom_variant.py`: `run_battle_cfg(team, seed, cfg_path_or_dict)` = copy of runner.run_battle with `CynthiaBot(config_path=...)`. Selftest vs `run_battle`, 8 official variants x 50 seeds x 2 teams: **800/800 identical** (winner, turns, end_reason, full-log hash).
+- `pool/`: tier1 (3) + tier2 (5) official copies, tier3 = 30 synthetic configs from 18 archetypes (`tools/pool_build.py`, sampler seed 20261130, deterministic). `pool/manifest.json` (result_variant: official name or `file:t3_*`), `pool/README.md`.
+- `tools/pool_eval.py` (resumable, `--engine vendor|fast`, `--skip-scope all|out`, `--hash-v1`), `tools/objective.py` (J, tier means, CVaR25, bootstrap CIs; `--glob 'D_*.jsonl' --seeds ...` for clean numbers; `--v1`), `tools/pool_report.py`.
+- Baselines (`results/D_baselines.jsonl`, **v1 hashes, awaiting tools/migrate_hash.py**). T1 seeds 50000-50999, T2/T3 50000-50299:
+  MEOMEOW T1 69.2 [67.9,70.5] (33.3/100/74.3), T2 28.9, T3 mean 34.3, CVaR25 4.1, **J 53.4**;
+  DataSage T1 66.3 [64.6,67.9] (54.8/71.0/73.0), T2 47.8, T3 mean 40.9, CVaR25 1.2, **J 53.7**.
+- Findings: CVaR25 floors near 0 (ubers, ubers_d1, dpp_ou_bulky = 0% for both) -> consider a separate stretch bucket; Cynthia fixed leads swing the same team 6%..39% (MEOMEOW) / 64%..93% (DataSage); level/switch_threshold/time_budget_ms are inert; policy boss mode = 30% of seeds.
+- Next: adversarial `t3_adv_*` configs once Phase 3 has a best team.
+## Next
+Session 1 (Phases 0–2) is DONE: see `reports/SESSION1.md`. Full parity PASS (84,500 battles, 0 mismatches). **STOPPED for user review before Phase 3.**

@@ -1,0 +1,36 @@
+{
+  "variant": "aggressive",
+  "team": [
+    {
+      "species": "salamence",
+      "moves": ["earthquake", "stone-edge", "flamethrower", "dragon-claw"]
+    },
+    {
+      "species": "infernape",
+      "moves": ["flare-blitz", "brick-break", "earthquake", "stone-edge"]
+    },
+    {
+      "species": "electivire",
+      "moves": ["thunderbolt", "earthquake", "flamethrower", "ice-punch"]
+    },
+    {
+      "species": "tyranitar",
+      "moves": ["stone-edge", "earthquake", "crunch", "fire-blast"]
+    },
+    {
+      "species": "metagross",
+      "moves": ["meteor-mash", "earthquake", "psychic", "shadow-ball"]
+    },
+    {
+      "species": "gengar",
+      "moves": ["shadow-ball", "sludge-bomb", "thunderbolt", "focus-blast"]
+    }
+  ],
+  "lead_order": [0, 1, 2, 3, 4, 5],
+  "shuffle_lead": false,
+  "switch_threshold": 2.0,
+  "switch_cooldown": 3,
+  "danger_threshold": 0.6,
+  "weak_offense_threshold": 0.4,
+  "style": "aggressive"
+}

@@ -1,0 +1,468 @@
+move_id,identifier,name,introduced_gen,type,category,power,accuracy,pp,priority,target,effect_category,ailment,ailment_chance,flinch_chance,stat_changes,stat_chance,min_hits,max_hits,drain,healing,crit_rate,needs_special_handling,learnable_in_gen4
+1,pound,Pound,1,normal,physical,40.0,100.0,35.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+2,karate-chop,Karate Chop,1,fighting,physical,50.0,100.0,25.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+3,double-slap,Double Slap,1,normal,physical,15.0,85.0,10.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+4,comet-punch,Comet Punch,1,normal,physical,18.0,85.0,15.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+5,mega-punch,Mega Punch,1,normal,physical,80.0,85.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+6,pay-day,Pay Day,1,normal,physical,40.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+7,fire-punch,Fire Punch,1,fire,physical,75.0,100.0,15.0,0,selected-pokemon,damage-ailment,burn,10,0,,0,,,0,0,0,0,1
+8,ice-punch,Ice Punch,1,ice,physical,75.0,100.0,15.0,0,selected-pokemon,damage-ailment,freeze,10,0,,0,,,0,0,0,0,1
+9,thunder-punch,Thunder Punch,1,electric,physical,75.0,100.0,15.0,0,selected-pokemon,damage-ailment,paralysis,10,0,,0,,,0,0,0,0,1
+10,scratch,Scratch,1,normal,physical,40.0,100.0,35.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+11,vice-grip,Vise Grip,1,normal,physical,55.0,100.0,30.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+12,guillotine,Guillotine,1,normal,physical,,30.0,5.0,0,selected-pokemon,ohko,,0,0,,0,,,0,0,0,1,1
+13,razor-wind,Razor Wind,1,normal,special,80.0,100.0,10.0,0,all-opponents,damage,,0,0,,0,,,0,0,1,0,1
+14,swords-dance,Swords Dance,1,normal,status,,,30.0,0,user,net-good-stats,,0,0,attack:+2,0,,,0,0,0,0,1
+15,cut,Cut,1,normal,physical,50.0,95.0,30.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+16,gust,Gust,1,flying,special,40.0,100.0,35.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+17,wing-attack,Wing Attack,1,flying,physical,60.0,100.0,35.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+18,whirlwind,Whirlwind,1,normal,status,,100.0,20.0,-6,selected-pokemon,force-switch,,0,0,,0,,,0,0,0,0,1
+19,fly,Fly,1,flying,physical,90.0,95.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+20,bind,Bind,1,normal,physical,15.0,75.0,20.0,0,selected-pokemon,damage-ailment,trap,100,0,,0,,,0,0,0,0,1
+21,slam,Slam,1,normal,physical,80.0,75.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+22,vine-whip,Vine Whip,1,grass,physical,35.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+23,stomp,Stomp,1,normal,physical,65.0,100.0,20.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+24,double-kick,Double Kick,1,fighting,physical,30.0,100.0,30.0,0,selected-pokemon,damage,,0,0,,0,2.0,2.0,0,0,0,0,1
+25,mega-kick,Mega Kick,1,normal,physical,120.0,75.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+26,jump-kick,Jump Kick,1,fighting,physical,85.0,95.0,25.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+27,rolling-kick,Rolling Kick,1,fighting,physical,60.0,85.0,15.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+28,sand-attack,Sand Attack,1,ground,status,,100.0,15.0,0,selected-pokemon,net-good-stats,,0,0,accuracy:-1,0,,,0,0,0,0,1
+29,headbutt,Headbutt,1,normal,physical,70.0,100.0,15.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+30,horn-attack,Horn Attack,1,normal,physical,65.0,100.0,25.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+31,fury-attack,Fury Attack,1,normal,physical,15.0,85.0,20.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+32,horn-drill,Horn Drill,1,normal,physical,,30.0,5.0,0,selected-pokemon,ohko,,0,0,,0,,,0,0,0,1,1
+33,tackle,Tackle,1,normal,physical,35.0,95.0,35.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+34,body-slam,Body Slam,1,normal,physical,85.0,100.0,15.0,0,selected-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+35,wrap,Wrap,1,normal,physical,15.0,85.0,20.0,0,selected-pokemon,damage-ailment,trap,100,0,,0,,,0,0,0,0,1
+36,take-down,Take Down,1,normal,physical,90.0,85.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,-25,0,0,0,1
+37,thrash,Thrash,1,normal,physical,90.0,100.0,20.0,0,random-opponent,damage,,0,0,,0,,,0,0,0,0,1
+38,double-edge,Double-Edge,1,normal,physical,120.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,-33,0,0,0,1
+39,tail-whip,Tail Whip,1,normal,status,,100.0,30.0,0,all-opponents,net-good-stats,,0,0,defense:-1,0,,,0,0,0,0,1
+40,poison-sting,Poison Sting,1,poison,physical,15.0,100.0,35.0,0,selected-pokemon,damage-ailment,poison,30,0,,0,,,0,0,0,0,1
+41,twineedle,Twineedle,1,bug,physical,25.0,100.0,20.0,0,selected-pokemon,damage-ailment,poison,20,0,,0,2.0,2.0,0,0,0,0,1
+42,pin-missile,Pin Missile,1,bug,physical,14.0,85.0,20.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+43,leer,Leer,1,normal,status,,100.0,30.0,0,all-opponents,net-good-stats,,0,0,defense:-1,100,,,0,0,0,0,1
+44,bite,Bite,1,dark,physical,60.0,100.0,25.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+45,growl,Growl,1,normal,status,,100.0,40.0,0,all-opponents,net-good-stats,,0,0,attack:-1,0,,,0,0,0,0,1
+46,roar,Roar,1,normal,status,,100.0,20.0,-6,selected-pokemon,force-switch,,0,0,,0,,,0,0,0,0,1
+47,sing,Sing,1,normal,status,,55.0,15.0,0,selected-pokemon,ailment,sleep,0,0,,0,,,0,0,0,0,1
+48,supersonic,Supersonic,1,normal,status,,55.0,20.0,0,selected-pokemon,ailment,confusion,0,0,,0,,,0,0,0,0,1
+49,sonic-boom,Sonic Boom,1,normal,special,,90.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+50,disable,Disable,1,normal,status,,80.0,20.0,0,selected-pokemon,unique,disable,0,0,,0,,,0,0,0,0,1
+51,acid,Acid,1,poison,special,40.0,100.0,30.0,0,all-opponents,damage-lower,,0,0,sp_def:-1,10,,,0,0,0,0,1
+52,ember,Ember,1,fire,special,40.0,100.0,25.0,0,selected-pokemon,damage-ailment,burn,10,0,,0,,,0,0,0,0,1
+53,flamethrower,Flamethrower,1,fire,special,95.0,100.0,15.0,0,selected-pokemon,damage-ailment,burn,10,0,,0,,,0,0,0,0,1
+54,mist,Mist,1,ice,status,,,30.0,0,users-field,field-effect,,0,0,,0,,,0,0,0,0,1
+55,water-gun,Water Gun,1,water,special,40.0,100.0,25.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+56,hydro-pump,Hydro Pump,1,water,special,120.0,80.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+57,surf,Surf,1,water,special,95.0,100.0,15.0,0,all-other-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+58,ice-beam,Ice Beam,1,ice,special,95.0,100.0,10.0,0,selected-pokemon,damage-ailment,freeze,10,0,,0,,,0,0,0,0,1
+59,blizzard,Blizzard,1,ice,special,120.0,70.0,5.0,0,all-opponents,damage-ailment,freeze,10,0,,0,,,0,0,0,0,1
+60,psybeam,Psybeam,1,psychic,special,65.0,100.0,20.0,0,selected-pokemon,damage-ailment,confusion,10,0,,0,,,0,0,0,0,1
+61,bubble-beam,Bubble Beam,1,water,special,65.0,100.0,20.0,0,selected-pokemon,damage-lower,,0,0,speed:-1,10,,,0,0,0,0,1
+62,aurora-beam,Aurora Beam,1,ice,special,65.0,100.0,20.0,0,selected-pokemon,damage-lower,,0,0,attack:-1,10,,,0,0,0,0,1
+63,hyper-beam,Hyper Beam,1,normal,special,150.0,90.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+64,peck,Peck,1,flying,physical,35.0,100.0,35.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+65,drill-peck,Drill Peck,1,flying,physical,80.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+66,submission,Submission,1,fighting,physical,80.0,80.0,25.0,0,selected-pokemon,damage,,0,0,,0,,,-25,0,0,0,1
+67,low-kick,Low Kick,1,fighting,physical,,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+68,counter,Counter,1,fighting,physical,,100.0,20.0,-5,specific-move,damage,,0,0,,0,,,0,0,0,1,1
+69,seismic-toss,Seismic Toss,1,fighting,physical,,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+70,strength,Strength,1,normal,physical,80.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+71,absorb,Absorb,1,grass,special,20.0,100.0,25.0,0,selected-pokemon,damage-heal,,0,0,,0,,,50,0,0,0,1
+72,mega-drain,Mega Drain,1,grass,special,40.0,100.0,15.0,0,selected-pokemon,damage-heal,,0,0,,0,,,50,0,0,0,1
+73,leech-seed,Leech Seed,1,grass,status,,90.0,10.0,0,selected-pokemon,ailment,leech-seed,0,0,,0,,,0,0,0,0,1
+74,growth,Growth,1,normal,status,,,40.0,0,user,net-good-stats,,0,0,attack:+1;sp_atk:+1,0,,,0,0,0,0,1
+75,razor-leaf,Razor Leaf,1,grass,physical,55.0,95.0,25.0,0,all-opponents,damage,,0,0,,0,,,0,0,1,0,1
+76,solar-beam,Solar Beam,1,grass,special,120.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+77,poison-powder,Poison Powder,1,poison,status,,75.0,35.0,0,selected-pokemon,ailment,poison,0,0,,0,,,0,0,0,0,1
+78,stun-spore,Stun Spore,1,grass,status,,75.0,30.0,0,selected-pokemon,ailment,paralysis,0,0,,0,,,0,0,0,0,1
+79,sleep-powder,Sleep Powder,1,grass,status,,75.0,15.0,0,selected-pokemon,ailment,sleep,0,0,,0,,,0,0,0,0,1
+80,petal-dance,Petal Dance,1,grass,special,90.0,100.0,20.0,0,random-opponent,damage,,0,0,,0,,,0,0,0,0,1
+81,string-shot,String Shot,1,bug,status,,95.0,40.0,0,all-opponents,net-good-stats,,0,0,speed:-2,0,,,0,0,0,0,1
+82,dragon-rage,Dragon Rage,1,dragon,special,,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+83,fire-spin,Fire Spin,1,fire,special,15.0,70.0,15.0,0,selected-pokemon,damage-ailment,trap,100,0,,0,,,0,0,0,0,1
+84,thunder-shock,Thunder Shock,1,electric,special,40.0,100.0,30.0,0,selected-pokemon,damage-ailment,paralysis,10,0,,0,,,0,0,0,0,1
+85,thunderbolt,Thunderbolt,1,electric,special,95.0,100.0,15.0,0,selected-pokemon,damage-ailment,paralysis,10,0,,0,,,0,0,0,0,1
+86,thunder-wave,Thunder Wave,1,electric,status,,100.0,20.0,0,selected-pokemon,ailment,paralysis,0,0,,0,,,0,0,0,0,1
+87,thunder,Thunder,1,electric,special,120.0,70.0,10.0,0,selected-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+88,rock-throw,Rock Throw,1,rock,physical,50.0,90.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+89,earthquake,Earthquake,1,ground,physical,100.0,100.0,10.0,0,all-other-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+90,fissure,Fissure,1,ground,physical,,30.0,5.0,0,selected-pokemon,ohko,,0,0,,0,,,0,0,0,1,1
+91,dig,Dig,1,ground,physical,80.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+92,toxic,Toxic,1,poison,status,,85.0,10.0,0,selected-pokemon,ailment,poison,0,0,,0,,,0,0,0,0,1
+93,confusion,Confusion,1,psychic,special,50.0,100.0,25.0,0,selected-pokemon,damage-ailment,confusion,10,0,,0,,,0,0,0,0,1
+94,psychic,Psychic,1,psychic,special,90.0,100.0,10.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,10,,,0,0,0,0,1
+95,hypnosis,Hypnosis,1,psychic,status,,60.0,20.0,0,selected-pokemon,ailment,sleep,0,0,,0,,,0,0,0,0,1
+96,meditate,Meditate,1,psychic,status,,,40.0,0,user,net-good-stats,,0,0,attack:+1,0,,,0,0,0,0,1
+97,agility,Agility,1,psychic,status,,,30.0,0,user,net-good-stats,,0,0,speed:+2,0,,,0,0,0,0,1
+98,quick-attack,Quick Attack,1,normal,physical,40.0,100.0,30.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+99,rage,Rage,1,normal,physical,20.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+100,teleport,Teleport,1,psychic,status,,,20.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+101,night-shade,Night Shade,1,ghost,special,,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+102,mimic,Mimic,1,normal,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+103,screech,Screech,1,normal,status,,85.0,40.0,0,selected-pokemon,net-good-stats,,0,0,defense:-2,0,,,0,0,0,0,1
+104,double-team,Double Team,1,normal,status,,,15.0,0,user,net-good-stats,,0,0,evasion:+1,0,,,0,0,0,0,1
+105,recover,Recover,1,normal,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+106,harden,Harden,1,normal,status,,,30.0,0,user,net-good-stats,,0,0,defense:+1,0,,,0,0,0,0,1
+107,minimize,Minimize,1,normal,status,,,20.0,0,user,net-good-stats,,0,0,evasion:+2,0,,,0,0,0,0,1
+108,smokescreen,Smokescreen,1,normal,status,,100.0,20.0,0,selected-pokemon,net-good-stats,,0,0,accuracy:-1,0,,,0,0,0,0,1
+109,confuse-ray,Confuse Ray,1,ghost,status,,100.0,10.0,0,selected-pokemon,ailment,confusion,0,0,,0,,,0,0,0,0,1
+110,withdraw,Withdraw,1,water,status,,,40.0,0,user,net-good-stats,,0,0,defense:+1,0,,,0,0,0,0,1
+111,defense-curl,Defense Curl,1,normal,status,,,40.0,0,user,net-good-stats,,0,0,defense:+1,0,,,0,0,0,0,1
+112,barrier,Barrier,1,psychic,status,,,30.0,0,user,net-good-stats,,0,0,defense:+2,0,,,0,0,0,0,1
+113,light-screen,Light Screen,1,psychic,status,,,30.0,0,users-field,field-effect,,0,0,,0,,,0,0,0,0,1
+114,haze,Haze,1,ice,status,,,30.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+115,reflect,Reflect,1,psychic,status,,,20.0,0,users-field,field-effect,,0,0,,0,,,0,0,0,0,1
+116,focus-energy,Focus Energy,1,normal,status,,,30.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+117,bide,Bide,1,normal,physical,,,10.0,1,user,damage,,0,0,,0,,,0,0,0,1,1
+118,metronome,Metronome,1,normal,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+119,mirror-move,Mirror Move,1,flying,status,,,20.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+120,self-destruct,Self-Destruct,1,normal,physical,200.0,100.0,5.0,0,all-other-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+121,egg-bomb,Egg Bomb,1,normal,physical,100.0,75.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+122,lick,Lick,1,ghost,physical,20.0,100.0,30.0,0,selected-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+123,smog,Smog,1,poison,special,20.0,70.0,20.0,0,selected-pokemon,damage-ailment,poison,40,0,,0,,,0,0,0,0,1
+124,sludge,Sludge,1,poison,special,65.0,100.0,20.0,0,selected-pokemon,damage-ailment,poison,30,0,,0,,,0,0,0,0,1
+125,bone-club,Bone Club,1,ground,physical,65.0,85.0,20.0,0,selected-pokemon,damage,,0,10,,0,,,0,0,0,0,1
+126,fire-blast,Fire Blast,1,fire,special,120.0,85.0,5.0,0,selected-pokemon,damage-ailment,burn,10,0,,0,,,0,0,0,0,1
+127,waterfall,Waterfall,1,water,physical,80.0,100.0,15.0,0,selected-pokemon,damage,,0,20,,0,,,0,0,0,0,1
+128,clamp,Clamp,1,water,physical,35.0,75.0,10.0,0,selected-pokemon,damage-ailment,trap,100,0,,0,,,0,0,0,0,1
+129,swift,Swift,1,normal,special,60.0,,20.0,0,all-opponents,damage,,0,0,,0,,,0,0,0,0,1
+130,skull-bash,Skull Bash,1,normal,physical,100.0,100.0,15.0,0,selected-pokemon,damage,,100,0,,0,,,0,0,0,0,1
+131,spike-cannon,Spike Cannon,1,normal,physical,20.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+132,constrict,Constrict,1,normal,physical,10.0,100.0,35.0,0,selected-pokemon,damage-lower,,0,0,speed:-1,10,,,0,0,0,0,1
+133,amnesia,Amnesia,1,psychic,status,,,20.0,0,user,net-good-stats,,0,0,sp_def:+2,0,,,0,0,0,0,1
+134,kinesis,Kinesis,1,psychic,status,,80.0,15.0,0,selected-pokemon,net-good-stats,,0,0,accuracy:-1,0,,,0,0,0,0,1
+135,soft-boiled,Soft-Boiled,1,normal,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+136,high-jump-kick,High Jump Kick,1,fighting,physical,100.0,90.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+137,glare,Glare,1,normal,status,,75.0,30.0,0,selected-pokemon,ailment,paralysis,0,0,,0,,,0,0,0,0,1
+138,dream-eater,Dream Eater,1,psychic,special,100.0,100.0,15.0,0,selected-pokemon,damage-heal,,0,0,,0,,,50,0,0,0,1
+139,poison-gas,Poison Gas,1,poison,status,,55.0,40.0,0,all-opponents,ailment,poison,0,0,,0,,,0,0,0,0,1
+140,barrage,Barrage,1,normal,physical,15.0,85.0,20.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+141,leech-life,Leech Life,1,bug,physical,20.0,100.0,15.0,0,selected-pokemon,damage-heal,,0,0,,0,,,50,0,0,0,1
+142,lovely-kiss,Lovely Kiss,1,normal,status,,75.0,10.0,0,selected-pokemon,ailment,sleep,0,0,,0,,,0,0,0,0,1
+143,sky-attack,Sky Attack,1,flying,physical,140.0,90.0,5.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,1,0,1
+144,transform,Transform,1,normal,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+145,bubble,Bubble,1,water,special,20.0,100.0,30.0,0,all-opponents,damage-lower,,0,0,speed:-1,10,,,0,0,0,0,1
+146,dizzy-punch,Dizzy Punch,1,normal,physical,70.0,100.0,10.0,0,selected-pokemon,damage-ailment,confusion,20,0,,0,,,0,0,0,0,1
+147,spore,Spore,1,grass,status,,100.0,15.0,0,selected-pokemon,ailment,sleep,0,0,,0,,,0,0,0,0,1
+148,flash,Flash,1,normal,status,,100.0,20.0,0,selected-pokemon,net-good-stats,,0,0,accuracy:-1,0,,,0,0,0,0,1
+149,psywave,Psywave,1,psychic,special,,80.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+150,splash,Splash,1,normal,status,,,40.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+151,acid-armor,Acid Armor,1,poison,status,,,40.0,0,user,net-good-stats,,0,0,defense:+2,0,,,0,0,0,0,1
+152,crabhammer,Crabhammer,1,water,physical,90.0,85.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+153,explosion,Explosion,1,normal,physical,250.0,100.0,5.0,0,all-other-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+154,fury-swipes,Fury Swipes,1,normal,physical,18.0,80.0,15.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+155,bonemerang,Bonemerang,1,ground,physical,50.0,90.0,10.0,0,selected-pokemon,damage,,0,0,,0,2.0,2.0,0,0,0,0,1
+156,rest,Rest,1,psychic,status,,,5.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+157,rock-slide,Rock Slide,1,rock,physical,75.0,90.0,10.0,0,all-opponents,damage,,0,30,,0,,,0,0,0,0,1
+158,hyper-fang,Hyper Fang,1,normal,physical,80.0,90.0,15.0,0,selected-pokemon,damage,,0,10,,0,,,0,0,0,0,1
+159,sharpen,Sharpen,1,normal,status,,,30.0,0,user,net-good-stats,,0,0,attack:+1,0,,,0,0,0,0,1
+160,conversion,Conversion,1,normal,status,,,30.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+161,tri-attack,Tri Attack,1,normal,special,80.0,100.0,10.0,0,selected-pokemon,damage-ailment,,20,0,,0,,,0,0,0,0,1
+162,super-fang,Super Fang,1,normal,physical,,90.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+163,slash,Slash,1,normal,physical,70.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+164,substitute,Substitute,1,normal,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+165,struggle,Struggle,1,normal,physical,50.0,,1.0,0,selected-pokemon,damage,,0,0,,0,,,0,-25,0,0,0
+166,sketch,Sketch,2,normal,status,,,1.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+167,triple-kick,Triple Kick,2,fighting,physical,10.0,90.0,10.0,0,selected-pokemon,damage,,0,0,,0,3.0,3.0,0,0,0,0,1
+168,thief,Thief,2,dark,physical,40.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+169,spider-web,Spider Web,2,bug,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+170,mind-reader,Mind Reader,2,normal,status,,,40.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+171,nightmare,Nightmare,2,ghost,status,,100.0,15.0,0,selected-pokemon,ailment,nightmare,0,0,,0,,,0,0,0,0,1
+172,flame-wheel,Flame Wheel,2,fire,physical,60.0,100.0,25.0,0,selected-pokemon,damage-ailment,burn,10,0,,0,,,0,0,0,0,1
+173,snore,Snore,2,normal,special,40.0,100.0,15.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+174,curse,Curse,2,unknown,status,,,10.0,0,specific-move,unique,,0,0,,0,,,0,0,0,1,1
+175,flail,Flail,2,normal,physical,,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+176,conversion-2,Conversion 2,2,normal,status,,,30.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+177,aeroblast,Aeroblast,2,flying,special,100.0,95.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+178,cotton-spore,Cotton Spore,2,grass,status,,85.0,40.0,0,selected-pokemon,net-good-stats,,0,0,speed:-2,0,,,0,0,0,0,1
+179,reversal,Reversal,2,fighting,physical,,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+180,spite,Spite,2,ghost,status,,100.0,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+181,powder-snow,Powder Snow,2,ice,special,40.0,100.0,25.0,0,all-opponents,damage-ailment,freeze,10,0,,0,,,0,0,0,0,1
+182,protect,Protect,2,normal,status,,,10.0,4,user,unique,protect,0,0,,0,,,0,0,0,0,1
+183,mach-punch,Mach Punch,2,fighting,physical,40.0,100.0,30.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+184,scary-face,Scary Face,2,normal,status,,90.0,10.0,0,selected-pokemon,net-good-stats,,0,0,speed:-2,0,,,0,0,0,0,1
+185,feint-attack,Feint Attack,2,dark,physical,60.0,,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+186,sweet-kiss,Sweet Kiss,2,normal,status,,75.0,10.0,0,selected-pokemon,ailment,confusion,0,0,,0,,,0,0,0,0,1
+187,belly-drum,Belly Drum,2,normal,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+188,sludge-bomb,Sludge Bomb,2,poison,special,90.0,100.0,10.0,0,selected-pokemon,damage-ailment,poison,30,0,,0,,,0,0,0,0,1
+189,mud-slap,Mud-Slap,2,ground,special,20.0,100.0,10.0,0,selected-pokemon,damage-lower,,0,0,accuracy:-1,100,,,0,0,0,0,1
+190,octazooka,Octazooka,2,water,special,65.0,85.0,10.0,0,selected-pokemon,damage-lower,,0,0,accuracy:-1,50,,,0,0,0,0,1
+191,spikes,Spikes,2,ground,status,,,20.0,0,opponents-field,field-effect,,0,0,,0,,,0,0,0,0,1
+192,zap-cannon,Zap Cannon,2,electric,special,120.0,50.0,5.0,0,selected-pokemon,damage-ailment,paralysis,100,0,,0,,,0,0,0,0,1
+193,foresight,Foresight,2,normal,status,,,40.0,0,selected-pokemon,ailment,no-type-immunity,0,0,,0,,,0,0,0,0,1
+194,destiny-bond,Destiny Bond,2,ghost,status,,,5.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+195,perish-song,Perish Song,2,normal,status,,,5.0,0,entire-field,ailment,perish-song,0,0,,0,,,0,0,0,0,1
+196,icy-wind,Icy Wind,2,ice,special,55.0,95.0,15.0,0,all-opponents,damage-lower,,0,0,speed:-1,100,,,0,0,0,0,1
+197,detect,Detect,2,fighting,status,,,5.0,4,user,unique,protect,0,0,,0,,,0,0,0,0,1
+198,bone-rush,Bone Rush,2,ground,physical,25.0,80.0,10.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+199,lock-on,Lock-On,2,normal,status,,,5.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+200,outrage,Outrage,2,dragon,physical,120.0,100.0,15.0,0,random-opponent,damage,,0,0,,0,,,0,0,0,0,1
+201,sandstorm,Sandstorm,2,rock,status,,,10.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+202,giga-drain,Giga Drain,2,grass,special,60.0,100.0,10.0,0,selected-pokemon,damage-heal,,0,0,,0,,,50,0,0,0,1
+203,endure,Endure,2,normal,status,,,10.0,4,user,unique,,0,0,,0,,,0,0,0,0,1
+204,charm,Charm,2,normal,status,,100.0,20.0,0,selected-pokemon,net-good-stats,,0,0,attack:-2,0,,,0,0,0,0,1
+205,rollout,Rollout,2,rock,physical,30.0,90.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+206,false-swipe,False Swipe,2,normal,physical,40.0,100.0,40.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+207,swagger,Swagger,2,normal,status,,90.0,15.0,0,selected-pokemon,swagger,confusion,0,0,attack:+2,0,,,0,0,0,0,1
+208,milk-drink,Milk Drink,2,normal,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+209,spark,Spark,2,electric,physical,65.0,100.0,20.0,0,selected-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+210,fury-cutter,Fury Cutter,2,bug,physical,10.0,95.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+211,steel-wing,Steel Wing,2,steel,physical,70.0,90.0,25.0,0,selected-pokemon,damage-raise,,0,0,defense:+1,10,,,0,0,0,0,1
+212,mean-look,Mean Look,2,normal,status,,,5.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+213,attract,Attract,2,normal,status,,100.0,15.0,0,selected-pokemon,ailment,infatuation,0,0,,0,,,0,0,0,0,1
+214,sleep-talk,Sleep Talk,2,normal,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+215,heal-bell,Heal Bell,2,normal,status,,,5.0,0,users-field,unique,,0,0,,0,,,0,0,0,0,1
+216,return,Return,2,normal,physical,,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+217,present,Present,2,normal,physical,,90.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+218,frustration,Frustration,2,normal,physical,,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+219,safeguard,Safeguard,2,normal,status,,,25.0,0,users-field,field-effect,,0,0,,0,,,0,0,0,0,1
+220,pain-split,Pain Split,2,normal,status,,,20.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+221,sacred-fire,Sacred Fire,2,fire,physical,100.0,95.0,5.0,0,selected-pokemon,damage-ailment,burn,50,0,,0,,,0,0,0,0,1
+222,magnitude,Magnitude,2,ground,physical,,100.0,30.0,0,all-other-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+223,dynamic-punch,Dynamic Punch,2,fighting,physical,100.0,50.0,5.0,0,selected-pokemon,damage-ailment,confusion,100,0,,0,,,0,0,0,0,1
+224,megahorn,Megahorn,2,bug,physical,120.0,85.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+225,dragon-breath,Dragon Breath,2,dragon,special,60.0,100.0,20.0,0,selected-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+226,baton-pass,Baton Pass,2,normal,status,,,40.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+227,encore,Encore,2,normal,status,,100.0,5.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+228,pursuit,Pursuit,2,dark,physical,40.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+229,rapid-spin,Rapid Spin,2,normal,physical,20.0,100.0,40.0,0,selected-pokemon,damage-raise,,0,0,speed:+1,100,,,0,0,0,0,1
+230,sweet-scent,Sweet Scent,2,normal,status,,100.0,20.0,0,all-opponents,net-good-stats,,0,0,evasion:-2,0,,,0,0,0,0,1
+231,iron-tail,Iron Tail,2,steel,physical,100.0,75.0,15.0,0,selected-pokemon,damage-lower,,0,0,defense:-1,30,,,0,0,0,0,1
+232,metal-claw,Metal Claw,2,steel,physical,50.0,95.0,35.0,0,selected-pokemon,damage-raise,,0,0,attack:+1,10,,,0,0,0,0,1
+233,vital-throw,Vital Throw,2,fighting,physical,70.0,,10.0,-1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+234,morning-sun,Morning Sun,2,normal,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+235,synthesis,Synthesis,2,grass,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+236,moonlight,Moonlight,2,normal,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+237,hidden-power,Hidden Power,2,dark,special,70.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+238,cross-chop,Cross Chop,2,fighting,physical,100.0,80.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+239,twister,Twister,2,dragon,special,40.0,100.0,20.0,0,all-opponents,damage,,0,20,,0,,,0,0,0,0,1
+240,rain-dance,Rain Dance,2,water,status,,,5.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+241,sunny-day,Sunny Day,2,fire,status,,,5.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+242,crunch,Crunch,2,dark,physical,80.0,100.0,15.0,0,selected-pokemon,damage-lower,,0,0,defense:-1,20,,,0,0,0,0,1
+243,mirror-coat,Mirror Coat,2,psychic,special,,100.0,20.0,-5,specific-move,damage,,0,0,,0,,,0,0,0,1,1
+244,psych-up,Psych Up,2,normal,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+245,extreme-speed,Extreme Speed,2,normal,physical,80.0,100.0,5.0,2,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+246,ancient-power,Ancient Power,2,rock,special,60.0,100.0,5.0,0,selected-pokemon,damage-raise,,0,0,attack:+1;defense:+1;sp_atk:+1;sp_def:+1;speed:+1,10,,,0,0,0,0,1
+247,shadow-ball,Shadow Ball,2,ghost,special,80.0,100.0,15.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,20,,,0,0,0,0,1
+248,future-sight,Future Sight,2,psychic,special,80.0,90.0,15.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+249,rock-smash,Rock Smash,2,fighting,physical,40.0,100.0,15.0,0,selected-pokemon,damage-lower,,0,0,defense:-1,50,,,0,0,0,0,1
+250,whirlpool,Whirlpool,2,water,special,15.0,70.0,15.0,0,selected-pokemon,damage-ailment,trap,100,0,,0,,,0,0,0,0,1
+251,beat-up,Beat Up,2,dark,physical,10.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,6.0,6.0,0,0,0,0,1
+252,fake-out,Fake Out,3,normal,physical,40.0,100.0,10.0,3,selected-pokemon,damage,,0,100,,0,,,0,0,0,0,1
+253,uproar,Uproar,3,normal,special,50.0,100.0,10.0,0,random-opponent,damage,,0,0,,0,,,0,0,0,0,1
+254,stockpile,Stockpile,3,normal,status,,,20.0,0,user,unique,,0,0,defense:+1;sp_def:+1,0,,,0,0,0,0,1
+255,spit-up,Spit Up,3,normal,special,,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+256,swallow,Swallow,3,normal,status,,,10.0,0,user,heal,,0,0,,0,,,0,25,0,0,1
+257,heat-wave,Heat Wave,3,fire,special,100.0,90.0,10.0,0,all-opponents,damage-ailment,burn,10,0,,0,,,0,0,0,0,1
+258,hail,Hail,3,ice,status,,,10.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+259,torment,Torment,3,dark,status,,100.0,15.0,0,selected-pokemon,ailment,torment,0,0,,0,,,0,0,0,0,1
+260,flatter,Flatter,3,dark,status,,100.0,15.0,0,selected-pokemon,swagger,confusion,0,0,sp_atk:+1,0,,,0,0,0,0,1
+261,will-o-wisp,Will-O-Wisp,3,fire,status,,75.0,15.0,0,selected-pokemon,ailment,burn,0,0,,0,,,0,0,0,0,1
+262,memento,Memento,3,dark,status,,100.0,10.0,0,selected-pokemon,unique,,0,0,attack:-2;sp_atk:-2,0,,,0,0,0,0,1
+263,facade,Facade,3,normal,physical,70.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+264,focus-punch,Focus Punch,3,fighting,physical,150.0,100.0,20.0,-3,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+265,smelling-salts,Smelling Salts,3,normal,physical,60.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+266,follow-me,Follow Me,3,normal,status,,,20.0,3,user,unique,,0,0,,0,,,0,0,0,0,1
+267,nature-power,Nature Power,3,normal,status,,,20.0,0,specific-move,unique,,0,0,,0,,,0,0,0,0,1
+268,charge,Charge,3,electric,status,,,20.0,0,user,net-good-stats,,0,0,sp_def:+1,0,,,0,0,0,0,1
+269,taunt,Taunt,3,dark,status,,100.0,20.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+270,helping-hand,Helping Hand,3,normal,status,,,20.0,5,ally,unique,,0,0,,0,,,0,0,0,0,1
+271,trick,Trick,3,psychic,status,,100.0,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+272,role-play,Role Play,3,psychic,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+273,wish,Wish,3,normal,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+274,assist,Assist,3,normal,status,,,20.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+275,ingrain,Ingrain,3,grass,status,,,20.0,0,user,ailment,ingrain,0,0,,0,,,0,0,0,0,1
+276,superpower,Superpower,3,fighting,physical,120.0,100.0,5.0,0,selected-pokemon,damage-raise,,0,0,attack:-1;defense:-1,100,,,0,0,0,0,1
+277,magic-coat,Magic Coat,3,psychic,status,,,15.0,4,user,unique,,0,0,,0,,,0,0,0,0,1
+278,recycle,Recycle,3,normal,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+279,revenge,Revenge,3,fighting,physical,60.0,100.0,10.0,-4,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+280,brick-break,Brick Break,3,fighting,physical,75.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+281,yawn,Yawn,3,normal,status,,,10.0,0,selected-pokemon,ailment,yawn,0,0,,0,,,0,0,0,0,1
+282,knock-off,Knock Off,3,dark,physical,20.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+283,endeavor,Endeavor,3,normal,physical,,100.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+284,eruption,Eruption,3,fire,special,150.0,100.0,5.0,0,all-opponents,damage,,0,0,,0,,,0,0,0,0,1
+285,skill-swap,Skill Swap,3,psychic,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+286,imprison,Imprison,3,psychic,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+287,refresh,Refresh,3,normal,status,,,20.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+288,grudge,Grudge,3,ghost,status,,,5.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+289,snatch,Snatch,3,dark,status,,,10.0,4,user,unique,,0,0,,0,,,0,0,0,0,1
+290,secret-power,Secret Power,3,normal,physical,70.0,100.0,20.0,0,selected-pokemon,damage,,30,0,,0,,,0,0,0,0,1
+291,dive,Dive,3,water,physical,80.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+292,arm-thrust,Arm Thrust,3,fighting,physical,15.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+293,camouflage,Camouflage,3,normal,status,,,20.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+294,tail-glow,Tail Glow,3,bug,status,,,20.0,0,user,net-good-stats,,0,0,sp_atk:+3,0,,,0,0,0,0,1
+295,luster-purge,Luster Purge,3,psychic,special,95.0,100.0,5.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,50,,,0,0,0,0,1
+296,mist-ball,Mist Ball,3,psychic,special,70.0,100.0,5.0,0,selected-pokemon,damage-lower,,0,0,sp_atk:-1,50,,,0,0,0,0,1
+297,feather-dance,Feather Dance,3,flying,status,,100.0,15.0,0,selected-pokemon,net-good-stats,,0,0,attack:-2,0,,,0,0,0,0,1
+298,teeter-dance,Teeter Dance,3,normal,status,,100.0,20.0,0,all-other-pokemon,ailment,confusion,0,0,,0,,,0,0,0,0,1
+299,blaze-kick,Blaze Kick,3,fire,physical,85.0,90.0,10.0,0,selected-pokemon,damage-ailment,burn,10,0,,0,,,0,0,1,0,1
+300,mud-sport,Mud Sport,3,ground,status,,,15.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+301,ice-ball,Ice Ball,3,ice,physical,30.0,90.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+302,needle-arm,Needle Arm,3,grass,physical,60.0,100.0,15.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+303,slack-off,Slack Off,3,normal,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+304,hyper-voice,Hyper Voice,3,normal,special,90.0,100.0,10.0,0,all-opponents,damage,,0,0,,0,,,0,0,0,0,1
+305,poison-fang,Poison Fang,3,poison,physical,50.0,100.0,15.0,0,selected-pokemon,damage-ailment,poison,50,0,,0,,,0,0,0,0,1
+306,crush-claw,Crush Claw,3,normal,physical,75.0,95.0,10.0,0,selected-pokemon,damage-lower,,0,0,defense:-1,50,,,0,0,0,0,1
+307,blast-burn,Blast Burn,3,fire,special,150.0,90.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+308,hydro-cannon,Hydro Cannon,3,water,special,150.0,90.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+309,meteor-mash,Meteor Mash,3,steel,physical,100.0,85.0,10.0,0,selected-pokemon,damage-raise,,0,0,attack:+1,20,,,0,0,0,0,1
+310,astonish,Astonish,3,ghost,physical,30.0,100.0,15.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+311,weather-ball,Weather Ball,3,normal,special,50.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+312,aromatherapy,Aromatherapy,3,grass,status,,,5.0,0,users-field,unique,,0,0,,0,,,0,0,0,0,1
+313,fake-tears,Fake Tears,3,dark,status,,100.0,20.0,0,selected-pokemon,net-good-stats,,0,0,sp_def:-2,0,,,0,0,0,0,1
+314,air-cutter,Air Cutter,3,flying,special,55.0,95.0,25.0,0,all-opponents,damage,,0,0,,0,,,0,0,1,0,1
+315,overheat,Overheat,3,fire,special,140.0,90.0,5.0,0,selected-pokemon,damage-raise,,0,0,sp_atk:-2,100,,,0,0,0,0,1
+316,odor-sleuth,Odor Sleuth,3,normal,status,,,40.0,0,selected-pokemon,ailment,no-type-immunity,0,0,,0,,,0,0,0,0,1
+317,rock-tomb,Rock Tomb,3,rock,physical,50.0,80.0,10.0,0,selected-pokemon,damage-lower,,0,0,speed:-1,100,,,0,0,0,0,1
+318,silver-wind,Silver Wind,3,bug,special,60.0,100.0,5.0,0,selected-pokemon,damage-raise,,0,0,attack:+1;defense:+1;sp_atk:+1;sp_def:+1;speed:+1,10,,,0,0,0,0,1
+319,metal-sound,Metal Sound,3,steel,status,,85.0,40.0,0,selected-pokemon,net-good-stats,,0,0,sp_def:-2,0,,,0,0,0,0,1
+320,grass-whistle,Grass Whistle,3,grass,status,,55.0,15.0,0,selected-pokemon,ailment,sleep,0,0,,0,,,0,0,0,0,1
+321,tickle,Tickle,3,normal,status,,100.0,20.0,0,selected-pokemon,net-good-stats,,0,0,attack:-1;defense:-1,0,,,0,0,0,0,1
+322,cosmic-power,Cosmic Power,3,psychic,status,,,20.0,0,user,net-good-stats,,0,0,defense:+1;sp_def:+1,0,,,0,0,0,0,1
+323,water-spout,Water Spout,3,water,special,150.0,100.0,5.0,0,all-opponents,damage,,0,0,,0,,,0,0,0,0,1
+324,signal-beam,Signal Beam,3,bug,special,75.0,100.0,15.0,0,selected-pokemon,damage-ailment,confusion,10,0,,0,,,0,0,0,0,1
+325,shadow-punch,Shadow Punch,3,ghost,physical,60.0,,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+326,extrasensory,Extrasensory,3,psychic,special,80.0,100.0,30.0,0,selected-pokemon,damage,,0,10,,0,,,0,0,0,0,1
+327,sky-uppercut,Sky Uppercut,3,fighting,physical,85.0,90.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+328,sand-tomb,Sand Tomb,3,ground,physical,15.0,70.0,15.0,0,selected-pokemon,damage-ailment,trap,100,0,,0,,,0,0,0,0,1
+329,sheer-cold,Sheer Cold,3,ice,special,,30.0,5.0,0,selected-pokemon,ohko,,0,0,,0,,,0,0,0,1,1
+330,muddy-water,Muddy Water,3,water,special,95.0,85.0,10.0,0,all-opponents,damage-lower,,0,0,accuracy:-1,30,,,0,0,0,0,1
+331,bullet-seed,Bullet Seed,3,grass,physical,10.0,100.0,30.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+332,aerial-ace,Aerial Ace,3,flying,physical,60.0,,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+333,icicle-spear,Icicle Spear,3,ice,physical,10.0,100.0,30.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+334,iron-defense,Iron Defense,3,steel,status,,,15.0,0,user,net-good-stats,,0,0,defense:+2,0,,,0,0,0,0,1
+335,block,Block,3,normal,status,,,5.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+336,howl,Howl,3,normal,status,,,40.0,0,user,net-good-stats,,0,0,attack:+1,0,,,0,0,0,0,1
+337,dragon-claw,Dragon Claw,3,dragon,physical,80.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+338,frenzy-plant,Frenzy Plant,3,grass,special,150.0,90.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+339,bulk-up,Bulk Up,3,fighting,status,,,20.0,0,user,net-good-stats,,0,0,attack:+1;defense:+1,0,,,0,0,0,0,1
+340,bounce,Bounce,3,flying,physical,85.0,85.0,5.0,0,selected-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+341,mud-shot,Mud Shot,3,ground,special,55.0,95.0,15.0,0,selected-pokemon,damage-lower,,0,0,speed:-1,100,,,0,0,0,0,1
+342,poison-tail,Poison Tail,3,poison,physical,50.0,100.0,25.0,0,selected-pokemon,damage-ailment,poison,10,0,,0,,,0,0,1,0,1
+343,covet,Covet,3,normal,physical,40.0,100.0,40.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+344,volt-tackle,Volt Tackle,3,electric,physical,120.0,100.0,15.0,0,selected-pokemon,damage-ailment,paralysis,10,0,,0,,,-33,0,0,0,1
+345,magical-leaf,Magical Leaf,3,grass,special,60.0,,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+346,water-sport,Water Sport,3,water,status,,,15.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+347,calm-mind,Calm Mind,3,psychic,status,,,20.0,0,user,net-good-stats,,0,0,sp_atk:+1;sp_def:+1,0,,,0,0,0,0,1
+348,leaf-blade,Leaf Blade,3,grass,physical,90.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+349,dragon-dance,Dragon Dance,3,dragon,status,,,20.0,0,user,net-good-stats,,0,0,attack:+1;speed:+1,0,,,0,0,0,0,1
+350,rock-blast,Rock Blast,3,rock,physical,25.0,80.0,10.0,0,selected-pokemon,damage,,0,0,,0,2.0,5.0,0,0,0,0,1
+351,shock-wave,Shock Wave,3,electric,special,60.0,,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+352,water-pulse,Water Pulse,3,water,special,60.0,100.0,20.0,0,selected-pokemon,damage-ailment,confusion,20,0,,0,,,0,0,0,0,1
+353,doom-desire,Doom Desire,3,steel,special,120.0,85.0,5.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+354,psycho-boost,Psycho Boost,3,psychic,special,140.0,90.0,5.0,0,selected-pokemon,damage-raise,,0,0,sp_atk:-2,100,,,0,0,0,0,1
+355,roost,Roost,4,flying,status,,,5.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+356,gravity,Gravity,4,psychic,status,,,5.0,0,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+357,miracle-eye,Miracle Eye,4,psychic,status,,,40.0,0,selected-pokemon,ailment,no-type-immunity,0,0,,0,,,0,0,0,0,1
+358,wake-up-slap,Wake-Up Slap,4,fighting,physical,60.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+359,hammer-arm,Hammer Arm,4,fighting,physical,100.0,90.0,10.0,0,selected-pokemon,damage-raise,,0,0,speed:-1,100,,,0,0,0,0,1
+360,gyro-ball,Gyro Ball,4,steel,physical,,100.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+361,healing-wish,Healing Wish,4,psychic,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+362,brine,Brine,4,water,special,65.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+363,natural-gift,Natural Gift,4,normal,physical,,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+364,feint,Feint,4,normal,physical,50.0,100.0,10.0,2,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+365,pluck,Pluck,4,flying,physical,60.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+366,tailwind,Tailwind,4,flying,status,,,30.0,0,users-field,field-effect,,0,0,,0,,,0,0,0,0,1
+367,acupressure,Acupressure,4,normal,status,,,30.0,0,user-or-ally,unique,,0,0,,0,,,0,0,0,0,1
+368,metal-burst,Metal Burst,4,steel,physical,,100.0,10.0,0,specific-move,damage,,0,0,,0,,,0,0,0,1,1
+369,u-turn,U-turn,4,bug,physical,70.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+370,close-combat,Close Combat,4,fighting,physical,120.0,100.0,5.0,0,selected-pokemon,damage-raise,,0,0,defense:-1;sp_def:-1,100,,,0,0,0,0,1
+371,payback,Payback,4,dark,physical,50.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+372,assurance,Assurance,4,dark,physical,50.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+373,embargo,Embargo,4,dark,status,,100.0,15.0,0,selected-pokemon,ailment,embargo,0,0,,0,,,0,0,0,0,1
+374,fling,Fling,4,dark,physical,,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+375,psycho-shift,Psycho Shift,4,psychic,status,,90.0,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+376,trump-card,Trump Card,4,normal,special,,,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+377,heal-block,Heal Block,4,psychic,status,,100.0,15.0,0,all-opponents,ailment,heal-block,0,0,,0,,,0,0,0,0,1
+378,wring-out,Wring Out,4,normal,special,,100.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+379,power-trick,Power Trick,4,psychic,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+380,gastro-acid,Gastro Acid,4,poison,status,,100.0,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+381,lucky-chant,Lucky Chant,4,normal,status,,,30.0,0,users-field,field-effect,,0,0,,0,,,0,0,0,0,1
+382,me-first,Me First,4,normal,status,0.0,,20.0,0,selected-pokemon-me-first,damage,,0,0,,0,,,0,0,0,0,1
+383,copycat,Copycat,4,normal,status,,,20.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+384,power-swap,Power Swap,4,psychic,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+385,guard-swap,Guard Swap,4,psychic,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+386,punishment,Punishment,4,dark,physical,60.0,100.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+387,last-resort,Last Resort,4,normal,physical,130.0,100.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+388,worry-seed,Worry Seed,4,grass,status,,100.0,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+389,sucker-punch,Sucker Punch,4,dark,physical,80.0,100.0,5.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+390,toxic-spikes,Toxic Spikes,4,poison,status,,,20.0,0,opponents-field,field-effect,,0,0,,0,,,0,0,0,0,1
+391,heart-swap,Heart Swap,4,psychic,status,,,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+392,aqua-ring,Aqua Ring,4,water,status,,,20.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+393,magnet-rise,Magnet Rise,4,electric,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+394,flare-blitz,Flare Blitz,4,fire,physical,120.0,100.0,15.0,0,selected-pokemon,damage-ailment,burn,10,0,,0,,,-33,0,0,0,1
+395,force-palm,Force Palm,4,fighting,physical,60.0,100.0,10.0,0,selected-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+396,aura-sphere,Aura Sphere,4,fighting,special,90.0,,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+397,rock-polish,Rock Polish,4,rock,status,,,20.0,0,user,net-good-stats,,0,0,speed:+2,0,,,0,0,0,0,1
+398,poison-jab,Poison Jab,4,poison,physical,80.0,100.0,20.0,0,selected-pokemon,damage-ailment,poison,30,0,,0,,,0,0,0,0,1
+399,dark-pulse,Dark Pulse,4,dark,special,80.0,100.0,15.0,0,selected-pokemon,damage,,0,20,,0,,,0,0,0,0,1
+400,night-slash,Night Slash,4,dark,physical,70.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+401,aqua-tail,Aqua Tail,4,water,physical,90.0,90.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+402,seed-bomb,Seed Bomb,4,grass,physical,80.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+403,air-slash,Air Slash,4,flying,special,75.0,95.0,20.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+404,x-scissor,X-Scissor,4,bug,physical,80.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+405,bug-buzz,Bug Buzz,4,bug,special,90.0,100.0,10.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,10,,,0,0,0,0,1
+406,dragon-pulse,Dragon Pulse,4,dragon,special,90.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+407,dragon-rush,Dragon Rush,4,dragon,physical,100.0,75.0,10.0,0,selected-pokemon,damage,,0,20,,0,,,0,0,0,0,1
+408,power-gem,Power Gem,4,rock,special,70.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+409,drain-punch,Drain Punch,4,fighting,physical,60.0,100.0,5.0,0,selected-pokemon,damage-heal,,0,0,,0,,,50,0,0,0,1
+410,vacuum-wave,Vacuum Wave,4,fighting,special,40.0,100.0,30.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+411,focus-blast,Focus Blast,4,fighting,special,120.0,70.0,5.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,10,,,0,0,0,0,1
+412,energy-ball,Energy Ball,4,grass,special,80.0,100.0,10.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,10,,,0,0,0,0,1
+413,brave-bird,Brave Bird,4,flying,physical,120.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,-33,0,0,0,1
+414,earth-power,Earth Power,4,ground,special,90.0,100.0,10.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,10,,,0,0,0,0,1
+415,switcheroo,Switcheroo,4,dark,status,,100.0,10.0,0,selected-pokemon,unique,,0,0,,0,,,0,0,0,0,1
+416,giga-impact,Giga Impact,4,normal,physical,150.0,90.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+417,nasty-plot,Nasty Plot,4,dark,status,,,20.0,0,user,net-good-stats,,0,0,sp_atk:+2,0,,,0,0,0,0,1
+418,bullet-punch,Bullet Punch,4,steel,physical,40.0,100.0,30.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+419,avalanche,Avalanche,4,ice,physical,60.0,100.0,10.0,-4,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+420,ice-shard,Ice Shard,4,ice,physical,40.0,100.0,30.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+421,shadow-claw,Shadow Claw,4,ghost,physical,70.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+422,thunder-fang,Thunder Fang,4,electric,physical,65.0,95.0,15.0,0,selected-pokemon,damage-ailment,paralysis,10,10,,0,,,0,0,0,0,1
+423,ice-fang,Ice Fang,4,ice,physical,65.0,95.0,15.0,0,selected-pokemon,damage-ailment,freeze,10,10,,0,,,0,0,0,0,1
+424,fire-fang,Fire Fang,4,fire,physical,65.0,95.0,15.0,0,selected-pokemon,damage-ailment,burn,10,10,,0,,,0,0,0,0,1
+425,shadow-sneak,Shadow Sneak,4,ghost,physical,40.0,100.0,30.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+426,mud-bomb,Mud Bomb,4,ground,special,65.0,85.0,10.0,0,selected-pokemon,damage-lower,,0,0,accuracy:-1,30,,,0,0,0,0,1
+427,psycho-cut,Psycho Cut,4,psychic,physical,70.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+428,zen-headbutt,Zen Headbutt,4,psychic,physical,80.0,90.0,15.0,0,selected-pokemon,damage,,0,20,,0,,,0,0,0,0,1
+429,mirror-shot,Mirror Shot,4,steel,special,65.0,85.0,10.0,0,selected-pokemon,damage-lower,,0,0,accuracy:-1,30,,,0,0,0,0,1
+430,flash-cannon,Flash Cannon,4,steel,special,80.0,100.0,10.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-1,10,,,0,0,0,0,1
+431,rock-climb,Rock Climb,4,normal,physical,90.0,85.0,20.0,0,selected-pokemon,damage-ailment,confusion,20,0,,0,,,0,0,0,0,1
+432,defog,Defog,4,flying,status,,,15.0,0,selected-pokemon,unique,,0,0,evasion:-1,0,,,0,0,0,0,1
+433,trick-room,Trick Room,4,psychic,status,,,5.0,-7,entire-field,whole-field-effect,,0,0,,0,,,0,0,0,0,1
+434,draco-meteor,Draco Meteor,4,dragon,special,140.0,90.0,5.0,0,selected-pokemon,damage-raise,,0,0,sp_atk:-2,100,,,0,0,0,0,1
+435,discharge,Discharge,4,electric,special,80.0,100.0,15.0,0,all-other-pokemon,damage-ailment,paralysis,30,0,,0,,,0,0,0,0,1
+436,lava-plume,Lava Plume,4,fire,special,80.0,100.0,15.0,0,all-other-pokemon,damage-ailment,burn,30,0,,0,,,0,0,0,0,1
+437,leaf-storm,Leaf Storm,4,grass,special,140.0,90.0,5.0,0,selected-pokemon,damage-raise,,0,0,sp_atk:-2,100,,,0,0,0,0,1
+438,power-whip,Power Whip,4,grass,physical,120.0,85.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+439,rock-wrecker,Rock Wrecker,4,rock,physical,150.0,90.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+440,cross-poison,Cross Poison,4,poison,physical,70.0,100.0,20.0,0,selected-pokemon,damage-ailment,poison,10,0,,0,,,0,0,1,0,1
+441,gunk-shot,Gunk Shot,4,poison,physical,120.0,70.0,5.0,0,selected-pokemon,damage-ailment,poison,30,0,,0,,,0,0,0,0,1
+442,iron-head,Iron Head,4,steel,physical,80.0,100.0,15.0,0,selected-pokemon,damage,,0,30,,0,,,0,0,0,0,1
+443,magnet-bomb,Magnet Bomb,4,steel,physical,60.0,,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+444,stone-edge,Stone Edge,4,rock,physical,100.0,80.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+445,captivate,Captivate,4,normal,status,,100.0,20.0,0,all-opponents,net-good-stats,,0,0,sp_atk:-2,0,,,0,0,0,0,1
+446,stealth-rock,Stealth Rock,4,rock,status,,,20.0,0,opponents-field,field-effect,,0,0,,0,,,0,0,0,0,1
+447,grass-knot,Grass Knot,4,grass,special,,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+448,chatter,Chatter,4,flying,special,60.0,100.0,20.0,0,selected-pokemon,damage-ailment,confusion,100,0,,0,,,0,0,0,0,1
+449,judgment,Judgment,4,normal,special,100.0,100.0,10.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+450,bug-bite,Bug Bite,4,bug,physical,60.0,100.0,20.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+451,charge-beam,Charge Beam,4,electric,special,50.0,90.0,10.0,0,selected-pokemon,damage-raise,,0,0,sp_atk:+1,70,,,0,0,0,0,1
+452,wood-hammer,Wood Hammer,4,grass,physical,120.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,-33,0,0,0,1
+453,aqua-jet,Aqua Jet,4,water,physical,40.0,100.0,20.0,1,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+454,attack-order,Attack Order,4,bug,physical,90.0,100.0,15.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+455,defend-order,Defend Order,4,bug,status,,,10.0,0,user,net-good-stats,,0,0,defense:+1;sp_def:+1,0,,,0,0,0,0,1
+456,heal-order,Heal Order,4,bug,status,,,10.0,0,user,heal,,0,0,,0,,,0,50,0,0,1
+457,head-smash,Head Smash,4,rock,physical,150.0,80.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,-50,0,0,0,1
+458,double-hit,Double Hit,4,normal,physical,35.0,90.0,10.0,0,selected-pokemon,damage,,0,0,,0,2.0,2.0,0,0,0,0,1
+459,roar-of-time,Roar of Time,4,dragon,special,150.0,90.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1
+460,spacial-rend,Spacial Rend,4,dragon,special,100.0,95.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,1,0,1
+461,lunar-dance,Lunar Dance,4,psychic,status,,,10.0,0,user,unique,,0,0,,0,,,0,0,0,0,1
+462,crush-grip,Crush Grip,4,normal,physical,,100.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,1,1
+463,magma-storm,Magma Storm,4,fire,special,120.0,70.0,5.0,0,selected-pokemon,damage-ailment,trap,100,0,,0,,,0,0,0,0,1
+464,dark-void,Dark Void,4,dark,status,,80.0,10.0,0,all-opponents,ailment,sleep,0,0,,0,,,0,0,0,0,1
+465,seed-flare,Seed Flare,4,grass,special,120.0,85.0,5.0,0,selected-pokemon,damage-lower,,0,0,sp_def:-2,40,,,0,0,0,0,1
+466,ominous-wind,Ominous Wind,4,ghost,special,60.0,100.0,5.0,0,selected-pokemon,damage-raise,,10,0,attack:+1;defense:+1;sp_atk:+1;sp_def:+1;speed:+1,10,,,0,0,0,0,1
+467,shadow-force,Shadow Force,4,ghost,physical,120.0,100.0,5.0,0,selected-pokemon,damage,,0,0,,0,,,0,0,0,0,1

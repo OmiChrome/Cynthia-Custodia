@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+*.so
+.venv/
+/tmp/
+*.log
+# never commit secrets
+.env
+kaggle.json
+*.token

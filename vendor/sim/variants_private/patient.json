@@ -1,0 +1,36 @@
+{
+  "variant": "patient",
+  "team": [
+    {
+      "species": "gliscor",
+      "moves": ["earthquake", "stone-edge", "x-scissor", "aerial-ace"]
+    },
+    {
+      "species": "skarmory",
+      "moves": ["brave-bird", "steel-wing", "rock-slide", "x-scissor"]
+    },
+    {
+      "species": "vaporeon",
+      "moves": ["surf", "ice-beam", "shadow-ball", "signal-beam"]
+    },
+    {
+      "species": "umbreon",
+      "moves": ["dark-pulse", "shadow-ball", "iron-tail", "headbutt"]
+    },
+    {
+      "species": "forretress",
+      "moves": ["earthquake", "signal-beam", "rock-slide", "flash-cannon"]
+    },
+    {
+      "species": "hippowdon",
+      "moves": ["earthquake", "stone-edge", "crunch", "iron-head"]
+    }
+  ],
+  "lead_order": [0, 1, 2, 3, 4, 5],
+  "shuffle_lead": false,
+  "switch_threshold": 2.0,
+  "switch_cooldown": 3,
+  "danger_threshold": 0.6,
+  "weak_offense_threshold": 0.4,
+  "style": "patient"
+}

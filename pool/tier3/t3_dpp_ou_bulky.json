@@ -1,0 +1,86 @@
+{
+  "variant": "t3_dpp_ou_bulky",
+  "archetype": "dpp_ou_bulky",
+  "description": "DPP OU bulky offense: Tyranitar/Scizor/Heatran/Starmie/Gyarados/Jirachi",
+  "team": [
+    {
+      "species": "tyranitar",
+      "moves": [
+        "stone-edge",
+        "crunch",
+        "earthquake",
+        "ice-beam"
+      ]
+    },
+    {
+      "species": "scizor",
+      "moves": [
+        "bullet-punch",
+        "x-scissor",
+        "iron-head",
+        "aerial-ace"
+      ]
+    },
+    {
+      "species": "heatran",
+      "moves": [
+        "flamethrower",
+        "earth-power",
+        "flash-cannon",
+        "dragon-pulse"
+      ]
+    },
+    {
+      "species": "starmie",
+      "moves": [
+        "surf",
+        "thunderbolt",
+        "ice-beam",
+        "psychic"
+      ]
+    },
+    {
+      "species": "gyarados",
+      "moves": [
+        "waterfall",
+        "earthquake",
+        "stone-edge",
+        "ice-fang"
+      ]
+    },
+    {
+      "species": "jirachi",
+      "moves": [
+        "iron-head",
+        "zen-headbutt",
+        "thunderbolt",
+        "drain-punch"
+      ]
+    }
+  ],
+  "shuffle_lead": false,
+  "level": 1,
+  "style": "patient",
+  "search_depth": 0,
+  "node_budget": 500,
+  "time_budget_ms": 50.0,
+  "p_predict": 0.0,
+  "switch_threshold": 3.09,
+  "danger_threshold": 0.58,
+  "weak_offense_threshold": 0.32,
+  "aggression": 1.61,
+  "status_weight": 1.15,
+  "priority_weight": 1.73,
+  "endgame_closer_weight": 1.26,
+  "stall_penalty": 0.73,
+  "switch_cooldown": 5,
+  "closer_species": "scizor",
+  "lead_order": [
+    1,
+    3,
+    4,
+    5,
+    0,
+    2
+  ]
+}
