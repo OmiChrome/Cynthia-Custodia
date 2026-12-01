@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_85",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "baltoy",
+   "moves": [
+    "earth-power",
+    "earthquake",
+    "psybeam",
+    "psychic"
+   ]
+  },
+  {
+   "species": "pichu",
+   "moves": [
+    "charge-beam",
+    "thunder-punch",
+    "signal-beam",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "grovyle",
+   "moves": [
+    "seed-bomb",
+    "leaf-blade",
+    "x-scissor",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "camerupt",
+   "moves": [
+    "heat-wave",
+    "earthquake",
+    "ember",
+    "lava-plume"
+   ]
+  },
+  {
+   "species": "lileep",
+   "moves": [
+    "seed-bomb",
+    "earth-power",
+    "energy-ball",
+    "bullet-seed"
+   ]
+  },
+  {
+   "species": "geodude",
+   "moves": [
+    "flamethrower",
+    "earth-power",
+    "stone-edge",
+    "secret-power"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 3.67,
+ "danger_threshold": 0.72,
+ "weak_offense_threshold": 0.24,
+ "aggression": 1.63,
+ "status_weight": 0.68,
+ "priority_weight": 1.07,
+ "endgame_closer_weight": 1.03,
+ "stall_penalty": 0.63,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  2,
+  4,
+  5,
+  1,
+  0,
+  3
+ ],
+ "closer_species": "camerupt",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

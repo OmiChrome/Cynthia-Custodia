@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_64",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "whismur",
+   "moves": [
+    "stomp",
+    "hyper-voice",
+    "fire-blast",
+    "pound"
+   ]
+  },
+  {
+   "species": "porygon-z",
+   "moves": [
+    "zap-cannon",
+    "tri-attack",
+    "discharge",
+    "shock-wave"
+   ]
+  },
+  {
+   "species": "luxio",
+   "moves": [
+    "tackle",
+    "signal-beam",
+    "spark",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "smoochum",
+   "moves": [
+    "psychic",
+    "ice-beam",
+    "blizzard",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "shuppet",
+   "moves": [
+    "astonish",
+    "feint-attack",
+    "night-shade",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "teddiursa",
+   "moves": [
+    "fire-punch",
+    "scratch",
+    "headbutt",
+    "aerial-ace"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 1.66,
+ "danger_threshold": 0.46,
+ "weak_offense_threshold": 0.21,
+ "aggression": 0.68,
+ "status_weight": 1.41,
+ "priority_weight": 1.37,
+ "endgame_closer_weight": 1.58,
+ "stall_penalty": 0.85,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  0,
+  1,
+  2,
+  4,
+  3,
+  5
+ ],
+ "closer_species": "shuppet",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

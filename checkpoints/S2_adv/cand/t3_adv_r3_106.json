@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_106",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "shroomish",
+   "moves": [
+    "bullet-seed",
+    "energy-ball",
+    "headbutt",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "slakoth",
+   "moves": [
+    "ice-beam",
+    "rock-slide",
+    "scratch",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "nincada",
+   "moves": [
+    "bug-buzz",
+    "feint-attack",
+    "gust",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "zangoose",
+   "moves": [
+    "thunder-punch",
+    "ice-beam",
+    "scratch",
+    "double-hit"
+   ]
+  },
+  {
+   "species": "pidgeot",
+   "moves": [
+    "steel-wing",
+    "twister",
+    "aerial-ace",
+    "tackle"
+   ]
+  },
+  {
+   "species": "igglybuff",
+   "moves": [
+    "feint-attack",
+    "psychic",
+    "pound",
+    "secret-power"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 1.82,
+ "danger_threshold": 0.75,
+ "weak_offense_threshold": 0.32,
+ "aggression": 1.26,
+ "status_weight": 1.18,
+ "priority_weight": 1.11,
+ "endgame_closer_weight": 1.03,
+ "stall_penalty": 0.78,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  2,
+  0,
+  5,
+  3,
+  1,
+  4
+ ],
+ "closer_species": "pidgeot",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
