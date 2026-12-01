@@ -56,10 +56,14 @@ def prefetch(name, teams, labels, seed_start, n, shards=20, engine="fast", poll=
         if r["status"] == "completed":
             if r["conclusion"] != "success":
                 raise RuntimeError(f"actions run {run_id} concluded {r['conclusion']}")
-            c = subprocess.run([sys.executable, "tools/shard_collect.py", "--run-id", str(run_id)], cwd=REPO,
-                               capture_output=True, text=True)
-            if c.returncode != 0:
-                raise RuntimeError(f"collect failed: {c.stdout[-500:]} {c.stderr[-500:]}")
+            for attempt in range(4):  # artifact downloads can hit transient HTTP 5xx
+                c = subprocess.run([sys.executable, "tools/shard_collect.py", "--run-id", str(run_id)], cwd=REPO,
+                                   capture_output=True, text=True)
+                if c.returncode == 0:
+                    break
+                time.sleep(30 * (attempt + 1))
+            else:
+                raise RuntimeError(f"collect failed after retries: {c.stdout[-500:]} {c.stderr[-500:]}")
             print(f"[prefetch] {name}: run {run_id} collected ({len(teams)} teams x {len(labels)} labels x {n} seeds)", flush=True)
             return run_id
     raise TimeoutError(f"actions run for {name} not completed within {timeout}s")
