@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_479",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "wailmer",
+   "moves": [
+    "ice-beam",
+    "rock-smash",
+    "hydro-pump",
+    "water-pulse"
+   ]
+  },
+  {
+   "species": "relicanth",
+   "moves": [
+    "waterfall",
+    "water-pulse",
+    "earthquake",
+    "surf"
+   ]
+  },
+  {
+   "species": "delcatty",
+   "moves": [
+    "thunderbolt",
+    "secret-power",
+    "headbutt",
+    "strength"
+   ]
+  },
+  {
+   "species": "nidorino",
+   "moves": [
+    "poison-jab",
+    "rock-smash",
+    "strength",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "sharpedo",
+   "moves": [
+    "secret-power",
+    "night-slash",
+    "ancient-power",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "kabuto",
+   "moves": [
+    "waterfall",
+    "aqua-jet",
+    "water-pulse",
+    "earth-power"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 2.87,
+ "danger_threshold": 0.66,
+ "weak_offense_threshold": 0.58,
+ "aggression": 0.89,
+ "status_weight": 0.8,
+ "priority_weight": 1.29,
+ "endgame_closer_weight": 1.21,
+ "stall_penalty": 0.52,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  1,
+  3,
+  2,
+  4,
+  0
+ ],
+ "closer_species": "relicanth",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
