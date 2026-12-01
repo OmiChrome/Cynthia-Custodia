@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_40",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "ariados",
+   "moves": [
+    "pin-missile",
+    "fury-swipes",
+    "leech-life",
+    "shadow-sneak"
+   ]
+  },
+  {
+   "species": "gallade",
+   "moves": [
+    "psychic",
+    "stone-edge",
+    "feint",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "delcatty",
+   "moves": [
+    "strength",
+    "shadow-ball",
+    "headbutt",
+    "swift"
+   ]
+  },
+  {
+   "species": "slakoth",
+   "moves": [
+    "scratch",
+    "slash",
+    "secret-power",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "lumineon",
+   "moves": [
+    "surf",
+    "silver-wind",
+    "waterfall",
+    "blizzard"
+   ]
+  },
+  {
+   "species": "vaporeon",
+   "moves": [
+    "water-gun",
+    "aurora-beam",
+    "signal-beam",
+    "muddy-water"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 4.24,
+ "danger_threshold": 0.53,
+ "weak_offense_threshold": 0.53,
+ "aggression": 1.75,
+ "status_weight": 1.59,
+ "priority_weight": 1.76,
+ "endgame_closer_weight": 1.14,
+ "stall_penalty": 0.56,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  4,
+  1,
+  3,
+  2,
+  0
+ ],
+ "closer_species": "lumineon",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

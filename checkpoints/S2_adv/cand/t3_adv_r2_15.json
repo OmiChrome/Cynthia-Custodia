@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_15",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "drowzee",
+   "moves": [
+    "psybeam",
+    "secret-power",
+    "psychic",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "ariados",
+   "moves": [
+    "shadow-sneak",
+    "leech-life",
+    "fury-swipes",
+    "bug-bite"
+   ]
+  },
+  {
+   "species": "cherrim",
+   "moves": [
+    "secret-power",
+    "seed-bomb",
+    "magical-leaf",
+    "energy-ball"
+   ]
+  },
+  {
+   "species": "porygon2",
+   "moves": [
+    "shock-wave",
+    "tri-attack",
+    "iron-tail",
+    "charge-beam"
+   ]
+  },
+  {
+   "species": "zubat",
+   "moves": [
+    "zen-headbutt",
+    "astonish",
+    "swift",
+    "brave-bird"
+   ]
+  },
+  {
+   "species": "gastly",
+   "moves": [
+    "night-shade",
+    "psychic",
+    "lick",
+    "astonish"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 1.48,
+ "danger_threshold": 0.52,
+ "weak_offense_threshold": 0.53,
+ "aggression": 0.88,
+ "status_weight": 1.74,
+ "priority_weight": 1.45,
+ "endgame_closer_weight": 1.37,
+ "stall_penalty": 0.67,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  3,
+  0,
+  2,
+  5,
+  4
+ ],
+ "closer_species": "cherrim",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

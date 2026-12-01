@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_53",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "gible",
+   "moves": [
+    "secret-power",
+    "iron-head",
+    "cut",
+    "dragon-rush"
+   ]
+  },
+  {
+   "species": "ponyta",
+   "moves": [
+    "headbutt",
+    "flame-wheel",
+    "flare-blitz",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "poliwag",
+   "moves": [
+    "water-gun",
+    "waterfall",
+    "psychic",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "marill",
+   "moves": [
+    "hydro-pump",
+    "strength",
+    "waterfall",
+    "water-gun"
+   ]
+  },
+  {
+   "species": "skitty",
+   "moves": [
+    "double-edge",
+    "water-pulse",
+    "double-slap",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "rhyhorn",
+   "moves": [
+    "stone-edge",
+    "earthquake",
+    "rock-slide",
+    "fire-fang"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 3.39,
+ "danger_threshold": 0.64,
+ "weak_offense_threshold": 0.43,
+ "aggression": 1.15,
+ "status_weight": 1.26,
+ "priority_weight": 1.04,
+ "endgame_closer_weight": 1.46,
+ "stall_penalty": 0.74,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  3,
+  2,
+  0,
+  5,
+  4
+ ],
+ "closer_species": "skitty",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

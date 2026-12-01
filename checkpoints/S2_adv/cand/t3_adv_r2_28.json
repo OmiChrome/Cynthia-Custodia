@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_28",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "torchic",
+   "moves": [
+    "flamethrower",
+    "strength",
+    "heat-wave",
+    "ember"
+   ]
+  },
+  {
+   "species": "castform",
+   "moves": [
+    "flamethrower",
+    "ice-beam",
+    "water-pulse",
+    "swift"
+   ]
+  },
+  {
+   "species": "murkrow",
+   "moves": [
+    "pluck",
+    "feint-attack",
+    "air-cutter",
+    "night-shade"
+   ]
+  },
+  {
+   "species": "dustox",
+   "moves": [
+    "sludge-bomb",
+    "bug-buzz",
+    "psychic",
+    "bug-bite"
+   ]
+  },
+  {
+   "species": "tauros",
+   "moves": [
+    "zen-headbutt",
+    "earthquake",
+    "secret-power",
+    "strength"
+   ]
+  },
+  {
+   "species": "aipom",
+   "moves": [
+    "double-hit",
+    "brick-break",
+    "scratch",
+    "slam"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 4.15,
+ "danger_threshold": 0.46,
+ "weak_offense_threshold": 0.21,
+ "aggression": 1.64,
+ "status_weight": 1.59,
+ "priority_weight": 1.49,
+ "endgame_closer_weight": 1.13,
+ "stall_penalty": 0.54,
+ "switch_cooldown": 6,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  1,
+  0,
+  4,
+  2,
+  3
+ ],
+ "closer_species": "tauros",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_43",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "jigglypuff",
+   "moves": [
+    "ice-beam",
+    "double-slap",
+    "body-slam",
+    "hyper-voice"
+   ]
+  },
+  {
+   "species": "trapinch",
+   "moves": [
+    "earth-power",
+    "feint",
+    "giga-drain",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "gloom",
+   "moves": [
+    "giga-drain",
+    "bullet-seed",
+    "seed-bomb",
+    "mega-drain"
+   ]
+  },
+  {
+   "species": "heracross",
+   "moves": [
+    "rock-smash",
+    "brick-break",
+    "tackle",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "staravia",
+   "moves": [
+    "aerial-ace",
+    "air-cutter",
+    "quick-attack",
+    "brave-bird"
+   ]
+  },
+  {
+   "species": "azurill",
+   "moves": [
+    "body-slam",
+    "headbutt",
+    "swift",
+    "secret-power"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 2.66,
+ "danger_threshold": 0.6,
+ "weak_offense_threshold": 0.35,
+ "aggression": 0.79,
+ "status_weight": 1.25,
+ "priority_weight": 1.27,
+ "endgame_closer_weight": 1.57,
+ "stall_penalty": 0.62,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  4,
+  2,
+  0,
+  3,
+  5
+ ],
+ "closer_species": "staravia",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

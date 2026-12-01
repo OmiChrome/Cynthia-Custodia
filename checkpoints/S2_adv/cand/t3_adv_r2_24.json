@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_24",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "golduck",
+   "moves": [
+    "brick-break",
+    "hydro-pump",
+    "aqua-tail",
+    "surf"
+   ]
+  },
+  {
+   "species": "dratini",
+   "moves": [
+    "thunderbolt",
+    "ice-beam",
+    "dragon-breath",
+    "swift"
+   ]
+  },
+  {
+   "species": "raichu",
+   "moves": [
+    "charge-beam",
+    "thunder-shock",
+    "thunder",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "larvitar",
+   "moves": [
+    "crunch",
+    "secret-power",
+    "ancient-power",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "tangrowth",
+   "moves": [
+    "sludge-bomb",
+    "mega-drain",
+    "earthquake",
+    "bullet-seed"
+   ]
+  },
+  {
+   "species": "ralts",
+   "moves": [
+    "shock-wave",
+    "psychic",
+    "signal-beam",
+    "headbutt"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 3.8,
+ "danger_threshold": 0.54,
+ "weak_offense_threshold": 0.37,
+ "aggression": 0.7,
+ "status_weight": 1.15,
+ "priority_weight": 0.91,
+ "endgame_closer_weight": 1.56,
+ "stall_penalty": 0.75,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  3,
+  2,
+  1,
+  4,
+  0
+ ],
+ "closer_species": "tangrowth",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
