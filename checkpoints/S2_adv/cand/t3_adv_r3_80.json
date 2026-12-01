@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_80",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "castform",
+   "moves": [
+    "tackle",
+    "swift",
+    "shadow-ball",
+    "powder-snow"
+   ]
+  },
+  {
+   "species": "drifloon",
+   "moves": [
+    "astonish",
+    "gust",
+    "shadow-ball",
+    "psychic"
+   ]
+  },
+  {
+   "species": "hariyama",
+   "moves": [
+    "seismic-toss",
+    "ice-punch",
+    "brick-break",
+    "strength"
+   ]
+  },
+  {
+   "species": "psyduck",
+   "moves": [
+    "water-gun",
+    "brick-break",
+    "shadow-claw",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "marshtomp",
+   "moves": [
+    "aqua-tail",
+    "ice-beam",
+    "water-gun",
+    "waterfall"
+   ]
+  },
+  {
+   "species": "fearow",
+   "moves": [
+    "aerial-ace",
+    "fury-attack",
+    "steel-wing",
+    "peck"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 3.37,
+ "danger_threshold": 0.5,
+ "weak_offense_threshold": 0.53,
+ "aggression": 1.2,
+ "status_weight": 1.03,
+ "priority_weight": 1.0,
+ "endgame_closer_weight": 1.38,
+ "stall_penalty": 0.5,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  5,
+  3,
+  1,
+  0,
+  4,
+  2
+ ],
+ "closer_species": "fearow",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

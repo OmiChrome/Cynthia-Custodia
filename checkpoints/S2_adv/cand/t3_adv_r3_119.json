@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_119",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "teddiursa",
+   "moves": [
+    "scratch",
+    "seismic-toss",
+    "night-slash",
+    "double-edge"
+   ]
+  },
+  {
+   "species": "slowking",
+   "moves": [
+    "ice-beam",
+    "aqua-tail",
+    "zen-headbutt",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "dragonite",
+   "moves": [
+    "thunderbolt",
+    "aqua-tail",
+    "dragon-claw",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "tangrowth",
+   "moves": [
+    "headbutt",
+    "strength",
+    "energy-ball",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "alakazam",
+   "moves": [
+    "psychic",
+    "zen-headbutt",
+    "fire-punch",
+    "psycho-cut"
+   ]
+  },
+  {
+   "species": "sudowoodo",
+   "moves": [
+    "stone-edge",
+    "ice-punch",
+    "rock-throw",
+    "rock-slide"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 2.12,
+ "danger_threshold": 0.5,
+ "weak_offense_threshold": 0.49,
+ "aggression": 1.71,
+ "status_weight": 0.84,
+ "priority_weight": 1.6,
+ "endgame_closer_weight": 1.38,
+ "stall_penalty": 0.72,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  2,
+  0,
+  1,
+  5,
+  3,
+  4
+ ],
+ "closer_species": "teddiursa",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
