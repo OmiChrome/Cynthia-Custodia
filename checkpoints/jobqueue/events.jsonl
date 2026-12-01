@@ -105,3 +105,4 @@
 {"ev": "fail", "id": "1201092023-aa23c9", "rc": 1, "sec": 1.2, "ts": "2026-12-01T09:21:03"}
 {"ev": "add", "id": "1201092124-d1b606", "name": "S2-finetune", "cmd": "python3 search/finetune.py --run S2_ft1 --teams checkpoints/S2_ft_input.json --top 30 --block 60 --workers 4", "prio": 0, "ts": "2026-12-01T09:21:24"}
 {"ev": "start", "id": "1201092124-d1b606", "ts": "2026-12-01T09:21:28"}
+{"ev": "add", "id": "1201092241-cac8aa", "name": "S2-rerace", "cmd": "python3 search/rerace.py --block 61 --workers 4", "prio": 0, "ts": "2026-12-01T09:22:41"}
