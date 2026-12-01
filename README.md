@@ -2,7 +2,7 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 13,221,221** (S1: 4,335,980 reconstructed, a lower bound + S2: 8,885,241 counted by `tools/simcount.py`).
+**Battles simulated: 13,241,221** (S1: 4,335,980 reconstructed, a lower bound + S2: 8,905,241 counted by `tools/simcount.py`).
 
 **Best L so far:** 95.0%
 
@@ -66,6 +66,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 20. **Garchomp and Lucario decide public; a Roserade lead was the worst case.** Pre-fix best team: Roserade lead 54% vs 80-90% others (N=676/4000 public); in those losses her Lucario survives 95% and Garchomp's EQ kills our Garchomp in the mirror (equal speed = coin flip).
 21. **Best team (race gen 1): public gap is mostly the Roserade lead (structural), and crit/miss luck flips about half the other public losses.** checkpoints/S2_race1/best_gen1.json, public, N=1000, seeds 100000-100999 (fastsim, Wilson 95%). Public 77.5% [74.8, 80.0]; 225 losses. Roserade lead 71 losses (win 57.0%). Crit+miss removed (roll random): 119 losses flip, 106 stay. 61 of the 106 structural losses are the Roserade lead. Luck ceiling (crit+miss) 89.4% [87.3, 91.2]. (checkpoints/analysis/best_gen1/luck_cm.md)
 22. **Best team (race gen 1): every public loss has Slaking as the first faint; Garchomp is the main killer and phantom switching is negligible.** checkpoints/S2_race1/best_gen1.json, public losses N=225 of 1000 (seeds 100000-100999). Slaking is the first faint in 225/225 losses (median turn 5). Garchomp Earthquake 1.08 KOs per loss and Dragon Claw 0.97 (per win: 0.12 and 0.09). Pilot ties 3.34 per loss vs 1.92 per win. Voluntary switches 0.067 per loss battle (0.005 phantom per win). (checkpoints/analysis/best_gen1/losses.md)
+23. **Uncapped adversarial Cynthias beat every 40-point team; they are a stress test, not a target.** Double oracle, 3 rounds x 15 gens: best evolved non-legendary teams hold our top 5 to 0-4% wins (N=1500, fresh seeds 7,100,000+). Families: Absol/Gardevoir/Froslass/Gengar; Spiritomb/Slaking/Sneasel; Espeon/Floatzel/Exeggcute/Charizard. (reports/adversary.md)
 
 ## Major breaking points
 
@@ -107,7 +108,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S2_analysis_meomeow_slot3 | 3,000 |
 | search | S2_analysis_meomeow_slot4 | 3,000 |
 | search | S2_analysis_meomeow_slot5 | 3,000 |
-| search | S2_ft1 | 20,800 |
+| search | S2_ft1 | 38,000 |
 | search | S2_me1 | 3,612,960 |
 | search | S2_mech_lead | 97,550 |
 | search | S2_mech_order | 105,000 |
