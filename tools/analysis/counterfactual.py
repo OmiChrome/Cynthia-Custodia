@@ -147,9 +147,12 @@ def counterfactual(removed: Iterable[str] = ()):
 
 def replay(team: Any, seed: int, variant: str, removed: Iterable[str] = ()) -> Dict[str, Any]:
     """One battle with the given luck draws removed. Same API and return keys as run_battle."""
-    from fastsim.runner import run_battle
+    # run_any handles every label (official, file:, public_lead:<mon>); for plain labels it is run_battle.
+    if str(REPO / "tools") not in sys.path:
+        sys.path.insert(0, str(REPO / "tools"))
+    from variants_ext import run_any
     with counterfactual(removed) as cnt:
-        r = run_battle(team, seed=seed, variant=variant, debug=False)
+        r = run_any(team, variant, seed, "fast", debug=False)
         removed_events = dict(cnt)
     if "error" in r:
         raise ValueError(f"illegal team: {r.get('errors')}")
