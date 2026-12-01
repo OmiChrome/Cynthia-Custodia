@@ -52,6 +52,7 @@ def _jsonl_first_rows(files):
     return out
 
 
+@pytest.mark.slow  # ~4 min (per-row SQL inserts over ~1M JSONL rows); excluded from CI (-m "not slow")
 def test_index_matches_jsonl_rescan(tmp_path):
     # JSONL only, from one snapshot: other agents append to results/*.jsonl while this runs
     import shutil
@@ -62,8 +63,10 @@ def test_index_matches_jsonl_rescan(tmp_path):
     db = ResultsDB(path=tmp_path / "idx.sqlite", runs_dir=tmp_path / "no_runs", summary_dir=tmp_path / "summ")
     counts = db.rebuild(results_dir=snap)
     files = sorted(glob.glob(str(snap / "*.jsonl")))
-    official_files = [f for f in files if Path(f).stem == "D_baselines"]
-    search_files = [f for f in files if Path(f).stem != "D_baselines"]
+    # Same classification as resultsdb.run_class_of: official = D_baselines and official_* runs.
+    # (Before this fix, the 27 official_S2_verify_* files were checked as search rows: 5 teams x 44 labels = 220 "differences".)
+    official_files = [f for f in files if Path(f).stem == "D_baselines" or Path(f).stem.startswith("official_")]
+    search_files = [f for f in files if f not in official_files]
     compared = 0
     diffs = []
     for cls, fl in (("official", official_files), ("search", search_files)):
