@@ -147,5 +147,11 @@ status: DONE for 3 rounds (Stage 6). 30 winners in `pool/tier3/t3_adv_r{1,2,3}_*
 - Outputs: `checkpoints/S2_adv/round<k>/` (gen_XXXX.json, archive.json, final.json, validation.json), candidate configs `checkpoints/S2_adv/cand/`, winners `pool/tier3/t3_adv_r<k>_<id>.json`.
 - Report: `reports/adversary.md` (pending numbers). Giratina of our top 5: `python3 tools/adversary.py giratina`.
 
+### S2 verifier
+status: IN PROGRESS (Stage 8). Tool: `tools/verify_final.py` (original `vendor/sim` only, never fastsim, never `policy=`; configs via `tools/custom_variant.run_battle_cfg`). Holdout seeds 10,000,000+. Input: `checkpoints/S2_final/verifier_candidates.json` (5 teams).
+- Engine check: PyPy 3.11.13 (scratchpad copy of downloads.python.org pypy3.11-v7.3.20) vs CPython 3.13. 550 battles (5 teams x 11 configs x seeds 20,000,000-20,000,009, debug on): **0 mismatches** on winner, turns, end_reason and full-log hash. PyPy is 1.7x faster (23.9 vs 13.8 battles/s/core). Files: `results/official_S2_verify_enginecheck_*.jsonl`; compare: `python3 tools/verify_final.py compare A B`.
+- Holdout runs: 25 jobs (5 teams x t1/t2/t3core/stretch/adv) queued under PyPy, 4 workers. Rows: `results/official_S2_verify_<team>_<bucket>.jsonl`. Resume: re-queue the same command (skips finished seeds).
+- Then: `stats --update-final`, `validate`, `submit`. Report: `reports/FINAL.md`.
+
 ## Next
 Stage 0 (infra) + Stage 1 (mechanics) in parallel; search code by the orchestrator.
