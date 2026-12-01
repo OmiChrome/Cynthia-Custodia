@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_420",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "spinarak",
+   "moves": [
+    "psybeam",
+    "sonic-boom",
+    "poison-jab",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "gloom",
+   "moves": [
+    "mega-drain",
+    "bullet-seed",
+    "energy-ball",
+    "absorb"
+   ]
+  },
+  {
+   "species": "heracross",
+   "moves": [
+    "rock-smash",
+    "stone-edge",
+    "bug-bite",
+    "vacuum-wave"
+   ]
+  },
+  {
+   "species": "medicham",
+   "moves": [
+    "vacuum-wave",
+    "drain-punch",
+    "brick-break",
+    "swift"
+   ]
+  },
+  {
+   "species": "togekiss",
+   "moves": [
+    "air-slash",
+    "air-cutter",
+    "psychic",
+    "aura-sphere"
+   ]
+  },
+  {
+   "species": "aron",
+   "moves": [
+    "headbutt",
+    "strength",
+    "take-down",
+    "earth-power"
+   ]
+  }
+ ],
+ "style": "patient",
+ "switch_threshold": 4.1,
+ "danger_threshold": 0.68,
+ "weak_offense_threshold": 0.55,
+ "aggression": 1.39,
+ "status_weight": 0.86,
+ "priority_weight": 1.04,
+ "endgame_closer_weight": 1.51,
+ "stall_penalty": 0.77,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  4,
+  1,
+  3,
+  2,
+  5
+ ],
+ "closer_species": "gloom",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
