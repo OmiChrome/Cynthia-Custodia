@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_659",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "kirlia",
+   "moves": [
+    "zen-headbutt",
+    "headbutt",
+    "shock-wave",
+    "psychic"
+   ]
+  },
+  {
+   "species": "larvitar",
+   "moves": [
+    "ancient-power",
+    "earthquake",
+    "bite",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "bronzong",
+   "moves": [
+    "confusion",
+    "iron-head",
+    "flash-cannon",
+    "ancient-power"
+   ]
+  },
+  {
+   "species": "jigglypuff",
+   "moves": [
+    "ice-punch",
+    "thunder-punch",
+    "headbutt",
+    "pound"
+   ]
+  },
+  {
+   "species": "yanma",
+   "moves": [
+    "bug-buzz",
+    "wing-attack",
+    "u-turn",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "wormadam-plant",
+   "moves": [
+    "confusion",
+    "psychic",
+    "bullet-seed",
+    "shadow-ball"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 1.91,
+ "danger_threshold": 0.48,
+ "weak_offense_threshold": 0.29,
+ "aggression": 1.44,
+ "status_weight": 1.39,
+ "priority_weight": 1.56,
+ "endgame_closer_weight": 1.26,
+ "stall_penalty": 0.81,
+ "switch_cooldown": 6,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  4,
+  0,
+  5,
+  3,
+  2
+ ],
+ "closer_species": "jigglypuff",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

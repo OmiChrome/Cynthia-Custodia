@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_479",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "donphan",
+   "moves": [
+    "fire-fang",
+    "strength",
+    "earth-power",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "corsola",
+   "moves": [
+    "bubble-beam",
+    "power-gem",
+    "rock-smash",
+    "psychic"
+   ]
+  },
+  {
+   "species": "croagunk",
+   "moves": [
+    "sludge-bomb",
+    "cross-chop",
+    "poison-sting",
+    "poison-jab"
+   ]
+  },
+  {
+   "species": "ivysaur",
+   "moves": [
+    "take-down",
+    "razor-leaf",
+    "sludge-bomb",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "seviper",
+   "moves": [
+    "iron-tail",
+    "poison-tail",
+    "x-scissor",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "gastrodon",
+   "moves": [
+    "ice-beam",
+    "waterfall",
+    "surf",
+    "ancient-power"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 4.41,
+ "danger_threshold": 0.78,
+ "weak_offense_threshold": 0.34,
+ "aggression": 1.12,
+ "status_weight": 0.88,
+ "priority_weight": 0.96,
+ "endgame_closer_weight": 1.5,
+ "stall_penalty": 0.89,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  0,
+  5,
+  4,
+  3,
+  2
+ ],
+ "closer_species": "donphan",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

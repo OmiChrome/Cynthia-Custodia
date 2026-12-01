@@ -2,35 +2,35 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 12,113,121** (S1: 4,335,980 reconstructed, a lower bound + S2: 7,777,141 counted by `tools/simcount.py`).
+**Battles simulated: 12,653,001** (S1: 4,335,980 reconstructed, a lower bound + S2: 8,317,021 counted by `tools/simcount.py`).
 
-**Best L so far:** 95.1%
+**Best L so far:** 95.0%
 
 ## Current best team(s)
 
 | name | L (Tier-1 mean) | R (all-rounder) | T2 | T3 core | stretch |
 |---|---|---|---|---|---|
-| best-L #1 | 95.1% | 83.1% | 73.9% | 50.4% | 19.1% |
-| best-L #2 | 95.0% | 83.9% | 75.9% | 52.8% | 19.1% |
+| best-L #1 | 95.0% | 83.0% | 73.9% | 50.1% | 19.0% |
+| best-L #2 | 94.8% | 83.8% | 76.3% | 52.1% | 18.0% |
 | best-L #3 | 92.6% | 80.9% | 69.7% | 52.7% | 18.7% |
 
-**best-L #1**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
+**best-L #1**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]},{"species":"garchomp","moves":["surf","earthquake","fire-blast","dragon-claw"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["shock-wave","water-pulse","flamethrower","signal-beam"]}]`
 
 | variant | win rate | 95% CI | N | seeds |
 |---|---|---|---|---|
-| public | 85.6% | [84.5%, 86.7%] | 4000 | 200000-203999 |
-| aggressive | 100.0% | [99.9%, 100.0%] | 4000 | 200000-203999 |
-| patient | 99.8% | [99.6%, 99.9%] | 4000 | 200000-203999 |
-| policy | 33.0% | [27.9%, 38.5%] | 300 | 200000-200299 |
+| public | 85.2% | [84.1%, 86.3%] | 4000 | 300000-303999 |
+| aggressive | 100.0% | [99.9%, 100.0%] | 4000 | 300000-303999 |
+| patient | 99.7% | [99.5%, 99.8%] | 4000 | 300000-303999 |
+| policy | 35.7% | [30.5%, 41.2%] | 300 | 300000-300299 |
 
 **best-L #2**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["brick-break","double-edge","ice-beam","surf"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","aqua-tail"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
 
 | variant | win rate | 95% CI | N | seeds |
 |---|---|---|---|---|
-| public | 85.8% | [84.6%, 86.8%] | 4000 | 200000-203999 |
-| aggressive | 100.0% | [99.9%, 100.0%] | 4000 | 200000-203999 |
-| patient | 99.1% | [98.8%, 99.4%] | 4000 | 200000-203999 |
-| policy | 30.0% | [25.1%, 35.4%] | 300 | 200000-200299 |
+| public | 85.4% | [84.2%, 86.4%] | 4000 | 300000-303999 |
+| aggressive | 100.0% | [99.9%, 100.0%] | 4000 | 300000-303999 |
+| patient | 99.2% | [98.8%, 99.4%] | 4000 | 300000-303999 |
+| policy | 34.0% | [28.9%, 39.5%] | 300 | 300000-300299 |
 
 **best-L #3**: `[{"species":"slaking","moves":["earthquake","ice-punch","fire-punch","strength"]},{"species":"makuhita","moves":["bullet-punch","seismic-toss","cross-chop","brick-break"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["confusion","bullet-seed","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["ice-fang","fire-fang","earthquake","guillotine"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]}]`
 
@@ -92,7 +92,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S1_B_cyn_noswitch_meo | 600 |
 | search | S1_B_moveorder_ds | 900 |
 | search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_adv | 340,560 |
+| search | S2_adv | 600,000 |
 | search | S2_adv_val | 15,000 |
 | search | S2_analysis_best_gen1 | 2,820 |
 | search | S2_analysis_datasage_slot0 | 3,000 |
@@ -110,7 +110,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S2_me1 | 3,612,960 |
 | search | S2_mech_lead | 97,550 |
 | search | S2_mech_order | 105,000 |
-| search | S2_race1 | 3,456,600 |
+| search | S2_race1 | 3,736,560 |
 
 ## Commands
 

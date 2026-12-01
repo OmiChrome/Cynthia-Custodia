@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_418",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "beldum",
+   "moves": [
+    "zen-headbutt",
+    "iron-head",
+    "headbutt",
+    "take-down"
+   ]
+  },
+  {
+   "species": "castform",
+   "moves": [
+    "water-pulse",
+    "swift",
+    "energy-ball",
+    "tackle"
+   ]
+  },
+  {
+   "species": "relicanth",
+   "moves": [
+    "hydro-pump",
+    "take-down",
+    "surf",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "carnivine",
+   "moves": [
+    "energy-ball",
+    "power-whip",
+    "vine-whip",
+    "magical-leaf"
+   ]
+  },
+  {
+   "species": "dusclops",
+   "moves": [
+    "shadow-ball",
+    "ominous-wind",
+    "strength",
+    "shadow-punch"
+   ]
+  },
+  {
+   "species": "ralts",
+   "moves": [
+    "shadow-sneak",
+    "confusion",
+    "fire-punch",
+    "charge-beam"
+   ]
+  }
+ ],
+ "style": "patient",
+ "switch_threshold": 3.96,
+ "danger_threshold": 0.79,
+ "weak_offense_threshold": 0.21,
+ "aggression": 0.95,
+ "status_weight": 0.53,
+ "priority_weight": 1.05,
+ "endgame_closer_weight": 1.2,
+ "stall_penalty": 0.69,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  0,
+  4,
+  1,
+  2,
+  3
+ ],
+ "closer_species": "relicanth",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_849",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "spiritomb",
+   "moves": [
+    "water-pulse",
+    "shadow-ball",
+    "shadow-sneak",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "slaking",
+   "moves": [
+    "earthquake",
+    "ice-punch",
+    "thunderbolt",
+    "strength"
+   ]
+  },
+  {
+   "species": "milotic",
+   "moves": [
+    "waterfall",
+    "swift",
+    "iron-head",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "lunatone",
+   "moves": [
+    "confusion",
+    "stone-edge",
+    "rock-throw",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "jolteon",
+   "moves": [
+    "headbutt",
+    "signal-beam",
+    "thunderbolt",
+    "tackle"
+   ]
+  },
+  {
+   "species": "sneasel",
+   "moves": [
+    "headbutt",
+    "ice-shard",
+    "strength",
+    "ice-beam"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 1.51,
+ "danger_threshold": 0.74,
+ "weak_offense_threshold": 0.32,
+ "aggression": 1.13,
+ "status_weight": 0.93,
+ "priority_weight": 1.65,
+ "endgame_closer_weight": 1.03,
+ "stall_penalty": 0.65,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  2,
+  1,
+  0,
+  3,
+  5,
+  4
+ ],
+ "closer_species": "sneasel",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

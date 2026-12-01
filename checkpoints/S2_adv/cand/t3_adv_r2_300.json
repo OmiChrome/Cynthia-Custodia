@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_300",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "lapras",
+   "moves": [
+    "signal-beam",
+    "hydro-pump",
+    "water-gun",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "primeape",
+   "moves": [
+    "seismic-toss",
+    "rock-smash",
+    "earthquake",
+    "vacuum-wave"
+   ]
+  },
+  {
+   "species": "croconaw",
+   "moves": [
+    "surf",
+    "rock-slide",
+    "waterfall",
+    "hydro-pump"
+   ]
+  },
+  {
+   "species": "tyranitar",
+   "moves": [
+    "strength",
+    "shadow-claw",
+    "crunch",
+    "fire-fang"
+   ]
+  },
+  {
+   "species": "nuzleaf",
+   "moves": [
+    "dark-pulse",
+    "seed-bomb",
+    "bullet-seed",
+    "feint-attack"
+   ]
+  },
+  {
+   "species": "glalie",
+   "moves": [
+    "dark-pulse",
+    "ice-beam",
+    "signal-beam",
+    "earthquake"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 2.41,
+ "danger_threshold": 0.74,
+ "weak_offense_threshold": 0.29,
+ "aggression": 1.26,
+ "status_weight": 0.87,
+ "priority_weight": 1.49,
+ "endgame_closer_weight": 1.22,
+ "stall_penalty": 0.85,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  1,
+  3,
+  0,
+  5,
+  2
+ ],
+ "closer_species": "lapras",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

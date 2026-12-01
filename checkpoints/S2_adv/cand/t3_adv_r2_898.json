@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_898",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "loudred",
+   "moves": [
+    "earthquake",
+    "flamethrower",
+    "stomp",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "nidorino",
+   "moves": [
+    "thunder",
+    "horn-drill",
+    "sludge-bomb",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "misdreavus",
+   "moves": [
+    "aerial-ace",
+    "psybeam",
+    "power-gem",
+    "shadow-sneak"
+   ]
+  },
+  {
+   "species": "staryu",
+   "moves": [
+    "water-pulse",
+    "water-gun",
+    "tackle",
+    "flash-cannon"
+   ]
+  },
+  {
+   "species": "omastar",
+   "moves": [
+    "water-gun",
+    "rock-slide",
+    "secret-power",
+    "spike-cannon"
+   ]
+  },
+  {
+   "species": "grotle",
+   "moves": [
+    "cut",
+    "mega-drain",
+    "seed-bomb",
+    "bullet-seed"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 2.72,
+ "danger_threshold": 0.71,
+ "weak_offense_threshold": 0.25,
+ "aggression": 1.62,
+ "status_weight": 0.53,
+ "priority_weight": 1.07,
+ "endgame_closer_weight": 1.27,
+ "stall_penalty": 0.89,
+ "switch_cooldown": 3,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  5,
+  0,
+  2,
+  4,
+  3
+ ],
+ "closer_species": "misdreavus",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
