@@ -48,6 +48,7 @@ from __future__ import annotations
 import math
 from typing import Any, Dict, List, Optional, Set, Tuple, Union
 
+from fastsim import telemetry as _tel
 from fastsim.config import MechanicsConfig, get_mechanics
 from fastsim.damage import calculate_damage, is_ohko_move
 from fastsim.data import GameData, Move, Pokemon
@@ -236,6 +237,8 @@ class Battle:
             "a": self._build_team(team_a),
             "b": self._build_team(team_b),
         }
+        if _tel._CUR is not None:  # telemetry hook (recording only)
+            _tel._CUR.on_battle_start(self)
 
         if self.debug:
             cynthia_team_log = self.raw_team_b if self.variant == "public" else None
@@ -432,6 +435,8 @@ class Battle:
                     "pokemon": new_mon.species,
                     "pokemon_id": new_mon.pokemon_id,
                 })
+                if _tel._CUR is not None:  # telemetry hook (recording only)
+                    _tel._CUR.on_step_switch(self.turn, side, new_mon.species)
 
         # PHASE 2: Determine Move Order
         turn_order: List[str] = []
