@@ -78,7 +78,7 @@ status: DONE (session 1). Report: `reports/pool.md`.
 - Next: adversarial `t3_adv_*` configs once Phase 3 has a best team.
 ## Session 2 progress (orchestrator)
 - [x] PHASE3_PLAN.md, tools/jobqueue.py (runner live), .claude/agents/*
-- [x] Stage 0 infra (verified: 18 tests, telemetry parity 20k/0)  - [x] Stage 1 mechanics (replicas 100% held-out; reports/mechanics.md)  - [x] Stage 2 MAP-Elites (20,074 teams, 3.6M battles, 40/40 cells; checkpoints/S2_me1)  - [~] Stage 3 racing (queued: bash search/race_chunk.sh S2_race1 ...; self-re-enqueues per generation)  - [ ] Stage 4 surrogate  - [ ] Stage 5 fine-tune  - [ ] Stage 6 adversary  - [ ] Stage 7 analysis  - [ ] Stage 8 verify
+- [x] Stage 0 infra (verified: 18 tests, telemetry parity 20k/0)  - [x] Stage 1 mechanics (replicas 100% held-out; reports/mechanics.md)  - [x] Stage 2 MAP-Elites (20,074 teams, 3.6M battles, 40/40 cells; checkpoints/S2_me1)  - [~] Stage 3 racing (queued: bash search/race_chunk.sh S2_race1 ...; self-re-enqueues per generation)  - [ ] Stage 4 surrogate  - [~] Stage 5 fine-tune (queued after race stop; resume: python3 search/finetune.py --run S2_ft1 --teams checkpoints/S2_ft_input.json --top 30 --block 60)  - [ ] Stage 6 adversary  - [ ] Stage 7 analysis  - [ ] Stage 8 verify
 
 ### S2 infra
 status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q tests/test_infra.py`: 18 passed). Throughput: 583.5 battles/s with telemetry on (4 workers, MEOMEOW), below the 650 target on the current box; details below.

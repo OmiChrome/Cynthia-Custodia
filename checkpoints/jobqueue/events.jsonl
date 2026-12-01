@@ -92,3 +92,7 @@
 {"ev": "done", "id": "1201090444-2d5e33", "rc": 0, "sec": 501.3, "ts": "2026-12-01T09:16:35"}
 {"ev": "start", "id": "1201090744-aff614", "ts": "2026-12-01T09:16:35"}
 {"ev": "add", "id": "1201091653-34ea9f", "name": "adv-val3", "cmd": "python3 tools/adversary.py validate --round 3 --workers 4", "prio": 0, "ts": "2026-12-01T09:16:53"}
+{"ev": "add", "id": "1201092014-d8a773", "name": "S2-race-S2_race1", "cmd": "bash search/race_chunk.sh S2_race1 --archive checkpoints/S2_me1/state.json --train-runs S2_me1 --workers 4", "prio": 0, "ts": "2026-12-01T09:20:14"}
+{"ev": "done", "id": "1201090744-aff614", "rc": 0, "sec": 218.6, "ts": "2026-12-01T09:20:14"}
+{"ev": "start", "id": "1201091653-34ea9f", "ts": "2026-12-01T09:20:14"}
+{"ev": "add", "id": "1201092023-aa23c9", "name": "S2-finetune", "cmd": "python3 search/ft_input.py 30 && python3 search/finetune.py --run S2_ft1 --teams checkpoints/S2_ft_input.json --top 30 --block 60 --workers 4", "prio": 0, "ts": "2026-12-01T09:20:23"}
