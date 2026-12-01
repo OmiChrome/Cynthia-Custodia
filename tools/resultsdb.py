@@ -201,23 +201,22 @@ class ResultsDB:
                     existing.add((th, var, int(s)))
         inserted = [False] * len(rows)
         new_rows: List[Dict[str, Any]] = []
+        for i, r in enumerate(rows):
+            key = (r["team_hash"], r["variant"], int(r["seed"]))
+            if key in existing:
+                continue
+            existing.add(key)
+            inserted[i] = True
+            new_rows.append({"team_hash": r["team_hash"], "variant": r["variant"], "seed": int(r["seed"]),
+                             "win": int(r["win"]), "turns": int(r["turns"]), "end_reason": r.get("end_reason"),
+                             "engine": r.get("engine", "unknown"), "run": run})
         self.conn.execute("BEGIN")
         try:
-            for i, r in enumerate(rows):
-                key = (r["team_hash"], r["variant"], int(r["seed"]))
-                if key in existing:
-                    continue
-                existing.add(key)
-                inserted[i] = True
-                rec = {"team_hash": r["team_hash"], "variant": r["variant"], "seed": int(r["seed"]),
-                       "win": int(r["win"]), "turns": int(r["turns"]), "end_reason": r.get("end_reason"),
-                       "engine": r.get("engine", "unknown"), "run": run}
-                new_rows.append(rec)
-                self.conn.execute(
-                    "INSERT OR IGNORE INTO battles(team_hash, variant, seed, win, turns, end_reason, engine, run, run_class)"
-                    " VALUES (?,?,?,?,?,?,?,?,?)",
-                    (rec["team_hash"], rec["variant"], rec["seed"], rec["win"], rec["turns"], rec["end_reason"],
-                     rec["engine"], run, rc))
+            self.conn.executemany(
+                "INSERT OR IGNORE INTO battles(team_hash, variant, seed, win, turns, end_reason, engine, run, run_class)"
+                " VALUES (?,?,?,?,?,?,?,?,?)",
+                [(r["team_hash"], r["variant"], r["seed"], r["win"], r["turns"], r["end_reason"], r["engine"], run, rc)
+                 for r in new_rows])
             if summaries is not None:
                 self._telem_upsert([s for s, ok in zip(summaries, inserted) if ok and s is not None], run, rc)
             self.conn.execute("COMMIT")
