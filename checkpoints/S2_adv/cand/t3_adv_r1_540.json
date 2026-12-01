@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_540",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "ludicolo",
+   "moves": [
+    "ice-punch",
+    "water-pulse",
+    "blizzard",
+    "waterfall"
+   ]
+  },
+  {
+   "species": "gallade",
+   "moves": [
+    "vacuum-wave",
+    "psychic",
+    "poison-jab",
+    "drain-punch"
+   ]
+  },
+  {
+   "species": "krabby",
+   "moves": [
+    "water-pulse",
+    "ice-beam",
+    "surf",
+    "crabhammer"
+   ]
+  },
+  {
+   "species": "golem",
+   "moves": [
+    "earth-power",
+    "ancient-power",
+    "rock-blast",
+    "rock-throw"
+   ]
+  },
+  {
+   "species": "nidorino",
+   "moves": [
+    "poison-jab",
+    "fury-attack",
+    "sludge-bomb",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "magby",
+   "moves": [
+    "lava-plume",
+    "iron-tail",
+    "flare-blitz",
+    "heat-wave"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 2.39,
+ "danger_threshold": 0.68,
+ "weak_offense_threshold": 0.32,
+ "aggression": 1.68,
+ "status_weight": 1.78,
+ "priority_weight": 1.51,
+ "endgame_closer_weight": 1.45,
+ "stall_penalty": 0.88,
+ "switch_cooldown": 3,
+ "shuffle_lead": false,
+ "lead_order": [
+  5,
+  3,
+  4,
+  2,
+  0,
+  1
+ ],
+ "closer_species": "krabby",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
