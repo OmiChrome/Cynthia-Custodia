@@ -166,5 +166,14 @@ status: DONE for Phase 4 ops (2026-12-01). End-to-end proof passed: CI green on 
 - **Deviations (for the orchestrator to review):** `tools/checkpoint.sh` now also stages `.github`, `jobs` and `requirements-ci.txt` (otherwise the CI files could never be committed through the sanctioned route), and its Co-Authored-By line is Haiku 5.5 as the session instructions require (it said Opus 5.5 before). `gh auth status` reports GH_TOKEN as invalid, but `gh api` (REST) works with push and admin rights, so the REST calls are used.
 - **Commands:** `python3 tools/simcount.py total`, `python3 tools/shard_run.py parity --n 200`, `python3 tools/shard_run.py run --spec jobs/smoke.json --shard I --of 4`, `python3 tools/shard_collect.py --latest smoke`, `tools/pr_merge.sh claude/lucid-pascal-1zhtkj`.
 
+## Session 3 (Phase 4) progress (orchestrator)
+Plan: `reports/PHASE4_PLAN.md`. The repo is PUBLIC (user's decision); Actions shards are the heavy engine (`tools/actions_prefetch.py`, used automatically by `search/race_pub.py` for rungs of >= 150k battles).
+- [x] Ops: CI (`.github/workflows/ci.yml`) + auto-merge (`tools/pr_merge.sh`, PR #3 merged), Actions shards (`.github/workflows/shard.yml`, `tools/shard_run.py`/`shard_collect.py`; smoke equal to local, 0 mismatches), LFS auto-track > 95 MB, simcount with Actions.
+- [x] Stage A: forced-lead variants `public_lead:<mon>` (`tools/variants_ext.py`; exact vs public on natural-lead seeds, fast == vendor; tests/test_variants_ext.py). Dashboard `checkpoints/lead_dashboard.json` (12 teams x 7 labels x 10k, seeds 8.0M+). The uniform avg of the 6 leads matches public within 1.35 SE for all 12 teams. Best-L team: Lucario lead 71.4% is the weakest.
+- [~] Stage B: battery 1 done (`reports/levers.md`): 1 kept (Marill for Hoothoot, +0.44 pp, z=3.8). B1 scout leads, B5 re-splits and B6 orders are all rejected. **Filler race (3,000 candidates, 5 rungs on Actions): Marill/Delibird/Ralts public 89.43 (+4.1 pp), agg 99.95, pat 99.45, implied L 96.3** (`checkpoints/S3_C/race_fillers_gen0.json`).
+- [~] Stage C gen1 (neighbourhood of the top 10, block 83) and D1 (non-Slaking, objective L, block 84) queued.
+- [ ] D2 Giratina / Pareto, D3 turns, Stage E analyst, Stage F verifier (holdout 20M+, 50k/T1 variant).
+Resume: runner `setsid nohup python3 tools/jobqueue.py run --forever --poll 5 >> checkpoints/jobqueue/runner.log 2>&1 &`; jobs are resumable (Evaluator cache + Actions ingest).
+
 ## Next
 Session 2 (Phase 3) is DONE: `reports/SESSION2.md`. Submissions in `submission/` (verified on holdout). Waiting for the user's choice of file and their next instructions.
