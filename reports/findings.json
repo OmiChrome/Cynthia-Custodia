@@ -38,5 +38,21 @@
  {
   "title": "Slaking is the only answer to Giratina; it is >= 0.98 in 1v1 vs every Tier 1 mon",
   "evidence": "1v1 table (fastsim N=200 per cell, seeds 300000-300199): Slaking 0.99 Tier-1 mean; Giratina best 0.62, Slaking only. (reports/SESSION1.md section 3)"
+ },
+ {
+  "title": "Pilot and Cynthia decisions replicated exactly from the observation",
+  "evidence": "tools/pilot_model.py 20,000/20,000 held-out decisions (seeds 200000-200029, 23 teams, 8 variants); tools/cynthia_model.py switch decision 87,443/87,443. (reports/mechanics.md)"
+ },
+ {
+  "title": "Phantom-KO switches pay off only when the switch-in out-damages the active",
+  "evidence": "5,879 voluntary switches in 10,800 battles (seeds 100000-100299): switch-in offense >= 1.0 -> 96% KO (N=1,465); offense < 0.5 -> 79% free KO for Cynthia (N=2,363). (reports/mechanics.md task 3)"
+ },
+ {
+  "title": "Lead choice is worth up to 26 pp vs patient; an Ice attacker is not why MEOMEOW beats aggressive",
+  "evidence": "DataSage with Weavile leading: patient 97.7% vs 71.9% with Slaking (1000 seeds/arm). MEOMEOW Ice Punch -> Aerial Ace: aggressive 99.9 vs 100.0 (z=-1.0). (reports/mechanics.md task 5)"
+ },
+ {
+  "title": "+2 priority (Feint, Extreme Speed) is worth little under this pilot",
+  "evidence": "DataSage Makuhita Feint vs Cross Chop: mean +0.5 pp (aggressive +1.4 pp, z=+3.74; public/patient ~0), 1000 seeds/variant. (reports/mechanics.md task 6)"
  }
 ]

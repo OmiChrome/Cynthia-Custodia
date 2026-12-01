@@ -2,7 +2,7 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 4,649,241** (S1: 4,335,980 reconstructed, a lower bound + S2: 313,261 counted by `tools/simcount.py`).
+**Battles simulated: 4,659,261** (S1: 4,335,980 reconstructed, a lower bound + S2: 323,281 counted by `tools/simcount.py`).
 
 **Best L so far:** 90.6%
 
@@ -33,6 +33,10 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 8. **Cost = max(1, round((BST-150)/40)) for all 458 legal species; Slaking is the outlier.** 0 exceptions in 458/458 species. Slaking (13 points, 225 HP / 180 Atk / 120 Spe, no Truant) does about 2 KOs per DataSage battle. (reports/exploits.md #8)
 9. **Fixed-damage moves and OHKO moves add little.** Seismic Toss/Night Shade 50 fixed, OHKO 30% at equal level. Swinub Blizzard to Fissure: 0.689 -> 0.691 over 900 battles (b=0, c=2). (reports/exploits.md #9-10)
 10. **Slaking is the only answer to Giratina; it is >= 0.98 in 1v1 vs every Tier 1 mon.** 1v1 table (fastsim N=200 per cell, seeds 300000-300199): Slaking 0.99 Tier-1 mean; Giratina best 0.62, Slaking only. (reports/SESSION1.md section 3)
+11. **Pilot and Cynthia decisions replicated exactly from the observation.** tools/pilot_model.py 20,000/20,000 held-out decisions (seeds 200000-200029, 23 teams, 8 variants); tools/cynthia_model.py switch decision 87,443/87,443. (reports/mechanics.md)
+12. **Phantom-KO switches pay off only when the switch-in out-damages the active.** 5,879 voluntary switches in 10,800 battles (seeds 100000-100299): switch-in offense >= 1.0 -> 96% KO (N=1,465); offense < 0.5 -> 79% free KO for Cynthia (N=2,363). (reports/mechanics.md task 3)
+13. **Lead choice is worth up to 26 pp vs patient; an Ice attacker is not why MEOMEOW beats aggressive.** DataSage with Weavile leading: patient 97.7% vs 71.9% with Slaking (1000 seeds/arm). MEOMEOW Ice Punch -> Aerial Ace: aggressive 99.9 vs 100.0 (z=-1.0). (reports/mechanics.md task 5)
+14. **+2 priority (Feint, Extreme Speed) is worth little under this pilot.** DataSage Makuhita Feint vs Cross Chop: mean +0.5 pp (aggressive +1.4 pp, z=+3.74; public/patient ~0), 1000 seeds/variant. (reports/mechanics.md task 6)
 
 ## Major breaking points
 
@@ -57,7 +61,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S1_B_cyn_noswitch_meo | 600 |
 | search | S1_B_moveorder_ds | 900 |
 | search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_me1 | 55,200 |
+| search | S2_me1 | 64,200 |
 | search | S2_mech_lead | 97,550 |
 | search | S2_mech_order | 105,000 |
 
