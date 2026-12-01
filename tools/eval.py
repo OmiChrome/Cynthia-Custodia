@@ -34,6 +34,7 @@ if str(REPO) not in sys.path:
 
 from tools.common import (ALL_OFFICIAL, TIER1, TIER2, RESULTS, append_results, canonical_team,  # noqa: E402
                           done_keys, iter_results, team_hash, wilson)
+from tools import simcount  # noqa: E402
 
 VENDOR = REPO / "vendor" / "sim"
 
@@ -180,6 +181,7 @@ def evaluate(
             el = time.time() - t0
             print(f"[eval] ran {done_n} battles in {el:.1f}s ({done_n / max(el, 1e-9):.1f}/s)",
                   file=sys.stderr, flush=True)
+        simcount.add("official" if out.name.startswith("official_") else "search", done_n)  # counter (tools/simcount.py)
     # Stats over every recorded row for the requested (team, variant, seed) triples.
     want = {(th, variant_label(v)) for th in hashes for v in variants}
     seedset = set(seeds)

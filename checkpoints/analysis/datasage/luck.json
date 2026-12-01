@@ -1,0 +1,203 @@
+{
+ "fixed_roll": 92,
+ "mean_luck_ceiling": 0.855,
+ "name": "datasage",
+ "per_variant": {
+  "aggressive": {
+   "N": 1000,
+   "losses_by_number_of_single_flips": {
+    "0": 38,
+    "1": 222,
+    "2": 33,
+    "3": 1
+   },
+   "luck_ceiling": 1.0,
+   "luck_ceiling_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "luck_ceiling_k": 1000,
+   "luck_losses": 294,
+   "luck_losses_needing_combination": 38,
+   "lucky_wins": 0,
+   "net_luck_b_c": [
+    0,
+    294
+   ],
+   "net_luck_pp": -29.400000000000006,
+   "net_luck_z": 17.146428199482244,
+   "real_ci": [
+    0.677017384524264,
+    0.7334059909796873
+   ],
+   "real_win_rate": 0.706,
+   "real_wins": 706,
+   "replays_with_removed_crits": 702,
+   "replays_with_removed_misses": 151,
+   "single_flip_counts_on_losses": {
+    "crit": 102,
+    "miss": 3,
+    "roll": 186
+   },
+   "structural_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "structural_losses": 0,
+   "structural_win_rate": 1.0,
+   "structural_wins_cf_all": 1000,
+   "wins_lost_when_factor_removed_inverse": {
+    "crit": 42,
+    "miss": 52,
+    "roll": 8
+   }
+  },
+  "patient": {
+   "N": 1000,
+   "losses_by_number_of_single_flips": {
+    "0": 46,
+    "1": 189,
+    "2": 39,
+    "3": 7
+   },
+   "luck_ceiling": 1.0,
+   "luck_ceiling_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "luck_ceiling_k": 1000,
+   "luck_losses": 281,
+   "luck_losses_needing_combination": 46,
+   "lucky_wins": 0,
+   "net_luck_b_c": [
+    0,
+    281
+   ],
+   "net_luck_pp": -28.1,
+   "net_luck_z": 16.763054614240207,
+   "real_ci": [
+    0.6903436580897934,
+    0.7459802216935335
+   ],
+   "real_win_rate": 0.719,
+   "real_wins": 719,
+   "replays_with_removed_crits": 855,
+   "replays_with_removed_misses": 439,
+   "single_flip_counts_on_losses": {
+    "crit": 103,
+    "miss": 11,
+    "roll": 174
+   },
+   "structural_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "structural_losses": 0,
+   "structural_win_rate": 1.0,
+   "structural_wins_cf_all": 1000,
+   "wins_lost_when_factor_removed_inverse": {
+    "crit": 149,
+    "miss": 135,
+    "roll": 14
+   }
+  },
+  "public": {
+   "N": 1000,
+   "losses_by_number_of_single_flips": {
+    "0": 392,
+    "1": 76,
+    "2": 5,
+    "3": 0
+   },
+   "luck_ceiling": 0.565,
+   "luck_ceiling_ci": [
+    0.5340823279157767,
+    0.595420193481101
+   ],
+   "luck_ceiling_k": 565,
+   "luck_losses": 38,
+   "luck_losses_needing_combination": 0,
+   "lucky_wins": 95,
+   "net_luck_b_c": [
+    95,
+    38
+   ],
+   "net_luck_pp": 5.700000000000005,
+   "net_luck_z": -4.942526826287484,
+   "real_ci": [
+    0.4960112345098614,
+    0.5577821205319188
+   ],
+   "real_win_rate": 0.527,
+   "real_wins": 527,
+   "replays_with_removed_crits": 762,
+   "replays_with_removed_misses": 39,
+   "single_flip_counts_on_losses": {
+    "crit": 45,
+    "miss": 1,
+    "roll": 40
+   },
+   "structural_ci": [
+    0.43923991460215,
+    0.5009896909069833
+   ],
+   "structural_losses": 435,
+   "structural_win_rate": 0.47,
+   "structural_wins_cf_all": 470,
+   "wins_lost_when_factor_removed_inverse": {
+    "crit": 59,
+    "miss": 7,
+    "roll": 59
+   }
+  }
+ },
+ "pooled": {
+  "N": 3000,
+  "losses_by_number_of_single_flips": {
+   "0": 476,
+   "1": 487,
+   "2": 77,
+   "3": 8
+  },
+  "luck_ceiling": 0.855,
+  "luck_ceiling_ci": [
+   0.8419463508174521,
+   0.8671456665875665
+  ],
+  "luck_ceiling_k": 2565,
+  "luck_losses": 613,
+  "luck_losses_needing_combination": 84,
+  "lucky_wins": 95,
+  "net_luck_b_c": [
+   95,
+   613
+  ],
+  "net_luck_pp": -17.266666666666673,
+  "net_luck_z": 19.46763212527327,
+  "real_ci": [
+   0.6334235066690905,
+   0.6675244669150111
+  ],
+  "real_win_rate": 0.6506666666666666,
+  "real_wins": 1952,
+  "replays_with_removed_crits": 2319,
+  "replays_with_removed_misses": 629,
+  "single_flip_counts_on_losses": {
+   "crit": 250,
+   "miss": 15,
+   "roll": 400
+  },
+  "structural_ci": [
+   0.8092748167630179,
+   0.8365648610612713
+  ],
+  "structural_losses": 435,
+  "structural_win_rate": 0.8233333333333334,
+  "structural_wins_cf_all": 2470,
+  "wins_lost_when_factor_removed_inverse": {
+   "crit": 250,
+   "miss": 194,
+   "roll": 81
+  }
+ }
+}

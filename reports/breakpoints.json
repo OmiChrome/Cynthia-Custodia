@@ -1,0 +1,44 @@
+[
+ {
+  "date": "2026-11-30",
+  "title": "Reference team: MEOMEOW (shiroanon/meomeow) L = 69.2",
+  "before": "CLAUDE.md table: 70% mean (300 battles per variant)",
+  "after": "Tier-1 mean L = 69.2 [67.9, 70.6] (N=1000 per variant, seeds 50000-50999): public 33.3, aggressive 100.0, patient 74.3",
+  "evidence": "results/D_baselines.jsonl (official_S1_baselines); reports/SESSION1.md section 4"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Reference team: DataSage-Parth/cynthia-gauntlet L = 66.3",
+  "before": "MEOMEOW L 69.2 (best known)",
+  "after": "Tier-1 mean L = 66.3 [64.5, 67.8]: public 54.8, aggressive 71.0, patient 73.0. Better public, worse aggressive. Public is the bottleneck.",
+  "evidence": "results/D_baselines.jsonl (official_S1_baselines); reports/SESSION1.md section 4"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "CP-SAT warm start (1v1-coverage, Slaking core, Ludicolo lead) jumps L from 69.2 to 90.6",
+  "before": "best known L = 69.2 (MEOMEOW, N=1000/variant, seeds 50000-50999)",
+  "after": "L = 90.6 (public 83.7 [81.3,85.9], aggressive 94.2 [92.6,95.5], patient 93.9 [92.2,95.2]); N=1000/variant, search seeds 5,000,000-5,000,999 (fastsim; not yet holdout-verified)",
+  "evidence": "search/warmstart.py src cpsat:thr0.75:force:1:lead2; checkpoints/S2_me1/evaluated.jsonl (rung-1 0.967 on 60/variant); orchestrator check 3,000 battles"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Racing gen 0: Slaking+Garchomp+Gliscor core with cheap fillers reaches L = 92.6 (past the 92% stretch, search seeds)",
+  "before": "L = 90.6 (CP-SAT Ludicolo/Slaking/Hippowdon, N=1000/variant)",
+  "after": "L = 92.60 +/- 0.22 (public 78.6, aggressive 100.0, patient 99.2), R = 81.3; N=4000/variant, search seeds 200000-203999 (fastsim; holdout pending)",
+  "evidence": "checkpoints/S2_race1/board_gen000.json (team 17511408a96e9a55: slaking, marill, garchomp, hoppip, gliscor, togepi)"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Move-order exploit: Slaking with Ice Punch in slot 0 (tie-break) lifts L to 95.1",
+  "before": "L = 92.6 (Slaking [earthquake, ice-punch, ...]; public 78.6)",
+  "after": "L = 95.12 +/- 0.19 (public 85.6, aggressive 100.0, patient 99.8), R = 83.1; N=4000/variant, search seeds 200000-203999. Best R: 83.9 (Marill variant, L 94.95)",
+  "evidence": "checkpoints/S2_race1/board_gen002.json (0dc6e70ef1bf0935; d92ee6b7a6961744); racing gen 2 (surrogate-guided)"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Holdout verification on the original simulator: L = 95.07 (best L) / R = 83.72 (best R)",
+  "before": "search estimates L 95.0-95.1 (fastsim, search seeds)",
+  "after": "0dc6e70ef1bf0935: L 95.07 [94.83,95.30] (public 85.46, aggressive 99.99, patient 99.75); d92ee6b7a6961744: L 94.91, R 83.72. N=10,000/variant, seeds 10,000,000-10,009,999, vendor/sim",
+  "evidence": "reports/FINAL.md; results/official_S2_verify_*.jsonl"
+ }
+]

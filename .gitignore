@@ -11,3 +11,15 @@ build/
 .env
 kaggle.json
 *.token
+
+# local-only telemetry (see reports/PHASE3_PLAN.md)
+telemetry/summary/
+results/index.sqlite*
+# large local-only intermediates
+checkpoints/mech/*.pkl
+checkpoints/**/*.pkl.big
+telemetry/logs/
+# raw mechanics rows (16 MB each): committed only as .gz
+results/S2_mech_order.jsonl
+results/S2_mech_lead.jsonl
+checkpoints/S2_adv/cand/

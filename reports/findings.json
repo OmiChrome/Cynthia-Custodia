@@ -1,0 +1,106 @@
+[
+ {
+  "title": "The pilot cannot see HP; move order is part of the team",
+  "evidence": "Pilot plays argmax min(E[dmg],100) with ties to the lowest move slot; model matches 94%/90% of 2,727 decisions. Reversing Slaking's moves in DataSage: mean -3.3 pp (z=-4.9), patient -10.7 pp (z=-5.3). (reports/exploits.md #1)"
+ },
+ {
+  "title": "Phantom-KO bug makes the pilot switch voluntarily",
+  "evidence": "49-113 voluntary switches per 100-200 battles. Switching off (analysis only): MEOMEOW vs patient 75% -> 38% (z=-8.8); DataSage patient +6 pp, public -2 pp. (reports/exploits.md #2)"
+ },
+ {
+  "title": "No secondary effects exist (no status, stat stages, flinch, recharge)",
+  "evidence": "All 201 supported moves are damage moves; 0 supported status moves. CLAUDE.md section 6 hypotheses on boosts, flinch and paralysis do not apply. (reports/exploits.md #3)"
+ },
+ {
+  "title": "Patient Cynthia's switching costs DataSage 13 pp",
+  "evidence": "DataSage vs patient: 76.7% -> 89.7% if she never switches (z=+4.0); public switching not significant. (reports/exploits.md #4)"
+ },
+ {
+  "title": "Her lead decides public; our slot 0 almost always faints",
+  "evidence": "Public lead is uniform over her 6. DataSage: 40/41 vs Roserade lead, 9/35 vs Gastrodon, 7/35 vs Spiritomb. Our slot 0 faints in 200/200 battles. (reports/exploits.md #5)"
+ },
+ {
+  "title": "Main killers on public: Garchomp EQ, Lucario Aura Sphere and E-Speed, Roserade Sludge Bomb",
+  "evidence": "MEOMEOW: Garchomp EQ 269 KOs and Aura Sphere 236 per 200 battles. Cynthia misses only 3-5 per 200 battles (her scorer counts accuracy twice). (reports/exploits.md #6)"
+ },
+ {
+  "title": "Extreme Speed is +2 in the data (Gen 4: +1); Feint is 50 BP +2",
+  "evidence": "moves.csv: Lucario's E-Speed beats all of our +1 moves. Feint is a plain 50-BP +2 move that always hits. (reports/exploits.md #7)"
+ },
+ {
+  "title": "Cost = max(1, round((BST-150)/40)) for all 458 legal species; Slaking is the outlier",
+  "evidence": "0 exceptions in 458/458 species. Slaking (13 points, 225 HP / 180 Atk / 120 Spe, no Truant) does about 2 KOs per DataSage battle. (reports/exploits.md #8)"
+ },
+ {
+  "title": "Fixed-damage moves and OHKO moves add little",
+  "evidence": "Seismic Toss/Night Shade 50 fixed, OHKO 30% at equal level. Swinub Blizzard to Fissure: 0.689 -> 0.691 over 900 battles (b=0, c=2). (reports/exploits.md #9-10)"
+ },
+ {
+  "title": "Slaking is the only answer to Giratina; it is >= 0.98 in 1v1 vs every Tier 1 mon",
+  "evidence": "1v1 table (fastsim N=200 per cell, seeds 300000-300199): Slaking 0.99 Tier-1 mean; Giratina best 0.62, Slaking only. (reports/SESSION1.md section 3)"
+ },
+ {
+  "title": "Pilot and Cynthia decisions replicated exactly from the observation",
+  "evidence": "tools/pilot_model.py 20,000/20,000 held-out decisions (seeds 200000-200029, 23 teams, 8 variants); tools/cynthia_model.py switch decision 87,443/87,443. (reports/mechanics.md)"
+ },
+ {
+  "title": "Phantom-KO switches pay off only when the switch-in out-damages the active",
+  "evidence": "5,879 voluntary switches in 10,800 battles (seeds 100000-100299): switch-in offense >= 1.0 -> 96% KO (N=1,465); offense < 0.5 -> 79% free KO for Cynthia (N=2,363). (reports/mechanics.md task 3)"
+ },
+ {
+  "title": "Lead choice is worth up to 26 pp vs patient; an Ice attacker is not why MEOMEOW beats aggressive",
+  "evidence": "DataSage with Weavile leading: patient 97.7% vs 71.9% with Slaking (1000 seeds/arm). MEOMEOW Ice Punch -> Aerial Ace: aggressive 99.9 vs 100.0 (z=-1.0). (reports/mechanics.md task 5)"
+ },
+ {
+  "title": "+2 priority (Feint, Extreme Speed) is worth little under this pilot",
+  "evidence": "DataSage Makuhita Feint vs Cross Chop: mean +0.5 pp (aggressive +1.4 pp, z=+3.74; public/patient ~0), 1000 seeds/variant. (reports/mechanics.md task 6)"
+ },
+ {
+  "title": "Luck removal with a fixed damage roll is not a valid luck ceiling (constant-dependent)",
+  "evidence": "All three luck factors removed (crit never, always hit, fixed roll): MEOMEOW public structural win rate 34.3/8.9/8.9/0.0% for roll 85/92/93/100 (real 34.6%); DataSage public 31.3/47.0/83.0% for roll 85/92/100 (real 52.7%). N=1000 per cell, seeds 100000-100999, fastsim. The three-factor ceiling is therefore not reported as a bound. (checkpoints/analysis/*/luck.json; tools/analysis/counterfactual.py)"
+ },
+ {
+  "title": "Crit and miss luck carry about 8 pp of MEOMEOW's public win rate; crit+miss ceiling 41.0% (DataSage 57.2%)",
+  "evidence": "Public, roll left random, crit and miss removed: MEOMEOW 346 -> 266 wins (144 wins lost, 64 losses gained; ceiling 41.0% [38.0, 44.1]); DataSage 527 -> 506 (66 lost, 45 gained; ceiling 57.2% [54.1, 60.2]). N=1000 per team, seeds 100000-100999, single-stream replay (flips are one realisation per seed)."
+ },
+ {
+  "title": "MEOMEOW public losses: Weavile is the first faint and Garchomp/Lucario are the killers",
+  "evidence": "N=929 losses of 3000 Tier-1 battles (seeds 100000-100999). Slot 0 Weavile is the first faint in 654 losses; Garchomp Earthquake 1.15 KOs per loss and Lucario Aura Sphere 1.02 (public Lucario lead wins 13.5%, N=148). Losses have 3.27 pilot tie events per battle vs 1.60 in wins. 0 PP exhaustion, 0 Struggle, 0 timeouts. (checkpoints/analysis/meomeow/losses.md)"
+ },
+ {
+  "title": "DataSage public: Slaking faints first in 80% of battles; Spiritomb, Gastrodon and Milotic leads win 14-20%",
+  "evidence": "N=3000 Tier-1 battles (seeds 100000-100999). Slaking is the first faint in 80% of battles (1543/1952 wins, 870/1048 losses). Public win rate by Cynthia lead: Roserade 99.4% (N=165), Lucario 91.9%, Garchomp 84.1%, Spiritomb 13.8%, Gastrodon 19.9%, Milotic 20.0%. Lucario Aura Sphere: 0.40 KOs per loss, 0.00 per win. (checkpoints/analysis/datasage/losses.md)"
+ },
+ {
+  "title": "Slaking's move order is worth +7 pp on public: Ice Punch must sit in slot 0",
+  "evidence": "Same core, Slaking [ice-punch, earthquake, fire-punch, strength] vs [earthquake, ice-punch, ...]: public 85.6 vs 78.6, L 95.1 vs 92.6 (N=4000/variant, seeds 200000-203999). Pilot ties at the 100 cap go to the lowest slot; Ice Punch is 4x on Garchomp. Fire Punch first instead: public 79.4 -> 56.5 (z=-12.4, N=1000, seeds 6000000+)."
+ },
+ {
+  "title": "Garchomp and Lucario decide public; a Roserade lead was the worst case",
+  "evidence": "Pre-fix best team: Roserade lead 54% vs 80-90% others (N=676/4000 public); in those losses her Lucario survives 95% and Garchomp's EQ kills our Garchomp in the mirror (equal speed = coin flip)."
+ },
+ {
+  "title": "Best team (race gen 1): public gap is mostly the Roserade lead (structural), and crit/miss luck flips about half the other public losses",
+  "evidence": "checkpoints/S2_race1/best_gen1.json, public, N=1000, seeds 100000-100999 (fastsim, Wilson 95%). Public 77.5% [74.8, 80.0]; 225 losses. Roserade lead 71 losses (win 57.0%). Crit+miss removed (roll random): 119 losses flip, 106 stay. 61 of the 106 structural losses are the Roserade lead. Luck ceiling (crit+miss) 89.4% [87.3, 91.2]. (checkpoints/analysis/best_gen1/luck_cm.md)"
+ },
+ {
+  "title": "Best team (race gen 1): every public loss has Slaking as the first faint; Garchomp is the main killer and phantom switching is negligible",
+  "evidence": "checkpoints/S2_race1/best_gen1.json, public losses N=225 of 1000 (seeds 100000-100999). Slaking is the first faint in 225/225 losses (median turn 5). Garchomp Earthquake 1.08 KOs per loss and Dragon Claw 0.97 (per win: 0.12 and 0.09). Pilot ties 3.34 per loss vs 1.92 per win. Voluntary switches 0.067 per loss battle (0.005 phantom per win). (checkpoints/analysis/best_gen1/losses.md)"
+ },
+ {
+  "title": "Uncapped adversarial Cynthias beat every 40-point team; they are a stress test, not a target",
+  "evidence": "Double oracle, 3 rounds x 15 gens: best evolved non-legendary teams hold our top 5 to 0-4% wins (N=1500, fresh seeds 7,100,000+). Families: Absol/Gardevoir/Froslass/Gengar; Spiritomb/Slaking/Sneasel; Espeon/Floatzel/Exeggcute/Charizard. (reports/adversary.md)"
+ },
+ {
+  "title": "Finalist d92ee6: public losses are 70% crit/miss luck; crit+miss ceiling 95.5%, structural losses sit in the Gastrodon, Spiritomb and Milotic leads",
+  "evidence": "checkpoints/S2_final/finalist_d92ee6.json, public, N=2000, seeds 100000-101999 (fastsim, Wilson 95%). Public 84.9% [83.2, 86.4], 303 losses. Crit+miss removed (roll random): 213 losses flip, 90 stay; ceiling 95.5% [94.5, 96.3]. Structural public losses: Gastrodon 23, Spiritomb 22, Milotic 18. (checkpoints/analysis/final_d92ee6/luck_cm.md)"
+ },
+ {
+  "title": "Finalist d92ee6: Slaking and Garchomp carry the team (-59 to -93 pp when swapped); Gliscor is public and patient only; Togepi and Marill add a few points on public",
+  "evidence": "Leave-one-out, filler of the same role, 1000 seeds per variant (seeds 100000-100999), paired. Swap deltas (pp, public/aggressive/patient): Slaking -82.7/-80.4/-92.1; Garchomp -59.0/-41.8/-51.8; Gliscor -51.4/-4.7/-15.4; Togepi -10.9/0.0/-0.6; Marill -3.9/0.0/-0.3; Hoppip -1.7/0.0/+1.0. Slaking faints first in 99.6% of battles. (checkpoints/analysis/final_d92ee6/slots.md)"
+ },
+ {
+  "title": "Finalist d92ee6: public losses always lose slaking first and carry about three pilot ties; no PP exhaustion, Struggle or timeouts in 6000 battles",
+  "evidence": "Finalist d92ee6, Tier 1, N=2000 per variant, seeds 100000-101999. Slaking is the first faint in 303/303 public losses (median turn 5). Public losses average 2.93 pilot ties per battle vs 1.83 in wins. Killers per public loss: Garchomp Earthquake 1.04, Roserade Sludge Bomb 0.90, Garchomp Dragon Claw 0.87. 0 PP exhaustion, Struggle or timeouts in 6000 battles. (checkpoints/analysis/final_d92ee6/losses.md)"
+ }
+]
