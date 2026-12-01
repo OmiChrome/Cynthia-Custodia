@@ -22,7 +22,12 @@ Tier 1: 50,000 battles per variant (seeds 20,000,000–20,049,999). T2/T3: 2,000
   - Cost 40.
 - **Per forced lead, public** (fastsim, 10,000 each, seeds 8,000,000+; `checkpoints/lead_dashboard*.json`):
 
-__DASH__
+| team | public | Spiritomb | Roserade | Gastrodon | Lucario | Milotic | Garchomp |
+|---|---|---|---|---|---|---|---|
+| S3 best (submitted) e96a49 | 90.11 | 90.3 | 97.4 | 90.3 | 86.2 | 90.3 | 83.9 |
+| no-Slaking fallback 85b340 | 69.84 | 78.6 | 88.0 | 97.7 | 68.2 | 79.1 | 12.0 |
+| S2 best-L 0dc6e7 (old) | 85.21 | 85.5 | 93.0 | 85.2 | 71.4 | 85.2 | 91.5 |
+| S2 best-R d92ee6 (old) | 86.11 | 80.9 | 96.2 | 80.5 | 86.3 | 80.5 | 89.2 |
 
 ## 2. Levers (Stage B, paired, 10,000 per forced lead, seeds 8.1M+; keep = public z ≥ 3 and aggressive/patient ≥ 99%)
 | lever | public Δ | verdict |
@@ -57,9 +62,9 @@ B2 (programmable switching) and B4 (luck hardening) were not run as separate lev
 - **Estimated L ceiling for this team: about 98.7%**, against 96.5% real. About 4.5 pp of public is luck, and about 2 pp is the structural Garchomp-lead hole.
 
 ## 5. Battles and compute
-- **Grand total: __TOT__ battles** = S1 4,335,980 (reconstructed) + S2/S3 local __LOC__ + **GitHub Actions __ACT__**.
-- Session 3 alone: about __S3__.
-- **Actions minutes: __MIN__** over __RUNS__ runs (free; the repo is public). Runners: 4 vCPU each, about 350–590 fastsim battles/s per shard; the vendor holdout ran at about 30/s per shard.
+- **Grand total: 65,638,015 battles** = S1 4,335,980 (reconstructed) + S2/S3 local 16,356,615 + **GitHub Actions 44,945,420**.
+- Session 3 alone: about 48,698,694 (3,753,274 local + 44,945,420 on Actions).
+- **Actions minutes: 3,628** over 29 runs (free; the repo is public). Runners: 4 vCPU each, about 350–590 fastsim battles/s per shard; the vendor holdout ran at about 30/s per shard.
 
 ## 6. What's left
 - **Public plateau at about 89.5–89.9%** within the Slaking + Garchomp + Gliscor + 7-point-filler design. Two Stage C generations gained only +0.28 pp.
