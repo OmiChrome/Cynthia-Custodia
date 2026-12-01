@@ -81,7 +81,7 @@ status: DONE (session 1). Report: `reports/pool.md`.
 - [ ] Stage 0 infra  - [ ] Stage 1 mechanics  - [ ] Stage 2 MAP-Elites  - [ ] Stage 3 racing  - [ ] Stage 4 surrogate  - [ ] Stage 5 fine-tune  - [ ] Stage 6 adversary  - [ ] Stage 7 analysis  - [ ] Stage 8 verify
 
 ### S2 infra
-status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q tests/test_infra.py`: 18 passed). Throughput re-measure on an idle box is queued (see below).
+status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q tests/test_infra.py`: 18 passed). Throughput: 583.5 battles/s with telemetry on (4 workers, MEOMEOW), below the 650 target on the current box; details below.
 
 **What is built**
 - `tools/resultsdb.py`: durable store `results/runs/<run>/part-*.parquet` (zstd, 200k rows per shard) plus rebuildable index `results/index.sqlite` (WAL, gitignored). Tables: `battles` (PK team_hash, variant, seed, run_class), `teams`, `team_telem`. Run class is `official` for `official_*` runs, else `search`. CLI: `rebuild | stats`.
@@ -95,7 +95,12 @@ status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q t
 **Acceptance results (output pasted in the infra report)**
 1. Index vs JSONL rescan, per run class: 91 (team, variant, class) pairs, **0 differences**. Global union differs by 20 battles: `A_eval_smoke` and `D_baselines` hold the same 20 battles (identical results) under different classes. The index keeps them once per class, as intended.
 2. Telemetry parity: `python tools/parity.py run --seeds 0:500 --workers 4 --telemetry` (job 1201050703-41c22d): **20,000 battles, 0 mismatches**, recorded to `checkpoints/parity/check_telem.jsonl` (`parity.py summary --tag telem`). RNG `getstate()` is identical with telemetry on and off. Results (full debug log included) are equal on and off for 2 teams x 4 variants x 3 seeds (in tests).
-3. Evaluator resume: re-evaluating the same tasks runs 0 battles (test). Throughput (4 workers, MEOMEOW + DataSage, public/aggressive/patient, seeds 0:3000): with telemetry 489 battles/s, without 544 battles/s. **Both measured while another agent's job held a core** (`mech_*`). In-process telemetry overhead is about 2.5% (single core, 198 vs 193 battles/s). Target 650/s: re-measure on an idle box queued as job `1201051225-cf9320` (log `checkpoints/jobqueue/logs/1201051225-cf9320.log`).
+3. Evaluator resume: re-evaluating the same tasks runs 0 battles (test). **Throughput, all through the job queue, 4 workers, same box (the box is slower than in session 1: raw fastsim now runs 631/s, session 1 measured 751/s on an idle box):**
+   - Evaluator, telemetry on, MEOMEOW, public/aggressive/patient, seeds 0:3000 (job 1201051851-6c2925): **583.5 battles/s** (146 per core).
+   - Evaluator, telemetry on, MEOMEOW + DataSage (job 1201051225-cf9320): 609 battles/s. Evaluator, telemetry off, MEOMEOW + DataSage (job 1201050835-94b6c3): 544 battles/s, measured while another agent held a core.
+   - Raw fastsim through `tools/eval.py`, MEOMEOW, same variants (job 1201051522-dda305): 630.8 battles/s. Evaluator overhead vs raw is about 7.5% (parent-side index and telemetry writes, plus one core shared with the parent).
+   - In-process telemetry overhead (single core): 198 vs 193 battles/s (2.5%).
+   - **The 650/s target is not met on this box as it is now** (583.5 with telemetry on). It is above the raw fastsim rate measured today, so the box, not the Evaluator, is the limit. Possible next steps: move summary aggregation into the workers, or accept about 580/s (about 2.1M battles/h).
 4. Counter: `total` matches the Evaluator's ran count exactly (test). Session 1 reconstructed (lower bound): **4,335,980** (official 27,000; parity 192,440; onevone 4,108,720; analysis 6,800; probe 1,020) in `checkpoints/simcount/S1_reconstructed.json`.
 5. `tools/verify_vendor.sh` OK. `pytest -q tests/test_fastsim.py`: 29 passed. `checkpoint.sh` syntax OK and the README hook is in place. README regenerates identically.
 
@@ -112,7 +117,7 @@ status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q t
 - Git: `.git/rebase-merge/` exists and is empty, so `git status` reports "rebasing". `checkpoint.sh` may need `rm -r .git/rebase-merge` (orchestrator call; I did not touch git).
 - `results/*.jsonl` from S2 agents are now kept under their own run name (S2_*), so rebuild does not label them S1.
 - Counter: `mech_*` jobs write JSONL but do not call simcount, so they are not counted.
-- The `S2_bench_*` and `S2_test_*` runs are not in the repo store (they went to scratch dirs). Their battles are in the counter (`search`): 36,000 bench battles plus about 50 test battles.
+- The `S2_bench_*` and `S2_test_*` runs are not in the repo store (they went to scratch dirs). Their battles are counted in the `search` kind, which means the counter includes benchmark battles as well as real search work. Use `tools/simcount.py total` for the exact figure, and subtract the benchmark battles when reporting search effort.
 
 ### S2 mechanics
 status: PARTIAL (tasks 1-2 done, 3-6 not started; blocked on a denied collection run). Report: `reports/mechanics.md`.
