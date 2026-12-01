@@ -171,8 +171,10 @@ Plan: `reports/PHASE4_PLAN.md`. The repo is PUBLIC (user's decision); Actions sh
 - [x] Ops: CI (`.github/workflows/ci.yml`) + auto-merge (`tools/pr_merge.sh`, PR #3 merged), Actions shards (`.github/workflows/shard.yml`, `tools/shard_run.py`/`shard_collect.py`; smoke equal to local, 0 mismatches), LFS auto-track > 95 MB, simcount with Actions.
 - [x] Stage A: forced-lead variants `public_lead:<mon>` (`tools/variants_ext.py`; exact vs public on natural-lead seeds, fast == vendor; tests/test_variants_ext.py). Dashboard `checkpoints/lead_dashboard.json` (12 teams x 7 labels x 10k, seeds 8.0M+). The uniform avg of the 6 leads matches public within 1.35 SE for all 12 teams. Best-L team: Lucario lead 71.4% is the weakest.
 - [~] Stage B: battery 1 done (`reports/levers.md`): 1 kept (Marill for Hoothoot, +0.44 pp, z=3.8). B1 scout leads, B5 re-splits and B6 orders are all rejected. **Filler race (3,000 candidates, 5 rungs on Actions): Marill/Delibird/Ralts public 89.43 (+4.1 pp), agg 99.95, pat 99.45, implied L 96.3** (`checkpoints/S3_C/race_fillers_gen0.json`).
-- [~] Stage C gen1 (neighbourhood of the top 10, block 83) and D1 (non-Slaking, objective L, block 84) queued.
-- [ ] D2 Giratina / Pareto, D3 turns, Stage E analyst, Stage F verifier (holdout 20M+, 50k/T1 variant).
+- [x] Stage C: gen1 best `521380` (Marill/Delibird/Azurill) public 89.90, L 96.51; gen2 +0.04 pp -> STOP (< 0.5 pp over 2 gens).
+- [x] D1 non-Slaking best L 88.06; D2 front = `521380` (L 96.51, R 85.85; Giratina 35.2, best 36.5 within 0.5 pp); D3 turns flat (12.28).
+- [x] Stage E per-lead analysis (reports/analysis.md, Phase 4 section).
+- [~] Stage F verifier (fresh agent): 7 candidates `checkpoints/S3_final/verifier_candidates.json`, ORIGINAL vendor/sim on Actions, holdout seeds 20,000,000+ (50k per T1 variant, 2k per T2/T3 config).
 Resume: runner `setsid nohup python3 tools/jobqueue.py run --forever --poll 5 >> checkpoints/jobqueue/runner.log 2>&1 &`; jobs are resumable (Evaluator cache + Actions ingest).
 
 ## Next

@@ -36,3 +36,20 @@ Base: public 85.36, aggressive 99.98, patient 99.77.
 - **Fillers matter far more than leave-one-out suggested.** Replacing Hoothoot and Togepi loses 1.5–12.8 pp.
 - **The only kept lever is Marill for Hoothoot** (+0.44 pp, z = +3.8). It trades +14.7 pp against a Lucario lead for about −4.5 pp against Spiritomb, Gastrodon and Milotic leads. A trace (seed 8,100,010, Spiritomb lead) shows both versions play identically until our Garchomp falls; the filler that cleans up her weakened Garchomp then decides the game.
 - **Next:** a combinatorial filler race (3,000 candidates, `search/race_pub.py`).
+
+## Filler race (B3, combinatorial) and Stage C
+- **Filler race:** pillars fixed (Slaking slot 0, Garchomp slot 2, Gliscor slot 4); filler slots 1/3/5 from all 170 species costing ≤ 5 (25,434 budget-feasible triples, 3,000 sampled incl. 48 controls); 5 rungs (60 → 10,000 per label) on GitHub Actions; seeds 8,200,000+.
+  - **Winner: Marill / Delibird / Ralts.** Public **89.43** (+4.1 pp), aggressive 99.95, patient 99.45.
+  - Runner-up family (Hoothoot / Togepi / Marill): 88.78, strong against a Garchomp lead (91.7).
+  - **KEPT.** A paired z is not computed on the same block (different seeds), but the gap is about 10 SE.
+- **Stage C gen1** (3,000 neighbours of the top 10, block 83): best **Marill / Delibird / Azurill**, public 89.90, L 96.51 (parent re-measured: 89.66, so +0.24 pp).
+- **Stage C gen2** (block 85): best 89.48 vs parent 89.44 (+0.04 pp). **Stop rule met:** gains of < 0.5 pp over 2 generations.
+- **Behavioural duplicates dominate neighbourhood mutations:** 1,061 of 1,248 (gen1) and 1,253 of 1,408 (gen2) at rung 2. Most move swaps on rarely used moves change no battle.
+
+## Stage D
+- **D1, best team without Slaking:** Alakazam / Garchomp / Starmie / Gliscor / Marill / Feebas family, **L 88.06** (public 70.4, aggressive 99.0, patient 94.7; 10,000 per label, block 86). A Garchomp lead is fatal (11.4%). Two generations; gen1 +0.2 pp over gen0.
+- **D2, Pareto / Giratina** (T2, T3core, stretch, adv at 1,000 per config, block 87; L from the race records):
+  - The best-L team is also the best-R team, so the front is a single point: `521380` L 96.51, R 85.85 (T2 78.7, Giratina 35.2, T3core 55.1).
+  - Best Giratina within 0.5 pp of the best L: 36.5% (a Cleffa variant, L 96.12). Best Giratina overall among the top 20: 37.0% (L 95.83).
+  - Giratina stays at 33–37% for every team that keeps the pillars.
+- **D3, turns:** among teams within 0.3 pp of the best L, average turns in wins on public are 12.28–12.29. Turn count does not separate them.
