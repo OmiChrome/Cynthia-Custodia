@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_11",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "dragonair",
+   "moves": [
+    "aqua-tail",
+    "flamethrower",
+    "headbutt",
+    "water-pulse"
+   ]
+  },
+  {
+   "species": "machamp",
+   "moves": [
+    "headbutt",
+    "vacuum-wave",
+    "brick-break",
+    "seismic-toss"
+   ]
+  },
+  {
+   "species": "feraligatr",
+   "moves": [
+    "aqua-tail",
+    "slash",
+    "water-gun",
+    "surf"
+   ]
+  },
+  {
+   "species": "wartortle",
+   "moves": [
+    "waterfall",
+    "surf",
+    "brick-break",
+    "hydro-pump"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "vacuum-wave",
+    "fire-punch",
+    "brick-break",
+    "ember"
+   ]
+  },
+  {
+   "species": "lunatone",
+   "moves": [
+    "stone-edge",
+    "zen-headbutt",
+    "swift",
+    "earthquake"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 3.12,
+ "danger_threshold": 0.58,
+ "weak_offense_threshold": 0.46,
+ "aggression": 0.81,
+ "status_weight": 0.99,
+ "priority_weight": 1.41,
+ "endgame_closer_weight": 1.36,
+ "stall_penalty": 0.76,
+ "switch_cooldown": 6,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  0,
+  3,
+  4,
+  1,
+  2
+ ],
+ "closer_species": "dragonair",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

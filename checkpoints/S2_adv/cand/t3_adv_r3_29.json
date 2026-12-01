@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_29",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "hitmonchan",
+   "moves": [
+    "mega-punch",
+    "mach-punch",
+    "secret-power",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "chimchar",
+   "moves": [
+    "flame-wheel",
+    "blaze-kick",
+    "heat-wave",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "cacnea",
+   "moves": [
+    "magical-leaf",
+    "poison-jab",
+    "dark-pulse",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "happiny",
+   "moves": [
+    "drain-punch",
+    "headbutt",
+    "flamethrower",
+    "pound"
+   ]
+  },
+  {
+   "species": "vileplume",
+   "moves": [
+    "energy-ball",
+    "seed-bomb",
+    "sludge-bomb",
+    "drain-punch"
+   ]
+  },
+  {
+   "species": "machamp",
+   "moves": [
+    "focus-blast",
+    "vacuum-wave",
+    "ice-punch",
+    "fire-punch"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 2.81,
+ "danger_threshold": 0.74,
+ "weak_offense_threshold": 0.26,
+ "aggression": 1.4,
+ "status_weight": 0.65,
+ "priority_weight": 1.34,
+ "endgame_closer_weight": 1.06,
+ "stall_penalty": 0.6,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  2,
+  3,
+  5,
+  4,
+  0
+ ],
+ "closer_species": "vileplume",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

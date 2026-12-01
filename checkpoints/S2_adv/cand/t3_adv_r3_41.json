@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_41",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "muk",
+   "moves": [
+    "thunder-punch",
+    "sludge-bomb",
+    "thunderbolt",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "meowth",
+   "moves": [
+    "iron-tail",
+    "thunder",
+    "fury-swipes",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "chikorita",
+   "moves": [
+    "bullet-seed",
+    "vine-whip",
+    "magical-leaf",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "snover",
+   "moves": [
+    "wood-hammer",
+    "energy-ball",
+    "magical-leaf",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "graveler",
+   "moves": [
+    "rock-slide",
+    "strength",
+    "double-edge",
+    "rock-climb"
+   ]
+  },
+  {
+   "species": "slowpoke",
+   "moves": [
+    "aqua-tail",
+    "confusion",
+    "blizzard",
+    "zen-headbutt"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 2.77,
+ "danger_threshold": 0.52,
+ "weak_offense_threshold": 0.59,
+ "aggression": 1.62,
+ "status_weight": 0.78,
+ "priority_weight": 1.35,
+ "endgame_closer_weight": 1.52,
+ "stall_penalty": 0.5,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  3,
+  0,
+  4,
+  5,
+  2,
+  1
+ ],
+ "closer_species": "graveler",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
