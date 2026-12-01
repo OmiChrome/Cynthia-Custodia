@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_105",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "honchkrow",
+   "moves": [
+    "heat-wave",
+    "night-slash",
+    "air-cutter",
+    "wing-attack"
+   ]
+  },
+  {
+   "species": "ariados",
+   "moves": [
+    "secret-power",
+    "night-shade",
+    "constrict",
+    "bug-bite"
+   ]
+  },
+  {
+   "species": "corphish",
+   "moves": [
+    "body-slam",
+    "sludge-bomb",
+    "secret-power",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "delibird",
+   "moves": [
+    "headbutt",
+    "ice-punch",
+    "quick-attack",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "croconaw",
+   "moves": [
+    "aqua-tail",
+    "waterfall",
+    "slash",
+    "strength"
+   ]
+  },
+  {
+   "species": "persian",
+   "moves": [
+    "feint",
+    "shock-wave",
+    "seed-bomb",
+    "headbutt"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 3.0,
+ "danger_threshold": 0.54,
+ "weak_offense_threshold": 0.44,
+ "aggression": 0.76,
+ "status_weight": 1.39,
+ "priority_weight": 1.75,
+ "endgame_closer_weight": 1.57,
+ "stall_penalty": 0.87,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  2,
+  3,
+  5,
+  0,
+  1,
+  4
+ ],
+ "closer_species": "persian",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

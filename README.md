@@ -2,7 +2,7 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 12,057,781** (S1: 4,335,980 reconstructed, a lower bound + S2: 7,721,801 counted by `tools/simcount.py`).
+**Battles simulated: 12,093,001** (S1: 4,335,980 reconstructed, a lower bound + S2: 7,757,021 counted by `tools/simcount.py`).
 
 **Best L so far:** 95.1%
 
@@ -64,6 +64,8 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 18. **DataSage public: Slaking faints first in 80% of battles; Spiritomb, Gastrodon and Milotic leads win 14-20%.** N=3000 Tier-1 battles (seeds 100000-100999). Slaking is the first faint in 80% of battles (1543/1952 wins, 870/1048 losses). Public win rate by Cynthia lead: Roserade 99.4% (N=165), Lucario 91.9%, Garchomp 84.1%, Spiritomb 13.8%, Gastrodon 19.9%, Milotic 20.0%. Lucario Aura Sphere: 0.40 KOs per loss, 0.00 per win. (checkpoints/analysis/datasage/losses.md)
 19. **Slaking's move order is worth +7 pp on public: Ice Punch must sit in slot 0.** Same core, Slaking [ice-punch, earthquake, fire-punch, strength] vs [earthquake, ice-punch, ...]: public 85.6 vs 78.6, L 95.1 vs 92.6 (N=4000/variant, seeds 200000-203999). Pilot ties at the 100 cap go to the lowest slot; Ice Punch is 4x on Garchomp. Fire Punch first instead: public 79.4 -> 56.5 (z=-12.4, N=1000, seeds 6000000+).
 20. **Garchomp and Lucario decide public; a Roserade lead was the worst case.** Pre-fix best team: Roserade lead 54% vs 80-90% others (N=676/4000 public); in those losses her Lucario survives 95% and Garchomp's EQ kills our Garchomp in the mirror (equal speed = coin flip).
+21. **Best team (race gen 1): public gap is mostly the Roserade lead (structural), and crit/miss luck flips about half the other public losses.** checkpoints/S2_race1/best_gen1.json, public, N=1000, seeds 100000-100999 (fastsim, Wilson 95%). Public 77.5% [74.8, 80.0]; 225 losses. Roserade lead 71 losses (win 57.0%). Crit+miss removed (roll random): 119 losses flip, 106 stay. 61 of the 106 structural losses are the Roserade lead. Luck ceiling (crit+miss) 89.4% [87.3, 91.2]. (checkpoints/analysis/best_gen1/luck_cm.md)
+22. **Best team (race gen 1): every public loss has Slaking as the first faint; Garchomp is the main killer and phantom switching is negligible.** checkpoints/S2_race1/best_gen1.json, public losses N=225 of 1000 (seeds 100000-100999). Slaking is the first faint in 225/225 losses (median turn 5). Garchomp Earthquake 1.08 KOs per loss and Dragon Claw 0.97 (per win: 0.12 and 0.09). Pilot ties 3.34 per loss vs 1.92 per win. Voluntary switches 0.067 per loss battle (0.005 phantom per win). (checkpoints/analysis/best_gen1/losses.md)
 
 ## Major breaking points
 
@@ -90,8 +92,8 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S1_B_cyn_noswitch_meo | 600 |
 | search | S1_B_moveorder_ds | 900 |
 | search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_adv | 300,000 |
-| search | S2_adv_val | 2,700 |
+| search | S2_adv | 325,680 |
+| search | S2_adv_val | 15,000 |
 | search | S2_analysis_best_gen1 | 2,820 |
 | search | S2_analysis_datasage_slot0 | 3,000 |
 | search | S2_analysis_datasage_slot1 | 3,000 |

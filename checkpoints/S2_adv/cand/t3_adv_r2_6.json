@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_6",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "minun",
+   "moves": [
+    "discharge",
+    "spark",
+    "thunderbolt",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "venonat",
+   "moves": [
+    "bug-bite",
+    "poison-fang",
+    "psychic",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "vespiquen",
+   "moves": [
+    "signal-beam",
+    "silver-wind",
+    "attack-order",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "persian",
+   "moves": [
+    "bite",
+    "cut",
+    "feint",
+    "water-pulse"
+   ]
+  },
+  {
+   "species": "bronzong",
+   "moves": [
+    "psychic",
+    "flash-cannon",
+    "rock-smash",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "pachirisu",
+   "moves": [
+    "spark",
+    "headbutt",
+    "seed-bomb",
+    "discharge"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 3.92,
+ "danger_threshold": 0.81,
+ "weak_offense_threshold": 0.59,
+ "aggression": 0.94,
+ "status_weight": 1.22,
+ "priority_weight": 1.56,
+ "endgame_closer_weight": 1.26,
+ "stall_penalty": 0.81,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  3,
+  1,
+  0,
+  5,
+  2
+ ],
+ "closer_species": "bronzong",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

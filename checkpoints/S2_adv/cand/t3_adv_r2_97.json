@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_97",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "piplup",
+   "moves": [
+    "waterfall",
+    "water-pulse",
+    "fury-attack",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "poliwrath",
+   "moves": [
+    "water-pulse",
+    "vacuum-wave",
+    "dynamic-punch",
+    "strength"
+   ]
+  },
+  {
+   "species": "bidoof",
+   "moves": [
+    "rock-smash",
+    "headbutt",
+    "cut",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "murkrow",
+   "moves": [
+    "aerial-ace",
+    "wing-attack",
+    "peck",
+    "brave-bird"
+   ]
+  },
+  {
+   "species": "typhlosion",
+   "moves": [
+    "swift",
+    "flame-wheel",
+    "lava-plume",
+    "ember"
+   ]
+  },
+  {
+   "species": "machoke",
+   "moves": [
+    "brick-break",
+    "seismic-toss",
+    "fire-punch",
+    "fire-blast"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 2.55,
+ "danger_threshold": 0.69,
+ "weak_offense_threshold": 0.56,
+ "aggression": 1.14,
+ "status_weight": 1.26,
+ "priority_weight": 1.65,
+ "endgame_closer_weight": 1.19,
+ "stall_penalty": 0.86,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  2,
+  4,
+  3,
+  5,
+  1
+ ],
+ "closer_species": "bidoof",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

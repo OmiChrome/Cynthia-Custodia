@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_37",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "grimer",
+   "moves": [
+    "strength",
+    "gunk-shot",
+    "ice-punch",
+    "shadow-sneak"
+   ]
+  },
+  {
+   "species": "cyndaquil",
+   "moves": [
+    "headbutt",
+    "flame-wheel",
+    "crush-claw",
+    "lava-plume"
+   ]
+  },
+  {
+   "species": "marowak",
+   "moves": [
+    "brick-break",
+    "bone-rush",
+    "earthquake",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "skorupi",
+   "moves": [
+    "poison-fang",
+    "sludge-bomb",
+    "x-scissor",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "electrike",
+   "moves": [
+    "thunder",
+    "strength",
+    "discharge",
+    "flamethrower"
+   ]
+  },
+  {
+   "species": "cherubi",
+   "moves": [
+    "magical-leaf",
+    "energy-ball",
+    "seed-bomb",
+    "giga-drain"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 1.68,
+ "danger_threshold": 0.46,
+ "weak_offense_threshold": 0.49,
+ "aggression": 0.71,
+ "status_weight": 1.45,
+ "priority_weight": 1.52,
+ "endgame_closer_weight": 1.21,
+ "stall_penalty": 0.5,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  2,
+  0,
+  1,
+  3,
+  5
+ ],
+ "closer_species": "skorupi",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

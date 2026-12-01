@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_1",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "seel",
+   "moves": [
+    "waterfall",
+    "blizzard",
+    "water-pulse",
+    "lick"
+   ]
+  },
+  {
+   "species": "oddish",
+   "moves": [
+    "giga-drain",
+    "secret-power",
+    "mega-drain",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "purugly",
+   "moves": [
+    "slash",
+    "shadow-claw",
+    "scratch",
+    "body-slam"
+   ]
+  },
+  {
+   "species": "shroomish",
+   "moves": [
+    "absorb",
+    "energy-ball",
+    "mega-drain",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "butterfree",
+   "moves": [
+    "bug-bite",
+    "air-cutter",
+    "aerial-ace",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "kadabra",
+   "moves": [
+    "secret-power",
+    "energy-ball",
+    "psybeam",
+    "zen-headbutt"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 2.01,
+ "danger_threshold": 0.77,
+ "weak_offense_threshold": 0.45,
+ "aggression": 1.74,
+ "status_weight": 0.97,
+ "priority_weight": 0.95,
+ "endgame_closer_weight": 1.1,
+ "stall_penalty": 0.76,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  4,
+  1,
+  3,
+  5,
+  2
+ ],
+ "closer_species": "butterfree",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

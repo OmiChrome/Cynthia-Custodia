@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_110",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "seviper",
+   "moves": [
+    "poison-fang",
+    "sludge-bomb",
+    "crunch",
+    "bite"
+   ]
+  },
+  {
+   "species": "haunter",
+   "moves": [
+    "lick",
+    "ominous-wind",
+    "shadow-ball",
+    "poison-jab"
+   ]
+  },
+  {
+   "species": "porygon",
+   "moves": [
+    "tackle",
+    "secret-power",
+    "swift",
+    "tri-attack"
+   ]
+  },
+  {
+   "species": "starly",
+   "moves": [
+    "wing-attack",
+    "secret-power",
+    "pluck",
+    "steel-wing"
+   ]
+  },
+  {
+   "species": "murkrow",
+   "moves": [
+    "pluck",
+    "wing-attack",
+    "secret-power",
+    "feint-attack"
+   ]
+  },
+  {
+   "species": "marowak",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "bonemerang",
+    "fire-punch"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 2.9,
+ "danger_threshold": 0.67,
+ "weak_offense_threshold": 0.42,
+ "aggression": 1.39,
+ "status_weight": 0.9,
+ "priority_weight": 1.51,
+ "endgame_closer_weight": 1.14,
+ "stall_penalty": 0.7,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  2,
+  1,
+  0,
+  3,
+  5
+ ],
+ "closer_species": "seviper",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

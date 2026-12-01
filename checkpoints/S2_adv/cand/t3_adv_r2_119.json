@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_119",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "bayleef",
+   "moves": [
+    "seed-bomb",
+    "razor-leaf",
+    "giga-drain",
+    "bullet-seed"
+   ]
+  },
+  {
+   "species": "aron",
+   "moves": [
+    "ancient-power",
+    "strength",
+    "head-smash",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "totodile",
+   "moves": [
+    "headbutt",
+    "ice-beam",
+    "ice-punch",
+    "water-gun"
+   ]
+  },
+  {
+   "species": "golduck",
+   "moves": [
+    "headbutt",
+    "scratch",
+    "ice-beam",
+    "aqua-jet"
+   ]
+  },
+  {
+   "species": "clefairy",
+   "moves": [
+    "shock-wave",
+    "drain-punch",
+    "signal-beam",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "marshtomp",
+   "moves": [
+    "surf",
+    "blizzard",
+    "earthquake",
+    "earth-power"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 1.49,
+ "danger_threshold": 0.71,
+ "weak_offense_threshold": 0.42,
+ "aggression": 0.72,
+ "status_weight": 1.63,
+ "priority_weight": 1.74,
+ "endgame_closer_weight": 1.08,
+ "stall_penalty": 0.81,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  5,
+  2,
+  4,
+  3,
+  1
+ ],
+ "closer_species": "aron",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
