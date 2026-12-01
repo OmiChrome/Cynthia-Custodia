@@ -224,3 +224,6 @@
 {"ev": "done", "id": "1201172436-d04516", "rc": 0, "sec": 3949.4, "ts": "2026-12-01T19:30:28"}
 {"ev": "start", "id": "1201182452-85261d", "ts": "2026-12-01T19:30:28"}
 {"ev": "add", "id": "1201193041-09ce30", "name": "S3-D1-gen1", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_D1/cands_gen1.json --run S3_D1 --block 86 --objective L --workers 4", "prio": 0, "ts": "2026-12-01T19:30:41"}
+{"ev": "done", "id": "1201182452-85261d", "rc": 0, "sec": 1891.0, "ts": "2026-12-01T20:01:59"}
+{"ev": "start", "id": "1201182624-06f591", "ts": "2026-12-01T20:01:59"}
+{"ev": "add", "id": "1201200228-7eae62", "name": "S3-D2-pareto", "cmd": "python3 search/pareto.py --boards checkpoints/S3_C/race_fillers_gen0.json,checkpoints/S3_C/race_cands_gen1.json,checkpoints/S3_C/race_cands_gen2.json --top 20 --n 1000 --block 87 --workers 4", "prio": 0, "ts": "2026-12-01T20:02:28"}
