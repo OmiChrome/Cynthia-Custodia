@@ -56,15 +56,21 @@ def role_of(moves: Sequence[str]) -> str:
 
 
 def pick_filler(role: str, team_species: Sequence[str]) -> Optional[Dict[str, Any]]:
-    """First cost-1 kept candidate (sorted by species) with a set of the same role, not on the team."""
+    """First cost-1 kept candidate (sorted by species) with a set of the same role, not on the team.
+    team_species must include the mon being replaced (a filler equal to it would be a no-op).
+    If no same-role filler exists, falls back to any cost-1 set (role_match = False)."""
     cand = json.loads((REPO / "data" / "candidates.json").read_text(encoding="utf-8"))["candidates"]
-    for c in sorted(cand, key=lambda c: c["species"]):
-        if c["cost"] != 1 or c["species"] in team_species:
-            continue
+    cheap = [c for c in sorted(cand, key=lambda c: c["species"]) if c["cost"] == 1 and c["species"] not in team_species]
+    for c in cheap:
         for s in c.get("sets", []):
             moves = list(s["moves"])
             if len(moves) == 4 and role_of(moves) == role:
-                return {"species": c["species"], "moves": moves, "set_name": s.get("name")}
+                return {"species": c["species"], "moves": moves, "set_name": s.get("name"), "role_match": True}
+    for c in cheap:
+        for s in c.get("sets", []):
+            moves = list(s["moves"])
+            if len(moves) == 4:
+                return {"species": c["species"], "moves": moves, "set_name": s.get("name"), "role_match": False}
     return None
 
 
@@ -184,7 +190,7 @@ def main() -> None:
         result["base"][v] = {"n": len(g), "wins": int(g["win"].sum())}
     for slot in range(len(team)):
         role = role_of(team[slot]["moves"])
-        filler = pick_filler(role, [p["species"] for i, p in enumerate(team) if i != slot])
+        filler = pick_filler(role, [p["species"] for p in team])
         if filler is None:
             result["slots"][slot] = {"error": "no filler"}
             continue
@@ -209,7 +215,7 @@ def main() -> None:
         p = paired(base_wins, rows)
         result["slots"][slot] = {"replaced": team[slot]["species"], "role": role,
                                  "filler": filler["species"], "filler_set": filler["moves"],
-                                 "filler_set_name": filler["set_name"], "paired": p,
+                                 "filler_set_name": filler["set_name"], "filler_role_match": filler["role_match"], "paired": p,
                                  "telemetry": tel.get(slot)}
     write_json(out_dir(name) / "slots.json", result)
     lines = [f"### Per-slot swap tests: {name} (seeds {lo}:{hi}, paired on shared seeds)", ""]
