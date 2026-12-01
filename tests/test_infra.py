@@ -42,6 +42,8 @@ def _jsonl_first_rows(files):
                 if not line.strip():
                     continue
                 r = json.loads(line)
+                if not resultsdb.is_battle_row(r):
+                    continue  # analysis logs (e.g. S2_mech_phantom) are not battle results
                 first.setdefault((r["team_hash"], r["variant"], int(r["seed"])), int(r["win"]))
     out = collections.defaultdict(lambda: [0, 0])
     for (th, var, _s), w in first.items():
@@ -51,10 +53,15 @@ def _jsonl_first_rows(files):
 
 
 def test_index_matches_jsonl_rescan(tmp_path):
-    # JSONL only: the parquet shards of S2 runs are compared by the S2 tests, not here
+    # JSONL only, from one snapshot: other agents append to results/*.jsonl while this runs
+    import shutil
+    snap = tmp_path / "snap"
+    snap.mkdir()
+    for fp in glob.glob(str(REPO / "results" / "*.jsonl")):
+        shutil.copy(fp, snap / Path(fp).name)
     db = ResultsDB(path=tmp_path / "idx.sqlite", runs_dir=tmp_path / "no_runs", summary_dir=tmp_path / "summ")
-    counts = db.rebuild()
-    files = sorted(glob.glob(str(REPO / "results" / "*.jsonl")))
+    counts = db.rebuild(results_dir=snap)
+    files = sorted(glob.glob(str(snap / "*.jsonl")))
     official_files = [f for f in files if Path(f).stem == "D_baselines"]
     search_files = [f for f in files if Path(f).stem != "D_baselines"]
     compared = 0
