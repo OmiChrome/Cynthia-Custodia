@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_164",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "meditite",
+   "moves": [
+    "force-palm",
+    "focus-blast",
+    "confusion",
+    "bullet-punch"
+   ]
+  },
+  {
+   "species": "weezing",
+   "moves": [
+    "thunder",
+    "sludge-bomb",
+    "tackle",
+    "flamethrower"
+   ]
+  },
+  {
+   "species": "shieldon",
+   "moves": [
+    "flash-cannon",
+    "ancient-power",
+    "stone-edge",
+    "tackle"
+   ]
+  },
+  {
+   "species": "roselia",
+   "moves": [
+    "sludge-bomb",
+    "shadow-ball",
+    "swift",
+    "mega-drain"
+   ]
+  },
+  {
+   "species": "skarmory",
+   "moves": [
+    "secret-power",
+    "brave-bird",
+    "slash",
+    "swift"
+   ]
+  },
+  {
+   "species": "abra",
+   "moves": [
+    "ice-punch",
+    "shadow-ball",
+    "psychic",
+    "thunder-punch"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 3.78,
+ "danger_threshold": 0.73,
+ "weak_offense_threshold": 0.59,
+ "aggression": 1.15,
+ "status_weight": 0.9,
+ "priority_weight": 1.71,
+ "endgame_closer_weight": 1.09,
+ "stall_penalty": 0.79,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  3,
+  2,
+  5,
+  1,
+  0
+ ],
+ "closer_species": "skarmory",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

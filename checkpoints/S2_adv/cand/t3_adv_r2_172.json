@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_172",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "kingdra",
+   "moves": [
+    "headbutt",
+    "waterfall",
+    "water-pulse",
+    "dragon-pulse"
+   ]
+  },
+  {
+   "species": "electivire",
+   "moves": [
+    "thunderbolt",
+    "swift",
+    "signal-beam",
+    "discharge"
+   ]
+  },
+  {
+   "species": "bagon",
+   "moves": [
+    "dragon-pulse",
+    "zen-headbutt",
+    "double-edge",
+    "flamethrower"
+   ]
+  },
+  {
+   "species": "exploud",
+   "moves": [
+    "zen-headbutt",
+    "rock-slide",
+    "blizzard",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "spheal",
+   "moves": [
+    "fissure",
+    "powder-snow",
+    "surf",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "torterra",
+   "moves": [
+    "energy-ball",
+    "giga-drain",
+    "earth-power",
+    "razor-leaf"
+   ]
+  }
+ ],
+ "style": "speed",
+ "switch_threshold": 3.26,
+ "danger_threshold": 0.83,
+ "weak_offense_threshold": 0.26,
+ "aggression": 1.0,
+ "status_weight": 0.81,
+ "priority_weight": 1.18,
+ "endgame_closer_weight": 1.08,
+ "stall_penalty": 0.67,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  2,
+  4,
+  5,
+  3,
+  0
+ ],
+ "closer_species": "electivire",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

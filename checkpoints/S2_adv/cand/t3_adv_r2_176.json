@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r2_176",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "espeon",
+   "moves": [
+    "zen-headbutt",
+    "shadow-ball",
+    "swift",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "bibarel",
+   "moves": [
+    "hyper-fang",
+    "swift",
+    "aqua-tail",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "altaria",
+   "moves": [
+    "dragon-pulse",
+    "air-cutter",
+    "rock-smash",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "buneary",
+   "moves": [
+    "quick-attack",
+    "headbutt",
+    "charge-beam",
+    "fire-punch"
+   ]
+  },
+  {
+   "species": "combee",
+   "moves": [
+    "air-cutter",
+    "gust",
+    "bug-bite",
+    "swift"
+   ]
+  },
+  {
+   "species": "kabutops",
+   "moves": [
+    "surf",
+    "giga-drain",
+    "secret-power",
+    "aqua-tail"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 1.9,
+ "danger_threshold": 0.6,
+ "weak_offense_threshold": 0.59,
+ "aggression": 1.16,
+ "status_weight": 0.84,
+ "priority_weight": 1.79,
+ "endgame_closer_weight": 1.52,
+ "stall_penalty": 0.84,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  1,
+  4,
+  3,
+  5,
+  2
+ ],
+ "closer_species": "buneary",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
