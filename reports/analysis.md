@@ -130,3 +130,23 @@ Slaking, Garchomp and Gliscor carry the team; Gliscor's contribution is mostly p
 **(4) PP, Struggle and timeouts.** Zero across all 6,000 battles: no PP exhaustion, no Struggle, no 200-turn timeouts. Every battle ends with all opponents fainted (3 to 4 faints for wins in public). No losses come from a stall.
 
 **Caveat.** The crit+miss replay is a single-stream realisation (see the earlier caveat). The patient losses all flip, and that should not be read as "structural zero"; it means the patient losses are sensitive to crit and miss on this stream. Lead-level cells are 15 to 77 losses, so the lead-level structural counts are indicative only.
+
+
+## Phase 4: per-lead analysis (Stage E)
+Teams: base `0dc6e7` (submitted) and the Phase 4 best `521380` (Marill/Delibird/Azurill fillers). Search seeds 100,000–101,999, 2,000 per forced lead (`public_lead:<mon>`, `tools/variants_ext.py`). Engine: fastsim; the forced-lead counterfactual replay was checked equal to normal runs on 50 battles, and fastsim equal to vendor on 20. Luck = losses that flip to wins when crits against us and our misses are removed (damage roll left random). Tool: `tools/analysis/per_lead.py`; outputs in `checkpoints/analysis/p4_{base,s3c}/`.
+
+| Cynthia's lead | win % (base → new) | luck share of losses % | crit+miss ceiling % |
+|---|---|---|---|
+| Spiritomb | 86.0 → 91.1 | 75.4 → 84.8 | 96.5 → 98.7 |
+| Roserade | 93.0 → 97.0 | 77.1 → 80.3 | 98.4 → 99.4 |
+| Gastrodon | 86.4 → 90.7 | 71.7 → 84.9 | 96.2 → 98.6 |
+| Lucario | 69.8 → **84.8** | 26.6 → 63.3 | 77.8 → 94.4 |
+| Milotic | 86.4 → 90.7 | 71.7 → 84.9 | 96.2 → 98.6 |
+| Garchomp | 90.5 → **83.6** | 48.4 → **22.9** | 95.1 → **87.4** |
+
+- **The new fillers fix the Lucario hole** (+15 pp). Five of the six leads are now mostly luck-limited (63–85% of losses are crit/miss).
+  - Public uniform mean: 89.63% [89.09, 90.17]. Its crit+miss ceiling is 96.2%, up from about 93.4% for the base team.
+- **The remaining structural hole is the Garchomp lead (83.6%, only 23% of its losses are luck).** In those losses her Roserade sweeps our late fillers: Sludge Bomb 2.12 KOs per loss (0.47 per win), plus Energy Ball on our Water fillers. Slaking is always our first faint.
+  - The competing Pichu/Swinub filler family wins 93.5% against a Garchomp lead but only about 72% against a Lucario lead.
+  - Inside the 7-point filler budget this is a trade-off, not a free gain (Stage C gen1/gen2 converged at about 89.5% public).
+- No PP exhaustion, Struggle or timeouts in 12,000 battles per team.
