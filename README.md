@@ -4,25 +4,25 @@ Find the 6-Pokemon team (4 moves each, total cost at most 40) with the highest w
 
 ## Best team and holdout scores
 
-| | `0dc6e70ef1bf0935` | `d92ee6b7a6961744` |
+| | `e96a4919c79cee4d` | `85b34023d2756e64` |
 |---|---|---|
-| **Role** | team.json (best L) | team_allrounder.json (best R) |
-| **L** (mean of public, aggressive, patient) | **95.07%** | **94.91%** |
-| **R** (all-rounder) | 83.18% | 83.72% |
-| T2 (offensive, defensive, speed, status, policy) | 74.32% | 75.70% |
-| T3 core (27 synthetic Cynthias) | 50.43% | 52.31% |
-| stretch (ubers, dpp_ou_bulky) | 19.08% | 17.82% |
-| public (95% CI, N) | 85.46 [84.76, 86.14] (N 10000) | 85.61 [84.91, 86.28] (N 10000) |
-| aggressive (95% CI, N) | 99.99 [99.94, 100.00] (N 10000) | 99.99 [99.94, 100.00] (N 10000) |
-| patient (95% CI, N) | 99.75 [99.63, 99.83] (N 10000) | 99.14 [98.94, 99.30] (N 10000) |
-| policy (95% CI, N) | 34.20 [32.15, 36.31] (N 2000) | 32.40 [30.38, 34.48] (N 2000) |
+| **Role** | team.json = team_allrounder.json (best L and best R) | team_no_slaking.json (fallback; FAILS public gate) |
+| **L** (mean of public, aggressive, patient) | **96.51%** | **88.27%** |
+| **R** (all-rounder) | 86.12% | 74.75% |
+| T2 (offensive, defensive, speed, status, policy) | 79.62% | 60.03% |
+| T3 core (27 synthetic Cynthias) | 55.41% | 45.21% |
+| stretch (ubers, dpp_ou_bulky) | 20.87% | 1.75% |
+| public (95% CI, N) | 89.86 [89.59, 90.12] (N 50000) | 70.81 [70.41, 71.21] (N 50000) |
+| aggressive (95% CI, N) | 99.98 [99.97, 99.99] (N 50000) | 99.18 [99.09, 99.25] (N 50000) |
+| patient (95% CI, N) | 99.67 [99.62, 99.72] (N 50000) | 94.81 [94.62, 95.00] (N 50000) |
+| policy (95% CI, N) | 37.05 [34.96, 39.19] (N 2000) | 21.25 [19.51, 23.10] (N 2000) |
 
-- **submission/team.json (best L)** (VERIFIED on holdout (Stage 8, reports/FINAL.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
-- **submission/team_allrounder.json (best R)** (VERIFIED on holdout (Stage 8, reports/FINAL.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["brick-break","double-edge","ice-beam","surf"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","aqua-tail"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
+- **submission/team.json = team_allrounder.json (best L and best R)** (VERIFIED on holdout 20M+ (Stage F, reports/FINAL_v2.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["double-edge","surf","ice-beam","aqua-jet"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"delibird","moves":["ice-shard","water-pulse","brick-break","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"azurill","moves":["body-slam","headbutt","surf","blizzard"]}]`
+- **submission/team_no_slaking.json (fallback; FAILS public gate)** (VERIFIED on holdout 20M+; public 70.8 < 75 gate): `[{"species":"alakazam","moves":["focus-blast","energy-ball","psychic","shadow-ball"]},{"species":"garchomp","moves":["earthquake","dragon-claw","stone-edge","flamethrower"]},{"species":"starmie","moves":["surf","thunderbolt","psychic","blizzard"]},{"species":"gliscor","moves":["quick-attack","earthquake","fire-fang","ice-fang"]},{"species":"marill","moves":["aqua-jet","surf","ice-beam","double-edge"]},{"species":"feebas","moves":["blizzard","secret-power","dragon-breath","waterfall"]}]`
 
 Holdout = seeds 10,000,000+ on the ORIGINAL `vendor/sim` (never used in the search). Tier 1 is 10,000 battles per variant; T2 and T3 are 2,000 per config.
 
-**Best L so far:** 95.07%
+**Best L so far:** 96.51%
 
 ## Battles and compute
 
@@ -93,6 +93,7 @@ Each cell is a win rate over N = 10,000 seeds 8000000-8009999 (common random num
 | 2026-12-01 | Move-order exploit: Slaking with Ice Punch in slot 0 (tie-break) lifts L to 95.1 | L = 92.6 (Slaking [earthquake, ice-punch, ...]; public 78.6) | L = 95.12 +/- 0.19 (public 85.6, aggressive 100.0, patient 99.8), R = 83.1; N=4000/variant, search seeds 200000-203999. Best R: 83.9 (Marill variant, L 94.95) | checkpoints/S2_race1/board_gen002.json (0dc6e70ef1bf0935; d92ee6b7a6961744); racing gen 2 (surrogate-guided) |
 | 2026-12-01 | Holdout verification on the original simulator: L = 95.07 (best L) / R = 83.72 (best R) | search estimates L 95.0-95.1 (fastsim, search seeds) | 0dc6e70ef1bf0935: L 95.07 [94.83,95.30] (public 85.46, aggressive 99.99, patient 99.75); d92ee6b7a6961744: L 94.91, R 83.72. N=10,000/variant, seeds 10,000,000-10,009,999, vendor/sim | reports/FINAL.md; results/official_S2_verify_*.jsonl |
 | 2026-12-01 | Phase 4 filler race: fillers Marill/Delibird/Ralts lift public to 89.4 (+4.1 pp), implied L about 96.3 | best L 0dc6e7: public 85.36, aggressive 99.98, patient 99.77 (same protocol) | 99f94344497f54e5: public 89.43, aggressive 99.95, patient 99.45; implied L 96.28. N=10,000 per forced lead (60k public) + 10k agg/pat, search seeds 8,200,000-8,209,999 (fastsim; holdout pending) | checkpoints/S3_C/race_fillers_gen0.json; search/race_pub.py (3,000 filler candidates, 5 rungs, rungs 1-5 on GitHub Actions) |
+| 2026-12-01 | Phase 4 holdout verification: L = 96.51, R = 86.12 (filler repurposing: Marill/Delibird/Azurill) | S2 best 0dc6e7 on the same holdout: L 94.97, public 85.23, R 83.38 | e96a4919c79cee4d: L 96.51 (public 89.86, aggressive 99.98, patient 99.67), R 86.12, Giratina 37.05; paired vs old best: public +4.63 pp (z=+31.3), L +1.54 pp (z=+30.4). N=50,000 per Tier-1 variant, seeds 20,000,000-20,049,999, original vendor/sim on GitHub Actions | reports/FINAL_v2.md; checkpoints/S3_verify/stats.json; Actions runs 46749463999, 46757584140 |
 
 ## Progress
 

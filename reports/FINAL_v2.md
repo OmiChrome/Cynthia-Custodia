@@ -414,3 +414,9 @@ tools/verify_vendor.sh
 - Gate applied as eligibility (the brief lists it as a gate; it is applied to eligibility in `select`). It only bites on the no_slaking team.
 - Paired SE for L: SE of the per-seed average of the three Tier-1 win indicators over 50,000 seeds. Equivalent in expectation to the root-sum-square of the three per-variant paired SEs divided by 3.
 - Adversary pairs `t3_adv_r2_827`/`r2_858` and `r3_847`/`r3_934` differ in one move each (`water-pulse` vs `shock-wave`, `zen-headbutt` vs `confusion`). Their per-seed outcomes are identical on all 2,000 seeds, for both `85b34023d2756e64` and `0dc6e70ef1bf0935` (checked from the store). The cause is not investigated here; it suggests the swapped move is never chosen in these battles.
+
+## Orchestrator note (2026-12-01): `submission/team_no_slaking.json`
+The verifier correctly left this file unwritten, because the only Slaking-free candidate (`85b34023d2756e64`) fails the Tier-1 ≥ 75% gate (public 70.81%). The gate decides which teams qualify for the main submission. The user also asked for a fallback in case Slaking is banned or fixed, so the orchestrator wrote `submission/team_no_slaking.json` = `85b34023d2756e64`.
+- It is LEGAL (vendor validator), cost 40.
+- Holdout L 88.27 (public 70.81, aggressive 99.18, patient 94.81), R 74.75.
+- Its team_name states that it fails the public gate. Its fatal case is a Garchomp lead (about 11% in search).

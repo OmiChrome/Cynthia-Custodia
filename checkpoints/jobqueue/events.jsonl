@@ -245,3 +245,5 @@
 {"ev": "done", "id": "1201212936-269830", "rc": 0, "sec": 2675.4, "ts": "2026-12-01T22:14:13"}
 {"ev": "start", "id": "1201212936-a6237c", "ts": "2026-12-01T22:14:13"}
 {"ev": "done", "id": "1201212936-a6237c", "rc": 0, "sec": 1646.4, "ts": "2026-12-01T22:41:39"}
+{"ev": "add", "id": "1201224339-b1cb0b", "name": "S3-A-dashboard-new", "cmd": "python3 tools/lead_dashboard.py --teams checkpoints/S3_A_teams_new.json --seed-start 8000000 --n 10000 --run S3_leadA --out checkpoints/lead_dashboard_new.json --workers 4", "prio": 0, "ts": "2026-12-01T22:43:39"}
+{"ev": "start", "id": "1201224339-b1cb0b", "ts": "2026-12-01T22:43:44"}
