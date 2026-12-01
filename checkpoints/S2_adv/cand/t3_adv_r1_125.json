@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_125",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "breloom",
+   "moves": [
+    "absorb",
+    "seed-bomb",
+    "dynamic-punch",
+    "sky-uppercut"
+   ]
+  },
+  {
+   "species": "wigglytuff",
+   "moves": [
+    "double-slap",
+    "thunder-punch",
+    "ice-beam",
+    "psychic"
+   ]
+  },
+  {
+   "species": "kricketune",
+   "moves": [
+    "bug-buzz",
+    "x-scissor",
+    "silver-wind",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "machop",
+   "moves": [
+    "rock-smash",
+    "fire-punch",
+    "seismic-toss",
+    "flamethrower"
+   ]
+  },
+  {
+   "species": "aipom",
+   "moves": [
+    "secret-power",
+    "strength",
+    "thunder",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "paras",
+   "moves": [
+    "seed-bomb",
+    "giga-drain",
+    "bullet-seed",
+    "bug-bite"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 1.83,
+ "danger_threshold": 0.48,
+ "weak_offense_threshold": 0.34,
+ "aggression": 1.77,
+ "status_weight": 0.97,
+ "priority_weight": 1.14,
+ "endgame_closer_weight": 1.35,
+ "stall_penalty": 0.8,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  3,
+  5,
+  4,
+  1,
+  0,
+  2
+ ],
+ "closer_species": "paras",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

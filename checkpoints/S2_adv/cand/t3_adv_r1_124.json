@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_124",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "steelix",
+   "moves": [
+    "dragon-breath",
+    "crunch",
+    "twister",
+    "iron-head"
+   ]
+  },
+  {
+   "species": "golduck",
+   "moves": [
+    "aqua-tail",
+    "blizzard",
+    "strength",
+    "aqua-jet"
+   ]
+  },
+  {
+   "species": "magby",
+   "moves": [
+    "lava-plume",
+    "heat-wave",
+    "headbutt",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "metang",
+   "moves": [
+    "thunder-punch",
+    "flash-cannon",
+    "meteor-mash",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "spoink",
+   "moves": [
+    "extrasensory",
+    "zen-headbutt",
+    "power-gem",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "nidorino",
+   "moves": [
+    "thunder",
+    "sludge-bomb",
+    "thunderbolt",
+    "shock-wave"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 2.56,
+ "danger_threshold": 0.58,
+ "weak_offense_threshold": 0.49,
+ "aggression": 1.2,
+ "status_weight": 0.89,
+ "priority_weight": 1.68,
+ "endgame_closer_weight": 1.18,
+ "stall_penalty": 0.83,
+ "switch_cooldown": 6,
+ "shuffle_lead": true,
+ "lead_order": [
+  2,
+  1,
+  5,
+  4,
+  3,
+  0
+ ],
+ "closer_species": "steelix",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

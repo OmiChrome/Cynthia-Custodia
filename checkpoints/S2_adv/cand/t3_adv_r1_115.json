@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_115",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "chikorita",
+   "moves": [
+    "bullet-seed",
+    "ancient-power",
+    "vine-whip",
+    "energy-ball"
+   ]
+  },
+  {
+   "species": "hitmonlee",
+   "moves": [
+    "earthquake",
+    "rolling-kick",
+    "poison-jab",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "stunky",
+   "moves": [
+    "sludge-bomb",
+    "shadow-claw",
+    "swift",
+    "feint"
+   ]
+  },
+  {
+   "species": "trapinch",
+   "moves": [
+    "rock-smash",
+    "earth-power",
+    "crunch",
+    "strength"
+   ]
+  },
+  {
+   "species": "aipom",
+   "moves": [
+    "secret-power",
+    "seed-bomb",
+    "double-hit",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "gligar",
+   "moves": [
+    "earthquake",
+    "rock-slide",
+    "steel-wing",
+    "iron-tail"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 3.58,
+ "danger_threshold": 0.66,
+ "weak_offense_threshold": 0.36,
+ "aggression": 1.32,
+ "status_weight": 0.73,
+ "priority_weight": 1.44,
+ "endgame_closer_weight": 1.38,
+ "stall_penalty": 0.5,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  5,
+  1,
+  4,
+  3,
+  2,
+  0
+ ],
+ "closer_species": "gligar",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

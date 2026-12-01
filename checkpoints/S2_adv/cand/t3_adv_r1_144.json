@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_144",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "stantler",
+   "moves": [
+    "secret-power",
+    "energy-ball",
+    "swift",
+    "tackle"
+   ]
+  },
+  {
+   "species": "natu",
+   "moves": [
+    "aerial-ace",
+    "zen-headbutt",
+    "ominous-wind",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "wailmer",
+   "moves": [
+    "waterfall",
+    "earthquake",
+    "rock-smash",
+    "surf"
+   ]
+  },
+  {
+   "species": "oddish",
+   "moves": [
+    "bullet-seed",
+    "sludge-bomb",
+    "seed-bomb",
+    "acid"
+   ]
+  },
+  {
+   "species": "snorunt",
+   "moves": [
+    "ice-beam",
+    "bite",
+    "ice-fang",
+    "crunch"
+   ]
+  },
+  {
+   "species": "snover",
+   "moves": [
+    "secret-power",
+    "energy-ball",
+    "ice-punch",
+    "magical-leaf"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 3.53,
+ "danger_threshold": 0.76,
+ "weak_offense_threshold": 0.4,
+ "aggression": 0.87,
+ "status_weight": 1.76,
+ "priority_weight": 1.08,
+ "endgame_closer_weight": 1.56,
+ "stall_penalty": 0.82,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  2,
+  3,
+  4,
+  0,
+  5
+ ],
+ "closer_species": "natu",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
