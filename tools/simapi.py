@@ -49,7 +49,15 @@ def _winit(telemetry: bool) -> None:
         sys.path.insert(0, str(REPO))
     from fastsim.runner import run_battle, _get_data
     _get_data()  # load GameData once per worker
-    _W["run"] = run_battle
+    if str(REPO / "tools") not in sys.path:
+        sys.path.insert(0, str(REPO / "tools"))
+    from variants_ext import run_any
+
+    def _run(team, seed, variant, debug=False):
+        if variant.startswith("public_lead:"):  # Phase 4 forced-lead public (tools/variants_ext.py)
+            return run_any(team, variant, seed, "fast", debug=debug)
+        return run_battle(team, seed=seed, variant=variant, debug=debug)
+    _W["run"] = _run
     _W["telemetry"] = telemetry
 
 
