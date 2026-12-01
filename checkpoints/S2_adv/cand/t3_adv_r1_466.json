@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_466",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "happiny",
+   "moves": [
+    "shadow-ball",
+    "zen-headbutt",
+    "fire-blast",
+    "pound"
+   ]
+  },
+  {
+   "species": "seadra",
+   "moves": [
+    "waterfall",
+    "blizzard",
+    "flash-cannon",
+    "surf"
+   ]
+  },
+  {
+   "species": "snover",
+   "moves": [
+    "razor-leaf",
+    "blizzard",
+    "water-pulse",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "porygon2",
+   "moves": [
+    "aerial-ace",
+    "swift",
+    "ice-beam",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "froslass",
+   "moves": [
+    "blizzard",
+    "powder-snow",
+    "ominous-wind",
+    "ice-shard"
+   ]
+  },
+  {
+   "species": "luxray",
+   "moves": [
+    "headbutt",
+    "discharge",
+    "thunderbolt",
+    "spark"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 2.81,
+ "danger_threshold": 0.56,
+ "weak_offense_threshold": 0.29,
+ "aggression": 1.2,
+ "status_weight": 1.52,
+ "priority_weight": 1.48,
+ "endgame_closer_weight": 1.49,
+ "stall_penalty": 0.67,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  3,
+  2,
+  4,
+  1,
+  5
+ ],
+ "closer_species": "happiny",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
