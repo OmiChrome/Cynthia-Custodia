@@ -200,3 +200,4 @@
 {"ev": "start", "id": "1201125800-450ea3", "ts": "2026-12-01T13:18:00"}
 {"ev": "start", "id": "1201125800-450ea3", "ts": "2026-12-01T15:14:22"}
 {"ev": "add", "id": "1201151546-7422b1", "name": "S3-B3-fillers", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_C/fillers_gen0.json --run S3_C --block 82 --workers 4", "prio": 0, "ts": "2026-12-01T15:15:46"}
+{"ev": "add", "id": "1201152048-57fc1d", "name": "S3-infra-tests", "cmd": "python3 -m pytest -q -m 'not slow' -p no:cacheprovider tests/test_infra.py tests/test_shards.py tests/test_fastsim.py tests/test_variants_ext.py", "prio": -1, "ts": "2026-12-01T15:20:48"}
