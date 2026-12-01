@@ -19,5 +19,12 @@
   "before": "best known L = 69.2 (MEOMEOW, N=1000/variant, seeds 50000-50999)",
   "after": "L = 90.6 (public 83.7 [81.3,85.9], aggressive 94.2 [92.6,95.5], patient 93.9 [92.2,95.2]); N=1000/variant, search seeds 5,000,000-5,000,999 (fastsim; not yet holdout-verified)",
   "evidence": "search/warmstart.py src cpsat:thr0.75:force:1:lead2; checkpoints/S2_me1/evaluated.jsonl (rung-1 0.967 on 60/variant); orchestrator check 3,000 battles"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Racing gen 0: Slaking+Garchomp+Gliscor core with cheap fillers reaches L = 92.6 (past the 92% stretch, search seeds)",
+  "before": "L = 90.6 (CP-SAT Ludicolo/Slaking/Hippowdon, N=1000/variant)",
+  "after": "L = 92.60 +/- 0.22 (public 78.6, aggressive 100.0, patient 99.2), R = 81.3; N=4000/variant, search seeds 200000-203999 (fastsim; holdout pending)",
+  "evidence": "checkpoints/S2_race1/board_gen000.json (team 17511408a96e9a55: slaking, marill, garchomp, hoppip, gliscor, togepi)"
  }
 ]

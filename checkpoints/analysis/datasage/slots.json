@@ -21,6 +21,7 @@
  "slots": {
   "0": {
    "filler": "feebas",
+   "filler_role_match": true,
    "filler_set": [
     "secret-power",
     "surf",
@@ -96,6 +97,7 @@
   },
   "1": {
    "filler": "feebas",
+   "filler_role_match": true,
    "filler_set": [
     "secret-power",
     "surf",
@@ -170,13 +172,160 @@
    }
   },
   "2": {
-   "error": "no filler"
+   "filler": "feebas",
+   "filler_role_match": false,
+   "filler_set": [
+    "secret-power",
+    "surf",
+    "waterfall",
+    "blizzard"
+   ],
+   "filler_set_name": "feebas:pool",
+   "paired": {
+    "aggressive": {
+     "alt_win": 0.672,
+     "b_base_only": 92,
+     "base_win": 0.706,
+     "c_alt_only": 58,
+     "delta_ci_pp": [
+      -5.792428644457096,
+      -1.0075713555429042
+     ],
+     "delta_pp": -3.4000000000000004,
+     "n": 1000,
+     "z_alt_minus_base": -2.7760883751542687
+    },
+    "patient": {
+     "alt_win": 0.265,
+     "b_base_only": 458,
+     "base_win": 0.719,
+     "c_alt_only": 4,
+     "delta_ci_pp": [
+      -48.53685824091935,
+      -42.26314175908065
+     ],
+     "delta_pp": -45.4,
+     "n": 1000,
+     "z_alt_minus_base": -21.12199157604529
+    },
+    "public": {
+     "alt_win": 0.163,
+     "b_base_only": 387,
+     "base_win": 0.527,
+     "c_alt_only": 23,
+     "delta_ci_pp": [
+      -39.66669021012537,
+      -33.13330978987463
+     ],
+     "delta_pp": -36.4,
+     "n": 1000,
+     "z_alt_minus_base": -17.976678659022532
+    }
+   },
+   "replaced": "ludicolo",
+   "role": "special",
+   "telemetry": {
+    "dmg_per_battle": 143.1,
+    "faint_share": 0.72,
+    "first_faint_share": 0.0,
+    "kos_per_battle": 1.07,
+    "species": "ludicolo",
+    "top_killers": [
+     [
+      "roserade sludge-bomb",
+      652
+     ],
+     [
+      "gengar shadow-ball",
+      577
+     ],
+     [
+      "vaporeon signal-beam",
+      166
+     ]
+    ],
+    "turns_active_per_battle": 2.98
+   }
   },
   "3": {
-   "error": "no filler"
+   "filler": "feebas",
+   "filler_role_match": false,
+   "filler_set": [
+    "secret-power",
+    "surf",
+    "waterfall",
+    "blizzard"
+   ],
+   "filler_set_name": "feebas:pool",
+   "paired": {
+    "aggressive": {
+     "alt_win": 0.582,
+     "b_base_only": 134,
+     "base_win": 0.706,
+     "c_alt_only": 10,
+     "delta_ci_pp": [
+      -14.62399769553607,
+      -10.17600230446393
+     ],
+     "delta_pp": -12.4,
+     "n": 1000,
+     "z_alt_minus_base": -10.333333333333334
+    },
+    "patient": {
+     "alt_win": 0.406,
+     "b_base_only": 317,
+     "base_win": 0.719,
+     "c_alt_only": 4,
+     "delta_ci_pp": [
+      -34.22857225135926,
+      -28.37142774864074
+     ],
+     "delta_pp": -31.3,
+     "n": 1000,
+     "z_alt_minus_base": -17.46995640942016
+    },
+    "public": {
+     "alt_win": 0.419,
+     "b_base_only": 113,
+     "base_win": 0.527,
+     "c_alt_only": 5,
+     "delta_ci_pp": [
+      -12.822150555440635,
+      -8.777849444559365
+     ],
+     "delta_pp": -10.8,
+     "n": 1000,
+     "z_alt_minus_base": -9.942205873301893
+    }
+   },
+   "replaced": "rotom",
+   "role": "special",
+   "telemetry": {
+    "dmg_per_battle": 60.3,
+    "faint_share": 0.538,
+    "first_faint_share": 0.002,
+    "kos_per_battle": 0.589,
+    "species": "rotom",
+    "top_killers": [
+     [
+      "garchomp earthquake",
+      440
+     ],
+     [
+      "hippowdon earthquake",
+      313
+     ],
+     [
+      "electivire earthquake",
+      223
+     ]
+    ],
+    "turns_active_per_battle": 1.46
+   }
   },
   "4": {
    "filler": "feebas",
+   "filler_role_match": true,
    "filler_set": [
     "secret-power",
     "surf",
@@ -251,53 +400,54 @@
    }
   },
   "5": {
-   "filler": "ralts",
+   "filler": "feebas",
+   "filler_role_match": false,
    "filler_set": [
-    "shadow-sneak",
-    "magical-leaf",
-    "shock-wave",
-    "thunderbolt"
+    "secret-power",
+    "surf",
+    "waterfall",
+    "blizzard"
    ],
-   "filler_set_name": "ralts:public",
+   "filler_set_name": "feebas:pool",
    "paired": {
     "aggressive": {
-     "alt_win": 0.706,
+     "alt_win": 0.707,
      "b_base_only": 0,
      "base_win": 0.706,
-     "c_alt_only": 0,
-     "delta_ci_pp": [
-      0.0,
-      0.0
-     ],
-     "delta_pp": 0.0,
-     "n": 1000,
-     "z_alt_minus_base": 0.0
-    },
-    "patient": {
-     "alt_win": 0.719,
-     "b_base_only": 1,
-     "base_win": 0.719,
      "c_alt_only": 1,
      "delta_ci_pp": [
-      -0.2773245551856325,
-      0.2773245551856325
+      -0.09599999999999999,
+      0.296
      ],
-     "delta_pp": 0.0,
+     "delta_pp": 0.1,
      "n": 1000,
-     "z_alt_minus_base": 0.0
+     "z_alt_minus_base": 1.0
+    },
+    "patient": {
+     "alt_win": 0.847,
+     "b_base_only": 1,
+     "base_win": 0.719,
+     "c_alt_only": 129,
+     "delta_ci_pp": [
+      10.7097748213895,
+      14.8902251786105
+     ],
+     "delta_pp": 12.8,
+     "n": 1000,
+     "z_alt_minus_base": 11.226342647129975
     },
     "public": {
-     "alt_win": 0.527,
+     "alt_win": 0.531,
      "b_base_only": 0,
      "base_win": 0.527,
-     "c_alt_only": 0,
+     "c_alt_only": 4,
      "delta_ci_pp": [
-      0.0,
-      0.0
+      0.008589031136649848,
+      0.7914109688633502
      ],
-     "delta_pp": 0.0,
+     "delta_pp": 0.4,
      "n": 1000,
-     "z_alt_minus_base": 0.0
+     "z_alt_minus_base": 2.0
     }
    },
    "replaced": "ralts",
