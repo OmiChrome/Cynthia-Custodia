@@ -54,5 +54,21 @@
  {
   "title": "+2 priority (Feint, Extreme Speed) is worth little under this pilot",
   "evidence": "DataSage Makuhita Feint vs Cross Chop: mean +0.5 pp (aggressive +1.4 pp, z=+3.74; public/patient ~0), 1000 seeds/variant. (reports/mechanics.md task 6)"
+ },
+ {
+  "title": "Luck removal with a fixed damage roll is not a valid luck ceiling (constant-dependent)",
+  "evidence": "All three luck factors removed (crit never, always hit, fixed roll): MEOMEOW public structural win rate 34.3/8.9/8.9/0.0% for roll 85/92/93/100 (real 34.6%); DataSage public 31.3/47.0/83.0% for roll 85/92/100 (real 52.7%). N=1000 per cell, seeds 100000-100999, fastsim. The three-factor ceiling is therefore not reported as a bound. (checkpoints/analysis/*/luck.json; tools/analysis/counterfactual.py)"
+ },
+ {
+  "title": "Crit and miss luck carry about 8 pp of MEOMEOW's public win rate; crit+miss ceiling 41.0% (DataSage 57.2%)",
+  "evidence": "Public, roll left random, crit and miss removed: MEOMEOW 346 -> 266 wins (144 wins lost, 64 losses gained; ceiling 41.0% [38.0, 44.1]); DataSage 527 -> 506 (66 lost, 45 gained; ceiling 57.2% [54.1, 60.2]). N=1000 per team, seeds 100000-100999, single-stream replay (flips are one realisation per seed)."
+ },
+ {
+  "title": "MEOMEOW public losses: Weavile is the first faint and Garchomp/Lucario are the killers",
+  "evidence": "N=929 losses of 3000 Tier-1 battles (seeds 100000-100999). Slot 0 Weavile is the first faint in 654 losses; Garchomp Earthquake 1.15 KOs per loss and Lucario Aura Sphere 1.02 (public Lucario lead wins 13.5%, N=148). Losses have 3.27 pilot tie events per battle vs 1.60 in wins. 0 PP exhaustion, 0 Struggle, 0 timeouts. (checkpoints/analysis/meomeow/losses.md)"
+ },
+ {
+  "title": "DataSage public: Slaking faints first in 80% of battles; Spiritomb, Gastrodon and Milotic leads win 14-20%",
+  "evidence": "N=3000 Tier-1 battles (seeds 100000-100999). Slaking is the first faint in 80% of battles (1543/1952 wins, 870/1048 losses). Public win rate by Cynthia lead: Roserade 99.4% (N=165), Lucario 91.9%, Garchomp 84.1%, Spiritomb 13.8%, Gastrodon 19.9%, Milotic 20.0%. Lucario Aura Sphere: 0.40 KOs per loss, 0.00 per win. (checkpoints/analysis/datasage/losses.md)"
  }
 ]
