@@ -96,3 +96,7 @@
 {"ev": "done", "id": "1201090744-aff614", "rc": 0, "sec": 218.6, "ts": "2026-12-01T09:20:14"}
 {"ev": "start", "id": "1201091653-34ea9f", "ts": "2026-12-01T09:20:14"}
 {"ev": "add", "id": "1201092023-aa23c9", "name": "S2-finetune", "cmd": "python3 search/ft_input.py 30 && python3 search/finetune.py --run S2_ft1 --teams checkpoints/S2_ft_input.json --top 30 --block 60 --workers 4", "prio": 0, "ts": "2026-12-01T09:20:23"}
+{"ev": "done", "id": "1201091653-34ea9f", "rc": 0, "sec": 27.5, "ts": "2026-12-01T09:20:41"}
+{"ev": "start", "id": "1201092014-d8a773", "ts": "2026-12-01T09:20:41"}
+{"ev": "done", "id": "1201092014-d8a773", "rc": 0, "sec": 0.8, "ts": "2026-12-01T09:20:42"}
+{"ev": "start", "id": "1201092023-aa23c9", "ts": "2026-12-01T09:20:42"}
