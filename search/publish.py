@@ -27,6 +27,11 @@ def entries():
             if e.get("rung") == 4:
                 e["src"] = str(Path(f).relative_to(REPO))
                 out.append(e)
+    fb = REPO / "checkpoints" / "S2_final" / "board.json"  # re-race on a fresh block overrides earlier estimates
+    if fb.exists():
+        for e in json.load(open(fb)):
+            e["rung"], e["src"] = 4, str(fb.relative_to(REPO))
+            out.append(e)
     return out
 
 
