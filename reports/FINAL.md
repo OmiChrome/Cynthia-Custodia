@@ -330,3 +330,16 @@ The run is resumable: re-running a bucket skips seeds already in `results/offici
 - PyPy is a different interpreter from the one the organizers used, but it runs the same unchanged source. It was verified on 550 battles with full logs against CPython, not on the full holdout. The holdout ran only under PyPy. A CPython re-run of the submitted team on a sample would tighten this, if needed.
 - Adv and stretch are reported separately and are not part of L or R.
 - The `policy` variant (Giratina) is an official variant name passed as `variant=`. It is never the `policy=` argument, which is always left as `None`.
+
+## Orchestrator decision (2026-12-01): paired selection rule adopted
+The candidates share the holdout seeds (CRN), so the correct "within 1 SE" test is the paired one. The verifier's unpaired rule ignores the strong positive correlation between near-identical teams.
+- Paired: `0dc6e7` − `d92ee6` = +0.15 pp L (paired SE 0.095, about 1.6 SE). The gain comes from patient: +0.61 pp, z = +6.48. Public −0.15 pp, z = −0.55. So `0dc6e7` is the best-L team.
+- `d92ee6` has the best R (83.72 vs 83.18: T2 75.70 vs 74.32, T3core 52.31 vs 50.43).
+
+Final files (both LEGAL with the official validator; vendor/sim verified unchanged):
+- **`submission/team.json`: `0dc6e70ef1bf0935` (best L).** slaking, hoothoot, garchomp, hoppip, gliscor, togepi; cost 40.
+  - L **95.07%** [94.83, 95.30]: public 85.46, aggressive 99.99, patient 99.75. N = 10,000 per variant, seeds 10,000,000–10,009,999.
+  - R 83.18; Giratina 34.20 (N = 2,000).
+- **`submission/team_allrounder.json`: `d92ee6b7a6961744` (best R).** slaking, marill, garchomp, hoppip, gliscor, togepi; cost 39.
+  - L 94.91% [94.68, 95.15]: public 85.61, aggressive 99.99, patient 99.14.
+  - **R 83.72**; Giratina 32.40.

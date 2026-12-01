@@ -2,31 +2,31 @@
 
 Plan: `reports/PHASE3_PLAN.md`. Branch `claude/lucid-pascal-1zhtkj`.
 
-**Summary:** we found a team that scores **L = 94.9% on the holdout seeds with the original simulator** (target 85%, stretch 92%; best known public team 69.2%). Stages 0–8 are complete. Every number below gives N, the seed range and the engine.
+**Summary:** we found a team that scores **L = 95.07% on the holdout seeds with the original simulator** (target 85%, stretch 92%; best known public team 69.2%). The best all-rounder scores R = 83.72%. Stages 0–8 are complete. Every number below gives N, the seed range and the engine.
 
-## 1. Best team(s)
+## 1. Best team(s): verified on HOLDOUT with the original vendor/sim
+Stage 8 was run by an independent verifier on seeds 10,000,000+ (Tier 1: 10,000 per variant, seeds 10,000,000–10,009,999; T2/T3: 2,000 per config, seeds 10,000,000–10,001,999). It used PyPy, after re-confirming 550/550 identical results to CPython on full-log hashes. Both files pass the official validator. Move order and slot order are part of each team.
 
-**`d92ee6b7a6961744`: best L and best R (the same team).** It is in `submission/team.json`. Move order and slot order matter, so they are exactly as written here.
+**Best L, `submission/team.json` (`0dc6e70ef1bf0935`, cost 40):**
+- slaking [ice-punch, earthquake, fire-punch, strength]
+- hoothoot [aerial-ace, night-shade, air-cutter, heat-wave]
+- garchomp [surf, earthquake, dragon-claw, fire-blast]
+- hoppip [bullet-seed, confusion, aerial-ace, seed-bomb]
+- gliscor [earthquake, fire-fang, ice-fang, guillotine]
+- togepi [water-pulse, signal-beam, double-edge, fire-blast]
 
-| slot | species | moves (pilot order) |
-|---|---|---|
-| 0 (lead) | slaking | ice-punch, earthquake, fire-punch, strength |
-| 1 | marill | brick-break, double-edge, ice-beam, surf |
-| 2 | garchomp | surf, earthquake, dragon-claw, fire-blast |
-| 3 | hoppip | bullet-seed, confusion, aerial-ace, seed-bomb |
-| 4 | gliscor | earthquake, fire-fang, ice-fang, aqua-tail |
-| 5 | togepi | water-pulse, signal-beam, double-edge, fire-blast |
+**Best R, `submission/team_allrounder.json` (`d92ee6b7a6961744`, cost 39):** the same team except slot 1 is marill [brick-break, double-edge, ice-beam, surf] and Gliscor carries aqua-tail instead of guillotine.
 
-Cost: 13 + 4 + 11 + 2 + 9 + 1 = 40.
-
-| measurement | public | aggressive | patient | **L** | R | T2 | T3core | Giratina (policy) | stretch | adv |
+| team | **L** [95% CI] | public | aggressive | patient | R | T2 | Giratina | T3core | stretch | adv |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Holdout, original vendor/sim**, 10,000 per variant (seeds 10,000,000–10,009,999); T2/T3 2,000 per config (10,000,000–10,001,999) | **85.61** [84.91, 86.28] | **99.99** [99.94, 100.0] | **99.14** [98.94, 99.30] | **94.91** | __R__ | __T2__ | __T3__ | __POL__ | __STR__ | __ADV__ |
-| Search, fastsim, block 61 (4,000 per variant; 300 per config) | 85.9 | 99.9 | 99.5 | 95.09 | 83.78 | 75.7 | 52.0 | 32.7 | 17.3 | 1.8 |
+| best L `0dc6e7` | **95.07** [94.83, 95.30] | 85.46 | 99.99 | 99.75 | 83.18 | 74.32 | 34.20 | 50.43 | 19.08 | 0.80 |
+| best R `d92ee6` | 94.91 [94.68, 95.15] | 85.61 | 99.99 | 99.14 | **83.72** | 75.70 | 32.40 | 52.31 | 17.82 | 1.52 |
+| MEOMEOW (reference) | 69.2 [67.9, 70.6] | 33.3 | 100.0 | 74.3 | — | 28.9 | 13.7 | — | — | — |
 
-- Gates: every Tier 1 variant is ≥ 75%, so it passes. Giratina is reported above.
-- __VERIFIER_SUMMARY__
-- Reference teams, same protocol except seeds 50000–50999: MEOMEOW L 69.2, DataSage L 66.3.
+- **Selection:** on shared seeds the paired difference is `0dc6e7` − `d92ee6` = +0.15 pp L (1.6 paired SE; patient +0.61 pp, z = +6.5). So `0dc6e7` is the best-L team and `d92ee6` the best-R team. The verifier's pre-set unpaired rule would have picked `d92ee6` for both; I overrode it as orchestrator (reasoning in `reports/FINAL.md`). **You choose which file to submit.**
+- **Gates:** every Tier 1 variant is ≥ 75% for both teams (lowest is public, 85.5%). Targets: milestone 85% met; stretch 92% met.
+- **Search vs holdout:** the search estimate was 95.0–95.1 (fastsim, blocks 2/3/60/61). The holdout gives 94.9–95.1, so there's no sign of overfitting.
+- MEOMEOW row: S1 measurement on seeds 50000–50999; T2 and Giratina at 300 per config.
 
 ## 2. Key findings and exploits (ranked)
 1. **Move order is part of the team: +7 pp public.**
@@ -49,7 +49,7 @@ Cost: 13 + 4 + 11 + 2 + 9 + 1 = 40.
 | 2026-12-01 | CP-SAT warm start over the 1v1 table (Slaking core, Ludicolo lead) | 69.2 → 90.6 | 1,000/variant, seeds 5.0M+ |
 | 2026-12-01 | Racing generation 0: Slaking + Garchomp + Gliscor + fillers | 90.6 → 92.6 | 4,000/variant, seeds 200,000+ |
 | 2026-12-01 | Racing generation 2: Slaking Ice Punch in slot 0 (tie-break exploit) | 92.6 → 95.1 | 4,000/variant, seeds 200,000+ |
-| 2026-12-01 | Holdout verification on the original sim | 94.9 confirmed | 10,000/variant, seeds 10.0M+ |
+| 2026-12-01 | Holdout verification on the original sim (Stage 8) | **95.07** (best L), 94.91 (best R) | 10,000/variant, seeds 10.0M+, vendor/sim |
 
 ## 4. Luck ceiling
 Crits and misses are removed in an analysis-only replay of the same seeds, with the damage roll left random (2,000/variant, seeds 100,000–101,999).
@@ -59,9 +59,9 @@ Crits and misses are removed in an analysis-only replay of the same seeds, with 
 - Caveats: the replay uses a single RNG stream. A three-factor version that also fixes the roll is invalid because it depends on the constant chosen.
 
 ## 5. Battles simulated
-- **Session 2: __S2__ counted by `tools/simcount.py`.** That includes MAP-Elites 3.6M, racing about 5.5M, fine-tuning, re-race, adversary, analysis, and __VER__ holdout battles on vendor/sim.
+- **Session 2: 12,603,341 counted by `tools/simcount.py`.** That includes MAP-Elites 3.6M, racing about 5.5M, fine-tuning, re-race, adversary, analysis, and 560,000 holdout battles on vendor/sim (5 teams × 112,000).
 - Session 1: 4,335,980 (reconstructed, a lower bound).
-- **Total: __TOT__.**
+- **Total: 16,939,321.**
 
 ## 6. What is left, and the recommended next step
 - **The search has converged on one archetype.** The top 30 sit within 0.3 pp after fine-tuning; three racing generations without gain triggered the stop. Further gains need structural changes to public, not more of the same search.

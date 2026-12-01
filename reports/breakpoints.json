@@ -33,5 +33,12 @@
   "before": "L = 92.6 (Slaking [earthquake, ice-punch, ...]; public 78.6)",
   "after": "L = 95.12 +/- 0.19 (public 85.6, aggressive 100.0, patient 99.8), R = 83.1; N=4000/variant, search seeds 200000-203999. Best R: 83.9 (Marill variant, L 94.95)",
   "evidence": "checkpoints/S2_race1/board_gen002.json (0dc6e70ef1bf0935; d92ee6b7a6961744); racing gen 2 (surrogate-guided)"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Holdout verification on the original simulator: L = 95.07 (best L) / R = 83.72 (best R)",
+  "before": "search estimates L 95.0-95.1 (fastsim, search seeds)",
+  "after": "0dc6e70ef1bf0935: L 95.07 [94.83,95.30] (public 85.46, aggressive 99.99, patient 99.75); d92ee6b7a6961744: L 94.91, R 83.72. N=10,000/variant, seeds 10,000,000-10,009,999, vendor/sim",
+  "evidence": "reports/FINAL.md; results/official_S2_verify_*.jsonl"
  }
 ]

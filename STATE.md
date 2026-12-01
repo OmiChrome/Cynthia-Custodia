@@ -78,7 +78,7 @@ status: DONE (session 1). Report: `reports/pool.md`.
 - Next: adversarial `t3_adv_*` configs once Phase 3 has a best team.
 ## Session 2 progress (orchestrator)
 - [x] PHASE3_PLAN.md, tools/jobqueue.py (runner live), .claude/agents/*
-- [x] Stage 0 infra (verified: 18 tests, telemetry parity 20k/0)  - [x] Stage 1 mechanics (replicas 100% held-out; reports/mechanics.md)  - [x] Stage 2 MAP-Elites (20,074 teams, 3.6M battles, 40/40 cells; checkpoints/S2_me1)  - [x] Stage 3 racing (6 gens, stopped on plateau; best L 95.1 gen 2, re-measured 94.98 on block 3; checkpoints/S2_race1)  - [x] Stage 4 surrogate (in race: holdout spearman 0.976, MAE 4.1pp)  - [x] Stage 5 fine-tune (30 teams, block 60; checkpoints/S2_ft1)  - [x] Stage 6b re-race (block 61: best L 95.09, R 83.78, same team d92ee6b7a6961744)  - [x] Stage 6 adversary (3 rounds, 30 winners; adv bucket = 2 strongest per round in pool/tier3/t3_adv_*, rest in pool/tier3/adv_extra; reports/adversary.md)  - [x] Stage 7 analysis (baselines + gen-1 best + finalist; reports/analysis.md)  - [~] Stage 8 verify (verifier agent; holdout 10M+, vendor/sim)
+- [x] Stage 0 infra (verified: 18 tests, telemetry parity 20k/0)  - [x] Stage 1 mechanics (replicas 100% held-out; reports/mechanics.md)  - [x] Stage 2 MAP-Elites (20,074 teams, 3.6M battles, 40/40 cells; checkpoints/S2_me1)  - [x] Stage 3 racing (6 gens, stopped on plateau; best L 95.1 gen 2, re-measured 94.98 on block 3; checkpoints/S2_race1)  - [x] Stage 4 surrogate (in race: holdout spearman 0.976, MAE 4.1pp)  - [x] Stage 5 fine-tune (30 teams, block 60; checkpoints/S2_ft1)  - [x] Stage 6b re-race (block 61: best L 95.09, R 83.78, same team d92ee6b7a6961744)  - [x] Stage 6 adversary (3 rounds, 30 winners; adv bucket = 2 strongest per round in pool/tier3/t3_adv_*, rest in pool/tier3/adv_extra; reports/adversary.md)  - [x] Stage 7 analysis (baselines + gen-1 best + finalist; reports/analysis.md)  - [x] Stage 8 verify (holdout 10M+, vendor/sim: best L 0dc6e7 95.07 -> submission/team.json; best R d92ee6 R 83.72 -> submission/team_allrounder.json; reports/FINAL.md)
 
 ### S2 infra
 status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q tests/test_infra.py`: 18 passed). Throughput: 583.5 battles/s with telemetry on (4 workers, MEOMEOW), below the 650 target on the current box; details below.
@@ -154,4 +154,4 @@ status: DONE (Stage 8), 2026-12-01. Report `reports/FINAL.md`. Submitted `submis
 - Then: `stats --update-final`, `validate`, `submit`. Report: `reports/FINAL.md`.
 
 ## Next
-Stage 0 (infra) + Stage 1 (mechanics) in parallel; search code by the orchestrator.
+Session 2 (Phase 3) is DONE: `reports/SESSION2.md`. Submissions in `submission/` (verified on holdout). Waiting for the user's choice of file and their next instructions.
