@@ -60,7 +60,9 @@ def tie_stats(h):
                 if kind != "move":
                     other += 1
                     continue
-                slots = sorted(s for s, _ in tied)
+                if any(not isinstance(s, int) for s, _ in tied):  # a switch candidate tied with moves
+                    other += 1
+                slots = sorted(s for s, _ in tied if isinstance(s, int))
                 for i in range(len(slots)):
                     for j in range(i + 1, len(slots)):
                         pairs[(mon, slots[i], slots[j])] += 1
