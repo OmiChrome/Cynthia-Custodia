@@ -2,13 +2,24 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 4,606,161** (S1: 4,335,980 reconstructed, a lower bound + S2: 270,181 counted by `tools/simcount.py`).
+**Battles simulated: 4,639,221** (S1: 4,335,980 reconstructed, a lower bound + S2: 303,241 counted by `tools/simcount.py`).
 
-**Best L so far:** 69.2%
+**Best L so far:** 90.6%
 
 ## Current best team(s)
 
-_No team has passed the Stage 6/7 gates yet. The leaderboard is written by the search orchestrator to `checkpoints/leaderboard.json`._
+| name | L (Tier-1 mean) | R (all-rounder) | T2 | T3 core | stretch |
+|---|---|---|---|---|---|
+| S2-warm-ludicolo-slaking | 90.6% | - | - | - | - |
+
+**S2-warm-ludicolo-slaking**: `[{"species":"ludicolo","moves":["fire-punch","seed-bomb","ice-beam","surf"]},{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hippowdon","moves":["earthquake","fire-fang","ice-fang","fissure"]},{"species":"alakazam","moves":["psychic","focus-blast","energy-ball","shadow-ball"]},{"species":"feebas","moves":["secret-power","surf","waterfall","blizzard"]},{"species":"pichu","moves":["volt-tackle","iron-tail","signal-beam","thunderbolt"]}]`
+
+| variant | win rate | 95% CI | N | seeds |
+|---|---|---|---|---|
+| public | 83.7% | [81.3%, 85.9%] | 1000 | 5000000-5000999 (search block 50) |
+| aggressive | 94.2% | [92.6%, 95.5%] | 1000 | 5000000-5000999 (search block 50) |
+| patient | 93.9% | [92.2%, 95.2%] | 1000 | 5000000-5000999 (search block 50) |
+
 
 ## Key findings and exploits
 
@@ -29,6 +40,7 @@ _No team has passed the Stage 6/7 gates yet. The leaderboard is written by the s
 |---|---|---|---|---|
 | 2026-11-30 | Reference team: MEOMEOW (shiroanon/meomeow) L = 69.2 | CLAUDE.md table: 70% mean (300 battles per variant) | Tier-1 mean L = 69.2 [67.9, 70.6] (N=1000 per variant, seeds 50000-50999): public 33.3, aggressive 100.0, patient 74.3 | results/D_baselines.jsonl (official_S1_baselines); reports/SESSION1.md section 4 |
 | 2026-11-30 | Reference team: DataSage-Parth/cynthia-gauntlet L = 66.3 | MEOMEOW L 69.2 (best known) | Tier-1 mean L = 66.3 [64.5, 67.8]: public 54.8, aggressive 71.0, patient 73.0. Better public, worse aggressive. Public is the bottleneck. | results/D_baselines.jsonl (official_S1_baselines); reports/SESSION1.md section 4 |
+| 2026-12-01 | CP-SAT warm start (1v1-coverage, Slaking core, Ludicolo lead) jumps L from 69.2 to 90.6 | best known L = 69.2 (MEOMEOW, N=1000/variant, seeds 50000-50999) | L = 90.6 (public 83.7 [81.3,85.9], aggressive 94.2 [92.6,95.5], patient 93.9 [92.2,95.2]); N=1000/variant, search seeds 5,000,000-5,000,999 (fastsim; not yet holdout-verified) | search/warmstart.py src cpsat:thr0.75:force:1:lead2; checkpoints/S2_me1/evaluated.jsonl (rung-1 0.967 on 60/variant); orchestrator check 3,000 battles |
 
 ## Progress
 
@@ -45,7 +57,7 @@ _No team has passed the Stage 6/7 gates yet. The leaderboard is written by the s
 | search | S1_B_cyn_noswitch_meo | 600 |
 | search | S1_B_moveorder_ds | 900 |
 | search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_me1 | 15,420 |
+| search | S2_me1 | 47,100 |
 | search | S2_mech_lead | 97,550 |
 | search | S2_mech_order | 105,000 |
 
