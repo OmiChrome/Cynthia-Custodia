@@ -20,13 +20,13 @@ Find the 6-Pokemon team (4 moves each, total cost at most 40) with the highest w
 - **submission/team.json = team_allrounder.json (best L and best R)** (VERIFIED on holdout 20M+ (Stage F, reports/FINAL_v2.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["double-edge","surf","ice-beam","aqua-jet"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"delibird","moves":["ice-shard","water-pulse","brick-break","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"azurill","moves":["body-slam","headbutt","surf","blizzard"]}]`
 - **submission/team_no_slaking.json (fallback; FAILS public gate)** (VERIFIED on holdout 20M+; public 70.8 < 75 gate): `[{"species":"alakazam","moves":["focus-blast","energy-ball","psychic","shadow-ball"]},{"species":"garchomp","moves":["earthquake","dragon-claw","stone-edge","flamethrower"]},{"species":"starmie","moves":["surf","thunderbolt","psychic","blizzard"]},{"species":"gliscor","moves":["quick-attack","earthquake","fire-fang","ice-fang"]},{"species":"marill","moves":["aqua-jet","surf","ice-beam","double-edge"]},{"species":"feebas","moves":["blizzard","secret-power","dragon-breath","waterfall"]}]`
 
-Holdout = seeds 10,000,000+ on the ORIGINAL `vendor/sim` (never used in the search). Tier 1 is 10,000 battles per variant; T2 and T3 are 2,000 per config.
+Holdout = seeds 20,000,000+ on the ORIGINAL `vendor/sim` (Phase 4 holdout, never used in the search; the Session 2 holdout at 10,000,000+ is retired). Tier 1 is 50,000 battles per variant; T2 and T3 are 2,000 per config.
 
 **Best L so far:** 96.51%
 
 ## Battles and compute
 
-- **Battles simulated: 65,498,015** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 16,216,615 + GitHub Actions 44,945,420 (`tools/simcount.py total`).
+- **Battles simulated: 65,518,015** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 16,236,615 + GitHub Actions 44,945,420 (`tools/simcount.py total`).
 - **Actions minutes used: 3,628.5** over 29 run(s). The repo is public, so standard runners are free; minutes are logged for the record.
 
 ## Per-lead public dashboard

@@ -109,8 +109,9 @@ def _best_team_md(lb) -> str:
         out.append(f"- **{e.get('name', '?')}** ({e.get('status', '')}): "
                    f"`{json.dumps(e.get('team', []), separators=(',', ':'))}`")
     out.append("")
-    out.append("Holdout = seeds 10,000,000+ on the ORIGINAL `vendor/sim` (never used in the search). "
-               "Tier 1 is 10,000 battles per variant; T2 and T3 are 2,000 per config.")
+    out.append("Holdout = seeds 20,000,000+ on the ORIGINAL `vendor/sim` (Phase 4 holdout, never used in the search; "
+               "the Session 2 holdout at 10,000,000+ is retired). Tier 1 is 50,000 battles per variant; "
+               "T2 and T3 are 2,000 per config.")
     return "\n".join(out) + "\n"
 
 
