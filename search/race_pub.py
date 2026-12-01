@@ -59,6 +59,8 @@ def main():
     ap.add_argument("--rungs", default="60,240,1000,4000,10000")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--keep-frac", type=float, default=1 / 3)
+    ap.add_argument("--objective", choices=["public", "L"], default="public",
+                    help="public (with agg/pat floors) or L = mean(public, aggressive, patient) with no floors (Stage D1)")
     ap.add_argument("--actions-min", type=int, default=150_000,
                     help="prefetch a rung on GitHub Actions when it needs >= this many battles (0 = never)")
     a = ap.parse_args()
@@ -94,11 +96,16 @@ def main():
                        "n": n, "public": pub, "aggressive": agg, "patient": pat,
                        "leads": {l.split(":")[1]: float(o[l].mean()) for l in LEADS},
                        "turns_public": float(np.mean([t[l] for l in LEADS])), "seeds": [seeds[0], seeds[-1]]}
+                rec["L"] = (pub + agg + pat) / 3
+                rec["obj"] = pub if a.objective == "public" else rec["L"]
+                vec = np.concatenate([o[l] for l in LEADS]).astype(np.float32)
+                if a.objective == "L":  # paired vector for L: public part weighted 1/6 per lead, agg & pat 1 each
+                    vec = np.concatenate([np.mean([o[l] for l in LEADS], axis=0), o["aggressive"], o["patient"]]).astype(np.float32)
                 board[rec["hash"]] = rec
-                stats.append((i, rec, np.concatenate([o[l] for l in LEADS]).astype(np.float32), agg, pat))
+                stats.append((i, rec, vec, agg, pat))
             if ri == len(rungs) - 1:
                 break
-            floor = 0.97 if n < 1000 else 0.985
+            floor = (0.97 if n < 1000 else 0.985) if a.objective == "public" else 0.0
             stats = [s for s in stats if s[3] >= floor and s[4] >= floor]
             # behavioural duplicates
             if n >= 240:
@@ -110,7 +117,7 @@ def main():
                 dup = len(stats) - len(uniq); stats = uniq
             else:
                 dup = 0
-            stats.sort(key=lambda s: -s[1]["public"])
+            stats.sort(key=lambda s: -s[1]["obj"])
             if not stats:
                 alive = []
                 break
@@ -124,12 +131,12 @@ def main():
                     keep.append(s)
             alive = [s[0] for s in keep]
             print(f"[race_pub] rung {ri+1} n={n}: {len(res)} -> {len(alive)} (dups {dup}); best public "
-                  f"{100*stats[0][1]['public']:.2f} ({stats[0][1]['name']}) {time.time()-t0:.0f}s", flush=True)
-            json.dump(sorted(board.values(), key=lambda r: (-r["rung"], -r["public"])), open(out_p, "w"), indent=1)
-    final = sorted(board.values(), key=lambda r: (-r["rung"], -r["public"]))
+                  f"{100*stats[0][1]['public']:.2f} (obj {100*stats[0][1]['obj']:.2f}, {stats[0][1]['name']}) {time.time()-t0:.0f}s", flush=True)
+            json.dump(sorted(board.values(), key=lambda r: (-r["rung"], -r["obj"])), open(out_p, "w"), indent=1)
+    final = sorted(board.values(), key=lambda r: (-r["rung"], -r["obj"]))
     json.dump(final, open(out_p, "w"), indent=1)
     for r in final[:10]:
-        print(f"[race_pub] FINAL r{r['rung']} n={r['n']} public {100*r['public']:.2f} agg {100*r['aggressive']:.2f} "
+        print(f"[race_pub] FINAL r{r['rung']} n={r['n']} L {100*r['L']:.2f} public {100*r['public']:.2f} agg {100*r['aggressive']:.2f} "
               f"pat {100*r['patient']:.2f} {r['name']} " + " ".join(f"{m[:4]}{100*v:.1f}" for m, v in r["leads"].items()), flush=True)
 
 
