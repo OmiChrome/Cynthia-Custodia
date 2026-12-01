@@ -7,7 +7,8 @@ or at interpreter exit. Callers count only battles they actually ran (cached row
 
 Kinds: search (search-run Evaluator and eval.py battles), official (official_* runs and D's
 baseline pool runs), parity (vendor/fast gate battles), onevone (1v1 tables), analysis
-(exploit audits and other experiments), probe (timing and smoke probes), adversary (Stage 6).
+(exploit audits and other experiments), probe (timing and smoke probes), adversary (Stage 6), actions (GitHub
+Actions shard artifacts, counted once per run when tools/shard_collect.py ingests them).
 
 Usage:
   python tools/simcount.py total          # per-kind sums over all shards + S1 reconstruction
@@ -28,7 +29,8 @@ from typing import Dict
 REPO = Path(__file__).resolve().parent.parent
 SHARD_DIR = REPO / "checkpoints" / "simcount"
 S1_FILE = SHARD_DIR / "S1_reconstructed.json"
-KINDS = ("search", "official", "parity", "onevone", "analysis", "probe", "adversary")
+KINDS = ("search", "official", "parity", "onevone", "analysis", "probe", "adversary", "actions")
+ACTIONS_KINDS = ("actions",)  # battles run on GitHub Actions shards (counted by tools/shard_collect.py at ingest)
 FLUSH_AT = 10_000
 
 _buf: Dict[str, int] = defaultdict(int)
@@ -105,7 +107,13 @@ def main() -> None:
             grand_s1 += r
             print(f"{k:12s} {s:26,d} {r:32,d}")
         print(f"{'TOTAL':12s} {grand_shard:26,d} {grand_s1:32,d}")
-        print(f"[simcount] S2 counted: {grand_shard:,}; S1 reconstructed (lower bound): {grand_s1:,}")
+        local = sum(t[k]["shards"] for k in KINDS if k not in ACTIONS_KINDS)
+        actions = sum(t[k]["shards"] for k in ACTIONS_KINDS)
+        s1 = sum(t[k]["s1_reconstructed"] for k in KINDS)
+        print(f"[simcount] local S2/S3 counted: {local:,}")
+        print(f"[simcount] Actions counted: {actions:,}")
+        print(f"[simcount] S1 reconstructed (lower bound): {s1:,}")
+        print(f"[simcount] GRAND TOTAL (S1 + S2/S3 local + Actions): {s1 + local + actions:,}")
     elif len(sys.argv) == 4 and sys.argv[1] == "add":
         add(sys.argv[2], int(sys.argv[3]))
         flush()
