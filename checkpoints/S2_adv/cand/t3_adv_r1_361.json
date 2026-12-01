@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_361",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "delcatty",
+   "moves": [
+    "ice-beam",
+    "strength",
+    "swift",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "seadra",
+   "moves": [
+    "waterfall",
+    "blizzard",
+    "flash-cannon",
+    "surf"
+   ]
+  },
+  {
+   "species": "gardevoir",
+   "moves": [
+    "energy-ball",
+    "zen-headbutt",
+    "charge-beam",
+    "psychic"
+   ]
+  },
+  {
+   "species": "porygon2",
+   "moves": [
+    "tri-attack",
+    "swift",
+    "ice-beam",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "pupitar",
+   "moves": [
+    "rock-slide",
+    "crunch",
+    "earthquake",
+    "bite"
+   ]
+  },
+  {
+   "species": "skarmory",
+   "moves": [
+    "pluck",
+    "peck",
+    "ominous-wind",
+    "drill-peck"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 2.81,
+ "danger_threshold": 0.56,
+ "weak_offense_threshold": 0.29,
+ "aggression": 0.93,
+ "status_weight": 1.04,
+ "priority_weight": 1.41,
+ "endgame_closer_weight": 1.54,
+ "stall_penalty": 0.67,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  0,
+  3,
+  5,
+  4,
+  1,
+  2
+ ],
+ "closer_species": "delcatty",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
