@@ -1,0 +1,10 @@
+{
+  "name": "smoke",
+  "description": "Phase 4 end-to-end proof: submission/team.json on plain public and on forced-lead public (Gastrodon first), seeds 30,000,000-30,000,399, fastsim, 4 Actions shards.",
+  "engine": "fast",
+  "teams_file": "submission/team.json",
+  "variants": ["public", "public_lead:gastrodon"],
+  "seed_start": 30000000,
+  "n": 400,
+  "shards": 4
+}

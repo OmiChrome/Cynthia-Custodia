@@ -87,8 +87,10 @@ def run_battle_cfg(
     cfg: Union[str, Path, Dict[str, Any]],
     debug: bool = False,
     allow_reserved: bool = False,
+    team_b: Any = None,
 ) -> Dict[str, Any]:
-    """engine.runner.run_battle with CynthiaBot(config_path=cfg). policy is always the baseline."""
+    """engine.runner.run_battle with CynthiaBot(config_path=cfg). policy is always the baseline.
+    team_b: optional explicit Cynthia team order (Phase 4 forced-lead variants); None = cynthia.team_for_seed(seed)."""
     cfg_path = resolve_cfg(cfg)
     _enter_vendor()
     from engine.baseline_policy import choose_move as baseline_choose_move
@@ -116,7 +118,8 @@ def run_battle_cfg(
     policy: Callable[[Dict[str, Any]], Dict[str, Any]] = baseline_choose_move
 
     # 3. Setup Battle
-    battle = Battle(team_a=team, team_b=cynthia.team_for_seed(seed), seed=seed, data=data, debug=debug, variant=variant)
+    tb = cynthia.team_for_seed(seed) if team_b is None else [dict(p) for p in team_b]
+    battle = Battle(team_a=team, team_b=tb, seed=seed, data=data, debug=debug, variant=variant)
 
     # 4. Battle loop (copied from engine/runner.py)
     policy_fallbacks: List[Dict[str, Any]] = []

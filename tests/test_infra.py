@@ -18,7 +18,9 @@ import pytest
 REPO = Path(__file__).resolve().parent.parent
 VENDOR = REPO / "vendor" / "sim"
 sys.path.insert(0, str(REPO))
-os.chdir(REPO)  # fastsim reads its data by absolute path; this only keeps tool imports predictable
+_CWD_AT_IMPORT = os.getcwd()  # test_fastsim.py may have chdir'd into vendor/sim (its relative data path)
+os.chdir(REPO)  # tool imports below resolve relative to the repo
+
 
 from fastsim import runner  # noqa: E402
 from fastsim import telemetry as T  # noqa: E402
@@ -27,6 +29,7 @@ from tools import resultsdb, simcount, update_readme  # noqa: E402
 from tools.common import canonical_team, team_hash  # noqa: E402
 from tools.resultsdb import ResultsDB  # noqa: E402
 from tools.simapi import Evaluator  # noqa: E402
+os.chdir(_CWD_AT_IMPORT)  # restore: fastsim's relative cynthia_data path must keep working for the other modules
 
 MEO = json.loads((REPO / "baselines" / "meomeow.json").read_text())
 DS = json.loads((REPO / "baselines" / "datasage.json").read_text())
@@ -52,6 +55,7 @@ def _jsonl_first_rows(files):
     return out
 
 
+@pytest.mark.slow  # ~4 min (per-row SQL inserts over ~1M JSONL rows); excluded from CI (-m "not slow")
 def test_index_matches_jsonl_rescan(tmp_path):
     # JSONL only, from one snapshot: other agents append to results/*.jsonl while this runs
     import shutil
@@ -62,8 +66,10 @@ def test_index_matches_jsonl_rescan(tmp_path):
     db = ResultsDB(path=tmp_path / "idx.sqlite", runs_dir=tmp_path / "no_runs", summary_dir=tmp_path / "summ")
     counts = db.rebuild(results_dir=snap)
     files = sorted(glob.glob(str(snap / "*.jsonl")))
-    official_files = [f for f in files if Path(f).stem == "D_baselines"]
-    search_files = [f for f in files if Path(f).stem != "D_baselines"]
+    # Same classification as resultsdb.run_class_of: official = D_baselines and official_* runs.
+    # (Before this fix, the 27 official_S2_verify_* files were checked as search rows: 5 teams x 44 labels = 220 "differences".)
+    official_files = [f for f in files if Path(f).stem == "D_baselines" or Path(f).stem.startswith("official_")]
+    search_files = [f for f in files if f not in official_files]
     compared = 0
     diffs = []
     for cls, fl in (("official", official_files), ("search", search_files)):
@@ -81,6 +87,7 @@ def test_index_matches_jsonl_rescan(tmp_path):
     db.close()
 
 
+@pytest.mark.slow  # calls db.rebuild() over every JSONL row (same cost as the index test); excluded from CI
 def test_index_union_double_counts_only_identical_cross_class_rows(tmp_path):
     """A_eval_smoke and D_baselines hold the same 20 battles (same results) in different run classes.
     The index keeps them once per class, so the union differs from a global dedupe by exactly those rows."""
