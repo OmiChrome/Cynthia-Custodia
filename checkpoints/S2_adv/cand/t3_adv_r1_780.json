@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_780",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "luxray",
+   "moves": [
+    "shock-wave",
+    "spark",
+    "discharge",
+    "charge-beam"
+   ]
+  },
+  {
+   "species": "houndour",
+   "moves": [
+    "flamethrower",
+    "heat-wave",
+    "crunch",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "yanma",
+   "moves": [
+    "leech-life",
+    "signal-beam",
+    "feint",
+    "steel-wing"
+   ]
+  },
+  {
+   "species": "nidorina",
+   "moves": [
+    "bite",
+    "thunderbolt",
+    "iron-tail",
+    "blizzard"
+   ]
+  },
+  {
+   "species": "whiscash",
+   "moves": [
+    "waterfall",
+    "earthquake",
+    "headbutt",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "cacnea",
+   "moves": [
+    "magical-leaf",
+    "feint-attack",
+    "energy-ball",
+    "needle-arm"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 4.17,
+ "danger_threshold": 0.79,
+ "weak_offense_threshold": 0.34,
+ "aggression": 1.6,
+ "status_weight": 0.61,
+ "priority_weight": 1.34,
+ "endgame_closer_weight": 1.48,
+ "stall_penalty": 0.72,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  5,
+  2,
+  0,
+  4,
+  3
+ ],
+ "closer_species": "luxray",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
