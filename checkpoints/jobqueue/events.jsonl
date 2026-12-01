@@ -109,3 +109,6 @@
 {"ev": "done", "id": "1201092124-d1b606", "rc": 0, "sec": 3728.7, "ts": "2026-12-01T10:23:36"}
 {"ev": "start", "id": "1201092241-cac8aa", "ts": "2026-12-01T10:23:36"}
 {"ev": "done", "id": "1201092241-cac8aa", "rc": 0, "sec": 1385.5, "ts": "2026-12-01T10:46:42"}
+{"ev": "add", "id": "1201104750-4d73c0", "name": "analyst-final-losses", "cmd": "python3 tools/analysis/losses.py --team checkpoints/S2_final/finalist_d92ee6.json --name final_d92ee6 --seeds 100000:102000 --workers 4 > checkpoints/analysis/losses_final_d92ee6.log 2>&1 && python3 tools/analysis/counterfactual.py run --name final_d92ee6 --team checkpoints/S2_final/finalist_d92ee6.json --seeds 100000:102000 --workers 4 && python3 tools/analysis/counterfactual.py summarize-cm --name final_d92ee6 --team checkpoints/S2_final/finalist_d92ee6.json --seeds 100000:102000", "prio": 0, "ts": "2026-12-01T10:47:50"}
+{"ev": "add", "id": "1201104750-acd88f", "name": "analyst-final-slots", "cmd": "python3 tools/analysis/slots.py --team checkpoints/S2_final/finalist_d92ee6.json --name final_d92ee6 --seeds 100000:101000 --workers 4 > checkpoints/analysis/slots_final_d92ee6.log 2>&1", "prio": 0, "ts": "2026-12-01T10:47:50"}
+{"ev": "start", "id": "1201104750-4d73c0", "ts": "2026-12-01T10:47:52"}
