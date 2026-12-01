@@ -221,3 +221,5 @@
 {"ev": "add", "id": "1201182452-85261d", "name": "S3-C-gen2", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_C/cands_gen2.json --run S3_C --block 85 --workers 4", "prio": 0, "ts": "2026-12-01T18:24:52"}
 {"ev": "add", "id": "1201182624-06f591", "name": "analyst-p4-s3c", "cmd": "python3 tools/analysis/per_lead.py run --team checkpoints/S3_C/best_gen1.json --name p4_s3c --seeds 100000:102000 --workers 4 > checkpoints/analysis/per_lead_p4_s3c.log 2>&1", "prio": 0, "ts": "2026-12-01T18:26:24"}
 {"ev": "add", "id": "1201182624-6fc5a0", "name": "analyst-p4-base", "cmd": "python3 tools/analysis/per_lead.py run --team submission/team.json --name p4_base --seeds 100000:102000 --workers 4 > checkpoints/analysis/per_lead_p4_base.log 2>&1", "prio": 0, "ts": "2026-12-01T18:26:24"}
+{"ev": "done", "id": "1201172436-d04516", "rc": 0, "sec": 3949.4, "ts": "2026-12-01T19:30:28"}
+{"ev": "start", "id": "1201182452-85261d", "ts": "2026-12-01T19:30:28"}
