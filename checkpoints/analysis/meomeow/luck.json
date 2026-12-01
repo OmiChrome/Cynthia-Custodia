@@ -1,0 +1,203 @@
+{
+ "fixed_roll": 92,
+ "mean_luck_ceiling": 0.7986666666666666,
+ "name": "meomeow",
+ "per_variant": {
+  "aggressive": {
+   "N": 1000,
+   "losses_by_number_of_single_flips": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "luck_ceiling": 1.0,
+   "luck_ceiling_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "luck_ceiling_k": 1000,
+   "luck_losses": 0,
+   "luck_losses_needing_combination": 0,
+   "lucky_wins": 0,
+   "net_luck_b_c": [
+    0,
+    0
+   ],
+   "net_luck_pp": 0.0,
+   "net_luck_z": 0.0,
+   "real_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "real_win_rate": 1.0,
+   "real_wins": 1000,
+   "replays_with_removed_crits": 650,
+   "replays_with_removed_misses": 141,
+   "single_flip_counts_on_losses": {
+    "crit": 0,
+    "miss": 0,
+    "roll": 0
+   },
+   "structural_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "structural_losses": 0,
+   "structural_win_rate": 1.0,
+   "structural_wins_cf_all": 1000,
+   "wins_lost_when_factor_removed_inverse": {
+    "crit": 0,
+    "miss": 0,
+    "roll": 0
+   }
+  },
+  "patient": {
+   "N": 1000,
+   "losses_by_number_of_single_flips": {
+    "0": 5,
+    "1": 157,
+    "2": 106,
+    "3": 7
+   },
+   "luck_ceiling": 1.0,
+   "luck_ceiling_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "luck_ceiling_k": 1000,
+   "luck_losses": 275,
+   "luck_losses_needing_combination": 5,
+   "lucky_wins": 0,
+   "net_luck_b_c": [
+    0,
+    275
+   ],
+   "net_luck_pp": -27.500000000000004,
+   "net_luck_z": 16.583123951776997,
+   "real_ci": [
+    0.6965038327040266,
+    0.7517741259774736
+   ],
+   "real_win_rate": 0.725,
+   "real_wins": 725,
+   "replays_with_removed_crits": 732,
+   "replays_with_removed_misses": 670,
+   "single_flip_counts_on_losses": {
+    "crit": 63,
+    "miss": 236,
+    "roll": 91
+   },
+   "structural_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "structural_losses": 0,
+   "structural_win_rate": 1.0,
+   "structural_wins_cf_all": 1000,
+   "wins_lost_when_factor_removed_inverse": {
+    "crit": 90,
+    "miss": 5,
+    "roll": 47
+   }
+  },
+  "public": {
+   "N": 1000,
+   "losses_by_number_of_single_flips": {
+    "0": 523,
+    "1": 124,
+    "2": 7,
+    "3": 0
+   },
+   "luck_ceiling": 0.396,
+   "luck_ceiling_ci": [
+    0.36614144983616576,
+    0.4266545159288297
+   ],
+   "luck_ceiling_k": 396,
+   "luck_losses": 50,
+   "luck_losses_needing_combination": 8,
+   "lucky_wins": 307,
+   "net_luck_b_c": [
+    307,
+    50
+   ],
+   "net_luck_pp": 25.7,
+   "net_luck_z": -13.601882387441552,
+   "real_ci": [
+    0.3171566601020642,
+    0.3760219815114867
+   ],
+   "real_win_rate": 0.346,
+   "real_wins": 346,
+   "replays_with_removed_crits": 785,
+   "replays_with_removed_misses": 42,
+   "single_flip_counts_on_losses": {
+    "crit": 65,
+    "miss": 1,
+    "roll": 72
+   },
+   "structural_ci": [
+    0.07288824391300744,
+    0.10825735156211885
+   ],
+   "structural_losses": 604,
+   "structural_win_rate": 0.089,
+   "structural_wins_cf_all": 89,
+   "wins_lost_when_factor_removed_inverse": {
+    "crit": 140,
+    "miss": 6,
+    "roll": 150
+   }
+  }
+ },
+ "pooled": {
+  "N": 3000,
+  "losses_by_number_of_single_flips": {
+   "0": 528,
+   "1": 281,
+   "2": 113,
+   "3": 7
+  },
+  "luck_ceiling": 0.7986666666666666,
+  "luck_ceiling_ci": [
+   0.7839395965143088,
+   0.8126298378470964
+  ],
+  "luck_ceiling_k": 2396,
+  "luck_losses": 325,
+  "luck_losses_needing_combination": 13,
+  "lucky_wins": 307,
+  "net_luck_b_c": [
+   307,
+   325
+  ],
+  "net_luck_pp": -0.6000000000000005,
+  "net_luck_z": 0.716001555758157,
+  "real_ci": [
+   0.6735538180287348,
+   0.7066260335564911
+  ],
+  "real_win_rate": 0.6903333333333334,
+  "real_wins": 2071,
+  "replays_with_removed_crits": 2167,
+  "replays_with_removed_misses": 853,
+  "single_flip_counts_on_losses": {
+   "crit": 128,
+   "miss": 237,
+   "roll": 163
+  },
+  "structural_ci": [
+   0.6796359848808055,
+   0.7125285205197166
+  ],
+  "structural_losses": 604,
+  "structural_win_rate": 0.6963333333333334,
+  "structural_wins_cf_all": 2089,
+  "wins_lost_when_factor_removed_inverse": {
+   "crit": 230,
+   "miss": 11,
+   "roll": 197
+  }
+ }
+}
