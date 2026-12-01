@@ -56,3 +56,6 @@
 {"ev": "done", "id": "1201052730-491c7c", "rc": 0, "sec": 108.4, "ts": "2026-12-01T06:59:49"}
 {"ev": "start", "id": "1201065142-8bb59f", "ts": "2026-12-01T06:59:49"}
 {"ev": "add", "id": "1201070156-dc5e02", "name": "analyst-slots-fix", "cmd": "python3 tools/analysis/slots.py --team baselines/meomeow.json --name meomeow --seeds 100000:101000 --workers 4 > checkpoints/analysis/slots_meomeow.log 2>&1 && python3 tools/analysis/slots.py --team baselines/datasage.json --name datasage --seeds 100000:101000 --workers 4 > checkpoints/analysis/slots_datasage.log 2>&1", "prio": 0, "ts": "2026-12-01T07:01:56"}
+{"ev": "add", "id": "1201073335-e8a0bc", "name": "S2-race-S2_race1", "cmd": "bash search/race_chunk.sh S2_race1 --archive checkpoints/S2_me1/state.json --train-runs S2_me1 --workers 4", "prio": 0, "ts": "2026-12-01T07:33:35"}
+{"ev": "done", "id": "1201065142-8bb59f", "rc": 0, "sec": 2026.0, "ts": "2026-12-01T07:33:35"}
+{"ev": "start", "id": "1201070156-dc5e02", "ts": "2026-12-01T07:33:35"}
