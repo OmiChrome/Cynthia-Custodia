@@ -90,9 +90,10 @@ def greedy_team(cands, start_species: str):
         vecs = [by_sp[s][1]["duel_vec"] for s in sps]
         return sum(max(v[i] for v in vecs) for i in range(19)) / 19
     while len(team) < 6:
-        best = None
+        best = None  # marginal coverage; cheap species are feasible for the last slots
         for sp, (c, _) in by_sp.items():
-            if sp in team or cost + c > 40:
+            # feasibility: the remaining slots must still fit at cost >= 1 each
+            if sp in team or cost + c + (6 - len(team) - 1) > 40:
                 continue
             val = cover(team + [sp])
             if best is None or val > best[0]:
