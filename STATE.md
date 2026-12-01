@@ -1,9 +1,11 @@
 # STATE.md: single source of truth
 
-Last update: 2026-11-30 (session 1, orchestrator)
+Last update: 2026-12-01 (session 2 = Phase 3, orchestrator)
 
-## Session 1 scope
-Phases 0, 1 and 2 only. **No Phase 3 (team search) until the user reviews `reports/SESSION1.md`.**
+## Session 2 scope (Phase 3)
+Find the best team. Plan: `reports/PHASE3_PLAN.md` (objectives L and R, gates, stages 0-8). Sub-agents (Haiku, effort high) are defined in `.claude/agents/`. Session 1 (Phases 0-2) is DONE: `reports/SESSION1.md`.
+
+**Heavy jobs only via `tools/jobqueue.py`** (one at a time). Runner: `setsid nohup python3 tools/jobqueue.py run --forever --poll 5 >> checkpoints/jobqueue/runner.log 2>&1 &` (restart it if `pgrep -af 'jobqueue.py run'` is empty). Status: `tools/jobqueue.py status`.
 
 ## Provenance
 | Item | SHA256 |
@@ -74,5 +76,15 @@ status: DONE (session 1). Report: `reports/pool.md`.
   DataSage T1 66.3 [64.6,67.9] (54.8/71.0/73.0), T2 47.8, T3 mean 40.9, CVaR25 1.2, **J 53.7**.
 - Findings: CVaR25 floors near 0 (ubers, ubers_d1, dpp_ou_bulky = 0% for both) -> consider a separate stretch bucket; Cynthia fixed leads swing the same team 6%..39% (MEOMEOW) / 64%..93% (DataSage); level/switch_threshold/time_budget_ms are inert; policy boss mode = 30% of seeds.
 - Next: adversarial `t3_adv_*` configs once Phase 3 has a best team.
+## Session 2 progress (orchestrator)
+- [x] PHASE3_PLAN.md, tools/jobqueue.py (runner live), .claude/agents/*
+- [ ] Stage 0 infra  - [ ] Stage 1 mechanics  - [ ] Stage 2 MAP-Elites  - [ ] Stage 3 racing  - [ ] Stage 4 surrogate  - [ ] Stage 5 fine-tune  - [ ] Stage 6 adversary  - [ ] Stage 7 analysis  - [ ] Stage 8 verify
+
+### S2 infra
+status: not started
+
+### S2 mechanics
+status: not started
+
 ## Next
-Session 1 (Phases 0–2) is DONE: see `reports/SESSION1.md`. Full parity PASS (84,500 battles, 0 mismatches). **STOPPED for user review before Phase 3.**
+Stage 0 (infra) + Stage 1 (mechanics) in parallel; search code by the orchestrator.
