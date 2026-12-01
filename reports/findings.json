@@ -90,5 +90,17 @@
  {
   "title": "Uncapped adversarial Cynthias beat every 40-point team; they are a stress test, not a target",
   "evidence": "Double oracle, 3 rounds x 15 gens: best evolved non-legendary teams hold our top 5 to 0-4% wins (N=1500, fresh seeds 7,100,000+). Families: Absol/Gardevoir/Froslass/Gengar; Spiritomb/Slaking/Sneasel; Espeon/Floatzel/Exeggcute/Charizard. (reports/adversary.md)"
+ },
+ {
+  "title": "Finalist d92ee6: public losses are 70% crit/miss luck; crit+miss ceiling 95.5%, structural losses sit in the Gastrodon, Spiritomb and Milotic leads",
+  "evidence": "checkpoints/S2_final/finalist_d92ee6.json, public, N=2000, seeds 100000-101999 (fastsim, Wilson 95%). Public 84.9% [83.2, 86.4], 303 losses. Crit+miss removed (roll random): 213 losses flip, 90 stay; ceiling 95.5% [94.5, 96.3]. Structural public losses: Gastrodon 23, Spiritomb 22, Milotic 18. (checkpoints/analysis/final_d92ee6/luck_cm.md)"
+ },
+ {
+  "title": "Finalist d92ee6: Slaking and Garchomp carry the team (-59 to -93 pp when swapped); Gliscor is public and patient only; Togepi and Marill add a few points on public",
+  "evidence": "Leave-one-out, filler of the same role, 1000 seeds per variant (seeds 100000-100999), paired. Swap deltas (pp, public/aggressive/patient): Slaking -82.7/-80.4/-92.1; Garchomp -59.0/-41.8/-51.8; Gliscor -51.4/-4.7/-15.4; Togepi -10.9/0.0/-0.6; Marill -3.9/0.0/-0.3; Hoppip -1.7/0.0/+1.0. Slaking faints first in 99.6% of battles. (checkpoints/analysis/final_d92ee6/slots.md)"
+ },
+ {
+  "title": "Finalist d92ee6: public losses always lose slaking first and carry about three pilot ties; no PP exhaustion, Struggle or timeouts in 6000 battles",
+  "evidence": "Finalist d92ee6, Tier 1, N=2000 per variant, seeds 100000-101999. Slaking is the first faint in 303/303 public losses (median turn 5). Public losses average 2.93 pilot ties per battle vs 1.83 in wins. Killers per public loss: Garchomp Earthquake 1.04, Roserade Sludge Bomb 0.90, Garchomp Dragon Claw 0.87. 0 PP exhaustion, Struggle or timeouts in 6000 battles. (checkpoints/analysis/final_d92ee6/losses.md)"
  }
 ]
