@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [claude/lucid-pascal-1zhtkj]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: validate, parity, unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements-ci.txt
+
+      - name: vendor/sim is unchanged
+        run: tools/verify_vendor.sh
+
+      - name: Official validator on every submission
+        run: python tools/shard_run.py validate
+
+      - name: Parity smoke, 200 battles, fastsim vs vendor/sim (full debug log)
+        run: python tools/shard_run.py parity --n 200
+
+      - name: Unit tests (fast, data-independent; slow and known-failing tests excluded)
+        run: >
+          python -m pytest -q -m "not slow" -p no:cacheprovider
+          tests/test_fastsim.py tests/test_variants_ext.py tests/test_shards.py tests/test_infra.py

@@ -19,7 +19,7 @@ if command -v gh >/dev/null 2>&1 && [ -z "${CKPT_NO_PUSH:-}" ]; then
   [ "$PRIV" = "false" ] && echo "[ckpt] note: repo is public"
 fi
 
-PATHS=(results checkpoints reports STATE.md fastsim tools pool data baselines submission kaggle tests search notebooks telemetry README.md .claude .gitignore)
+PATHS=(results checkpoints reports STATE.md fastsim tools pool data baselines submission kaggle tests search notebooks telemetry README.md .claude .gitignore .github jobs requirements-ci.txt)
 EXIST=()
 for p in "${PATHS[@]}"; do [ -e "$p" ] && EXIST+=("$p"); done
 # Files > 95 MB go to Git LFS (GitHub blocks > 100 MB). No history rewrite.
@@ -31,7 +31,7 @@ git add -A -- "${EXIST[@]}" 2>/dev/null
 if git diff --cached --quiet; then
   echo "[ckpt] nothing to commit"
 else
-  git commit -q -m "$MSG" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+  git commit -q -m "$MSG" -m "Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01W6uR6n4TyoBw2gtwzAJf8Y" && echo "[ckpt] committed: $MSG"
 fi
 
