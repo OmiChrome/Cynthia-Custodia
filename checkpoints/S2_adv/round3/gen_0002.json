@@ -1,0 +1,5707 @@
+{
+ "gen": 2,
+ "next_id": 181,
+ "pop": [
+  {
+   "name": "t3_adv_r3_161",
+   "hash": "0fccee4d78dfa24a",
+   "genome": {
+    "species": [
+     "horsea",
+     "floatzel",
+     "exeggcute",
+     "charizard",
+     "piloswine",
+     "starmie"
+    ],
+    "moves": [
+     [
+      "muddy-water",
+      "bubble",
+      "waterfall",
+      "water-pulse"
+     ],
+     [
+      "ice-punch",
+      "waterfall",
+      "strength",
+      "blizzard"
+     ],
+     [
+      "secret-power",
+      "giga-drain",
+      "sludge-bomb",
+      "psychic"
+     ],
+     [
+      "secret-power",
+      "fire-punch",
+      "air-slash",
+      "aerial-ace"
+     ],
+     [
+      "mud-bomb",
+      "powder-snow",
+      "earth-power",
+      "fury-attack"
+     ],
+     [
+      "surf",
+      "waterfall",
+      "twister",
+      "thunderbolt"
+     ]
+    ],
+    "params": {
+     "style": "status",
+     "switch_threshold": 2.3,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.26,
+     "aggression": 1.67,
+     "status_weight": 1.0,
+     "priority_weight": 1.35,
+     "endgame_closer_weight": 1.53,
+     "stall_penalty": 0.7,
+     "switch_cooldown": 4,
+     "shuffle_lead": true,
+     "lead_order": [
+      0,
+      4,
+      3,
+      5,
+      2,
+      1
+     ],
+     "closer_species": "exeggcute",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_161.json",
+   "k": [
+    15,
+    16,
+    15,
+    14,
+    14
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.7533333333333333
+  },
+  {
+   "name": "t3_adv_r3_116",
+   "hash": "9c04158609862424",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_116.json",
+   "k": [
+    28,
+    28,
+    28,
+    26,
+    26
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5466666666666666
+  },
+  {
+   "name": "t3_adv_r3_127",
+   "hash": "0f448709274fd20b",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "waterfall",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_127.json",
+   "k": [
+    28,
+    28,
+    28,
+    26,
+    26
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5466666666666666
+  },
+  {
+   "name": "t3_adv_r3_134",
+   "hash": "830d98ddf85714a7",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_134.json",
+   "k": [
+    36,
+    37,
+    36,
+    40,
+    40
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.37
+  },
+  {
+   "name": "t3_adv_r3_162",
+   "hash": "3a9dd59e15455250",
+   "genome": {
+    "species": [
+     "teddiursa",
+     "slowking",
+     "dragonite",
+     "tangrowth",
+     "alakazam",
+     "sudowoodo"
+    ],
+    "moves": [
+     [
+      "scratch",
+      "seismic-toss",
+      "night-slash",
+      "double-edge"
+     ],
+     [
+      "ice-beam",
+      "aqua-tail",
+      "zen-headbutt",
+      "headbutt"
+     ],
+     [
+      "thunderbolt",
+      "aqua-tail",
+      "dragon-claw",
+      "rock-slide"
+     ],
+     [
+      "headbutt",
+      "strength",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "psychic",
+      "zen-headbutt",
+      "fire-punch",
+      "psycho-cut"
+     ],
+     [
+      "stone-edge",
+      "ice-punch",
+      "rock-throw",
+      "rock-slide"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.12,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.49,
+     "aggression": 1.71,
+     "status_weight": 0.84,
+     "priority_weight": 1.06,
+     "endgame_closer_weight": 1.38,
+     "stall_penalty": 0.72,
+     "switch_cooldown": 2,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      0,
+      1,
+      5,
+      3,
+      4
+     ],
+     "closer_species": "teddiursa",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_162.json",
+   "k": [
+    34,
+    34,
+    34,
+    51,
+    51
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.32000000000000006
+  },
+  {
+   "name": "t3_adv_r3_175",
+   "hash": "f334316e5893320e",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.56,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_175.json",
+   "k": [
+    41,
+    40,
+    41,
+    43,
+    43
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.30666666666666664
+  },
+  {
+   "name": "t3_adv_r3_96",
+   "hash": "5d1e201bf66b5e93",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "gulpin",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "giga-drain",
+      "sludge",
+      "ice-beam",
+      "water-pulse"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_96.json",
+   "k": [
+    39,
+    40,
+    39,
+    48,
+    48
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2866666666666666
+  },
+  {
+   "name": "t3_adv_r3_121",
+   "hash": "31bf7b46ef3fab7e",
+   "genome": {
+    "species": [
+     "teddiursa",
+     "slowking",
+     "dragonite",
+     "tangrowth",
+     "alakazam",
+     "sudowoodo"
+    ],
+    "moves": [
+     [
+      "scratch",
+      "seismic-toss",
+      "night-slash",
+      "double-edge"
+     ],
+     [
+      "ice-beam",
+      "aqua-tail",
+      "zen-headbutt",
+      "headbutt"
+     ],
+     [
+      "thunderbolt",
+      "aqua-tail",
+      "dragon-claw",
+      "rock-slide"
+     ],
+     [
+      "mega-drain",
+      "strength",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "psychic",
+      "zen-headbutt",
+      "fire-punch",
+      "psycho-cut"
+     ],
+     [
+      "stone-edge",
+      "ice-punch",
+      "rock-throw",
+      "rock-slide"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.12,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.49,
+     "aggression": 1.71,
+     "status_weight": 0.84,
+     "priority_weight": 1.6,
+     "endgame_closer_weight": 1.38,
+     "stall_penalty": 0.72,
+     "switch_cooldown": 2,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      0,
+      1,
+      5,
+      3,
+      4
+     ],
+     "closer_species": "teddiursa",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_121.json",
+   "k": [
+    38,
+    38,
+    38,
+    54,
+    54
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.26
+  },
+  {
+   "name": "t3_adv_r3_139",
+   "hash": "5fc1f0a720cd1d92",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "zap-cannon",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_139.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_145",
+   "hash": "9df2c8be2b5c232d",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.56,
+     "weak_offense_threshold": 0.58,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_145.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_151",
+   "hash": "dfebffa7c9fcb297",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "flamethrower",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.82,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_151.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_160",
+   "hash": "dac903192725e43f",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.56,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      0,
+      5,
+      4,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_160.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_168",
+   "hash": "1429434de9c46c51",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.43,
+     "aggression": 0.86,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_168.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_170",
+   "hash": "8b70609d4165517c",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "rock-climb",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_170.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_56",
+   "hash": "8150435f9c2044dd",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_56.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_71",
+   "hash": "727fcaa28a734f8b",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.56,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_71.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_88",
+   "hash": "7c556adaa2a0efec",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.13,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_88.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_94",
+   "hash": "b3db41d9b8a5172a",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.82,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_94.json",
+   "k": [
+    41,
+    42,
+    41,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.2533333333333333
+  },
+  {
+   "name": "t3_adv_r3_119",
+   "hash": "52cdee37b0247753",
+   "genome": {
+    "species": [
+     "teddiursa",
+     "slowking",
+     "dragonite",
+     "tangrowth",
+     "alakazam",
+     "sudowoodo"
+    ],
+    "moves": [
+     [
+      "scratch",
+      "seismic-toss",
+      "night-slash",
+      "double-edge"
+     ],
+     [
+      "ice-beam",
+      "aqua-tail",
+      "zen-headbutt",
+      "headbutt"
+     ],
+     [
+      "thunderbolt",
+      "aqua-tail",
+      "dragon-claw",
+      "rock-slide"
+     ],
+     [
+      "headbutt",
+      "strength",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "psychic",
+      "zen-headbutt",
+      "fire-punch",
+      "psycho-cut"
+     ],
+     [
+      "stone-edge",
+      "ice-punch",
+      "rock-throw",
+      "rock-slide"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.12,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.49,
+     "aggression": 1.71,
+     "status_weight": 0.84,
+     "priority_weight": 1.6,
+     "endgame_closer_weight": 1.38,
+     "stall_penalty": 0.72,
+     "switch_cooldown": 2,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      0,
+      1,
+      5,
+      3,
+      4
+     ],
+     "closer_species": "teddiursa",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_119.json",
+   "k": [
+    43,
+    43,
+    43,
+    53,
+    53
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.21666666666666667
+  },
+  {
+   "name": "t3_adv_r3_140",
+   "hash": "2a8d73f5d2482f13",
+   "genome": {
+    "species": [
+     "horsea",
+     "floatzel",
+     "exeggcute",
+     "charizard",
+     "seel",
+     "roserade"
+    ],
+    "moves": [
+     [
+      "muddy-water",
+      "bubble",
+      "waterfall",
+      "water-pulse"
+     ],
+     [
+      "ice-punch",
+      "waterfall",
+      "strength",
+      "blizzard"
+     ],
+     [
+      "secret-power",
+      "giga-drain",
+      "sludge-bomb",
+      "psychic"
+     ],
+     [
+      "secret-power",
+      "fire-punch",
+      "air-slash",
+      "aerial-ace"
+     ],
+     [
+      "signal-beam",
+      "water-pulse",
+      "aqua-tail",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "sludge-bomb",
+      "bullet-seed",
+      "mega-drain"
+     ]
+    ],
+    "params": {
+     "style": "status",
+     "switch_threshold": 2.3,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.26,
+     "aggression": 1.67,
+     "status_weight": 1.0,
+     "priority_weight": 1.35,
+     "endgame_closer_weight": 1.53,
+     "stall_penalty": 0.7,
+     "switch_cooldown": 4,
+     "shuffle_lead": true,
+     "lead_order": [
+      0,
+      4,
+      3,
+      5,
+      2,
+      1
+     ],
+     "closer_species": "exeggcute",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_140.json",
+   "k": [
+    47,
+    47,
+    47,
+    50,
+    50
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.19666666666666666
+  },
+  {
+   "name": "t3_adv_r3_100",
+   "hash": "6e1556f051ca8caa",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "waterfall",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_100.json",
+   "k": [
+    48,
+    48,
+    48,
+    49,
+    49
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.19333333333333336
+  },
+  {
+   "name": "t3_adv_r3_152",
+   "hash": "26983444e95e89db",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "waterfall",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_152.json",
+   "k": [
+    48,
+    48,
+    48,
+    49,
+    49
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.19333333333333336
+  },
+  {
+   "name": "t3_adv_r3_177",
+   "hash": "a0e96c3b09dec5d4",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "waterfall",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      2,
+      0,
+      3,
+      5
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_177.json",
+   "k": [
+    48,
+    48,
+    48,
+    49,
+    49
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.19333333333333336
+  },
+  {
+   "name": "t3_adv_r3_129",
+   "hash": "55f5f1071d2fe99b",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "magmortar"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "thunder-punch",
+      "lava-plume",
+      "ember",
+      "flamethrower"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.82,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_129.json",
+   "k": [
+    47,
+    47,
+    47,
+    51,
+    51
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.19000000000000006
+  },
+  {
+   "name": "t3_adv_r3_126",
+   "hash": "ee8bc9a2c3a28d19",
+   "genome": {
+    "species": [
+     "teddiursa",
+     "slowking",
+     "dragonite",
+     "tangrowth",
+     "alakazam",
+     "sudowoodo"
+    ],
+    "moves": [
+     [
+      "scratch",
+      "seismic-toss",
+      "night-slash",
+      "double-edge"
+     ],
+     [
+      "ice-beam",
+      "aqua-tail",
+      "zen-headbutt",
+      "headbutt"
+     ],
+     [
+      "thunderbolt",
+      "aqua-tail",
+      "dragon-claw",
+      "rock-slide"
+     ],
+     [
+      "headbutt",
+      "strength",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "psychic",
+      "zen-headbutt",
+      "fire-punch",
+      "psycho-cut"
+     ],
+     [
+      "stone-edge",
+      "ice-punch",
+      "rock-throw",
+      "rock-slide"
+     ]
+    ],
+    "params": {
+     "style": "status",
+     "switch_threshold": 2.12,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.49,
+     "aggression": 1.71,
+     "status_weight": 0.84,
+     "priority_weight": 1.6,
+     "endgame_closer_weight": 1.02,
+     "stall_penalty": 0.72,
+     "switch_cooldown": 2,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      0,
+      1,
+      5,
+      3,
+      4
+     ],
+     "closer_species": "teddiursa",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_126.json",
+   "k": [
+    46,
+    46,
+    46,
+    55,
+    55
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.17333333333333323
+  },
+  {
+   "name": "t3_adv_r3_171",
+   "hash": "c0daead8c0a36d2a",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "karate-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_171.json",
+   "k": [
+    49,
+    50,
+    49,
+    51,
+    51
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.16666666666666663
+  },
+  {
+   "name": "t3_adv_r3_153",
+   "hash": "fbd9886479e235f1",
+   "genome": {
+    "species": [
+     "horsea",
+     "floatzel",
+     "exeggcute",
+     "charizard",
+     "piloswine",
+     "roserade"
+    ],
+    "moves": [
+     [
+      "muddy-water",
+      "bubble",
+      "waterfall",
+      "water-pulse"
+     ],
+     [
+      "ice-punch",
+      "waterfall",
+      "strength",
+      "blizzard"
+     ],
+     [
+      "secret-power",
+      "giga-drain",
+      "sludge-bomb",
+      "psychic"
+     ],
+     [
+      "secret-power",
+      "fire-punch",
+      "air-slash",
+      "aerial-ace"
+     ],
+     [
+      "mud-bomb",
+      "powder-snow",
+      "earth-power",
+      "fury-attack"
+     ],
+     [
+      "energy-ball",
+      "sludge-bomb",
+      "bullet-seed",
+      "mega-drain"
+     ]
+    ],
+    "params": {
+     "style": "status",
+     "switch_threshold": 2.3,
+     "danger_threshold": 0.65,
+     "weak_offense_threshold": 0.26,
+     "aggression": 1.12,
+     "status_weight": 1.0,
+     "priority_weight": 1.35,
+     "endgame_closer_weight": 1.53,
+     "stall_penalty": 0.7,
+     "switch_cooldown": 4,
+     "shuffle_lead": true,
+     "lead_order": [
+      0,
+      4,
+      3,
+      5,
+      2,
+      1
+     ],
+     "closer_species": "exeggcute",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_153.json",
+   "k": [
+    51,
+    51,
+    51,
+    53,
+    53
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.13666666666666671
+  },
+  {
+   "name": "t3_adv_r3_120",
+   "hash": "6dd2221594341d8f",
+   "genome": {
+    "species": [
+     "horsea",
+     "floatzel",
+     "exeggcute",
+     "charizard",
+     "piloswine",
+     "roserade"
+    ],
+    "moves": [
+     [
+      "muddy-water",
+      "bubble",
+      "waterfall",
+      "water-pulse"
+     ],
+     [
+      "ice-punch",
+      "waterfall",
+      "strength",
+      "blizzard"
+     ],
+     [
+      "secret-power",
+      "giga-drain",
+      "sludge-bomb",
+      "psychic"
+     ],
+     [
+      "secret-power",
+      "fire-punch",
+      "air-slash",
+      "aerial-ace"
+     ],
+     [
+      "mud-bomb",
+      "powder-snow",
+      "earth-power",
+      "fury-attack"
+     ],
+     [
+      "energy-ball",
+      "sludge-bomb",
+      "bullet-seed",
+      "mega-drain"
+     ]
+    ],
+    "params": {
+     "style": "status",
+     "switch_threshold": 2.3,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.26,
+     "aggression": 1.67,
+     "status_weight": 1.0,
+     "priority_weight": 1.35,
+     "endgame_closer_weight": 1.53,
+     "stall_penalty": 0.7,
+     "switch_cooldown": 4,
+     "shuffle_lead": true,
+     "lead_order": [
+      0,
+      4,
+      3,
+      5,
+      2,
+      1
+     ],
+     "closer_species": "exeggcute",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_120.json",
+   "k": [
+    53,
+    54,
+    53,
+    52,
+    52
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.11999999999999988
+  },
+  {
+   "name": "t3_adv_r3_138",
+   "hash": "b354161c94a0c3d1",
+   "genome": {
+    "species": [
+     "machamp",
+     "quagsire",
+     "gorebyss",
+     "gulpin",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "seismic-toss",
+      "poison-jab",
+      "submission",
+      "cross-chop"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "giga-drain",
+      "sludge",
+      "ice-beam",
+      "water-pulse"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_138.json",
+   "k": [
+    53,
+    52,
+    53,
+    58,
+    58
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.08666666666666667
+  },
+  {
+   "name": "t3_adv_r3_156",
+   "hash": "4fcf1baab0d3b8bb",
+   "genome": {
+    "species": [
+     "exeggutor",
+     "quagsire",
+     "gorebyss",
+     "magnemite",
+     "wailmer",
+     "ambipom"
+    ],
+    "moves": [
+     [
+      "sludge-bomb",
+      "seed-bomb",
+      "wood-hammer",
+      "confusion"
+     ],
+     [
+      "iron-tail",
+      "strength",
+      "ice-beam",
+      "stone-edge"
+     ],
+     [
+      "aqua-tail",
+      "hydro-pump",
+      "shadow-ball",
+      "ice-beam"
+     ],
+     [
+      "discharge",
+      "flash-cannon",
+      "magnet-bomb",
+      "thunderbolt"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "rock-smash",
+      "surf"
+     ],
+     [
+      "seed-bomb",
+      "fire-punch",
+      "shadow-ball",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 3.11,
+     "danger_threshold": 0.68,
+     "weak_offense_threshold": 0.56,
+     "aggression": 1.27,
+     "status_weight": 1.58,
+     "priority_weight": 1.19,
+     "endgame_closer_weight": 1.17,
+     "stall_penalty": 0.71,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+     ],
+     "closer_species": "gorebyss",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_156.json",
+   "k": [
+    55,
+    50,
+    55,
+    57,
+    57
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.08666666666666667
+  },
+  {
+   "name": "t3_adv_r3_136",
+   "hash": "2c3b4f78abdfd5ed",
+   "genome": {
+    "species": [
+     "bastiodon",
+     "cloyster",
+     "phanpy",
+     "roselia",
+     "gastrodon",
+     "dustox"
+    ],
+    "moves": [
+     [
+      "stone-edge",
+      "take-down",
+      "rock-slide",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "water-pulse",
+      "surf",
+      "aurora-beam"
+     ],
+     [
+      "tackle",
+      "seed-bomb",
+      "fissure",
+      "double-edge"
+     ],
+     [
+      "magical-leaf",
+      "seed-bomb",
+      "giga-drain",
+      "poison-jab"
+     ],
+     [
+      "earthquake",
+      "muddy-water",
+      "headbutt",
+      "surf"
+     ],
+     [
+      "u-turn",
+      "psybeam",
+      "sludge-bomb",
+      "twister"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.18,
+     "danger_threshold": 0.55,
+     "weak_offense_threshold": 0.45,
+     "aggression": 1.75,
+     "status_weight": 1.39,
+     "priority_weight": 1.27,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.66,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+     ],
+     "closer_species": "dustox",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_136.json",
+   "k": [
+    55,
+    56,
+    55,
+    55,
+    58
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.06999999999999995
+  },
+  {
+   "name": "t3_adv_r3_109",
+   "hash": "c19d33f8e72a9c3d",
+   "genome": {
+    "species": [
+     "seaking",
+     "meowth",
+     "qwilfish",
+     "armaldo",
+     "snubbull",
+     "glaceon"
+    ],
+    "moves": [
+     [
+      "surf",
+      "waterfall",
+      "aqua-tail",
+      "ice-beam"
+     ],
+     [
+      "shadow-ball",
+      "secret-power",
+      "scratch",
+      "slash"
+     ],
+     [
+      "aqua-tail",
+      "water-pulse",
+      "aqua-jet",
+      "poison-jab"
+     ],
+     [
+      "stone-edge",
+      "slash",
+      "metal-claw",
+      "ancient-power"
+     ],
+     [
+      "fire-fang",
+      "headbutt",
+      "tackle",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "ice-fang",
+      "ice-shard",
+      "blizzard"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.43,
+     "danger_threshold": 0.48,
+     "weak_offense_threshold": 0.51,
+     "aggression": 1.41,
+     "status_weight": 1.16,
+     "priority_weight": 1.53,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.66,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "closer_species": "meowth",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_109.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_133",
+   "hash": "14511d4f3f72482e",
+   "genome": {
+    "species": [
+     "seaking",
+     "meowth",
+     "qwilfish",
+     "armaldo",
+     "snubbull",
+     "glaceon"
+    ],
+    "moves": [
+     [
+      "surf",
+      "waterfall",
+      "aqua-tail",
+      "ice-beam"
+     ],
+     [
+      "shadow-ball",
+      "secret-power",
+      "scratch",
+      "slash"
+     ],
+     [
+      "aqua-tail",
+      "water-pulse",
+      "aqua-jet",
+      "poison-jab"
+     ],
+     [
+      "stone-edge",
+      "slash",
+      "metal-claw",
+      "ancient-power"
+     ],
+     [
+      "fire-fang",
+      "headbutt",
+      "tackle",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "ice-fang",
+      "ice-shard",
+      "blizzard"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 1.52,
+     "danger_threshold": 0.7,
+     "weak_offense_threshold": 0.51,
+     "aggression": 1.41,
+     "status_weight": 1.16,
+     "priority_weight": 1.53,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.66,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "closer_species": "snubbull",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_133.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_143",
+   "hash": "af0ab8c39c63b3f9",
+   "genome": {
+    "species": [
+     "seaking",
+     "meowth",
+     "qwilfish",
+     "armaldo",
+     "snubbull",
+     "glaceon"
+    ],
+    "moves": [
+     [
+      "surf",
+      "waterfall",
+      "aqua-tail",
+      "ice-beam"
+     ],
+     [
+      "shadow-ball",
+      "secret-power",
+      "scratch",
+      "slash"
+     ],
+     [
+      "aqua-tail",
+      "water-pulse",
+      "aqua-jet",
+      "poison-jab"
+     ],
+     [
+      "stone-edge",
+      "slash",
+      "metal-claw",
+      "ancient-power"
+     ],
+     [
+      "shadow-ball",
+      "headbutt",
+      "tackle",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "ice-fang",
+      "ice-shard",
+      "blizzard"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 1.52,
+     "danger_threshold": 0.7,
+     "weak_offense_threshold": 0.51,
+     "aggression": 1.41,
+     "status_weight": 1.16,
+     "priority_weight": 1.53,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.66,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "closer_species": "meowth",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_143.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_149",
+   "hash": "4aa78ab9ea08212b",
+   "genome": {
+    "species": [
+     "bellossom",
+     "exeggutor",
+     "raticate",
+     "jumpluff",
+     "kangaskhan",
+     "staryu"
+    ],
+    "moves": [
+     [
+      "mega-drain",
+      "leaf-blade",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "bullet-seed",
+      "giga-drain",
+      "ancient-power",
+      "strength"
+     ],
+     [
+      "u-turn",
+      "crunch",
+      "hyper-fang",
+      "cut"
+     ],
+     [
+      "mega-drain",
+      "bullet-seed",
+      "giga-drain",
+      "energy-ball"
+     ],
+     [
+      "rage",
+      "strength",
+      "aqua-tail",
+      "brick-break"
+     ],
+     [
+      "water-gun",
+      "water-pulse",
+      "waterfall",
+      "surf"
+     ]
+    ],
+    "params": {
+     "style": "balanced",
+     "switch_threshold": 2.22,
+     "danger_threshold": 0.77,
+     "weak_offense_threshold": 0.35,
+     "aggression": 1.03,
+     "status_weight": 1.75,
+     "priority_weight": 1.02,
+     "endgame_closer_weight": 1.01,
+     "stall_penalty": 0.77,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      0,
+      4,
+      1,
+      2,
+      3
+     ],
+     "closer_species": "exeggutor",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_149.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_158",
+   "hash": "d97e61fd0ef63e44",
+   "genome": {
+    "species": [
+     "bellossom",
+     "exeggutor",
+     "raticate",
+     "jumpluff",
+     "kangaskhan",
+     "staryu"
+    ],
+    "moves": [
+     [
+      "mega-drain",
+      "leaf-blade",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "bullet-seed",
+      "giga-drain",
+      "ancient-power",
+      "strength"
+     ],
+     [
+      "u-turn",
+      "crunch",
+      "hyper-fang",
+      "cut"
+     ],
+     [
+      "mega-drain",
+      "bullet-seed",
+      "giga-drain",
+      "energy-ball"
+     ],
+     [
+      "rage",
+      "strength",
+      "aqua-tail",
+      "brick-break"
+     ],
+     [
+      "water-gun",
+      "thunderbolt",
+      "waterfall",
+      "surf"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.22,
+     "danger_threshold": 0.77,
+     "weak_offense_threshold": 0.35,
+     "aggression": 1.03,
+     "status_weight": 1.75,
+     "priority_weight": 1.02,
+     "endgame_closer_weight": 1.01,
+     "stall_penalty": 0.77,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      0,
+      4,
+      1,
+      2,
+      3
+     ],
+     "closer_species": "exeggutor",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_158.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_55",
+   "hash": "6cab1f56fbdef7e8",
+   "genome": {
+    "species": [
+     "seaking",
+     "meowth",
+     "qwilfish",
+     "armaldo",
+     "snubbull",
+     "glaceon"
+    ],
+    "moves": [
+     [
+      "surf",
+      "waterfall",
+      "aqua-tail",
+      "ice-beam"
+     ],
+     [
+      "shadow-ball",
+      "secret-power",
+      "scratch",
+      "slash"
+     ],
+     [
+      "aqua-tail",
+      "water-pulse",
+      "aqua-jet",
+      "poison-jab"
+     ],
+     [
+      "stone-edge",
+      "slash",
+      "metal-claw",
+      "ancient-power"
+     ],
+     [
+      "fire-fang",
+      "headbutt",
+      "tackle",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "ice-fang",
+      "ice-shard",
+      "blizzard"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 1.52,
+     "danger_threshold": 0.7,
+     "weak_offense_threshold": 0.51,
+     "aggression": 1.41,
+     "status_weight": 1.16,
+     "priority_weight": 1.53,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.66,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "closer_species": "meowth",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_55.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_68",
+   "hash": "a462ccc3754b3b59",
+   "genome": {
+    "species": [
+     "seaking",
+     "meowth",
+     "qwilfish",
+     "armaldo",
+     "snubbull",
+     "glaceon"
+    ],
+    "moves": [
+     [
+      "surf",
+      "waterfall",
+      "aqua-tail",
+      "ice-beam"
+     ],
+     [
+      "shadow-ball",
+      "secret-power",
+      "scratch",
+      "slash"
+     ],
+     [
+      "aqua-tail",
+      "water-pulse",
+      "aqua-jet",
+      "poison-jab"
+     ],
+     [
+      "stone-edge",
+      "slash",
+      "metal-claw",
+      "ancient-power"
+     ],
+     [
+      "fire-fang",
+      "secret-power",
+      "tackle",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "ice-fang",
+      "ice-shard",
+      "blizzard"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 1.52,
+     "danger_threshold": 0.7,
+     "weak_offense_threshold": 0.51,
+     "aggression": 1.41,
+     "status_weight": 1.16,
+     "priority_weight": 1.53,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.66,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "closer_species": "meowth",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_68.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_70",
+   "hash": "7e1b0c5d45b52489",
+   "genome": {
+    "species": [
+     "bellossom",
+     "exeggutor",
+     "raticate",
+     "jumpluff",
+     "kangaskhan",
+     "staryu"
+    ],
+    "moves": [
+     [
+      "mega-drain",
+      "leaf-blade",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "bullet-seed",
+      "giga-drain",
+      "ancient-power",
+      "strength"
+     ],
+     [
+      "u-turn",
+      "crunch",
+      "hyper-fang",
+      "cut"
+     ],
+     [
+      "mega-drain",
+      "bullet-seed",
+      "giga-drain",
+      "energy-ball"
+     ],
+     [
+      "rage",
+      "strength",
+      "aqua-tail",
+      "brick-break"
+     ],
+     [
+      "water-gun",
+      "water-pulse",
+      "waterfall",
+      "surf"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.22,
+     "danger_threshold": 0.77,
+     "weak_offense_threshold": 0.35,
+     "aggression": 1.03,
+     "status_weight": 1.75,
+     "priority_weight": 1.02,
+     "endgame_closer_weight": 1.01,
+     "stall_penalty": 0.77,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      0,
+      4,
+      1,
+      2,
+      3
+     ],
+     "closer_species": "exeggutor",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_70.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_79",
+   "hash": "002e59403ba2c307",
+   "genome": {
+    "species": [
+     "shellder",
+     "dustox",
+     "luvdisc",
+     "sneasel",
+     "ambipom",
+     "slugma"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "surf",
+      "swift",
+      "icicle-spear"
+     ],
+     [
+      "bug-buzz",
+      "bug-bite",
+      "sludge-bomb",
+      "aerial-ace"
+     ],
+     [
+      "waterfall",
+      "aqua-jet",
+      "surf",
+      "water-gun"
+     ],
+     [
+      "blizzard",
+      "x-scissor",
+      "dark-pulse",
+      "brick-break"
+     ],
+     [
+      "cut",
+      "strength",
+      "fury-swipes",
+      "double-hit"
+     ],
+     [
+      "flamethrower",
+      "heat-wave",
+      "earth-power",
+      "rock-throw"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.42,
+     "danger_threshold": 0.63,
+     "weak_offense_threshold": 0.46,
+     "aggression": 0.73,
+     "status_weight": 1.51,
+     "priority_weight": 1.3,
+     "endgame_closer_weight": 1.18,
+     "stall_penalty": 0.83,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      2,
+      1,
+      0,
+      3,
+      4
+     ],
+     "closer_species": "shellder",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_79.json",
+   "k": [
+    57,
+    57,
+    57,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.05666666666666664
+  },
+  {
+   "name": "t3_adv_r3_28",
+   "hash": "ae6f85914d71f22b",
+   "genome": {
+    "species": [
+     "natu",
+     "hitmontop",
+     "muk",
+     "leafeon",
+     "miltank",
+     "flygon"
+    ],
+    "moves": [
+     [
+      "secret-power",
+      "pluck",
+      "silver-wind",
+      "swift"
+     ],
+     [
+      "vacuum-wave",
+      "twister",
+      "brick-break",
+      "feint"
+     ],
+     [
+      "sludge-bomb",
+      "sludge",
+      "gunk-shot",
+      "thunder"
+     ],
+     [
+      "x-scissor",
+      "secret-power",
+      "giga-drain",
+      "seed-bomb"
+     ],
+     [
+      "double-edge",
+      "stomp",
+      "tackle",
+      "focus-blast"
+     ],
+     [
+      "earth-power",
+      "bug-bite",
+      "dragon-claw",
+      "twister"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.33,
+     "danger_threshold": 0.6,
+     "weak_offense_threshold": 0.59,
+     "aggression": 1.03,
+     "status_weight": 0.97,
+     "priority_weight": 1.7,
+     "endgame_closer_weight": 1.2,
+     "stall_penalty": 0.68,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      4,
+      1,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "muk",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_28.json",
+   "k": [
+    57,
+    57,
+    57,
+    57,
+    57
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.050000000000000044
+  },
+  {
+   "name": "t3_adv_r3_9",
+   "hash": "a5665c93f0a3f67f",
+   "genome": {
+    "species": [
+     "bellossom",
+     "exeggutor",
+     "raticate",
+     "jumpluff",
+     "kangaskhan",
+     "staryu"
+    ],
+    "moves": [
+     [
+      "mega-drain",
+      "bullet-seed",
+      "energy-ball",
+      "seed-bomb"
+     ],
+     [
+      "bullet-seed",
+      "giga-drain",
+      "ancient-power",
+      "strength"
+     ],
+     [
+      "u-turn",
+      "crunch",
+      "hyper-fang",
+      "cut"
+     ],
+     [
+      "mega-drain",
+      "bullet-seed",
+      "giga-drain",
+      "energy-ball"
+     ],
+     [
+      "rage",
+      "strength",
+      "aqua-tail",
+      "brick-break"
+     ],
+     [
+      "water-gun",
+      "water-pulse",
+      "waterfall",
+      "surf"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.22,
+     "danger_threshold": 0.77,
+     "weak_offense_threshold": 0.35,
+     "aggression": 1.03,
+     "status_weight": 1.75,
+     "priority_weight": 1.02,
+     "endgame_closer_weight": 1.01,
+     "stall_penalty": 0.77,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      0,
+      4,
+      1,
+      2,
+      3
+     ],
+     "closer_species": "exeggutor",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_9.json",
+   "k": [
+    57,
+    57,
+    57,
+    57,
+    57
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.050000000000000044
+  },
+  {
+   "name": "t3_adv_r3_157",
+   "hash": "12d8fdb268361e76",
+   "genome": {
+    "species": [
+     "seaking",
+     "meowth",
+     "qwilfish",
+     "armaldo",
+     "weezing",
+     "glaceon"
+    ],
+    "moves": [
+     [
+      "surf",
+      "waterfall",
+      "aqua-tail",
+      "ice-beam"
+     ],
+     [
+      "shadow-ball",
+      "secret-power",
+      "scratch",
+      "slash"
+     ],
+     [
+      "aqua-tail",
+      "water-pulse",
+      "aqua-jet",
+      "poison-jab"
+     ],
+     [
+      "stone-edge",
+      "slash",
+      "metal-claw",
+      "ancient-power"
+     ],
+     [
+      "sludge-bomb",
+      "sludge",
+      "secret-power",
+      "fire-blast"
+     ],
+     [
+      "ice-beam",
+      "ice-fang",
+      "ice-shard",
+      "blizzard"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 1.52,
+     "danger_threshold": 0.7,
+     "weak_offense_threshold": 0.51,
+     "aggression": 0.72,
+     "status_weight": 1.16,
+     "priority_weight": 1.53,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.89,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "closer_species": "meowth",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_157.json",
+   "k": [
+    58,
+    58,
+    58,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.046666666666666634
+  },
+  {
+   "name": "t3_adv_r3_75",
+   "hash": "1953c8778430515a",
+   "genome": {
+    "species": [
+     "seaking",
+     "meowth",
+     "qwilfish",
+     "armaldo",
+     "weezing",
+     "glaceon"
+    ],
+    "moves": [
+     [
+      "surf",
+      "waterfall",
+      "aqua-tail",
+      "ice-beam"
+     ],
+     [
+      "shadow-ball",
+      "secret-power",
+      "scratch",
+      "slash"
+     ],
+     [
+      "aqua-tail",
+      "water-pulse",
+      "aqua-jet",
+      "poison-jab"
+     ],
+     [
+      "stone-edge",
+      "slash",
+      "metal-claw",
+      "ancient-power"
+     ],
+     [
+      "sludge-bomb",
+      "sludge",
+      "secret-power",
+      "fire-blast"
+     ],
+     [
+      "ice-beam",
+      "ice-fang",
+      "ice-shard",
+      "blizzard"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 1.52,
+     "danger_threshold": 0.7,
+     "weak_offense_threshold": 0.51,
+     "aggression": 1.41,
+     "status_weight": 1.16,
+     "priority_weight": 1.53,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.66,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "closer_species": "meowth",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_75.json",
+   "k": [
+    58,
+    58,
+    58,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.046666666666666634
+  },
+  {
+   "name": "t3_adv_r3_35",
+   "hash": "e19ac0161250ab10",
+   "genome": {
+    "species": [
+     "bastiodon",
+     "cloyster",
+     "phanpy",
+     "roselia",
+     "gastrodon",
+     "dustox"
+    ],
+    "moves": [
+     [
+      "stone-edge",
+      "take-down",
+      "rock-slide",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "water-pulse",
+      "surf",
+      "aurora-beam"
+     ],
+     [
+      "tackle",
+      "seed-bomb",
+      "fissure",
+      "double-edge"
+     ],
+     [
+      "magical-leaf",
+      "seed-bomb",
+      "giga-drain",
+      "poison-jab"
+     ],
+     [
+      "earthquake",
+      "muddy-water",
+      "headbutt",
+      "surf"
+     ],
+     [
+      "u-turn",
+      "psybeam",
+      "sludge-bomb",
+      "twister"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.18,
+     "danger_threshold": 0.55,
+     "weak_offense_threshold": 0.45,
+     "aggression": 1.75,
+     "status_weight": 1.39,
+     "priority_weight": 1.27,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.85,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+     ],
+     "closer_species": "dustox",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_35.json",
+   "k": [
+    56,
+    58,
+    57,
+    57,
+    59
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.043333333333333335
+  },
+  {
+   "name": "t3_adv_r3_174",
+   "hash": "4df0322fba4e7326",
+   "genome": {
+    "species": [
+     "bastiodon",
+     "cloyster",
+     "phanpy",
+     "roselia",
+     "gastrodon",
+     "dustox"
+    ],
+    "moves": [
+     [
+      "stone-edge",
+      "take-down",
+      "rock-slide",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "water-pulse",
+      "surf",
+      "aurora-beam"
+     ],
+     [
+      "tackle",
+      "seed-bomb",
+      "fissure",
+      "double-edge"
+     ],
+     [
+      "magical-leaf",
+      "seed-bomb",
+      "giga-drain",
+      "poison-jab"
+     ],
+     [
+      "earthquake",
+      "muddy-water",
+      "headbutt",
+      "surf"
+     ],
+     [
+      "u-turn",
+      "psybeam",
+      "sludge-bomb",
+      "twister"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.18,
+     "danger_threshold": 0.55,
+     "weak_offense_threshold": 0.45,
+     "aggression": 1.75,
+     "status_weight": 1.39,
+     "priority_weight": 1.27,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.85,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+     ],
+     "closer_species": "dustox",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_174.json",
+   "k": [
+    57,
+    58,
+    58,
+    58,
+    58
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.036666666666666736
+  },
+  {
+   "name": "t3_adv_r3_122",
+   "hash": "1d16f8b88dc749c5",
+   "genome": {
+    "species": [
+     "shellder",
+     "dustox",
+     "luvdisc",
+     "sneasel",
+     "ambipom",
+     "slugma"
+    ],
+    "moves": [
+     [
+      "rapid-spin",
+      "surf",
+      "swift",
+      "icicle-spear"
+     ],
+     [
+      "bug-buzz",
+      "bug-bite",
+      "sludge-bomb",
+      "aerial-ace"
+     ],
+     [
+      "waterfall",
+      "aqua-jet",
+      "surf",
+      "water-gun"
+     ],
+     [
+      "blizzard",
+      "x-scissor",
+      "dark-pulse",
+      "brick-break"
+     ],
+     [
+      "cut",
+      "strength",
+      "fury-swipes",
+      "double-hit"
+     ],
+     [
+      "flamethrower",
+      "heat-wave",
+      "earth-power",
+      "rock-throw"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.42,
+     "danger_threshold": 0.63,
+     "weak_offense_threshold": 0.46,
+     "aggression": 0.73,
+     "status_weight": 1.51,
+     "priority_weight": 1.3,
+     "endgame_closer_weight": 1.18,
+     "stall_penalty": 0.83,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      1,
+      0,
+      2,
+      4
+     ],
+     "closer_species": "shellder",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_122.json",
+   "k": [
+    58,
+    58,
+    58,
+    58,
+    58
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.03333333333333344
+  },
+  {
+   "name": "t3_adv_r3_86",
+   "hash": "b96e00820c6bfcba",
+   "genome": {
+    "species": [
+     "natu",
+     "hitmontop",
+     "muk",
+     "leafeon",
+     "miltank",
+     "flygon"
+    ],
+    "moves": [
+     [
+      "secret-power",
+      "pluck",
+      "silver-wind",
+      "swift"
+     ],
+     [
+      "vacuum-wave",
+      "twister",
+      "brick-break",
+      "feint"
+     ],
+     [
+      "sludge-bomb",
+      "sludge",
+      "gunk-shot",
+      "thunder"
+     ],
+     [
+      "x-scissor",
+      "secret-power",
+      "giga-drain",
+      "seed-bomb"
+     ],
+     [
+      "double-edge",
+      "stomp",
+      "tackle",
+      "focus-blast"
+     ],
+     [
+      "earth-power",
+      "bug-bite",
+      "dragon-claw",
+      "twister"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.33,
+     "danger_threshold": 0.6,
+     "weak_offense_threshold": 0.59,
+     "aggression": 1.03,
+     "status_weight": 0.97,
+     "priority_weight": 1.7,
+     "endgame_closer_weight": 1.2,
+     "stall_penalty": 0.68,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      4,
+      1,
+      5,
+      0,
+      3,
+      2
+     ],
+     "closer_species": "muk",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_86.json",
+   "k": [
+    58,
+    58,
+    58,
+    58,
+    58
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.03333333333333344
+  },
+  {
+   "name": "t3_adv_r3_111",
+   "hash": "01657b2d271b5449",
+   "genome": {
+    "species": [
+     "relicanth",
+     "quagsire",
+     "hippowdon",
+     "clamperl",
+     "snorlax",
+     "primeape"
+    ],
+    "moves": [
+     [
+      "earthquake",
+      "earth-power",
+      "muddy-water",
+      "surf"
+     ],
+     [
+      "water-pulse",
+      "earth-power",
+      "muddy-water",
+      "mud-bomb"
+     ],
+     [
+      "earthquake",
+      "take-down",
+      "crunch",
+      "water-pulse"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "surf",
+      "blizzard"
+     ],
+     [
+      "fire-punch",
+      "headbutt",
+      "crunch",
+      "secret-power"
+     ],
+     [
+      "rock-smash",
+      "punishment",
+      "karate-chop",
+      "seismic-toss"
+     ]
+    ],
+    "params": {
+     "style": "aggressive",
+     "switch_threshold": 3.24,
+     "danger_threshold": 0.53,
+     "weak_offense_threshold": 0.49,
+     "aggression": 1.12,
+     "status_weight": 1.69,
+     "priority_weight": 1.16,
+     "endgame_closer_weight": 1.14,
+     "stall_penalty": 0.69,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      1,
+      0,
+      5,
+      4
+     ],
+     "closer_species": "clamperl",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_111.json",
+   "k": [
+    58,
+    56,
+    58,
+    59,
+    60
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.030000000000000027
+  },
+  {
+   "name": "t3_adv_r3_102",
+   "hash": "4f90e1b63de83541",
+   "genome": {
+    "species": [
+     "relicanth",
+     "quagsire",
+     "hippowdon",
+     "clamperl",
+     "snorlax",
+     "primeape"
+    ],
+    "moves": [
+     [
+      "earthquake",
+      "earth-power",
+      "muddy-water",
+      "surf"
+     ],
+     [
+      "water-pulse",
+      "earth-power",
+      "muddy-water",
+      "mud-bomb"
+     ],
+     [
+      "earthquake",
+      "take-down",
+      "crunch",
+      "water-pulse"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "surf",
+      "blizzard"
+     ],
+     [
+      "fire-punch",
+      "headbutt",
+      "crunch",
+      "secret-power"
+     ],
+     [
+      "rock-smash",
+      "punishment",
+      "karate-chop",
+      "seismic-toss"
+     ]
+    ],
+    "params": {
+     "style": "aggressive",
+     "switch_threshold": 3.24,
+     "danger_threshold": 0.53,
+     "weak_offense_threshold": 0.49,
+     "aggression": 1.12,
+     "status_weight": 1.69,
+     "priority_weight": 0.96,
+     "endgame_closer_weight": 1.14,
+     "stall_penalty": 0.67,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      1,
+      0,
+      5,
+      4
+     ],
+     "closer_species": "clamperl",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_102.json",
+   "k": [
+    58,
+    57,
+    58,
+    59,
+    60
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.026666666666666727
+  },
+  {
+   "name": "t3_adv_r3_128",
+   "hash": "bb2112593492f5f0",
+   "genome": {
+    "species": [
+     "bastiodon",
+     "cloyster",
+     "phanpy",
+     "roselia",
+     "gastrodon",
+     "dustox"
+    ],
+    "moves": [
+     [
+      "stone-edge",
+      "take-down",
+      "rock-slide",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "water-pulse",
+      "surf",
+      "aurora-beam"
+     ],
+     [
+      "tackle",
+      "seed-bomb",
+      "fissure",
+      "double-edge"
+     ],
+     [
+      "magical-leaf",
+      "seed-bomb",
+      "giga-drain",
+      "poison-jab"
+     ],
+     [
+      "earthquake",
+      "muddy-water",
+      "headbutt",
+      "surf"
+     ],
+     [
+      "u-turn",
+      "psybeam",
+      "sludge-bomb",
+      "twister"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.18,
+     "danger_threshold": 0.55,
+     "weak_offense_threshold": 0.45,
+     "aggression": 1.75,
+     "status_weight": 1.39,
+     "priority_weight": 1.27,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.85,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      5,
+      4,
+      3,
+      0,
+      2
+     ],
+     "closer_species": "dustox",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_128.json",
+   "k": [
+    58,
+    57,
+    59,
+    59,
+    59
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.026666666666666727
+  },
+  {
+   "name": "t3_adv_r3_135",
+   "hash": "e9bb93ee5baa8831",
+   "genome": {
+    "species": [
+     "relicanth",
+     "quagsire",
+     "hippowdon",
+     "clamperl",
+     "snorlax",
+     "primeape"
+    ],
+    "moves": [
+     [
+      "earthquake",
+      "earth-power",
+      "muddy-water",
+      "surf"
+     ],
+     [
+      "water-pulse",
+      "earth-power",
+      "muddy-water",
+      "mud-bomb"
+     ],
+     [
+      "earthquake",
+      "take-down",
+      "crunch",
+      "water-pulse"
+     ],
+     [
+      "waterfall",
+      "water-pulse",
+      "surf",
+      "blizzard"
+     ],
+     [
+      "fire-punch",
+      "headbutt",
+      "crunch",
+      "secret-power"
+     ],
+     [
+      "rock-smash",
+      "punishment",
+      "karate-chop",
+      "seismic-toss"
+     ]
+    ],
+    "params": {
+     "style": "aggressive",
+     "switch_threshold": 3.24,
+     "danger_threshold": 0.53,
+     "weak_offense_threshold": 0.49,
+     "aggression": 1.12,
+     "status_weight": 1.69,
+     "priority_weight": 1.16,
+     "endgame_closer_weight": 1.14,
+     "stall_penalty": 0.69,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      1,
+      0,
+      5,
+      4
+     ],
+     "closer_species": "clamperl",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_135.json",
+   "k": [
+    58,
+    57,
+    58,
+    59,
+    60
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.026666666666666727
+  },
+  {
+   "name": "t3_adv_r3_130",
+   "hash": "b5ec4a18b1e77339",
+   "genome": {
+    "species": [
+     "bastiodon",
+     "cloyster",
+     "phanpy",
+     "roselia",
+     "gastrodon",
+     "beautifly"
+    ],
+    "moves": [
+     [
+      "stone-edge",
+      "take-down",
+      "rock-slide",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "water-pulse",
+      "surf",
+      "aurora-beam"
+     ],
+     [
+      "tackle",
+      "seed-bomb",
+      "fissure",
+      "double-edge"
+     ],
+     [
+      "magical-leaf",
+      "seed-bomb",
+      "giga-drain",
+      "poison-jab"
+     ],
+     [
+      "earthquake",
+      "muddy-water",
+      "headbutt",
+      "surf"
+     ],
+     [
+      "silver-wind",
+      "signal-beam",
+      "air-cutter",
+      "bug-buzz"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.18,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.51,
+     "aggression": 1.75,
+     "status_weight": 1.39,
+     "priority_weight": 1.27,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.85,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+     ],
+     "closer_species": "beautifly",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_130.json",
+   "k": [
+    58,
+    58,
+    58,
+    58,
+    60
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.026666666666666616
+  },
+  {
+   "name": "t3_adv_r3_52",
+   "hash": "030aa5b5215c21b9",
+   "genome": {
+    "species": [
+     "stantler",
+     "swalot",
+     "lombre",
+     "abomasnow",
+     "wailord",
+     "misdreavus"
+    ],
+    "moves": [
+     [
+      "tackle",
+      "shadow-ball",
+      "secret-power",
+      "headbutt"
+     ],
+     [
+      "sludge-bomb",
+      "earthquake",
+      "strength",
+      "sludge"
+     ],
+     [
+      "water-pulse",
+      "hydro-pump",
+      "energy-ball",
+      "astonish"
+     ],
+     [
+      "ice-beam",
+      "powder-snow",
+      "giga-drain",
+      "shadow-ball"
+     ],
+     [
+      "surf",
+      "blizzard",
+      "headbutt",
+      "earthquake"
+     ],
+     [
+      "ominous-wind",
+      "thunder",
+      "shadow-sneak",
+      "astonish"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.64,
+     "danger_threshold": 0.54,
+     "weak_offense_threshold": 0.27,
+     "aggression": 1.19,
+     "status_weight": 1.53,
+     "priority_weight": 1.29,
+     "endgame_closer_weight": 1.31,
+     "stall_penalty": 0.58,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      4,
+      0,
+      1,
+      2,
+      3
+     ],
+     "closer_species": "abomasnow",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_52.json",
+   "k": [
+    60,
+    60,
+    60,
+    56,
+    56
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.026666666666666616
+  },
+  {
+   "name": "t3_adv_r3_103",
+   "hash": "aef35cfaa05b93e6",
+   "genome": {
+    "species": [
+     "vileplume",
+     "lopunny",
+     "swinub",
+     "walrein",
+     "voltorb",
+     "teddiursa"
+    ],
+    "moves": [
+     [
+      "bullet-seed",
+      "energy-ball",
+      "giga-drain",
+      "sludge-bomb"
+     ],
+     [
+      "cut",
+      "shadow-ball",
+      "rock-smash",
+      "focus-blast"
+     ],
+     [
+      "ice-shard",
+      "ancient-power",
+      "earthquake",
+      "blizzard"
+     ],
+     [
+      "water-gun",
+      "aqua-tail",
+      "ice-fang",
+      "aurora-beam"
+     ],
+     [
+      "charge-beam",
+      "sonic-boom",
+      "spark",
+      "signal-beam"
+     ],
+     [
+      "thunder-punch",
+      "strength",
+      "brick-break",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "status",
+     "switch_threshold": 1.53,
+     "danger_threshold": 0.69,
+     "weak_offense_threshold": 0.59,
+     "aggression": 1.53,
+     "status_weight": 1.77,
+     "priority_weight": 1.26,
+     "endgame_closer_weight": 1.04,
+     "stall_penalty": 0.57,
+     "switch_cooldown": 4,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      4,
+      3,
+      0,
+      1,
+      5
+     ],
+     "closer_species": "vileplume",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_103.json",
+   "k": [
+    59,
+    57,
+    59,
+    59,
+    59
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.023333333333333428
+  },
+  {
+   "name": "t3_adv_r3_142",
+   "hash": "68a92a822d009ab1",
+   "genome": {
+    "species": [
+     "stantler",
+     "swalot",
+     "mareep",
+     "abomasnow",
+     "wailord",
+     "misdreavus"
+    ],
+    "moves": [
+     [
+      "tackle",
+      "shadow-ball",
+      "secret-power",
+      "headbutt"
+     ],
+     [
+      "sludge-bomb",
+      "earthquake",
+      "strength",
+      "sludge"
+     ],
+     [
+      "discharge",
+      "headbutt",
+      "thunder-shock",
+      "signal-beam"
+     ],
+     [
+      "ice-beam",
+      "powder-snow",
+      "giga-drain",
+      "shadow-ball"
+     ],
+     [
+      "surf",
+      "blizzard",
+      "headbutt",
+      "earthquake"
+     ],
+     [
+      "ominous-wind",
+      "thunder",
+      "shadow-sneak",
+      "astonish"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.64,
+     "danger_threshold": 0.54,
+     "weak_offense_threshold": 0.27,
+     "aggression": 1.19,
+     "status_weight": 1.53,
+     "priority_weight": 1.29,
+     "endgame_closer_weight": 1.31,
+     "stall_penalty": 0.58,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      4,
+      0,
+      1,
+      3,
+      2
+     ],
+     "closer_species": "abomasnow",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_142.json",
+   "k": [
+    57,
+    59,
+    57,
+    60,
+    60
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.023333333333333428
+  },
+  {
+   "name": "t3_adv_r3_74",
+   "hash": "43877e5a97bf8886",
+   "genome": {
+    "species": [
+     "vileplume",
+     "lopunny",
+     "swinub",
+     "walrein",
+     "voltorb",
+     "teddiursa"
+    ],
+    "moves": [
+     [
+      "bullet-seed",
+      "energy-ball",
+      "giga-drain",
+      "sludge-bomb"
+     ],
+     [
+      "cut",
+      "shadow-ball",
+      "rock-smash",
+      "focus-blast"
+     ],
+     [
+      "ice-shard",
+      "ancient-power",
+      "earthquake",
+      "blizzard"
+     ],
+     [
+      "water-gun",
+      "aqua-tail",
+      "ice-fang",
+      "aurora-beam"
+     ],
+     [
+      "charge-beam",
+      "sonic-boom",
+      "spark",
+      "signal-beam"
+     ],
+     [
+      "thunder-punch",
+      "strength",
+      "brick-break",
+      "swift"
+     ]
+    ],
+    "params": {
+     "style": "status",
+     "switch_threshold": 1.53,
+     "danger_threshold": 0.69,
+     "weak_offense_threshold": 0.59,
+     "aggression": 1.53,
+     "status_weight": 1.77,
+     "priority_weight": 1.26,
+     "endgame_closer_weight": 1.04,
+     "stall_penalty": 0.57,
+     "switch_cooldown": 4,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      4,
+      0,
+      1,
+      2
+     ],
+     "closer_species": "vileplume",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_74.json",
+   "k": [
+    59,
+    59,
+    59,
+    58,
+    58
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.023333333333333428
+  },
+  {
+   "name": "t3_adv_r3_87",
+   "hash": "6382851bd4048987",
+   "genome": {
+    "species": [
+     "bastiodon",
+     "cloyster",
+     "phanpy",
+     "roselia",
+     "gastrodon",
+     "beautifly"
+    ],
+    "moves": [
+     [
+      "stone-edge",
+      "take-down",
+      "rock-slide",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "water-pulse",
+      "surf",
+      "aurora-beam"
+     ],
+     [
+      "tackle",
+      "seed-bomb",
+      "fissure",
+      "double-edge"
+     ],
+     [
+      "magical-leaf",
+      "seed-bomb",
+      "giga-drain",
+      "poison-jab"
+     ],
+     [
+      "earthquake",
+      "muddy-water",
+      "headbutt",
+      "surf"
+     ],
+     [
+      "silver-wind",
+      "signal-beam",
+      "air-cutter",
+      "bug-buzz"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.18,
+     "danger_threshold": 0.55,
+     "weak_offense_threshold": 0.45,
+     "aggression": 1.75,
+     "status_weight": 1.39,
+     "priority_weight": 1.27,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.85,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+     ],
+     "closer_species": "beautifly",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_87.json",
+   "k": [
+    58,
+    59,
+    58,
+    59,
+    59
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.023333333333333428
+  },
+  {
+   "name": "t3_adv_r3_37",
+   "hash": "f78e26526b7e5721",
+   "genome": {
+    "species": [
+     "shellder",
+     "dustox",
+     "luvdisc",
+     "sneasel",
+     "ambipom",
+     "slugma"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "surf",
+      "swift",
+      "icicle-spear"
+     ],
+     [
+      "bug-buzz",
+      "bug-bite",
+      "sludge-bomb",
+      "aerial-ace"
+     ],
+     [
+      "waterfall",
+      "aqua-jet",
+      "surf",
+      "water-gun"
+     ],
+     [
+      "blizzard",
+      "x-scissor",
+      "dark-pulse",
+      "brick-break"
+     ],
+     [
+      "cut",
+      "strength",
+      "fury-swipes",
+      "double-hit"
+     ],
+     [
+      "flamethrower",
+      "heat-wave",
+      "earth-power",
+      "rock-throw"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.42,
+     "danger_threshold": 0.63,
+     "weak_offense_threshold": 0.46,
+     "aggression": 0.73,
+     "status_weight": 1.51,
+     "priority_weight": 1.3,
+     "endgame_closer_weight": 1.18,
+     "stall_penalty": 0.83,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      1,
+      0,
+      2,
+      4
+     ],
+     "closer_species": "shellder",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_37.json",
+   "k": [
+    59,
+    59,
+    59,
+    59,
+    58
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.02000000000000013
+  },
+  {
+   "name": "t3_adv_r3_172",
+   "hash": "81b0e1fca6758601",
+   "genome": {
+    "species": [
+     "bastiodon",
+     "cloyster",
+     "phanpy",
+     "roselia",
+     "gastrodon",
+     "beautifly"
+    ],
+    "moves": [
+     [
+      "stone-edge",
+      "take-down",
+      "rock-slide",
+      "thunderbolt"
+     ],
+     [
+      "ice-beam",
+      "water-pulse",
+      "surf",
+      "aurora-beam"
+     ],
+     [
+      "tackle",
+      "seed-bomb",
+      "fissure",
+      "rock-slide"
+     ],
+     [
+      "magical-leaf",
+      "seed-bomb",
+      "giga-drain",
+      "poison-jab"
+     ],
+     [
+      "earthquake",
+      "muddy-water",
+      "headbutt",
+      "surf"
+     ],
+     [
+      "silver-wind",
+      "signal-beam",
+      "air-cutter",
+      "bug-buzz"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 4.18,
+     "danger_threshold": 0.55,
+     "weak_offense_threshold": 0.45,
+     "aggression": 1.75,
+     "status_weight": 1.39,
+     "priority_weight": 1.27,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.85,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+     ],
+     "closer_species": "beautifly",
+     "level": 6,
+     "search_depth": 1,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r3_172.json",
+   "k": [
+    59,
+    59,
+    58,
+    58,
+    60
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.019999999999999907
+  }
+ ],
+ "elapsed_s": 81.19863224029541
+}
