@@ -14,6 +14,7 @@ Dedupe: the first row for a (team_hash, variant, seed, run_class) wins (same as 
 
 Session-1 JSONL files (results/*.jsonl) are read by `rebuild` and are not copied to parquet:
 run = 'S1_' + file stem, except D_baselines.jsonl, which is the official run 'official_S1_baselines'.
+Top-level JSONL files named S2_* or official_* keep their stem as the run name.
 
 Only the parent process writes to the index (WAL). Workers never touch it.
 
@@ -174,6 +175,8 @@ class ResultsDB:
         self.conn.executescript(_DDL)
         self.runs = ShardWriter(Path(runs_dir), battles_schema)
         self.summaries = ShardWriter(Path(summary_dir), summary_schema, flush_rows=SUMMARY_SHARD_ROWS)
+        # telemetry/agg next to the summaries of this store (repo default, or <summary_dir>/../agg for scratch stores)
+        self.agg_dir = TELEM_AGG_DIR if Path(summary_dir) == TELEM_SUMMARY_DIR else Path(summary_dir).parent / "agg"
 
     # ----- writes ----------------------------------------------------------------------------
     def add_team(self, team_json: str, team_hash: str) -> None:
@@ -301,7 +304,7 @@ class ResultsDB:
         rows = list(self.conn.execute(f"SELECT {', '.join(cols)} FROM team_telem WHERE run=? ORDER BY team_hash, variant", (run,)))
         if not rows:
             return None
-        path = Path(path) if path else TELEM_AGG_DIR / f"{run}.parquet"
+        path = Path(path) if path else self.agg_dir / f"{run}.parquet"
         path.parent.mkdir(parents=True, exist_ok=True)
         table = pa.table({c: [r[i] for r in rows] for i, c in enumerate(cols)})
         tmp = path.with_suffix(".tmp")
@@ -324,7 +327,12 @@ class ResultsDB:
             self.conn.execute("DELETE FROM team_telem")
             for fp in sorted(glob.glob(str(Path(results_dir) / "*.jsonl"))):
                 stem = Path(fp).stem
-                run = D_BASELINE_RUN if stem == D_BASELINE_FILE else f"S1_{stem}"
+                if stem == D_BASELINE_FILE:
+                    run = D_BASELINE_RUN
+                elif stem.startswith(("S2_", "official_")):
+                    run = stem  # later JSONL outputs keep their own run name (class from the prefix)
+                else:
+                    run = f"S1_{stem}"
                 self._insert_rebuild(_iter_jsonl(fp), run, owner, counts)
             for fp in sorted(glob.glob(str(Path(runs_dir) / "*" / "part-*.parquet"))):
                 import pyarrow.parquet as pq

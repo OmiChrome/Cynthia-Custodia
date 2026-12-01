@@ -38,7 +38,6 @@ from tools.common import canonical_team, team_hash  # noqa: E402
 from tools.resultsdb import ResultsDB, run_class_of  # noqa: E402
 from tools import simcount  # noqa: E402
 
-LOG_DIR = REPO / "telemetry" / "logs"
 CHUNK = 200
 
 _W: Dict[str, Any] = {}
@@ -104,6 +103,7 @@ class Evaluator:
         self.telemetry = bool(telemetry)
         self.chunk = int(chunk)
         self.db = db or ResultsDB()
+        self.log_dir = self.db.summaries.base.parent / "logs"  # telemetry/logs (repo) or <scratch>/logs
         self.last: Dict[str, float] = {}
         self._pool = None
         if self.workers > 1:
@@ -182,7 +182,7 @@ class Evaluator:
             rows, summs, lines = [], [], []
             for s, win, turns, end_reason, summ, line in res:
                 rows.append({"team_hash": th, "variant": label, "seed": s, "win": win,
-                             "turns": turns, "end_reason": end_reason, "engine": "fast"})
+                             "turns": turns, "end_reason": end_reason, "engine": "fast", "run": run})
                 summs.append(summ)
                 if line is not None:
                     lines.append(line)
@@ -192,7 +192,7 @@ class Evaluator:
             ran += len(rows)
             simcount.add(self.kind, len(rows))
             if lines:
-                _write_log_chunk(self.run, th, label, seeds[0], lines)
+                _write_log_chunk(self.log_dir, self.run, th, label, seeds[0], lines)
         self.db.flush()
         if jobs:
             self.db.export_telem_agg(self.run)
@@ -221,9 +221,9 @@ class Evaluator:
         return {lab: (k, n) for lab, (k, n) in out.items()}
 
 
-def _write_log_chunk(run: str, th: str, label: str, seed0: int, lines: List[str]) -> None:
+def _write_log_chunk(log_dir: Path, run: str, th: str, label: str, seed0: int, lines: List[str]) -> None:
     import zstandard
-    d = LOG_DIR / run
+    d = Path(log_dir) / run
     d.mkdir(parents=True, exist_ok=True)
     path = d / f"{th}_{_safe(label)}_{seed0}_{len(lines)}.jsonl.zst"
     if path.exists():
