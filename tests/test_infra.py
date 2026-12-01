@@ -18,7 +18,9 @@ import pytest
 REPO = Path(__file__).resolve().parent.parent
 VENDOR = REPO / "vendor" / "sim"
 sys.path.insert(0, str(REPO))
-os.chdir(REPO)  # fastsim reads its data by absolute path; this only keeps tool imports predictable
+_CWD_AT_IMPORT = os.getcwd()  # test_fastsim.py may have chdir'd into vendor/sim (its relative data path)
+os.chdir(REPO)  # tool imports below resolve relative to the repo
+
 
 from fastsim import runner  # noqa: E402
 from fastsim import telemetry as T  # noqa: E402
@@ -27,6 +29,7 @@ from tools import resultsdb, simcount, update_readme  # noqa: E402
 from tools.common import canonical_team, team_hash  # noqa: E402
 from tools.resultsdb import ResultsDB  # noqa: E402
 from tools.simapi import Evaluator  # noqa: E402
+os.chdir(_CWD_AT_IMPORT)  # restore: fastsim's relative cynthia_data path must keep working for the other modules
 
 MEO = json.loads((REPO / "baselines" / "meomeow.json").read_text())
 DS = json.loads((REPO / "baselines" / "datasage.json").read_text())

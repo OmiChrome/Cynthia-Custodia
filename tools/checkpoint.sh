@@ -19,6 +19,9 @@ if command -v gh >/dev/null 2>&1 && [ -z "${CKPT_NO_PUSH:-}" ]; then
   [ "$PRIV" = "false" ] && echo "[ckpt] note: repo is public"
 fi
 
+# README regeneration before staging (idempotent; never fails the checkpoint).
+python3 tools/update_readme.py >/dev/null 2>&1 || echo "[ckpt] README regeneration skipped"
+
 PATHS=(results checkpoints reports STATE.md fastsim tools pool data baselines submission kaggle tests search notebooks telemetry README.md .claude .gitignore .github jobs requirements-ci.txt)
 EXIST=()
 for p in "${PATHS[@]}"; do [ -e "$p" ] && EXIST+=("$p"); done
