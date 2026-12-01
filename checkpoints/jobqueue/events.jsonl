@@ -192,3 +192,4 @@
 {"ev": "done", "id": "1201105143-585466", "rc": 0, "sec": 115.0, "ts": "2026-12-01T12:07:39"}
 {"ev": "add", "id": "1201125307-21f40a", "name": "S3-A-leads", "cmd": "python3 tools/lead_dashboard.py --teams checkpoints/S3_A_teams.json --seed-start 8000000 --n 10000 --run S3_leadA --workers 4", "prio": 0, "ts": "2026-12-01T12:53:07"}
 {"ev": "start", "id": "1201125307-21f40a", "ts": "2026-12-01T12:53:08"}
+{"ev": "add", "id": "1201125525-6c0dca", "name": "S3-infra-idxtest", "cmd": "python3 -m pytest -q -s -p no:cacheprovider tests/test_infra.py::test_index_matches_jsonl_rescan", "prio": -1, "ts": "2026-12-01T12:55:25"}

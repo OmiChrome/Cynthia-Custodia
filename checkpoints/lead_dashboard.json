@@ -1,0 +1,155 @@
+{
+ "seeds": [
+  8000000,
+  8009999
+ ],
+ "n": 10000,
+ "engine": "fastsim",
+ "leads": [
+  "spiritomb",
+  "roserade",
+  "gastrodon",
+  "lucario",
+  "milotic",
+  "garchomp"
+ ],
+ "teams": [
+  {
+   "name": "best-L (submitted)",
+   "hash": "0dc6e70ef1bf0935",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "night-shade",
+      "air-cutter",
+      "heat-wave"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8521,
+     "n": 10000,
+     "p": 0.8521,
+     "ci": [
+      0.8450067951683121,
+      0.8589227832448446
+     ],
+     "turns_in_wins": 12.41391855416031
+    },
+    "public_lead:spiritomb": {
+     "k": 8549,
+     "n": 10000,
+     "p": 0.8549,
+     "ci": [
+      0.8478605421022439,
+      0.8616668858410373
+     ],
+     "turns_in_wins": 12.735407650017546
+    },
+    "public_lead:roserade": {
+     "k": 9299,
+     "n": 10000,
+     "p": 0.9299,
+     "ci": [
+      0.924728967846205,
+      0.9347408582254113
+     ],
+     "turns_in_wins": 10.946876008172922
+    },
+    "public_lead:gastrodon": {
+     "k": 8525,
+     "n": 10000,
+     "p": 0.8525,
+     "ci": [
+      0.8454144203156041,
+      0.8593148508875704
+     ],
+     "turns_in_wins": 13.737008797653958
+    },
+    "public_lead:lucario": {
+     "k": 7143,
+     "n": 10000,
+     "p": 0.7143,
+     "ci": [
+      0.70536477923553,
+      0.7230706330164993
+     ],
+     "turns_in_wins": 12.430771384572308
+    },
+    "public_lead:milotic": {
+     "k": 8525,
+     "n": 10000,
+     "p": 0.8525,
+     "ci": [
+      0.8454144203156041,
+      0.8593148508875704
+     ],
+     "turns_in_wins": 13.737008797653958
+    },
+    "public_lead:garchomp": {
+     "k": 9146,
+     "n": 10000,
+     "p": 0.9146,
+     "ci": [
+      0.90896179677825,
+      0.9199197800751859
+     ],
+     "turns_in_wins": 11.371747211895912
+    }
+   },
+   "uniform_avg": 0.8531166666666667,
+   "uniform_vs_public": {
+    "diff": 0.0010166666666667767,
+    "se": 0.0014170605628867417
+   }
+  }
+ ]
+}
