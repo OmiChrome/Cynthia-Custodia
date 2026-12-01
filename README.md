@@ -26,8 +26,8 @@ Holdout = seeds 10,000,000+ on the ORIGINAL `vendor/sim` (never used in the sear
 
 ## Battles and compute
 
-- **Battles simulated: 44,070,975** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 16,072,615 + GitHub Actions 23,662,380 (`tools/simcount.py total`).
-- **Actions minutes used: 1,385.8** over 15 run(s). The repo is public, so standard runners are free; minutes are logged for the record.
+- **Battles simulated: 46,614,975** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 16,072,615 + GitHub Actions 26,206,380 (`tools/simcount.py total`).
+- **Actions minutes used: 1,564.7** over 16 run(s). The repo is public, so standard runners are free; minutes are logged for the record.
 
 ## Per-lead public dashboard
 
