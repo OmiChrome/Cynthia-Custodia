@@ -23,6 +23,7 @@ from typing import Any, Dict, List, Tuple
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 from tools.common import append_results, canonical_team, done_keys, team_hash, wilson  # noqa: E402
+from tools import simcount  # noqa: E402
 
 _TEAM: Any = None
 _ENGINE = "vendor"
@@ -113,6 +114,10 @@ def run(team_path: str, tiers: List[int], n: int, seed_start: int, out: str, wor
                     print(f"  {i + 1}/{len(jobs)} {(time.time() - t0) / (i + 1):.3f}s/battle", flush=True)
     append_results(REPO / out, buf)
     print(f"[pool_eval] done {len(jobs)} in {time.time() - t0:.0f}s", flush=True)
+    stem = Path(out).stem
+    kind = "official" if (stem.startswith("official_") or stem == "D_baselines") else "analysis"
+    simcount.add(kind, len(jobs))  # counter: battles actually run here (cached rows are skipped)
+    simcount.flush()
 
 
 if __name__ == "__main__":

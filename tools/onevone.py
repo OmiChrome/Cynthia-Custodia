@@ -133,6 +133,9 @@ if __name__ == "__main__":
     t0 = time.time()
     rs = [run_1v1(ours, opp, args.seed_start + i, args.variant, args.engine) for i in range(args.n)]
     dt = time.time() - t0
+    from tools import simcount  # noqa: E402
+    simcount.add("onevone", args.n)
+    simcount.flush()
     w = sum(r["win"] for r in rs)
     print(json.dumps({"wins": w, "n": args.n, "mean_turns": sum(r["turns"] for r in rs) / args.n,
                       "hp_a": sum(r["hp_a"] for r in rs) / args.n, "hp_b": sum(r["hp_b"] for r in rs) / args.n,
