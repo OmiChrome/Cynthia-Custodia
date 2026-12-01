@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_290",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "togetic",
+   "moves": [
+    "flamethrower",
+    "swift",
+    "secret-power",
+    "ancient-power"
+   ]
+  },
+  {
+   "species": "furret",
+   "moves": [
+    "shadow-claw",
+    "secret-power",
+    "cut",
+    "slam"
+   ]
+  },
+  {
+   "species": "yanmega",
+   "moves": [
+    "bug-buzz",
+    "signal-beam",
+    "headbutt",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "poliwrath",
+   "moves": [
+    "surf",
+    "bubble-beam",
+    "rock-climb",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "aron",
+   "moves": [
+    "aerial-ace",
+    "metal-claw",
+    "head-smash",
+    "iron-head"
+   ]
+  },
+  {
+   "species": "golduck",
+   "moves": [
+    "aqua-jet",
+    "ice-beam",
+    "waterfall",
+    "aqua-tail"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 2.8,
+ "danger_threshold": 0.73,
+ "weak_offense_threshold": 0.49,
+ "aggression": 1.0,
+ "status_weight": 1.38,
+ "priority_weight": 1.74,
+ "endgame_closer_weight": 1.17,
+ "stall_penalty": 0.52,
+ "switch_cooldown": 3,
+ "shuffle_lead": false,
+ "lead_order": [
+  1,
+  4,
+  0,
+  3,
+  2,
+  5
+ ],
+ "closer_species": "golduck",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
