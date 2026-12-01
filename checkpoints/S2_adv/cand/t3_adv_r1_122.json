@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_122",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "skuntank",
+   "moves": [
+    "shadow-ball",
+    "dark-pulse",
+    "rock-smash",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "pachirisu",
+   "moves": [
+    "charge-beam",
+    "thunderbolt",
+    "gunk-shot",
+    "spark"
+   ]
+  },
+  {
+   "species": "starmie",
+   "moves": [
+    "surf",
+    "flash-cannon",
+    "psychic",
+    "swift"
+   ]
+  },
+  {
+   "species": "slowbro",
+   "moves": [
+    "earthquake",
+    "surf",
+    "ice-beam",
+    "blizzard"
+   ]
+  },
+  {
+   "species": "beedrill",
+   "moves": [
+    "twineedle",
+    "u-turn",
+    "bug-bite",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "finneon",
+   "moves": [
+    "air-cutter",
+    "secret-power",
+    "waterfall",
+    "ominous-wind"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 2.22,
+ "danger_threshold": 0.48,
+ "weak_offense_threshold": 0.25,
+ "aggression": 0.83,
+ "status_weight": 1.7,
+ "priority_weight": 1.29,
+ "endgame_closer_weight": 1.27,
+ "stall_penalty": 0.67,
+ "switch_cooldown": 3,
+ "shuffle_lead": false,
+ "lead_order": [
+  3,
+  4,
+  0,
+  1,
+  5,
+  2
+ ],
+ "closer_species": "beedrill",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

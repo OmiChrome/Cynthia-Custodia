@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_116",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "quagsire",
+   "moves": [
+    "earth-power",
+    "surf",
+    "aqua-tail",
+    "water-pulse"
+   ]
+  },
+  {
+   "species": "granbull",
+   "moves": [
+    "take-down",
+    "thunderbolt",
+    "strength",
+    "bite"
+   ]
+  },
+  {
+   "species": "tyrogue",
+   "moves": [
+    "rock-smash",
+    "mach-punch",
+    "vacuum-wave",
+    "strength"
+   ]
+  },
+  {
+   "species": "butterfree",
+   "moves": [
+    "signal-beam",
+    "aerial-ace",
+    "silver-wind",
+    "air-cutter"
+   ]
+  },
+  {
+   "species": "elekid",
+   "moves": [
+    "psychic",
+    "thunder-shock",
+    "feint",
+    "thunder"
+   ]
+  },
+  {
+   "species": "toxicroak",
+   "moves": [
+    "poison-jab",
+    "astonish",
+    "rock-climb",
+    "focus-blast"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 2.62,
+ "danger_threshold": 0.76,
+ "weak_offense_threshold": 0.33,
+ "aggression": 1.68,
+ "status_weight": 1.51,
+ "priority_weight": 1.23,
+ "endgame_closer_weight": 1.18,
+ "stall_penalty": 0.6,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  3,
+  0,
+  5,
+  2,
+  1,
+  4
+ ],
+ "closer_species": "toxicroak",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

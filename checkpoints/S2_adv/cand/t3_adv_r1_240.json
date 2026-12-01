@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_240",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "sealeo",
+   "moves": [
+    "ice-beam",
+    "surf",
+    "strength",
+    "powder-snow"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "mach-punch",
+    "flare-blitz",
+    "fire-blast",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "murkrow",
+   "moves": [
+    "wing-attack",
+    "peck",
+    "pluck",
+    "feint-attack"
+   ]
+  },
+  {
+   "species": "kabutops",
+   "moves": [
+    "surf",
+    "waterfall",
+    "secret-power",
+    "ancient-power"
+   ]
+  },
+  {
+   "species": "sneasel",
+   "moves": [
+    "slash",
+    "bite",
+    "dark-pulse",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "feebas",
+   "moves": [
+    "dragon-breath",
+    "water-pulse",
+    "tackle",
+    "waterfall"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 4.23,
+ "danger_threshold": 0.81,
+ "weak_offense_threshold": 0.4,
+ "aggression": 0.82,
+ "status_weight": 1.26,
+ "priority_weight": 1.63,
+ "endgame_closer_weight": 1.27,
+ "stall_penalty": 0.83,
+ "switch_cooldown": 6,
+ "shuffle_lead": false,
+ "lead_order": [
+  2,
+  1,
+  4,
+  5,
+  3,
+  0
+ ],
+ "closer_species": "infernape",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

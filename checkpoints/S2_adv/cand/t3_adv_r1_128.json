@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r1_128",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "nidoran-f",
+   "moves": [
+    "sludge-bomb",
+    "strength",
+    "crunch",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "spiritomb",
+   "moves": [
+    "shadow-sneak",
+    "shadow-ball",
+    "feint-attack",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "luxray",
+   "moves": [
+    "charge-beam",
+    "bite",
+    "thunder",
+    "spark"
+   ]
+  },
+  {
+   "species": "sealeo",
+   "moves": [
+    "aurora-beam",
+    "aqua-tail",
+    "sheer-cold",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "electivire",
+   "moves": [
+    "thunder-punch",
+    "focus-blast",
+    "charge-beam",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "lairon",
+   "moves": [
+    "iron-head",
+    "rock-slide",
+    "stone-edge",
+    "tackle"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 4.46,
+ "danger_threshold": 0.59,
+ "weak_offense_threshold": 0.28,
+ "aggression": 1.7,
+ "status_weight": 1.14,
+ "priority_weight": 1.75,
+ "endgame_closer_weight": 1.19,
+ "stall_penalty": 0.81,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  4,
+  3,
+  2,
+  0,
+  5
+ ],
+ "closer_species": "luxray",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

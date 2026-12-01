@@ -158,7 +158,8 @@ def replay(team: Any, seed: int, variant: str, removed: Iterable[str] = ()) -> D
 
 
 # ---------------------------------------------------------------------------- batch runner
-CONFIGS = {"all": ("crit", "miss", "roll"), "crit": ("crit",), "miss": ("miss",), "roll": ("roll",)}
+CONFIGS = {"all": ("crit", "miss", "roll"), "crit": ("crit",), "miss": ("miss",), "roll": ("roll",),
+           "cm": ("crit", "miss")}  # cm = crit+miss removed, roll random (the luck ceiling used in reports)
 
 
 def _winit() -> None:
@@ -354,6 +355,65 @@ def plot_luck(name: str, S: Dict[str, Any]) -> Path:
     return p
 
 
+def summarize_cm(name: str, team: Any, variants: Sequence[str] = ("public", "aggressive", "patient"),
+                 seeds: Optional[Sequence[int]] = None) -> Dict[str, Any]:
+    """Crit+miss-removed luck ceiling (roll random; the ceiling used in reports, no constant involved).
+    Needs the `cm` config in cf.jsonl (run the replay again: it resumes and adds cf_cm to new rows only,
+    so use a fresh cf name for a new team). Per variant and pooled: real wins, cm wins, wins lost,
+    losses gained (flips), ceiling = (real wins + losses gained) / N with Wilson 95%, and the
+    share of losses that flip ("crit/miss luck") vs stay losses ("structural")."""
+    from tools.analysis import telem
+    from tools.analysis.common import wilson, write_json, out_dir
+    import pandas as pd
+    path = ANALYSIS_DIR / name / "cf.jsonl"
+    cf = pd.DataFrame([json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()])
+    if "cf_cm" not in cf.columns:
+        raise RuntimeError("cf.jsonl has no cf_cm column: run `counterfactual.py run` for this name first")
+    real = telem.load(name, team, variants, seeds)[["variant", "seed", "win"]]
+    m = cf.merge(real, on=["variant", "seed"], how="inner")
+    out: Dict[str, Any] = {"name": name, "fixed_roll": None, "removed": ["crit", "miss"], "roll": "random", "per_variant": {}}
+
+    def block(g):
+        n = int(len(g))
+        r = g["win"]
+        c = g["cf_cm"]
+        loss = r == 0
+        win = r == 1
+        flip_l = loss & (c == 1)      # luck losses: flipped to a win when crit and miss are removed
+        struct_l = loss & (c == 0)    # structural losses
+        lost_w = win & (c == 0)       # wins that depend on crit/miss luck
+        k_real = int(r.sum())
+        k_ceil = k_real + int(flip_l.sum())
+        pr = wilson(k_real, n)
+        pc = wilson(int(c.sum()), n)
+        pcl = wilson(k_ceil, n)
+        nl = int(loss.sum())
+        return {"N": n, "real_wins": k_real, "real_win_rate": pr[0], "real_ci": [pr[1], pr[2]],
+                "cm_wins": int(c.sum()), "cm_win_rate": pc[0], "cm_ci": [pc[1], pc[2]],
+                "wins_lost": int(lost_w.sum()), "losses_gained": int(flip_l.sum()),
+                "ceiling": pcl[0], "ceiling_ci": [pcl[1], pcl[2]], "ceiling_k": k_ceil,
+                "losses": nl, "luck_losses": int(flip_l.sum()), "structural_losses": int(struct_l.sum()),
+                "luck_share_of_losses": (int(flip_l.sum()) / nl) if nl else float("nan")}
+
+    for v, g in m.groupby("variant"):
+        out["per_variant"][v] = block(g)
+    out["pooled"] = block(m)
+    write_json(out_dir(name) / "luck_cm.json", out)
+    return out
+
+
+def cm_markdown(name: str, S: Dict[str, Any]) -> str:
+    from tools.analysis.common import md_table, pct
+    rows = []
+    for v, b in list(S["per_variant"].items()) + [("pooled", S["pooled"])]:
+        rows.append([v, b["N"], pct(b["real_win_rate"]), pct(b["cm_win_rate"]), b["wins_lost"], b["losses_gained"],
+                     pct(b["ceiling"]), f'{100*b["ceiling_ci"][0]:.1f}-{100*b["ceiling_ci"][1]:.1f}',
+                     b["losses"], b["luck_losses"], b["structural_losses"], pct(b["luck_share_of_losses"])])
+    head = ["variant", "N", "real win", "crit+miss removed", "wins lost", "losses gained", "ceiling", "ceiling CI",
+            "losses", "luck losses", "structural losses", "luck share of losses"]
+    return f"### Crit+miss luck ceiling: {name} (roll random)\n\n" + md_table(head, rows) + "\n"
+
+
 def _parse_seeds(s: str) -> List[int]:
     a, b = s.split(":")
     return list(range(int(a), int(b)))
@@ -372,6 +432,10 @@ def main() -> None:
     sm.add_argument("--name", required=True)
     sm.add_argument("--team", required=True)
     sm.add_argument("--seeds", default="100000:101000")
+    scm = sub.add_parser("summarize-cm")
+    scm.add_argument("--name", required=True)
+    scm.add_argument("--team", required=True)
+    scm.add_argument("--seeds", default="100000:101000")
     sub.add_parser("selftest")
     a = ap.parse_args()
     if a.cmd == "run":
@@ -385,6 +449,13 @@ def main() -> None:
         (ANALYSIS_DIR / a.name / "luck.md").write_text(md, encoding="utf-8")
         print(md)
         print("plot:", plot_luck(a.name, S))
+    elif a.cmd == "summarize-cm":
+        from tools.common import canonical_team
+        lo, hi = (int(x) for x in a.seeds.split(":"))
+        S = summarize_cm(a.name, canonical_team(a.team), seeds=range(lo, hi))
+        md = cm_markdown(a.name, S)
+        (ANALYSIS_DIR / a.name / "luck_cm.md").write_text(md, encoding="utf-8")
+        print(md)
     elif a.cmd == "selftest":
         team = json.loads((REPO / "baselines" / "meomeow.json").read_text())["pokemon"]
         for v in ("public",):
