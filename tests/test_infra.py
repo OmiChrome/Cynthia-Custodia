@@ -84,6 +84,7 @@ def test_index_matches_jsonl_rescan(tmp_path):
     db.close()
 
 
+@pytest.mark.slow  # calls db.rebuild() over every JSONL row (same cost as the index test); excluded from CI
 def test_index_union_double_counts_only_identical_cross_class_rows(tmp_path):
     """A_eval_smoke and D_baselines hold the same 20 battles (same results) in different run classes.
     The index keeps them once per class, so the union differs from a global dedupe by exactly those rows."""
