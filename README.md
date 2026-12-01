@@ -1,36 +1,54 @@
 # Cynthia's Gauntlet: team optimization
 
-Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
+Find the 6-Pokemon team (4 moves each, total cost at most 40) with the highest win rate against Cynthia when played by the organizers' default policy. Score = mean of the three official win rates (public, aggressive, patient). The engine is the organizers' Gen 4 simulator (`vendor/sim/`, read-only); our bit-exact fast copy (`fastsim/`) runs the search. Live status: `STATE.md`. Plans: `reports/`.
 
-**Battles simulated: 16,939,321** (S1: 4,335,980 reconstructed, a lower bound + S2: 12,603,341 counted by `tools/simcount.py`).
+## Best team and holdout scores
 
-**Best L so far:** 95.1%
+| | `0dc6e70ef1bf0935` | `d92ee6b7a6961744` |
+|---|---|---|
+| **Role** | team.json (best L) | team_allrounder.json (best R) |
+| **L** (mean of public, aggressive, patient) | **95.07%** | **94.91%** |
+| **R** (all-rounder) | 83.18% | 83.72% |
+| T2 (offensive, defensive, speed, status, policy) | 74.32% | 75.70% |
+| T3 core (27 synthetic Cynthias) | 50.43% | 52.31% |
+| stretch (ubers, dpp_ou_bulky) | 19.08% | 17.82% |
+| public (95% CI, N) | 85.46 [84.76, 86.14] (N 10000) | 85.61 [84.91, 86.28] (N 10000) |
+| aggressive (95% CI, N) | 99.99 [99.94, 100.00] (N 10000) | 99.99 [99.94, 100.00] (N 10000) |
+| patient (95% CI, N) | 99.75 [99.63, 99.83] (N 10000) | 99.14 [98.94, 99.30] (N 10000) |
+| policy (95% CI, N) | 34.20 [32.15, 36.31] (N 2000) | 32.40 [30.38, 34.48] (N 2000) |
 
-## Current best team(s)
+- **submission/team.json (best L)** (VERIFIED on holdout (Stage 8, reports/FINAL.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
+- **submission/team_allrounder.json (best R)** (VERIFIED on holdout (Stage 8, reports/FINAL.md)): `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["brick-break","double-edge","ice-beam","surf"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","aqua-tail"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
 
-| name | L (Tier-1 mean) | R (all-rounder) | T2 | T3 core | stretch |
-|---|---|---|---|---|---|
-| submission/team.json (best L) | 95.1% | 83.2% | 74.3% | 50.4% | 19.1% |
-| submission/team_allrounder.json (best R) | 94.9% | 83.7% | 75.7% | 52.3% | 17.8% |
+Holdout = seeds 10,000,000+ on the ORIGINAL `vendor/sim` (never used in the search). Tier 1 is 10,000 battles per variant; T2 and T3 are 2,000 per config.
 
-**submission/team.json (best L)**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
+**Best L so far:** 95.07%
 
-| variant | win rate | 95% CI | N | seeds |
-|---|---|---|---|---|
-| public | 85.5% | [84.8%, 86.1%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
-| aggressive | 100.0% | [99.9%, 100.0%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
-| patient | 99.8% | [99.6%, 99.8%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
-| policy | 34.2% | [32.2%, 36.3%] | 2000 | 10000000-10001999 (HOLDOUT) |
+## Battles and compute
 
-**submission/team_allrounder.json (best R)**: `[{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"marill","moves":["brick-break","double-edge","ice-beam","surf"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","aqua-tail"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
+- **Battles simulated: 18,249,377** = S1 4,335,980 (reconstructed, a lower bound) + S2/S3 local 13,913,397 + GitHub Actions 0 (`tools/simcount.py total`).
+- **Actions minutes used: 0.0** over 0 run(s). The repo is public, so standard runners are free; minutes are logged for the record.
 
-| variant | win rate | 95% CI | N | seeds |
-|---|---|---|---|---|
-| public | 85.6% | [84.9%, 86.3%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
-| aggressive | 100.0% | [99.9%, 100.0%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
-| patient | 99.1% | [98.9%, 99.3%] | 10000 | 10000000-10009999 (HOLDOUT, original vendor/sim) |
-| policy | 32.4% | [30.4%, 34.5%] | 2000 | 10000000-10001999 (HOLDOUT) |
+## Per-lead public dashboard
 
+Public Cynthia leads with one of her six Pokemon, uniformly at random. Each column forces that lead.
+
+| team | public | vs spiritomb | vs roserade | vs gastrodon | vs lucario | vs milotic | vs garchomp | avg of 6 leads | avg - public |
+|---|---|---|---|---|---|---|---|---|---|
+| `best-L (submitted)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.14) |
+| `best-R (allrounder)` | 86.11% | 80.92% | 96.15% | 80.55% | 86.32% | 80.55% | 89.20% | 85.61% | -0.50 pp (SE 0.14) |
+| `S2 top 1 (569730)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.14) |
+| `S2 top 2 (cc4083)` | 86.10% | 80.93% | 96.18% | 80.58% | 86.14% | 80.58% | 89.22% | 85.61% | -0.49 pp (SE 0.14) |
+| `S2 top 3 (874077)` | 85.21% | 85.49% | 92.99% | 85.25% | 71.43% | 85.25% | 91.46% | 85.31% | +0.10 pp (SE 0.14) |
+| `S2 top 4 (de8184)` | 84.93% | 85.44% | 92.90% | 84.50% | 71.11% | 84.96% | 91.13% | 85.01% | +0.08 pp (SE 0.14) |
+| `S2 top 5 (5e8eee)` | 84.75% | 84.94% | 92.95% | 84.69% | 71.14% | 84.69% | 90.40% | 84.80% | +0.05 pp (SE 0.14) |
+| `S2 top 6 (586ad9)` | 84.75% | 84.84% | 92.92% | 84.57% | 71.07% | 84.57% | 90.12% | 84.68% | -0.07 pp (SE 0.14) |
+| `S2 top 7 (378d7e)` | 84.73% | 84.34% | 93.15% | 84.30% | 70.82% | 84.30% | 90.90% | 84.64% | -0.10 pp (SE 0.14) |
+| `S2 top 8 (260f1f)` | 84.73% | 84.34% | 93.15% | 84.30% | 70.82% | 84.30% | 90.90% | 84.64% | -0.10 pp (SE 0.14) |
+| `S2 top 9 (c528e2)` | 83.73% | 77.31% | 95.90% | 77.04% | 84.36% | 77.04% | 89.19% | 83.47% | -0.26 pp (SE 0.15) |
+| `S2 top 10 (e6fa0d)` | 79.03% | 85.49% | 55.68% | 85.26% | 71.51% | 85.26% | 91.46% | 79.11% | +0.08 pp (SE 0.16) |
+
+Each cell is a win rate over N = 10,000 seeds 8000000-8009999 (common random numbers, fastsim). Columns vs X = Cynthia's team is forced to lead with X (the rest keep their shuffled order). The uniform average of the six forced leads should match plain public within the SE.
 
 ## Key findings and exploits
 
@@ -76,49 +94,37 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 
 ![Best L vs battles simulated](notebooks/plots/progress.png)
 
-## Results store
+## How to reproduce
 
-| run class | run | battles |
-|---|---|---|
-| official | official_S1_baselines | 27,000 |
-| search | S1_A_eval_smoke | 60 |
-| search | S1_B_cyn_noswitch_ds | 600 |
-| search | S1_B_cyn_noswitch_ds_pat | 600 |
-| search | S1_B_cyn_noswitch_meo | 600 |
-| search | S1_B_moveorder_ds | 900 |
-| search | S1_B_ohko_swinub_ds | 1,200 |
-| search | S2_adv | 900,000 |
-| search | S2_adv_val | 45,000 |
-| search | S2_analysis_best_gen1 | 2,820 |
-| search | S2_analysis_datasage_slot0 | 3,000 |
-| search | S2_analysis_datasage_slot1 | 3,000 |
-| search | S2_analysis_datasage_slot2 | 3,000 |
-| search | S2_analysis_datasage_slot3 | 3,000 |
-| search | S2_analysis_datasage_slot4 | 3,000 |
-| search | S2_analysis_datasage_slot5 | 6,000 |
-| search | S2_analysis_final_d92ee6 | 6,000 |
-| search | S2_analysis_final_d92ee6_slot0 | 3,000 |
-| search | S2_analysis_final_d92ee6_slot1 | 3,000 |
-| search | S2_analysis_final_d92ee6_slot2 | 3,000 |
-| search | S2_analysis_final_d92ee6_slot3 | 3,000 |
-| search | S2_analysis_final_d92ee6_slot4 | 3,000 |
-| search | S2_analysis_final_d92ee6_slot5 | 3,000 |
-| search | S2_analysis_meomeow_slot0 | 3,000 |
-| search | S2_analysis_meomeow_slot1 | 3,000 |
-| search | S2_analysis_meomeow_slot2 | 3,000 |
-| search | S2_analysis_meomeow_slot3 | 3,000 |
-| search | S2_analysis_meomeow_slot4 | 3,000 |
-| search | S2_analysis_meomeow_slot5 | 3,000 |
-| search | S2_final_rerace | 899,100 |
-| search | S2_ft1 | 2,217,000 |
-| search | S2_me1 | 3,612,960 |
-| search | S2_mech_lead | 97,550 |
-| search | S2_mech_order | 105,000 |
-| search | S2_race1 | 3,962,340 |
+Requires Python 3.13 (stdlib only for the engines; `pip install -r requirements-ci.txt` for the tests).
 
-## Commands
+```bash
+# 1. Validate the submitted teams with the organizers' validator (vendor/sim, read-only)
+python3 tools/shard_run.py validate
 
-- `python tools/resultsdb.py rebuild` rebuilds the results index from the parquet shards and the session-1 JSONL files.
-- `python tools/simcount.py total` prints the battle counts by kind.
-- `tools/jobqueue.py add --name NAME -- "<command>"` queues a heavy simulation job (one at a time).
-- `python tools/parity.py summary --tag telem` shows the telemetry-on parity gate.
+# 2. Check that vendor/sim is unchanged
+tools/verify_vendor.sh
+
+# 3. Fast local evaluation of a team (fastsim, bit-exact with vendor/sim; seeds are yours to choose)
+python3 tools/eval.py --team submission/team.json --variants tier1 --n 1000 --seed-start 1000000 \
+    --workers 4 --out checkpoints/readme_check.jsonl
+
+# 4. Holdout check on the ORIGINAL engine (40 battles here; the full holdout runs are Actions shard jobs)
+python3 tools/shard_run.py run --spec jobs/example_vendor_holdout.json --shard 0 --of 1 --out shard_out/local
+
+# 5. Dispatch a 4-shard Actions job (spec committed on the ref; see jobs/README.md), then collect it
+gh api -X POST repos/OmiChrome/Cynthia-Custodia/actions/workflows/shard.yml/dispatches --input - <<< '{"ref": "main", "inputs": {"spec": "jobs/smoke.json"}}'
+python3 tools/shard_collect.py --latest smoke
+```
+
+Results: every battle row is in `results/runs/<run>/` (zstd parquet, git-tracked). `results/index.sqlite` is a rebuildable cache (`python3 tools/resultsdb.py rebuild`). Counts: `python3 tools/simcount.py total`.
+
+## Credits
+
+- The organizers' **Cynthia's Gauntlet** simulator (`vendor/sim/`, Gen 4 data), treated as read-only ground truth.
+- Reis et al. 2023, *An adversarial approach for automated Pokemon team building and metagame balance* (adversarial Cynthias, one-sided double oracle).
+- VGC-Bench (Pokemon battle benchmark and team-building baselines).
+- Zhang, Fontaine et al. 2021, *Deep Surrogate Assisted MAP-Elites for Automated Hearthstone Deckbuilding* (arXiv:2112.03534); Fontaine et al. 2019, MAP-Elites with sliding boundaries.
+- Hyperband / successive halving; irace and F-Race (Birattari et al.) for racing under noise.
+- LightGBM (surrogate models); OR-Tools CP-SAT (warm-start team construction); pyribs-style MAP-Elites archives.
+- Wilson score intervals for every win rate.
