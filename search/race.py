@@ -192,6 +192,19 @@ class Racer:
                                "wins": res[h]["wins"], "L": round(L, 5)})
             if ri == len(RUNGS) - 1:
                 break
+            # Collapse behavioural duplicates: identical outcome vectors on every (variant, seed) at this rung
+            # (e.g. a filler move that is never used). Keep the first (protected teams win ties).
+            reps, dup = {}, 0
+            for i in (sorted(range(len(alive)), key=lambda i: (thash(alive[i]) not in protected, i)) if n >= 240 else []):
+                key = outs[i].tobytes()
+                if key in reps:
+                    dup += 1
+                    continue
+                reps[key] = i
+            if dup and n >= 240:
+                idx = sorted(reps.values())
+                alive, outs, Ls = [alive[i] for i in idx], [outs[i] for i in idx], [Ls[i] for i in idx]
+                print(f"[race] gen {g} rung {ri+1}: collapsed {dup} behavioural duplicates", flush=True)
             order = np.argsort(-np.array(Ls))
             k = max(1, math.ceil(len(alive) / 3))
             cut = outs[order[k - 1]].reshape(-1).astype(np.float32)
