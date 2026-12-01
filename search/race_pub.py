@@ -28,7 +28,17 @@ LEADS = [f"public_lead:{m}" for m in CYNTHIA_PUBLIC]
 LABELS = LEADS + ["aggressive", "patient"]
 
 
-def evaluate(ev, teams, seeds):
+def evaluate(ev, teams, seeds, chunk_battles=400_000):
+    """Evaluate in chunks of teams (memory: rows are dicts; 3M+ rows at once got the process OOM-killed)."""
+    n, per = len(seeds), len(LABELS) * len(seeds)
+    step = max(1, chunk_battles // per)
+    out = []
+    for c0 in range(0, len(teams), step):
+        out += _evaluate_chunk(ev, teams[c0:c0 + step], seeds)
+    return out
+
+
+def _evaluate_chunk(ev, teams, seeds):
     tasks = [(t, lab, s) for t in teams for lab in LABELS for s in seeds]
     rows = ev.evaluate(tasks)
     n, per = len(seeds), len(LABELS) * len(seeds)
