@@ -236,6 +236,124 @@ def run(name: str, team: Any, variants: Sequence[str], seeds: Sequence[int], wor
     return path
 
 
+# ---------------------------------------------------------------------------- summary
+def summarize(name: str, team: Any, variants: Sequence[str] = ("public", "aggressive", "patient"),
+              seeds: Optional[Sequence[int]] = None) -> Dict[str, Any]:
+    """Luck ceiling and attribution from cf.jsonl joined to the real battles (telemetry summaries).
+
+    Per battle: real = the real win; A = cf_all (all three removed). Classes:
+      luck loss      real 0, cf_all 1   (the loss disappears when crit, miss and roll are removed)
+      structural loss real 0, cf_all 0
+      lucky win      real 1, cf_all 0   (converse: a win that depends on luck)
+    Single-factor flips: loss and cf_<f> = 1 for f in crit, miss, roll (they can overlap).
+    Luck ceiling = (wins + luck losses) / N, Wilson 95% on that count (approximate: a replay is one
+    realization, see the module docstring)."""
+    from tools.analysis import telem
+    from tools.analysis.common import mcnemar_z, wilson, write_json, out_dir
+    import pandas as pd
+    path = ANALYSIS_DIR / name / "cf.jsonl"
+    cf = pd.DataFrame([json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()])
+    real = telem.load(name, team, variants, seeds)
+    real = real[["variant", "seed", "win"]]
+    m = cf.merge(real, on=["variant", "seed"], how="inner", suffixes=("_cf", "_real"))
+    if seeds is not None:
+        m = m[m["seed"].isin(list(seeds))]
+    out: Dict[str, Any] = {"name": name, "fixed_roll": FIXED_ROLL, "per_variant": {}}
+
+    def block(g) -> Dict[str, Any]:
+        n = int(len(g))
+        real_w = g["win"]
+        all_w = g["cf_all"]
+        loss = real_w == 0
+        win = real_w == 1
+        single = {f: (loss & (g[f"cf_{f}"] == 1)) for f in FACTORS}
+        nflip = sum(single[f].astype(int) for f in FACTORS)
+        luck_loss = loss & (all_w == 1)
+        struct_loss = loss & (all_w == 0)
+        lucky_win = win & (all_w == 0)
+        k_real = int(real_w.sum())
+        k_ceiling = k_real + int(luck_loss.sum())
+        p_s, lo_s, hi_s = wilson(int(all_w.sum()), n)
+        p_c, lo_c, hi_c = wilson(k_ceiling, n)
+        p_r, lo_r, hi_r = wilson(k_real, n)
+        b = int((win & (all_w == 0)).sum())   # real win, cf_all loss
+        c = int((loss & (all_w == 1)).sum())  # real loss, cf_all win
+        blk = {
+            "N": n, "real_wins": k_real, "real_win_rate": p_r, "real_ci": [lo_r, hi_r],
+            "structural_wins_cf_all": int(all_w.sum()), "structural_win_rate": p_s, "structural_ci": [lo_s, hi_s],
+            "net_luck_pp": 100 * (p_r - p_s), "net_luck_z": mcnemar_z(b, c), "net_luck_b_c": [b, c],
+            "luck_losses": int(luck_loss.sum()), "structural_losses": int(struct_loss.sum()),
+            "lucky_wins": int(lucky_win.sum()),
+            "luck_ceiling": p_c, "luck_ceiling_ci": [lo_c, hi_c], "luck_ceiling_k": k_ceiling,
+            "single_flip_counts_on_losses": {f: int(single[f].sum()) for f in FACTORS},
+            "losses_by_number_of_single_flips": {int(k): int((loss & (nflip == k)).sum()) for k in range(4)},
+            "luck_losses_needing_combination": int((luck_loss & (nflip == 0)).sum()),
+            "wins_lost_when_factor_removed_inverse": {f: int((win & (g[f"cf_{f}"] == 0)).sum()) for f in FACTORS},
+            "replays_with_removed_misses": int((g["ev_miss"] > 0).sum()),
+            "replays_with_removed_crits": int((g["ev_crit"] > 0).sum()),
+        }
+        return blk
+
+    for v, g in m.groupby("variant"):
+        out["per_variant"][v] = block(g)
+    out["pooled"] = block(m)
+    if len(m):
+        # score-style ceiling: mean over variants of per-variant ceilings
+        vals = [out["per_variant"][v]["luck_ceiling"] for v in out["per_variant"]]
+        out["mean_luck_ceiling"] = sum(vals) / len(vals)
+    write_json(out_dir(name) / "luck.json", out)
+    return out
+
+
+def luck_markdown(name: str, S: Dict[str, Any]) -> str:
+    from tools.analysis.common import md_table, pct
+    rows = []
+    for v, b in list(S["per_variant"].items()) + [("pooled", S["pooled"])]:
+        rows.append([v, b["N"], pct(b["real_win_rate"]), f'{100*b["real_ci"][0]:.1f}-{100*b["real_ci"][1]:.1f}',
+                     pct(b["structural_win_rate"]), f'{b["net_luck_pp"]:+.1f}', f'{b["net_luck_z"]:+.2f}',
+                     b["luck_losses"], b["structural_losses"], b["lucky_wins"],
+                     pct(b["luck_ceiling"]), f'{100*b["luck_ceiling_ci"][0]:.1f}-{100*b["luck_ceiling_ci"][1]:.1f}'])
+    head = ["variant", "N", "real win", "real CI", "structural win (all removed)", "net luck pp", "z",
+            "luck losses", "structural losses", "lucky wins", "luck ceiling", "ceiling CI"]
+    out = [f"### Luck ceiling: {name}", "", md_table(head, rows), ""]
+    p = S["pooled"]
+    out.append("Single-factor flips on losses (N losses = %d): crit %d, miss %d, roll %d; losses by number of single flips "
+               "%s; luck losses that need a combination of factors: %d." % (
+                   p["N"] - p["real_wins"], p["single_flip_counts_on_losses"]["crit"], p["single_flip_counts_on_losses"]["miss"],
+                   p["single_flip_counts_on_losses"]["roll"], p["losses_by_number_of_single_flips"],
+                   p["luck_losses_needing_combination"]))
+    out.append("Converse (wins that a single removal turns into losses): " + str(p["wins_lost_when_factor_removed_inverse"]) +
+               f"; lucky wins (win only with luck) = {p['lucky_wins']}.")
+    out.append(f"Replays with a removed real miss: {p['replays_with_removed_misses']}; with a removed real crit: "
+               f"{p['replays_with_removed_crits']}. A miss removal can shift the later draw stream (see docstring).")
+    return "\n".join(out) + "\n"
+
+
+def plot_luck(name: str, S: Dict[str, Any]) -> Path:
+    from tools.analysis.common import mpl, plot_name
+    plt = mpl()
+    vs = list(S["per_variant"].keys())
+    fig, ax = plt.subplots(figsize=(7.5, 3.8))
+    xs = range(len(vs))
+    width = 0.26
+    for j, (key, lab, col) in enumerate([("real_win_rate", "real", "#4C6A92"),
+                                         ("structural_win_rate", "structural (all removed)", "#B4483C"),
+                                         ("luck_ceiling", "luck ceiling", "#2E7D5B")]):
+        vals = [100 * S["per_variant"][v][key] for v in vs]
+        ax.bar([x + (j - 1) * width for x in xs], vals, width, label=lab, color=col)
+    ax.set_xticks(list(xs))
+    ax.set_xticklabels(vs)
+    ax.set_ylabel("win rate (%)")
+    ax.set_ylim(0, 100)
+    ax.set_title(f"{name}: real vs structural vs luck ceiling")
+    ax.legend(fontsize=8, loc="lower right")
+    fig.tight_layout()
+    p = plot_name(name, "luck")
+    fig.savefig(p, dpi=110)
+    plt.close(fig)
+    return p
+
+
 def _parse_seeds(s: str) -> List[int]:
     a, b = s.split(":")
     return list(range(int(a), int(b)))
@@ -250,11 +368,23 @@ def main() -> None:
     r.add_argument("--variants", default="public,aggressive,patient")
     r.add_argument("--seeds", default="100000:101000")
     r.add_argument("--workers", type=int, default=4)
+    sm = sub.add_parser("summarize")
+    sm.add_argument("--name", required=True)
+    sm.add_argument("--team", required=True)
+    sm.add_argument("--seeds", default="100000:101000")
     sub.add_parser("selftest")
     a = ap.parse_args()
     if a.cmd == "run":
         from tools.common import canonical_team
         run(a.name, canonical_team(a.team), a.variants.split(","), _parse_seeds(a.seeds), a.workers)
+    elif a.cmd == "summarize":
+        from tools.common import canonical_team
+        lo, hi = (int(x) for x in a.seeds.split(":"))
+        S = summarize(a.name, canonical_team(a.team), seeds=range(lo, hi))
+        md = luck_markdown(a.name, S)
+        (ANALYSIS_DIR / a.name / "luck.md").write_text(md, encoding="utf-8")
+        print(md)
+        print("plot:", plot_luck(a.name, S))
     elif a.cmd == "selftest":
         team = json.loads((REPO / "baselines" / "meomeow.json").read_text())["pokemon"]
         for v in ("public",):
