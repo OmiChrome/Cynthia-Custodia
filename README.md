@@ -2,23 +2,44 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 9,445,341** (S1: 4,335,980 reconstructed, a lower bound + S2: 5,109,361 counted by `tools/simcount.py`).
+**Battles simulated: 9,454,341** (S1: 4,335,980 reconstructed, a lower bound + S2: 5,118,361 counted by `tools/simcount.py`).
 
-**Best L so far:** 90.6%
+**Best L so far:** 92.6%
 
 ## Current best team(s)
 
 | name | L (Tier-1 mean) | R (all-rounder) | T2 | T3 core | stretch |
 |---|---|---|---|---|---|
-| S2-warm-ludicolo-slaking | 90.6% | - | - | - | - |
+| best-L #1 | 92.6% | 81.3% | 71.7% | 52.1% | 22.1% |
+| best-L #2 | 92.6% | 80.9% | 69.7% | 52.7% | 18.7% |
+| best-L #3 | 92.5% | 80.2% | 69.5% | 48.9% | 18.7% |
 
-**S2-warm-ludicolo-slaking**: `[{"species":"ludicolo","moves":["fire-punch","seed-bomb","ice-beam","surf"]},{"species":"slaking","moves":["ice-punch","earthquake","fire-punch","strength"]},{"species":"hippowdon","moves":["earthquake","fire-fang","ice-fang","fissure"]},{"species":"alakazam","moves":["psychic","focus-blast","energy-ball","shadow-ball"]},{"species":"feebas","moves":["secret-power","surf","waterfall","blizzard"]},{"species":"pichu","moves":["volt-tackle","iron-tail","signal-beam","thunderbolt"]}]`
+**best-L #1**: `[{"species":"slaking","moves":["earthquake","ice-punch","fire-punch","strength"]},{"species":"marill","moves":["brick-break","ice-beam","hydro-pump","double-edge"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["bullet-seed","confusion","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["earthquake","fire-fang","ice-fang","guillotine"]},{"species":"togepi","moves":["water-pulse","signal-beam","double-edge","fire-blast"]}]`
 
 | variant | win rate | 95% CI | N | seeds |
 |---|---|---|---|---|
-| public | 83.7% | [81.3%, 85.9%] | 1000 | 5000000-5000999 (search block 50) |
-| aggressive | 94.2% | [92.6%, 95.5%] | 1000 | 5000000-5000999 (search block 50) |
-| patient | 93.9% | [92.2%, 95.2%] | 1000 | 5000000-5000999 (search block 50) |
+| public | 78.6% | [77.3%, 79.8%] | 4000 | 200000-203999 |
+| aggressive | 100.0% | [99.9%, 100.0%] | 4000 | 200000-203999 |
+| patient | 99.2% | [98.9%, 99.5%] | 4000 | 200000-203999 |
+| policy | 25.0% | [20.4%, 30.2%] | 300 | 200000-200299 |
+
+**best-L #2**: `[{"species":"slaking","moves":["earthquake","ice-punch","fire-punch","strength"]},{"species":"makuhita","moves":["bullet-punch","seismic-toss","cross-chop","brick-break"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["confusion","bullet-seed","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["ice-fang","fire-fang","earthquake","guillotine"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]}]`
+
+| variant | win rate | 95% CI | N | seeds |
+|---|---|---|---|---|
+| public | 78.1% | [76.8%, 79.4%] | 4000 | 200000-203999 |
+| aggressive | 99.9% | [99.7%, 100.0%] | 4000 | 200000-203999 |
+| patient | 99.7% | [99.5%, 99.8%] | 4000 | 200000-203999 |
+| policy | 27.0% | [22.3%, 32.3%] | 300 | 200000-200299 |
+
+**best-L #3**: `[{"species":"slaking","moves":["earthquake","ice-punch","fire-punch","strength"]},{"species":"feebas","moves":["dragon-breath","secret-power","surf","waterfall"]},{"species":"garchomp","moves":["surf","earthquake","dragon-claw","fire-blast"]},{"species":"hoppip","moves":["confusion","bullet-seed","aerial-ace","seed-bomb"]},{"species":"gliscor","moves":["ice-fang","fire-fang","earthquake","guillotine"]},{"species":"hoothoot","moves":["aerial-ace","night-shade","air-cutter","heat-wave"]}]`
+
+| variant | win rate | 95% CI | N | seeds |
+|---|---|---|---|---|
+| public | 77.9% | [76.6%, 79.1%] | 4000 | 200000-203999 |
+| aggressive | 100.0% | [99.9%, 100.0%] | 4000 | 200000-203999 |
+| patient | 99.5% | [99.3%, 99.7%] | 4000 | 200000-203999 |
+| policy | 26.7% | [22.0%, 31.9%] | 300 | 200000-200299 |
 
 
 ## Key findings and exploits
@@ -49,6 +70,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | 2026-11-30 | Reference team: MEOMEOW (shiroanon/meomeow) L = 69.2 | CLAUDE.md table: 70% mean (300 battles per variant) | Tier-1 mean L = 69.2 [67.9, 70.6] (N=1000 per variant, seeds 50000-50999): public 33.3, aggressive 100.0, patient 74.3 | results/D_baselines.jsonl (official_S1_baselines); reports/SESSION1.md section 4 |
 | 2026-11-30 | Reference team: DataSage-Parth/cynthia-gauntlet L = 66.3 | MEOMEOW L 69.2 (best known) | Tier-1 mean L = 66.3 [64.5, 67.8]: public 54.8, aggressive 71.0, patient 73.0. Better public, worse aggressive. Public is the bottleneck. | results/D_baselines.jsonl (official_S1_baselines); reports/SESSION1.md section 4 |
 | 2026-12-01 | CP-SAT warm start (1v1-coverage, Slaking core, Ludicolo lead) jumps L from 69.2 to 90.6 | best known L = 69.2 (MEOMEOW, N=1000/variant, seeds 50000-50999) | L = 90.6 (public 83.7 [81.3,85.9], aggressive 94.2 [92.6,95.5], patient 93.9 [92.2,95.2]); N=1000/variant, search seeds 5,000,000-5,000,999 (fastsim; not yet holdout-verified) | search/warmstart.py src cpsat:thr0.75:force:1:lead2; checkpoints/S2_me1/evaluated.jsonl (rung-1 0.967 on 60/variant); orchestrator check 3,000 battles |
+| 2026-12-01 | Racing gen 0: Slaking+Garchomp+Gliscor core with cheap fillers reaches L = 92.6 (past the 92% stretch, search seeds) | L = 90.6 (CP-SAT Ludicolo/Slaking/Hippowdon, N=1000/variant) | L = 92.60 +/- 0.22 (public 78.6, aggressive 100.0, patient 99.2), R = 81.3; N=4000/variant, search seeds 200000-203999 (fastsim; holdout pending) | checkpoints/S2_race1/board_gen000.json (team 17511408a96e9a55: slaking, marill, garchomp, hoppip, gliscor, togepi) |
 
 ## Progress
 
@@ -67,8 +89,10 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S1_B_ohko_swinub_ds | 1,200 |
 | search | S2_analysis_datasage_slot0 | 3,000 |
 | search | S2_analysis_datasage_slot1 | 3,000 |
+| search | S2_analysis_datasage_slot2 | 3,000 |
+| search | S2_analysis_datasage_slot3 | 3,000 |
 | search | S2_analysis_datasage_slot4 | 3,000 |
-| search | S2_analysis_datasage_slot5 | 3,000 |
+| search | S2_analysis_datasage_slot5 | 6,000 |
 | search | S2_analysis_meomeow_slot0 | 3,000 |
 | search | S2_analysis_meomeow_slot1 | 3,000 |
 | search | S2_analysis_meomeow_slot2 | 3,000 |

@@ -4,10 +4,10 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | 0 | slaking | physical | feebas | -52.6 | -70.5 | -71.8 | -65.0 | -22.9 | -26.5 | -26.8 |
 | 1 | weavile | physical | feebas | -39.7 | -69.9 | -62.8 | -57.5 | -19.9 | -26.4 | -25.1 |
-| 2 | no filler |  |  |  |  |  |  |  |  |  |
-| 3 | no filler |  |  |  |  |  |  |  |  |  |
+| 2 | ludicolo | special | feebas | -36.4 | -3.4 | -45.4 | -28.4 | -18.0 | -2.8 | -21.1 |
+| 3 | rotom | special | feebas | -10.8 | -12.4 | -31.3 | -18.2 | -9.9 | -10.3 | -17.5 |
 | 4 | swinub | physical | feebas | +0.2 | +0.1 | -14.6 | -4.8 | +0.8 | +0.6 | -11.3 |
-| 5 | ralts | special | ralts | +0.0 | +0.0 | +0.0 | +0.0 | +0.0 | +0.0 | +0.0 |
+| 5 | ralts | special | feebas | +0.4 | +0.1 | +12.8 | +4.4 | +2.0 | +1.0 | +11.2 |
 
 Positive delta = the swapped team (1-point filler in that slot) wins MORE, i.e. the mon was hurting us.
 
