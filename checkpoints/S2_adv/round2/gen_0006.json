@@ -1,0 +1,5707 @@
+{
+ "gen": 6,
+ "next_id": 421,
+ "pop": [
+  {
+   "name": "t3_adv_r2_370",
+   "hash": "2ee0a86e677c917a",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.39,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      5,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_370.json",
+   "k": [
+    1,
+    26,
+    26,
+    1,
+    3
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.81
+  },
+  {
+   "name": "t3_adv_r2_380",
+   "hash": "5aed3930ff97620e",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "clefable",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "secret-power",
+      "strength"
+     ],
+     [
+      "rock-smash",
+      "strength",
+      "thunder",
+      "secret-power"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_380.json",
+   "k": [
+    12,
+    20,
+    20,
+    12,
+    14
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.74
+  },
+  {
+   "name": "t3_adv_r2_364",
+   "hash": "66508531b9c1e121",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "clefable",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "rock-smash",
+      "strength",
+      "thunder",
+      "secret-power"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "brick-break",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_364.json",
+   "k": [
+    12,
+    25,
+    25,
+    12,
+    12
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.7133333333333334
+  },
+  {
+   "name": "t3_adv_r2_401",
+   "hash": "db2e9d8a1ddef76c",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "gliscor",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "earth-power",
+      "secret-power",
+      "feint-attack",
+      "rock-smash"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "closer_species": "gliscor",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_401.json",
+   "k": [
+    5,
+    36,
+    36,
+    5,
+    6
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.7066666666666667
+  },
+  {
+   "name": "t3_adv_r2_258",
+   "hash": "a7f06eb5bba58a37",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "clefable",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "rock-smash",
+      "strength",
+      "thunder",
+      "secret-power"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_258.json",
+   "k": [
+    18,
+    20,
+    20,
+    18,
+    14
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.7
+  },
+  {
+   "name": "t3_adv_r2_406",
+   "hash": "767786fb3a3acc36",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.18,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      4,
+      2
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_406.json",
+   "k": [
+    1,
+    46,
+    46,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6833333333333333
+  },
+  {
+   "name": "t3_adv_r2_415",
+   "hash": "4a6396a19dfcd534",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "bite",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_415.json",
+   "k": [
+    1,
+    46,
+    46,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6833333333333333
+  },
+  {
+   "name": "t3_adv_r2_274",
+   "hash": "49a5d9d975444c39",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_274.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_325",
+   "hash": "b7f02fa50ff6f0e3",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      4,
+      2
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_325.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_340",
+   "hash": "14e66744396f9c07",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.39,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_340.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_353",
+   "hash": "349c42d78b9215e3",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_353.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_375",
+   "hash": "fb53410fe23232e2",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "mega-drain"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      4,
+      2
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_375.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_381",
+   "hash": "44e860a08e96dca9",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "thunder",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_381.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_399",
+   "hash": "afeae94eb1a5b910",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "mega-drain",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_399.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_412",
+   "hash": "c02ac7b41e14eb03",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "silver-wind",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_412.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_416",
+   "hash": "44d5f1fb1966dbf3",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.41,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.06,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_416.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_417",
+   "hash": "9cd74db673e35cb9",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 3.12,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_417.json",
+   "k": [
+    1,
+    47,
+    47,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6766666666666666
+  },
+  {
+   "name": "t3_adv_r2_372",
+   "hash": "9cf55d464c1af3ae",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "clefable",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "rock-smash",
+      "strength",
+      "thunder",
+      "secret-power"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 4,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_372.json",
+   "k": [
+    24,
+    17,
+    17,
+    24,
+    16
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6733333333333333
+  },
+  {
+   "name": "t3_adv_r2_391",
+   "hash": "528e3dc8f2bb6eb6",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "clefable",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "rock-smash",
+      "strength",
+      "thunder",
+      "secret-power"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 4,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_391.json",
+   "k": [
+    17,
+    23,
+    23,
+    17,
+    18
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6733333333333333
+  },
+  {
+   "name": "t3_adv_r2_357",
+   "hash": "795c06fd3e843a64",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "ambipom",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "feint-attack",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "thunder-punch",
+      "cut",
+      "rock-smash",
+      "strength"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      2,
+      1,
+      0,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_357.json",
+   "k": [
+    12,
+    31,
+    31,
+    12,
+    14
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6666666666666666
+  },
+  {
+   "name": "t3_adv_r2_414",
+   "hash": "638da893abf5df33",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "ambipom",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "feint-attack",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "thunder-punch",
+      "cut",
+      "rock-smash",
+      "strength"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      4,
+      2,
+      1,
+      0,
+      3
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_414.json",
+   "k": [
+    12,
+    31,
+    31,
+    12,
+    14
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6666666666666666
+  },
+  {
+   "name": "t3_adv_r2_400",
+   "hash": "73affd3c060895a9",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "venomoth",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "silver-wind",
+      "sludge-bomb",
+      "bug-buzz",
+      "signal-beam"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_400.json",
+   "k": [
+    3,
+    46,
+    46,
+    2,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6633333333333333
+  },
+  {
+   "name": "t3_adv_r2_403",
+   "hash": "e76efc4b0b8d2ae3",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.39,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_403.json",
+   "k": [
+    6,
+    43,
+    43,
+    6,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6566666666666666
+  },
+  {
+   "name": "t3_adv_r2_310",
+   "hash": "1bcc31c2b1b7a648",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "spheal",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "secret-power",
+      "sheer-cold",
+      "headbutt",
+      "aqua-tail"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_310.json",
+   "k": [
+    18,
+    27,
+    27,
+    18,
+    18
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.64
+  },
+  {
+   "name": "t3_adv_r2_362",
+   "hash": "69090bb0c775ec49",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "grotle",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "seed-bomb",
+      "tackle",
+      "iron-tail",
+      "razor-leaf"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.57,
+     "stall_penalty": 0.85,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_362.json",
+   "k": [
+    17,
+    32,
+    32,
+    17,
+    20
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.6066666666666667
+  },
+  {
+   "name": "t3_adv_r2_402",
+   "hash": "0ba61be54033d509",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "grotle",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "seed-bomb",
+      "tackle",
+      "iron-tail",
+      "razor-leaf"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_402.json",
+   "k": [
+    20,
+    32,
+    32,
+    20,
+    22
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.58
+  },
+  {
+   "name": "t3_adv_r2_367",
+   "hash": "d13a902e1107d83b",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "ice-punch",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      1,
+      2,
+      0,
+      5,
+      3,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_367.json",
+   "k": [
+    9,
+    50,
+    50,
+    9,
+    9
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5766666666666667
+  },
+  {
+   "name": "t3_adv_r2_326",
+   "hash": "e130b25eefd8b08d",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "grotle",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "seed-bomb",
+      "tackle",
+      "iron-tail",
+      "razor-leaf"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.57,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_326.json",
+   "k": [
+    22,
+    29,
+    29,
+    22,
+    26
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5733333333333334
+  },
+  {
+   "name": "t3_adv_r2_366",
+   "hash": "31a544612020dfa3",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "grotle",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "seed-bomb",
+      "tackle",
+      "iron-tail",
+      "razor-leaf"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      0,
+      3,
+      5,
+      4,
+      2,
+      1
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_366.json",
+   "k": [
+    19,
+    33,
+    33,
+    19,
+    24
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5733333333333334
+  },
+  {
+   "name": "t3_adv_r2_253",
+   "hash": "6ad027d379ac8eb4",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "grotle",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "seed-bomb",
+      "tackle",
+      "iron-tail",
+      "razor-leaf"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_253.json",
+   "k": [
+    23,
+    34,
+    34,
+    23,
+    24
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.54
+  },
+  {
+   "name": "t3_adv_r2_333",
+   "hash": "99e289574a33c621",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "grotle",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "seed-bomb",
+      "tackle",
+      "iron-tail",
+      "razor-leaf"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      4,
+      2,
+      1
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_333.json",
+   "k": [
+    20,
+    36,
+    36,
+    20,
+    27
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5366666666666667
+  },
+  {
+   "name": "t3_adv_r2_379",
+   "hash": "e47465cbe8a5cbe0",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "blastoise",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "water-pulse",
+      "strength",
+      "water-gun",
+      "bubble"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 0.89,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.53,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_379.json",
+   "k": [
+    24,
+    33,
+    33,
+    24,
+    26
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5333333333333333
+  },
+  {
+   "name": "t3_adv_r2_388",
+   "hash": "edd8f6b2856461c1",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "ominous-wind",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "shock-wave",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 0.89,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.53,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_388.json",
+   "k": [
+    21,
+    39,
+    39,
+    21,
+    22
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5266666666666666
+  },
+  {
+   "name": "t3_adv_r2_309",
+   "hash": "7c6f161388020589",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 0.89,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.53,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_309.json",
+   "k": [
+    24,
+    38,
+    38,
+    24,
+    21
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5166666666666667
+  },
+  {
+   "name": "t3_adv_r2_327",
+   "hash": "3976536ae5649179",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "combusken",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "focus-blast",
+      "heat-wave",
+      "double-kick",
+      "flamethrower"
+     ],
+     [
+      "headbutt",
+      "quick-attack",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_327.json",
+   "k": [
+    20,
+    40,
+    40,
+    20,
+    29
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.5033333333333333
+  },
+  {
+   "name": "t3_adv_r2_213",
+   "hash": "3bc110a542bde1a1",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 0.89,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.53,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_213.json",
+   "k": [
+    21,
+    43,
+    43,
+    21,
+    26
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.4866666666666667
+  },
+  {
+   "name": "t3_adv_r2_339",
+   "hash": "68090f93e005cfca",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "rotom",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "astonish",
+      "dark-pulse",
+      "thunder-shock",
+      "thunderbolt"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_339.json",
+   "k": [
+    30,
+    34,
+    34,
+    30,
+    28
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.48
+  },
+  {
+   "name": "t3_adv_r2_404",
+   "hash": "2053332f2bff3e79",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 0.54,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.83,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_404.json",
+   "k": [
+    27,
+    37,
+    37,
+    27,
+    29
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.4766666666666667
+  },
+  {
+   "name": "t3_adv_r2_413",
+   "hash": "f154c86408fff400",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.66,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.45,
+     "aggression": 1.13,
+     "status_weight": 0.54,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.83,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_413.json",
+   "k": [
+    27,
+    37,
+    37,
+    27,
+    29
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.4766666666666667
+  },
+  {
+   "name": "t3_adv_r2_245",
+   "hash": "8584736bb3954039",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_245.json",
+   "k": [
+    27,
+    39,
+    39,
+    27,
+    26
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.4733333333333334
+  },
+  {
+   "name": "t3_adv_r2_373",
+   "hash": "14f6a1de4431e24c",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.87,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.12,
+     "priority_weight": 1.43,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_373.json",
+   "k": [
+    25,
+    41,
+    41,
+    25,
+    26
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.4733333333333334
+  },
+  {
+   "name": "t3_adv_r2_320",
+   "hash": "ec7ef31923c395e5",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "aerial-ace",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_320.json",
+   "k": [
+    27,
+    40,
+    40,
+    27,
+    25
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.47
+  },
+  {
+   "name": "t3_adv_r2_215",
+   "hash": "08c51143eeb95d6f",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_215.json",
+   "k": [
+    25,
+    41,
+    41,
+    25,
+    28
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.46666666666666656
+  },
+  {
+   "name": "t3_adv_r2_322",
+   "hash": "ae72a897f044ec98",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.32,
+     "aggression": 0.95,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.53,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_322.json",
+   "k": [
+    27,
+    40,
+    40,
+    27,
+    27
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.4633333333333334
+  },
+  {
+   "name": "t3_adv_r2_347",
+   "hash": "a8278b2b2492ad12",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "ominous-wind",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.34,
+     "stall_penalty": 0.63,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "lunatone",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_347.json",
+   "k": [
+    28,
+    36,
+    36,
+    28,
+    33
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.46333333333333326
+  },
+  {
+   "name": "t3_adv_r2_329",
+   "hash": "aefc80e2298cdded",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.14,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.75,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_329.json",
+   "k": [
+    26,
+    41,
+    41,
+    26,
+    28
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.45999999999999996
+  },
+  {
+   "name": "t3_adv_r2_349",
+   "hash": "1a2cb7808f7f709f",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 0.54,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.83,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_349.json",
+   "k": [
+    26,
+    41,
+    41,
+    26,
+    28
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.45999999999999996
+  },
+  {
+   "name": "t3_adv_r2_174",
+   "hash": "64976d9d97f7e5be",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_174.json",
+   "k": [
+    27,
+    41,
+    41,
+    27,
+    28
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.45333333333333337
+  },
+  {
+   "name": "t3_adv_r2_308",
+   "hash": "e7be53ff3ead0d8d",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      4,
+      5
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_308.json",
+   "k": [
+    25,
+    41,
+    41,
+    25,
+    32
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.45333333333333337
+  },
+  {
+   "name": "t3_adv_r2_319",
+   "hash": "d2e4a775edbc126d",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "rock-smash",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_319.json",
+   "k": [
+    26,
+    42,
+    42,
+    26,
+    29
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.44999999999999996
+  },
+  {
+   "name": "t3_adv_r2_313",
+   "hash": "ff103157e2143353",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "feint-attack",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      5,
+      1,
+      0,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_313.json",
+   "k": [
+    27,
+    38,
+    38,
+    27,
+    37
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.44333333333333336
+  },
+  {
+   "name": "t3_adv_r2_384",
+   "hash": "614122cc0748991e",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "gunk-shot",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_384.json",
+   "k": [
+    27,
+    43,
+    43,
+    27,
+    27
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.44333333333333336
+  },
+  {
+   "name": "t3_adv_r2_331",
+   "hash": "cede52c611891f4b",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunder-shock",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 0.95,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_331.json",
+   "k": [
+    29,
+    38,
+    38,
+    29,
+    34
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.44000000000000006
+  },
+  {
+   "name": "t3_adv_r2_334",
+   "hash": "7565d7b4f6731de3",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "ominous-wind",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 0.89,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.53,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_334.json",
+   "k": [
+    27,
+    42,
+    42,
+    27,
+    30
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.44000000000000006
+  },
+  {
+   "name": "t3_adv_r2_344",
+   "hash": "d40cafdfb97b6be8",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "feint-attack",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.54,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.54,
+     "status_weight": 1.32,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.6,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_344.json",
+   "k": [
+    30,
+    38,
+    38,
+    30,
+    32
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.44000000000000006
+  },
+  {
+   "name": "t3_adv_r2_382",
+   "hash": "758cdad599e79723",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "grotle",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "seed-bomb",
+      "tackle",
+      "iron-tail",
+      "razor-leaf"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.29,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.22,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      4,
+      2,
+      1
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_382.json",
+   "k": [
+    26,
+    42,
+    42,
+    26,
+    32
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.44000000000000006
+  },
+  {
+   "name": "t3_adv_r2_288",
+   "hash": "1c71fb54481606ce",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.34,
+     "stall_penalty": 0.63,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "lunatone",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_288.json",
+   "k": [
+    30,
+    36,
+    36,
+    30,
+    37
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.43666666666666676
+  },
+  {
+   "name": "t3_adv_r2_260",
+   "hash": "c3a3030128bcc636",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "altaria",
+     "jolteon",
+     "castform"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "dragon-pulse",
+      "dragon-claw",
+      "dragon-breath",
+      "air-cutter"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "tackle",
+      "swift",
+      "ominous-wind",
+      "powder-snow"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.59,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.57,
+     "endgame_closer_weight": 1.51,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "closer_species": "tangela",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_260.json",
+   "k": [
+    31,
+    36,
+    36,
+    31,
+    36
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.43333333333333335
+  },
+  {
+   "name": "t3_adv_r2_355",
+   "hash": "b8705ca209d1f814",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "strength",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      5,
+      4,
+      0,
+      1,
+      2,
+      3
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_355.json",
+   "k": [
+    28,
+    43,
+    43,
+    28,
+    30
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.42666666666666664
+  },
+  {
+   "name": "t3_adv_r2_377",
+   "hash": "f207abb04f5ff2f4",
+   "genome": {
+    "species": [
+     "spiritomb",
+     "slaking",
+     "tangela",
+     "lunatone",
+     "jolteon",
+     "sneasel"
+    ],
+    "moves": [
+     [
+      "water-pulse",
+      "shadow-ball",
+      "shadow-sneak",
+      "dark-pulse"
+     ],
+     [
+      "earthquake",
+      "headbutt",
+      "thunderbolt",
+      "strength"
+     ],
+     [
+      "seed-bomb",
+      "vine-whip",
+      "shock-wave",
+      "absorb"
+     ],
+     [
+      "confusion",
+      "rock-slide",
+      "rock-throw",
+      "zen-headbutt"
+     ],
+     [
+      "headbutt",
+      "signal-beam",
+      "thunderbolt",
+      "tackle"
+     ],
+     [
+      "headbutt",
+      "ice-shard",
+      "dark-pulse",
+      "ice-beam"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 1.51,
+     "danger_threshold": 0.74,
+     "weak_offense_threshold": 0.32,
+     "aggression": 1.13,
+     "status_weight": 1.39,
+     "priority_weight": 1.65,
+     "endgame_closer_weight": 1.03,
+     "stall_penalty": 0.65,
+     "switch_cooldown": 6,
+     "shuffle_lead": true,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      5,
+      4
+     ],
+     "closer_species": "sneasel",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r2_377.json",
+   "k": [
+    28,
+    43,
+    43,
+    28,
+    30
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.42666666666666664
+  }
+ ],
+ "elapsed_s": 185.50206017494202
+}

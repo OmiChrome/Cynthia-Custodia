@@ -29,6 +29,7 @@ from fastsim.ai_core import (
 )
 from fastsim.config import get_mechanics, MechanicsConfig
 from fastsim.data import load_all, GameData, get_data
+from fastsim import telemetry as _tel
 
 
 class NodeBudgetExceeded(TimeoutError):
@@ -356,14 +357,54 @@ def simulate_turn_outcome(
     return new_state
 
 
+def _tel_label(action: Dict[str, Any], state: Dict[str, Any]) -> List[Any]:
+    """Compact label for telemetry: [move_slot, move_identifier] or ["s", bench_index]."""
+    if action.get("action") == "switch":
+        return ["s", action.get("index")]
+    idx = action.get("index", 0)
+    moves = (state.get("active_pokemon") or {}).get("moves", [])
+    name = moves[idx].get("identifier") if idx < len(moves) else None
+    return [idx, name]
+
+
+def _tel_replace_ties(scored: List[Tuple[float, int, Dict[str, Any]]], observation: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Ties at the top replacement score (telemetry only; scored is sorted by (-score, index))."""
+    if len(scored) < 2 or scored[1][0] != scored[0][0]:
+        return []
+    top = scored[0][0]
+    tied = [[e[1], e[2].get("index")] for e in scored if e[0] == top]
+    bench = {m.get("index"): m.get("species") for m in observation.get("bench", [])}
+    tied_named = [[idx, bench.get(idx)] for _, idx in tied]
+    return [{"kind": "replace", "tied": tied_named, "chosen": tied_named[0]}]
+
+
 class SearchAgent:
     """Budget-guarded iterative deepening minimax search over simultaneous turns."""
 
     def __init__(self, ai_config: AIConfig) -> None:
         self.ai_config = ai_config
         self.node_count = 0
+        # Telemetry (recording only): "a" for the baseline pilot, None for Cynthia's own searches.
+        self.tel_side: Optional[str] = None
+        self._tel_info: Optional[Dict[str, Any]] = None
 
     def select_action(
+        self,
+        observation: Dict[str, Any],
+        data: Optional[GameData] = None,
+        config: Optional[MechanicsConfig] = None,
+    ) -> Dict[str, Any]:
+        """Choose the optimal action within node budget (telemetry wrapper, same return value)."""
+        rec = _tel._CUR if self.tel_side == "a" else None
+        if rec is None:
+            return self._select_action(observation, data, config)
+        self._tel_info = None
+        act = self._select_action(observation, data, config)
+        active = observation.get("active_pokemon") or {}
+        rec.on_pilot_decision(observation.get("turn", 0), active.get("species", ""), act, self._tel_info)
+        return act
+
+    def _select_action(
         self,
         observation: Dict[str, Any],
         data: Optional[GameData] = None,
@@ -389,6 +430,8 @@ class SearchAgent:
                 sc = score_switch_action(sa, observation, self.ai_config, data=data, is_forced=True)
                 scored.append((sc, sa.get("index", 0), sa))
             scored.sort(key=lambda item: (-item[0], item[1]))
+            if self.tel_side == "a" and _tel._CUR is not None:  # telemetry: replacement ties
+                self._tel_info = {"ties": _tel_replace_ties(scored, observation)}
             return scored[0][2]
 
         # Depth 0: heuristic Level 3 decision
@@ -472,10 +515,13 @@ class SearchAgent:
         p = min(1.0, max(0.0, getattr(self.ai_config, "p_predict", 0.0)))
 
         scored_me: List[Tuple[float, int, int, Dict[str, Any]]] = []
+        rec_on = self.tel_side == "a" and _tel._CUR is not None  # telemetry (recording only)
+        tel_cands: List[Dict[str, Any]] = []
 
         for a_me in candidate_me:
             worst_opp_val = float("inf")
             pred_val = None
+            cf_worst = float("inf")
             for a_opp in candidate_opp:
                 self.node_count += 1
                 if self.node_count > self.ai_config.node_budget:
@@ -487,6 +533,10 @@ class SearchAgent:
                     worst_opp_val = val
                 if a_opp == pred_opp_act:
                     pred_val = val
+                if rec_on and a_me.get("action") == "switch":
+                    cf = _tel.counterfactual_value(next_st, self.ai_config, data, config)
+                    if cf < cf_worst:
+                        cf_worst = cf
 
             if pred_val is None:
                 pred_val = worst_opp_val
@@ -501,6 +551,10 @@ class SearchAgent:
             act_type = 0 if a_me.get("action") == "move" else (1 if a_me.get("action") == "switch" else 2)
             act_idx = a_me.get("index", 0)
             scored_me.append((combined_val, act_type, act_idx, a_me))
+            if rec_on:
+                tel_cands.append({"kind": "switch" if act_type == 1 else "move", "idx": act_idx,
+                                  "val": combined_val, "cf": cf_worst if act_type == 1 else None,
+                                  "label": _tel_label(a_me, state)})
 
         if not scored_me:
             return None, -float("inf")
@@ -509,6 +563,13 @@ class SearchAgent:
         scored_me.sort(key=lambda item: (-item[0], item[1], item[2]))
         best_act = scored_me[0][3]
         best_val = scored_me[0][0]
+        if rec_on:  # telemetry: move/switch ties at the top value of this completed root
+            tied = [e for e in scored_me if e[0] == best_val]
+            ties = []
+            if len(tied) > 1:
+                ties.append({"kind": "move", "tied": [_tel_label(e[3], state) for e in tied],
+                             "chosen": _tel_label(best_act, state)})
+            self._tel_info = {"ties": ties, "cands": tel_cands}
 
         return best_act, best_val
 

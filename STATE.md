@@ -1,9 +1,11 @@
 # STATE.md: single source of truth
 
-Last update: 2026-11-30 (session 1, orchestrator)
+Last update: 2026-12-01 (session 2 = Phase 3, orchestrator)
 
-## Session 1 scope
-Phases 0, 1 and 2 only. **No Phase 3 (team search) until the user reviews `reports/SESSION1.md`.**
+## Session 2 scope (Phase 3)
+Find the best team. Plan: `reports/PHASE3_PLAN.md` (objectives L and R, gates, stages 0-8). Sub-agents (Haiku, effort high) are defined in `.claude/agents/`. Session 1 (Phases 0-2) is DONE: `reports/SESSION1.md`.
+
+**Heavy jobs only via `tools/jobqueue.py`** (one at a time). Runner: `setsid nohup python3 tools/jobqueue.py run --forever --poll 5 >> checkpoints/jobqueue/runner.log 2>&1 &` (restart it if `pgrep -af 'jobqueue.py run'` is empty). Status: `tools/jobqueue.py status`.
 
 ## Provenance
 | Item | SHA256 |
@@ -74,5 +76,82 @@ status: DONE (session 1). Report: `reports/pool.md`.
   DataSage T1 66.3 [64.6,67.9] (54.8/71.0/73.0), T2 47.8, T3 mean 40.9, CVaR25 1.2, **J 53.7**.
 - Findings: CVaR25 floors near 0 (ubers, ubers_d1, dpp_ou_bulky = 0% for both) -> consider a separate stretch bucket; Cynthia fixed leads swing the same team 6%..39% (MEOMEOW) / 64%..93% (DataSage); level/switch_threshold/time_budget_ms are inert; policy boss mode = 30% of seeds.
 - Next: adversarial `t3_adv_*` configs once Phase 3 has a best team.
+## Session 2 progress (orchestrator)
+- [x] PHASE3_PLAN.md, tools/jobqueue.py (runner live), .claude/agents/*
+- [x] Stage 0 infra (verified: 18 tests, telemetry parity 20k/0)  - [x] Stage 1 mechanics (replicas 100% held-out; reports/mechanics.md)  - [x] Stage 2 MAP-Elites (20,074 teams, 3.6M battles, 40/40 cells; checkpoints/S2_me1)  - [x] Stage 3 racing (6 gens, stopped on plateau; best L 95.1 gen 2, re-measured 94.98 on block 3; checkpoints/S2_race1)  - [x] Stage 4 surrogate (in race: holdout spearman 0.976, MAE 4.1pp)  - [x] Stage 5 fine-tune (30 teams, block 60; checkpoints/S2_ft1)  - [x] Stage 6b re-race (block 61: best L 95.09, R 83.78, same team d92ee6b7a6961744)  - [x] Stage 6 adversary (3 rounds, 30 winners; adv bucket = 2 strongest per round in pool/tier3/t3_adv_*, rest in pool/tier3/adv_extra; reports/adversary.md)  - [x] Stage 7 analysis (baselines + gen-1 best + finalist; reports/analysis.md)  - [x] Stage 8 verify (holdout 10M+, vendor/sim: best L 0dc6e7 95.07 -> submission/team.json; best R d92ee6 R 83.72 -> submission/team_allrounder.json; reports/FINAL.md)
+
+### S2 infra
+status: DONE 2026-12-01 (Stage 0). Acceptance tests pass (`python -m pytest -q tests/test_infra.py`: 18 passed). Throughput: 583.5 battles/s with telemetry on (4 workers, MEOMEOW), below the 650 target on the current box; details below.
+
+**What is built**
+- `tools/resultsdb.py`: durable store `results/runs/<run>/part-*.parquet` (zstd, 200k rows per shard) plus rebuildable index `results/index.sqlite` (WAL, gitignored). Tables: `battles` (PK team_hash, variant, seed, run_class), `teams`, `team_telem`. Run class is `official` for `official_*` runs, else `search`. CLI: `rebuild | stats`.
+- `fastsim/telemetry.py`: recording-only side-channel. `recording()` context, `summarize(res, rec, th, variant, seed, run)` (one row per battle), `log_jsonl_line`, `sampled_for_log` (2% deterministic). Hooks: 2 lines in `fastsim/battle.py` (battle start, step switches) and a `select_action` wrapper plus candidate capture in `fastsim/ai_search.py`. `baseline_policy` sets `agent.tel_side='a'`, so only our pilot records ties and phantom flags. Inactive by default.
+- `tools/simapi.py`: `Evaluator(workers=4, run="S2_x", telemetry=True, db=None)`, a context manager with a persistent pool. `evaluate(tasks, full_log_teams=())` takes (team, variant, seed) and returns rows in task order. `winrates(team, variants, seeds) -> {variant: (k, n)}`. Cached rows are never rerun. Variants are official names or `file:<path>`.
+- `tools/simcount.py`: per-process shards in `checkpoints/simcount/`. `add(kind, n)`, `total`. Kinds: search, official, parity, onevone, analysis, probe, adversary. Evaluator, eval.py, onevone.py, pool_eval.py and parity.py count the battles they actually run.
+- `tools/update_readme.py`: regenerates README.md and `notebooks/plots/progress.png`. Idempotent (no timestamps). Never fails. `tools/checkpoint.sh` calls it before staging.
+- Seeds: `reports/findings.json` (10 findings from SESSION1 section 2), `reports/breakpoints.json` (MEOMEOW and DataSage baselines), `checkpoints/progress.jsonl`.
+- Telemetry storage: summary rows go to `telemetry/summary/<run>/` (gitignored, about 83 bytes per battle on disk, so 40M battles is about 3.3 GB). Per-run aggregates go to `telemetry/agg/<run>.parquet` (git-tracked). Full logs for the 2% sample go to `telemetry/logs/<run>/*.jsonl.zst` (git-tracked).
+
+**Acceptance results (output pasted in the infra report)**
+1. Index vs JSONL rescan, per run class: 91 (team, variant, class) pairs, **0 differences**. Global union differs by 20 battles: `A_eval_smoke` and `D_baselines` hold the same 20 battles (identical results) under different classes. The index keeps them once per class, as intended.
+2. Telemetry parity: `python tools/parity.py run --seeds 0:500 --workers 4 --telemetry` (job 1201050703-41c22d): **20,000 battles, 0 mismatches**, recorded to `checkpoints/parity/check_telem.jsonl` (`parity.py summary --tag telem`). RNG `getstate()` is identical with telemetry on and off. Results (full debug log included) are equal on and off for 2 teams x 4 variants x 3 seeds (in tests).
+3. Evaluator resume: re-evaluating the same tasks runs 0 battles (test). **Throughput, all through the job queue, 4 workers, same box (the box is slower than in session 1: raw fastsim now runs 631/s, session 1 measured 751/s on an idle box):**
+   - Evaluator, telemetry on, MEOMEOW, public/aggressive/patient, seeds 0:3000 (job 1201051851-6c2925): **583.5 battles/s** (146 per core).
+   - Evaluator, telemetry on, MEOMEOW + DataSage (job 1201051225-cf9320): 609 battles/s. Evaluator, telemetry off, MEOMEOW + DataSage (job 1201050835-94b6c3): 544 battles/s, measured while another agent held a core.
+   - Raw fastsim through `tools/eval.py`, MEOMEOW, same variants (job 1201051522-dda305): 630.8 battles/s. Evaluator overhead vs raw is about 7.5% (parent-side index and telemetry writes, plus one core shared with the parent).
+   - In-process telemetry overhead (single core): 198 vs 193 battles/s (2.5%).
+   - **The 650/s target is not met on this box as it is now** (583.5 with telemetry on). It is above the raw fastsim rate measured today, so the box, not the Evaluator, is the limit. Possible next steps: move summary aggregation into the workers, or accept about 580/s (about 2.1M battles/h).
+4. Counter: `total` matches the Evaluator's ran count exactly (test). Session 1 reconstructed (lower bound): **4,335,980** (official 27,000; parity 192,440; onevone 4,108,720; analysis 6,800; probe 1,020) in `checkpoints/simcount/S1_reconstructed.json`.
+5. `tools/verify_vendor.sh` OK. `pytest -q tests/test_fastsim.py`: 29 passed. `checkpoint.sh` syntax OK and the README hook is in place. README regenerates identically.
+
+**Commands**
+- `python tools/resultsdb.py rebuild` (or `stats`)
+- `python tools/simcount.py total`
+- `python tools/simapi.py bench --seeds 0:3000 --workers 4 --dir <scratch>`: throughput probe, queue it.
+- `python tools/parity.py run --seeds 0:500 --workers 4 --telemetry`: queue it. Then `python tools/parity.py summary --tag telem`.
+- `python tools/update_readme.py`
+
+**Open issues (for the orchestrator)**
+- Move-order rows: `B_moveorder_ds` (2,700 rows) and `B_ohko_swinub_ds` (900 v1 rows) have v1 hashes (no `hv`). The index collapses reordered teams into one key (900 unique keys of 2,700 rows). The same happens in `objective.py`. Do not use these rows for move-order questions. Use `paired.py`'s order_key.
+- `checkpoint.sh` still adds `Co-Authored-By: Claude Opus 5.5`. My instructions say Haiku 5.5. I did not change it (outside my edit list). Decide the attribution line.
+- Git: `.git/rebase-merge/` exists and is empty, so `git status` reports "rebasing". `checkpoint.sh` may need `rm -r .git/rebase-merge` (orchestrator call; I did not touch git).
+- `results/*.jsonl` from S2 agents are now kept under their own run name (S2_*), so rebuild does not label them S1.
+- Counter: `mech_*` jobs write JSONL but do not call simcount, so they are not counted.
+- The `S2_bench_*` and `S2_test_*` runs are not in the repo store (they went to scratch dirs). Their battles are counted in the `search` kind, which means the counter includes benchmark battles as well as real search work. Use `tools/simcount.py total` for the exact figure, and subtract the benchmark battles when reporting search effort.
+
+### S2 mechanics
+status: DONE (stage 1). Report: `reports/mechanics.md`. Tests: `tests/test_mechanics.py` (3 pass).
+- Task 1 pilot replica (`tools/pilot_model.py`): 100.0% vs vendor baseline: smoke 16,722/16,722, held-out `obs_B` 20,000/20,000.
+- Task 2 Cynthia switch replica (`tools/cynthia_model.py`): 100.0% (switch, target, cooldown): 15,351/15,351 smoke, 87,443/87,443 held-out.
+- Task 3 phantom-KO (`results/S2_mech_phantom.jsonl`, 10,800 battles, 5,879 voluntary switches): free KO 56%, KO 43%. Switch-in offense >=1.0 gives 96% KO; <0.5 gives 79% free KO. Garchomp bench 95% KO.
+- Task 4 move order: the candidates' stored pilot order (`given`) is best or tied. No analytic rule (mean/cap/prio/acc/ko/pp) beats it globally. The one large gain: DS Slaking Ice Punch first (+16 pp patient, z=+12). Treat order as a permutation mutation.
+- Task 5 leads: order-only test (`results/S2_mech_lead.jsonl`). Patient is most lead-sensitive (DS Weavile lead 97.7 vs Slaking 71.9). Replacement-design results are confounded and not used. Ice hypothesis REJECTED: no-Ice MEO aggressive 99.9% vs 100.0%.
+- Task 6 +2 priority: Makuhita Feint slot 4 vs no-+2 control: aggressive +1.4 pp (z=+3.74), mean +0.5 pp. Small.
+- Obs dumps `checkpoints/mech/*.pkl` are local only (gitignored).
+- Corrections to earlier notes: none to CLAUDE.md. The pilot's search budget never binds, and it uses the candidate order's tie-break.
+
+### S2 analyst
+status: DONE for the baselines (Stage 7, first pass; job 1201070156-dc5e02 done). Losses, crit+miss luck and slot swaps for MEOMEOW and DataSage are final. Key result: the three-factor luck ceiling depends on the fixed roll constant (MEOMEOW public 34/9/9/0% for roll 85/92/93/100), so it is not reported as a bound; crit+miss ceiling is 41.0% (MEOMEOW public), 57.2% (DataSage public). Slot tests: fixed slots.py (no same-species filler, same-role fallback recorded) and reran both teams. Report text: final message of the analyst run (the harness refused reports/analysis.md). Open: roll-averaged luck replacement if the search needs it.
+- Counterfactual (analysis-only): patch = `fastsim.battle.BattleRNG` swapped for `CFRNG` inside a `with` block; always consumes the draw, overrides only the crit, accuracy and damage-roll draw sites (found by text, asserted 2+2+2). Patch off = identical to fastsim and to vendor/sim (100 battles spot-check vs vendor: 0 mismatches; tests). Fixed roll 92. Limit: one stream, so a flip after an intervention is one realization of the same distribution.
+- `telem.ensure` makes summary rows for cached battles too (the Evaluator writes summaries only for new battles); recomputed wins are checked against the store.
+- Outputs: `checkpoints/analysis/<name>/{losses.md,losses.json,cf.jsonl,luck.md,luck.json,slots.md,slots.json}`, plots in `notebooks/plots/analysis_<name>_*.png`.
+- Run names: `S2_analysis_<name>` (battles and summaries), `S2_analysis_<name>_slot<i>` (swaps).
+
+### S2 adversary
+status: DONE for 3 rounds (Stage 6). 30 winners in `pool/tier3/t3_adv_r{1,2,3}_*.json` (adv bucket). Report `reports/adversary.md`. Tests `tests/test_adversary.py`: 4 pass, 1 FAIL by design (fresh-seed criterion: 12 of 30 winners are not strictly below their reported rate; see report section 3).
+- Fresh-seed (block 71) pass count: r1 9/10, r2 8/10, r3 1/10. Round 3 winners are within noise of the reported rate (winner's curse); treat the adv bucket as threat families, not a ranking.
+- Families: r1 Absol/Gardevoir/Froslass/Gengar core; r2 Spiritomb/Slaking/Sneasel core; r3 Espeon/Floatzel/Exeggcute/Charizard core.
+- Giratina (policy) of our top 5: 25-36% wins/300 (r1 snapshot 25-27%, r3 snapshot 28-36%).
+- Round k is resumable: `python3 tools/adversary.py round --round k --gens 15 --pop 60 --minutes 15 --workers 4` (exit 0 = done, 3 = time budget spent, re-queue). Each job is queued as `adv-r<k>` through `tools/jobqueue.py`.
+- Opponent genome: 6 legal species (validator rules + Gen 1-4, any cost), 4 supported non-status moves each, AI params from the official variant files' ranges. Fitness = 1 - our top-5 mean win rate on block 70 (7,000,000+). Our top 5 are snapshot at round start (`checkpoints/S2_adv/round<k>/our_top5.json`).
+- Outputs: `checkpoints/S2_adv/round<k>/` (gen_XXXX.json, archive.json, final.json, validation.json), candidate configs `checkpoints/S2_adv/cand/`, winners `pool/tier3/t3_adv_r<k>_<id>.json`.
+- Report: `reports/adversary.md` (pending numbers). Giratina of our top 5: `python3 tools/adversary.py giratina`.
+
+### S2 verifier
+status: DONE (Stage 8), 2026-12-01. Report `reports/FINAL.md`. Submitted `submission/team.json` = d92ee6b7a6961744 (L 94.91% [94.68, 95.15], public 85.61, aggressive 99.99, patient 99.14, R 83.72, 112,000 holdout battles, validator LEGAL 39/40). **Open decision for the orchestrator:** a paired test on shared seeds puts 0dc6e7 (L 95.07%) about 1.6 paired SE above d92ee6 (patient +0.61 pp, z=+6.5, public tied). The pre-specified rule (unpaired SE) picks d92ee6, which is also the best R, so no team_allrounder.json. `submission/`'s alternative is 0dc6e70ef1bf0935 (LEGAL 40/40). Tool: `tools/verify_final.py` (original `vendor/sim` only, never fastsim, never `policy=`; configs via `tools/custom_variant.run_battle_cfg`). Holdout seeds 10,000,000+. Input: `checkpoints/S2_final/verifier_candidates.json` (5 teams).
+- Engine check: PyPy 3.11.13 (scratchpad copy of downloads.python.org pypy3.11-v7.3.20) vs CPython 3.13. 550 battles (5 teams x 11 configs x seeds 20,000,000-20,000,009, debug on): **0 mismatches** on winner, turns, end_reason and full-log hash. PyPy is 1.7x faster (23.9 vs 13.8 battles/s/core). Files: `results/official_S2_verify_enginecheck_*.jsonl`; compare: `python3 tools/verify_final.py compare A B`.
+- Holdout runs: 25 jobs (5 teams x t1/t2/t3core/stretch/adv) queued under PyPy, 4 workers. Rows: `results/official_S2_verify_<team>_<bucket>.jsonl`. Resume: re-queue the same command (skips finished seeds).
+- Then: `stats --update-final`, `validate`, `submit`. Report: `reports/FINAL.md`.
+
 ## Next
-Session 1 (Phases 0–2) is DONE: see `reports/SESSION1.md`. Full parity PASS (84,500 battles, 0 mismatches). **STOPPED for user review before Phase 3.**
+Session 2 (Phase 3) is DONE: `reports/SESSION2.md`. Submissions in `submission/` (verified on holdout). Waiting for the user's choice of file and their next instructions.

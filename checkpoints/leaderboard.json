@@ -1,0 +1,198 @@
+[
+ {
+  "name": "submission/team.json (best L)",
+  "hash": "0dc6e70ef1bf0935",
+  "team": [
+   {
+    "species": "slaking",
+    "moves": [
+     "ice-punch",
+     "earthquake",
+     "fire-punch",
+     "strength"
+    ]
+   },
+   {
+    "species": "hoothoot",
+    "moves": [
+     "aerial-ace",
+     "night-shade",
+     "air-cutter",
+     "heat-wave"
+    ]
+   },
+   {
+    "species": "garchomp",
+    "moves": [
+     "surf",
+     "earthquake",
+     "dragon-claw",
+     "fire-blast"
+    ]
+   },
+   {
+    "species": "hoppip",
+    "moves": [
+     "bullet-seed",
+     "confusion",
+     "aerial-ace",
+     "seed-bomb"
+    ]
+   },
+   {
+    "species": "gliscor",
+    "moves": [
+     "earthquake",
+     "fire-fang",
+     "ice-fang",
+     "guillotine"
+    ]
+   },
+   {
+    "species": "togepi",
+    "moves": [
+     "water-pulse",
+     "signal-beam",
+     "double-edge",
+     "fire-blast"
+    ]
+   }
+  ],
+  "L": 0.9507,
+  "R": 0.8318,
+  "T2": 0.7432,
+  "T3core": 0.5043,
+  "stretch": 0.1908,
+  "adv": 0.008,
+  "per_variant": {
+   "public": {
+    "win_rate": 0.8546,
+    "ci_lo": 0.8475547418603855,
+    "ci_hi": 0.8613729164903825,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "aggressive": {
+    "win_rate": 0.9999,
+    "ci_lo": 0.9994337165442557,
+    "ci_hi": 0.999982347780473,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "patient": {
+    "win_rate": 0.9975,
+    "ci_lo": 0.9963118932274996,
+    "ci_hi": 0.9983060143571229,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "policy": {
+    "win_rate": 0.342,
+    "ci_lo": 0.32153003218599674,
+    "ci_hi": 0.36307577697576543,
+    "n": 2000,
+    "seeds": "10000000-10001999 (HOLDOUT)"
+   }
+  },
+  "engine": "vendor/sim (PyPy, verified identical)",
+  "status": "VERIFIED on holdout (Stage 8, reports/FINAL.md)"
+ },
+ {
+  "name": "submission/team_allrounder.json (best R)",
+  "hash": "d92ee6b7a6961744",
+  "team": [
+   {
+    "species": "slaking",
+    "moves": [
+     "ice-punch",
+     "earthquake",
+     "fire-punch",
+     "strength"
+    ]
+   },
+   {
+    "species": "marill",
+    "moves": [
+     "brick-break",
+     "double-edge",
+     "ice-beam",
+     "surf"
+    ]
+   },
+   {
+    "species": "garchomp",
+    "moves": [
+     "surf",
+     "earthquake",
+     "dragon-claw",
+     "fire-blast"
+    ]
+   },
+   {
+    "species": "hoppip",
+    "moves": [
+     "bullet-seed",
+     "confusion",
+     "aerial-ace",
+     "seed-bomb"
+    ]
+   },
+   {
+    "species": "gliscor",
+    "moves": [
+     "earthquake",
+     "fire-fang",
+     "ice-fang",
+     "aqua-tail"
+    ]
+   },
+   {
+    "species": "togepi",
+    "moves": [
+     "water-pulse",
+     "signal-beam",
+     "double-edge",
+     "fire-blast"
+    ]
+   }
+  ],
+  "L": 0.9491,
+  "R": 0.8372,
+  "T2": 0.757,
+  "T3core": 0.5231,
+  "stretch": 0.1782,
+  "adv": 0.0152,
+  "per_variant": {
+   "public": {
+    "win_rate": 0.8561,
+    "ci_lo": 0.8490838441537053,
+    "ci_hi": 0.8628426621596293,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "aggressive": {
+    "win_rate": 0.9999,
+    "ci_lo": 0.9994337165442557,
+    "ci_hi": 0.999982347780473,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "patient": {
+    "win_rate": 0.9914,
+    "ci_lo": 0.9893920340981358,
+    "ci_hi": 0.993030558438715,
+    "n": 10000,
+    "seeds": "10000000-10009999 (HOLDOUT, original vendor/sim)"
+   },
+   "policy": {
+    "win_rate": 0.324,
+    "ci_lo": 0.30384330103937957,
+    "ci_hi": 0.344831524356001,
+    "n": 2000,
+    "seeds": "10000000-10001999 (HOLDOUT)"
+   }
+  },
+  "engine": "vendor/sim (PyPy, verified identical)",
+  "status": "VERIFIED on holdout (Stage 8, reports/FINAL.md)"
+ }
+]

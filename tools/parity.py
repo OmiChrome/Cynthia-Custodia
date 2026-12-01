@@ -246,8 +246,8 @@ def _winit() -> None:
     _W["cfg"] = {k: json.loads((FIX / f"{k}.json").read_text()) for k in CUSTOM if (FIX / f"{k}.json").is_file()}
 
 
-def _job(args: Tuple[str, str, List[int], Dict[str, Dict[str, Any]], bool]) -> List[Tuple[str, Dict, Dict, float, float, Any]]:
-    team_id, variant, seeds, have_ref, vendor_too = args
+def _job(args: Tuple[str, str, List[int], Dict[str, Dict[str, Any]], bool, bool]) -> List[Tuple[str, Dict, Dict, float, float, Any]]:
+    team_id, variant, seeds, have_ref, vendor_too, telem = args
     team = _W["teams"][team_id]
     out = []
     for s in seeds:
@@ -269,9 +269,16 @@ def _job(args: Tuple[str, str, List[int], Dict[str, Dict[str, Any]], bool]) -> L
         if variant in CUSTOM:
             how = CUSTOM[variant]
             spec = _W["cfg"][variant] if how == "dict" else str(FIX / f"{variant}.json")
-            r2 = _W["f"](team, seed=s, variant=spec, debug=True)
         else:
-            r2 = _W["f"](team, seed=s, variant=variant, debug=True)
+            spec = variant
+        if telem:
+            # Telemetry on (fastsim/telemetry.py): the battle must be identical to the vendor reference.
+            from fastsim import telemetry as T
+            with T.recording() as rec:
+                r2 = _W["f"](team, seed=s, variant=spec, debug=True)
+            T.summarize(r2, rec, team_id, variant, s, "parity_telem")  # must not raise
+        else:
+            r2 = _W["f"](team, seed=s, variant=spec, debug=True)
         tf = time.perf_counter() - t0
         out.append((k, ref, digest(r2), tv, tf, vdig))
     return out
@@ -290,10 +297,12 @@ def load_jsonl(p: Path) -> Dict[str, Dict[str, Any]]:
 
 
 def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: int,
-        tag: str = "", vendor_too: bool = False) -> int:
+        tag: str = "", vendor_too: bool = False, telemetry: bool = False) -> int:
     """tag: write checks to check_<tag>.jsonl (e.g. "pypy"). vendor_too: also re-run the vendor
     engine in this interpreter and compare it with the stored (CPython) reference."""
     PDIR.mkdir(parents=True, exist_ok=True)
+    if telemetry and not tag:
+        tag = "telem"  # separate check file: the telemetry-on gate never mixes with the plain gate
     check_path = PDIR / f"check_{tag}.jsonl" if tag else CHECK
     ref = load_jsonl(REF)
     done = {k for k, o in load_jsonl(check_path).items() if o.get("ok")}
@@ -305,7 +314,7 @@ def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: i
             for i in range(0, len(todo), chunk):
                 part = todo[i:i + chunk]
                 jobs.append((t, v, part, {f"{t}|{v}|{s}": ref[f"{t}|{v}|{s}"] for s in part if f"{t}|{v}|{s}" in ref},
-                             vendor_too))
+                             vendor_too, telemetry))
     total = sum(len(j[2]) for j in jobs)
     print(f"[parity] {total} battles to check ({len(jobs)} jobs, {workers} workers)", flush=True)
     n = bad = 0
@@ -346,6 +355,13 @@ def run(seeds: List[int], workers: int, custom: bool, teams: List[str], chunk: i
                 print(f"[parity] {n}/{total} checked, {bad} mismatches, {el:.0f}s", flush=True)
     sp = f", vendor {tv / nv * 1000:.1f} ms vs fast {tf / max(n, 1) * 1000:.1f} ms (debug=True)" if nv else ""
     print(f"[parity] DONE: {n} checked, {bad} mismatches{sp}", flush=True)
+    try:  # simulation counter: every fast battle and every vendor battle run here
+        sys.path.insert(0, str(REPO))
+        from tools import simcount
+        simcount.add("parity", n + nv)
+        simcount.flush()
+    except Exception as exc:
+        print(f"[parity] simcount not updated: {exc}", flush=True)
     return bad
 
 
@@ -392,13 +408,16 @@ def main() -> None:
     r.add_argument("--chunk", type=int, default=25)
     r.add_argument("--tag", default="", help="checks go to check_<tag>.jsonl (e.g. pypy)")
     r.add_argument("--vendor-too", action="store_true", help="re-run vendor here and compare with stored ref")
+    r.add_argument("--telemetry", action="store_true",
+                   help="fastsim runs with telemetry recording on (checks -> check_telem.jsonl unless --tag)")
     sm = sub.add_parser("summary")
     sm.add_argument("--tag", default="")
     a = ap.parse_args()
     if a.cmd == "fixtures":
         make_fixtures()
     elif a.cmd == "run":
-        bad = run(parse_seeds(a.seeds), a.workers, a.custom, a.teams.split(","), a.chunk, a.tag, a.vendor_too)
+        bad = run(parse_seeds(a.seeds), a.workers, a.custom, a.teams.split(","), a.chunk, a.tag, a.vendor_too,
+                  a.telemetry)
         sys.exit(1 if bad else 0)
     else:
         summary(a.tag)

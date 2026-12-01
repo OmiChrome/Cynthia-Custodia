@@ -1,0 +1,119 @@
+{
+ "fixed_roll": null,
+ "name": "best_gen1",
+ "per_variant": {
+  "aggressive": {
+   "N": 1000,
+   "ceiling": 1.0,
+   "ceiling_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "ceiling_k": 1000,
+   "cm_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "cm_win_rate": 1.0,
+   "cm_wins": 1000,
+   "losses": 2,
+   "losses_gained": 2,
+   "luck_losses": 2,
+   "luck_share_of_losses": 1.0,
+   "real_ci": [
+    0.9927371921365079,
+    0.9994513564118793
+   ],
+   "real_win_rate": 0.998,
+   "real_wins": 998,
+   "structural_losses": 0,
+   "wins_lost": 0
+  },
+  "patient": {
+   "N": 1000,
+   "ceiling": 1.0,
+   "ceiling_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "ceiling_k": 1000,
+   "cm_ci": [
+    0.996173241514445,
+    1.0
+   ],
+   "cm_win_rate": 1.0,
+   "cm_wins": 1000,
+   "losses": 12,
+   "losses_gained": 12,
+   "luck_losses": 12,
+   "luck_share_of_losses": 1.0,
+   "real_ci": [
+    0.9791427315245017,
+    0.9931223521935965
+   ],
+   "real_win_rate": 0.988,
+   "real_wins": 988,
+   "structural_losses": 0,
+   "wins_lost": 0
+  },
+  "public": {
+   "N": 1000,
+   "ceiling": 0.894,
+   "ceiling_ci": [
+    0.8733895811764342,
+    0.9115949331369485
+   ],
+   "ceiling_k": 894,
+   "cm_ci": [
+    0.8307599284226275,
+    0.8745307265695994
+   ],
+   "cm_win_rate": 0.854,
+   "cm_wins": 854,
+   "losses": 225,
+   "losses_gained": 119,
+   "luck_losses": 119,
+   "luck_share_of_losses": 0.5288888888888889,
+   "real_ci": [
+    0.7480942379750103,
+    0.7998010448579344
+   ],
+   "real_win_rate": 0.775,
+   "real_wins": 775,
+   "structural_losses": 106,
+   "wins_lost": 40
+  }
+ },
+ "pooled": {
+  "N": 3000,
+  "ceiling": 0.9646666666666667,
+  "ceiling_ci": [
+   0.9574435116421962,
+   0.9707013449424009
+  ],
+  "ceiling_k": 2894,
+  "cm_ci": [
+   0.9430398280228133,
+   0.9584724645277926
+  ],
+  "cm_win_rate": 0.9513333333333334,
+  "cm_wins": 2854,
+  "losses": 239,
+  "losses_gained": 133,
+  "luck_losses": 133,
+  "luck_share_of_losses": 0.5564853556485355,
+  "real_ci": [
+   0.9100976465029217,
+   0.9294939346686543
+  ],
+  "real_win_rate": 0.9203333333333333,
+  "real_wins": 2761,
+  "structural_losses": 106,
+  "wins_lost": 40
+ },
+ "removed": [
+  "crit",
+  "miss"
+ ],
+ "roll": "random"
+}

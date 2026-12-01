@@ -97,6 +97,7 @@ def choose_move(observation: Dict[str, Any]) -> Dict[str, Any]:
 
         if BASELINE_CONFIG.search_depth > 0:
             agent = SearchAgent(BASELINE_CONFIG)
+            agent.tel_side = "a"  # telemetry: this is our pilot (recording only)
             return agent.select_action(observation, data=data)
 
         # Fallback to direct greedy expected damage scoring
