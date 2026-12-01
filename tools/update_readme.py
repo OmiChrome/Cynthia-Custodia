@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Regenerate README.md and notebooks/plots/progress.png from the state files. Idempotent.
 
-Inputs (all optional except the seeded ones):
-  checkpoints/simcount/S1_reconstructed.json + checkpoints/simcount/*.jsonl   battle counts
-  checkpoints/leaderboard.json   list of {name, team, L, per_variant, R, T2, T3core, stretch}
+Inputs (all optional; a missing input renders as "pending" or "none yet"):
+  checkpoints/simcount/*.jsonl + S1_reconstructed.json   battle counts (local S2/S3 and Actions, kept apart)
+  checkpoints/actions/minutes.jsonl                      Actions minutes (tools/actions_minutes.py)
+  checkpoints/leaderboard.json   list of {name, hash, team, L, R, T2, T3core, stretch, adv, per_variant, status}
+  checkpoints/lead_dashboard.json  per-lead public dashboard (tools/lead_dashboard.py)
   reports/findings.json          list of {title, evidence}           (KEY FINDINGS & EXPLOITS)
   reports/breakpoints.json       list of {date, title, before, after, evidence}  (MAJOR BREAKING POINTS)
   checkpoints/progress.jsonl     rows {ts, battles, best_L}          (progress chart)
@@ -14,7 +16,6 @@ printed and the script exits 0. No timestamps are written, so re-running gives i
 from __future__ import annotations
 
 import json
-import sqlite3
 import sys
 import traceback
 from pathlib import Path
@@ -24,14 +25,15 @@ README = REPO / "README.md"
 PLOT = REPO / "notebooks" / "plots" / "progress.png"
 PROGRESS = REPO / "checkpoints" / "progress.jsonl"
 LEADERBOARD = REPO / "checkpoints" / "leaderboard.json"
+LEAD_DASHBOARD = REPO / "checkpoints" / "lead_dashboard.json"
 FINDINGS = REPO / "reports" / "findings.json"
 BREAKPOINTS = REPO / "reports" / "breakpoints.json"
-INDEX = REPO / "results" / "index.sqlite"
-SIMCOUNT_DIR = REPO / "checkpoints" / "simcount"
 PLOT_BLUE = "#257de0"   # reference palette, categorical slot 1 (light surface)
 TEXT = "#191919"
 TEXT2 = "#666666"
 GRID = "#e6e6e6"
+REPO_SLUG = "OmiChrome/Cynthia-Custodia"
+BRANCH = "claude/lucid-pascal-1zhtkj"
 
 sys.path.insert(0, str(REPO / "tools"))
 
@@ -43,16 +45,25 @@ def _load(path: Path, default):
         return default
 
 
-def _battles() -> tuple[int, int, int]:
-    """(total, s1_lower_bound, s2_counted)."""
+def _counts() -> dict:
+    """Battle counts: S1 reconstructed (lower bound), S2/S3 local, Actions. Each kept separate."""
     try:
         import simcount  # noqa: WPS433
         t = simcount.totals()
-        s2 = sum(v["shards"] for v in t.values())
         s1 = sum(v["s1_reconstructed"] for v in t.values())
-        return s1 + s2, s1, s2
+        actions = t.get("actions", {}).get("shards", 0)
+        local = sum(v["shards"] for k, v in t.items() if k != "actions")
+        return {"total": s1 + local + actions, "s1": s1, "local": local, "actions": actions, "ok": True}
     except Exception:
-        return 0, 0, 0
+        return {"total": 0, "s1": 0, "local": 0, "actions": 0, "ok": False}
+
+
+def _minutes() -> dict:
+    try:
+        import actions_minutes  # noqa: WPS433
+        return actions_minutes.total_minutes()
+    except Exception:
+        return {"runs": 0, "minutes": 0.0}
 
 
 def _fmt_pct(x) -> str:
@@ -62,25 +73,68 @@ def _fmt_pct(x) -> str:
         return "-"
 
 
-def _leaderboard_md(lb) -> str:
+def _fmt_pp(x) -> str:
+    try:
+        return f"{100 * float(x):.2f}"
+    except (TypeError, ValueError):
+        return "-"
+
+
+def _ci(v: dict) -> str:
+    try:
+        return f"{100 * v['win_rate']:.2f} [{100 * v['ci_lo']:.2f}, {100 * v['ci_hi']:.2f}]"
+    except (KeyError, TypeError):
+        return "-"
+
+
+def _best_team_md(lb) -> str:
     if not lb:
-        return "_No team has passed the Stage 6/7 gates yet. The leaderboard is written by the search orchestrator to `checkpoints/leaderboard.json`._\n"
-    out = ["| name | L (Tier-1 mean) | R (all-rounder) | T2 | T3 core | stretch |", "|---|---|---|---|---|---|"]
-    for e in lb:
-        out.append(f"| {e.get('name', '?')} | {_fmt_pct(e.get('L'))} | {_fmt_pct(e.get('R'))} | "
-                   f"{_fmt_pct(e.get('T2'))} | {_fmt_pct(e.get('T3core'))} | {_fmt_pct(e.get('stretch'))} |")
+        return "_No team has passed the holdout gates yet._\n"
+    names = [e.get("name", "?") for e in lb]
+    out = ["| | " + " | ".join(f"`{e.get('hash', '?')}`" for e in lb) + " |",
+           "|---|" + "---|" * len(lb),
+           "| **Role** | " + " | ".join(n.replace("submission/", "") for n in names) + " |",
+           "| **L** (mean of public, aggressive, patient) | " + " | ".join(f"**{_fmt_pp(e.get('L'))}%**" for e in lb) + " |",
+           "| **R** (all-rounder) | " + " | ".join(_fmt_pp(e.get("R")) + "%" for e in lb) + " |",
+           "| T2 (offensive, defensive, speed, status, policy) | " + " | ".join(_fmt_pp(e.get("T2")) + "%" for e in lb) + " |",
+           "| T3 core (27 synthetic Cynthias) | " + " | ".join(_fmt_pp(e.get("T3core")) + "%" for e in lb) + " |",
+           "| stretch (ubers, dpp_ou_bulky) | " + " | ".join(_fmt_pp(e.get("stretch")) + "%" for e in lb) + " |"]
+    pv_keys = ["public", "aggressive", "patient", "policy"]
+    for k in pv_keys:
+        out.append(f"| {k} (95% CI, N) | " + " | ".join(
+            (_ci(e.get("per_variant", {}).get(k, {})) + f" (N {e.get('per_variant', {}).get(k, {}).get('n', '-')})")
+            for e in lb) + " |")
     out.append("")
     for e in lb:
-        pv = e.get("per_variant", {})
-        out.append(f"**{e.get('name', '?')}**: `{json.dumps(e.get('team', []), separators=(',', ':'))}`")
-        out.append("")
-        if pv:
-            out.append("| variant | win rate | 95% CI | N | seeds |")
-            out.append("|---|---|---|---|---|")
-            for v, s in pv.items():
-                ci = f"[{_fmt_pct(s.get('ci_lo'))}, {_fmt_pct(s.get('ci_hi'))}]"
-                out.append(f"| {v} | {_fmt_pct(s.get('win_rate'))} | {ci} | {s.get('n', '-')} | {s.get('seeds', '-')} |")
-            out.append("")
+        out.append(f"- **{e.get('name', '?')}** ({e.get('status', '')}): "
+                   f"`{json.dumps(e.get('team', []), separators=(',', ':'))}`")
+    out.append("")
+    out.append("Holdout = seeds 10,000,000+ on the ORIGINAL `vendor/sim` (never used in the search). "
+               "Tier 1 is 10,000 battles per variant; T2 and T3 are 2,000 per config.")
+    return "\n".join(out) + "\n"
+
+
+def _dashboard_md(dash) -> str:
+    if not dash or not dash.get("teams"):
+        return ("_Pending: the forced-lead runs (`tools/lead_dashboard.py`, 10,000 battles per forced lead) "
+                "have not been written yet._\n")
+    leads = dash.get("leads", [])
+    head = ["team", "public"] + [f"vs {m}" for m in leads] + ["avg of 6 leads", "avg - public"]
+    out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+    for t in dash["teams"]:
+        rates = t.get("rates", {})
+        cells = [f"`{t.get('name', t.get('hash', '?'))}`", _fmt_pp(rates.get("public", {}).get("p")) + "%"]
+        cells += [_fmt_pp(rates.get(f"public_lead:{m}", {}).get("p")) + "%" for m in leads]
+        uv = t.get("uniform_vs_public", {})
+        cells += [_fmt_pp(t.get("uniform_avg")) + "%",
+                  f"{100 * uv.get('diff', 0):+.2f} pp (SE {100 * uv.get('se', 0):.2f})" if uv else "-"]
+        out.append("| " + " | ".join(cells) + " |")
+    n = dash.get("n", "?")
+    seeds = dash.get("seeds", ["?", "?"])
+    out.append("")
+    out.append(f"Each cell is a win rate over N = {n:,} seeds {seeds[0]}-{seeds[-1]} (common random numbers, fastsim). "
+               "Columns vs X = Cynthia's team is forced to lead with X (the rest keep their shuffled order). "
+               "The uniform average of the six forced leads should match plain public within the SE.")
     return "\n".join(out) + "\n"
 
 
@@ -99,18 +153,53 @@ def _breakpoints_md(items) -> str:
     return "\n".join(out) + "\n"
 
 
-def _index_md() -> str:
-    if not INDEX.is_file():
-        return "_The results index has not been built yet (`python tools/resultsdb.py rebuild`)._\n"
-    try:
-        con = sqlite3.connect(f"file:{INDEX}?mode=ro", uri=True, timeout=30)
-        rows = con.execute("SELECT run_class, run, COUNT(*) FROM battles GROUP BY run_class, run ORDER BY run_class, run").fetchall()
-        con.close()
-    except sqlite3.Error:
-        return "_Results index unreadable._\n"
-    out = ["| run class | run | battles |", "|---|---|---|"]
-    out += [f"| {rc} | {run} | {n:,} |" for rc, run, n in rows]
-    return "\n".join(out) + "\n"
+def _reproduce_md() -> str:
+    return "\n".join([
+        "Requires Python 3.13 (stdlib only for the engines; `pip install -r requirements-ci.txt` for the tests).",
+        "",
+        "```bash",
+        "# 1. Validate the submitted teams with the organizers' validator (vendor/sim, read-only)",
+        "python3 tools/shard_run.py validate",
+        "",
+        "# 2. Check that vendor/sim is unchanged",
+        "tools/verify_vendor.sh",
+        "",
+        "# 3. Fast local evaluation of a team (fastsim, bit-exact with vendor/sim; seeds are yours to choose)",
+        "python3 tools/eval.py --team submission/team.json --variants tier1 --n 1000 --seed-start 1000000 \\",
+        "    --workers 4 --out checkpoints/readme_check.jsonl",
+        "",
+        "# 4. Holdout check on the ORIGINAL engine (40 battles here; the full holdout runs are Actions shard jobs)",
+        "python3 tools/shard_run.py run --spec jobs/example_vendor_holdout.json --shard 0 --of 1 --out shard_out/local",
+        "",
+        "# 5. Dispatch a 4-shard Actions job (spec committed on the ref; see jobs/README.md), then collect it",
+        f"gh api -X POST repos/{REPO_SLUG}/actions/workflows/shard.yml/dispatches --input - <<< "
+        "'{\"ref\": \"main\", \"inputs\": {\"spec\": \"jobs/smoke.json\"}}'",
+        "python3 tools/shard_collect.py --latest smoke",
+        "```",
+        "",
+        "Results: every battle row is in `results/runs/<run>/` (zstd parquet, git-tracked). `results/index.sqlite` is a "
+        "rebuildable cache (`python3 tools/resultsdb.py rebuild`). Counts: `python3 tools/simcount.py total`.",
+        "",
+    ])
+
+
+def _credits_md() -> str:
+    return "\n".join([
+        "- The organizers' **Cynthia's Gauntlet** simulator (`vendor/sim/`, Gen 4 data), treated as read-only ground truth.",
+        "- Reis et al. 2023, *An adversarial approach for automated Pokemon team building and metagame balance* "
+        "(adversarial Cynthias, one-sided double oracle).",
+        "- VGC-Bench (Pokemon battle benchmark and team-building baselines).",
+        "- Zhang, Fontaine et al. 2021, *Deep Surrogate Assisted MAP-Elites for Automated Hearthstone Deckbuilding* "
+        "(arXiv:2112.03534); Fontaine et al. 2019, MAP-Elites with sliding boundaries.",
+        "- Hyperband / successive halving; irace and F-Race (Birattari et al.) for racing under noise.",
+        "- LightGBM (surrogate models); OR-Tools CP-SAT (warm-start team construction); pyribs-style MAP-Elites archives.",
+        "- Wilson score intervals for every win rate.",
+        "",
+    ])
+
+
+def _progress_block() -> str:
+    return ("![Best L vs battles simulated](notebooks/plots/progress.png)\n")
 
 
 def _progress_plot() -> bool:
@@ -163,28 +252,39 @@ def _load_lines(path: Path):
 
 
 def render() -> str:
-    total, s1, s2 = _battles()
-    best = _load_lines(PROGRESS)
-    best_L = best[-1].get("best_L") if best else None
+    c = _counts()
+    m = _minutes()
     lb = _load(LEADERBOARD, [])
+    dash = _load(LEAD_DASHBOARD, None)
     findings = _load(FINDINGS, [])
     breaks = _load(BREAKPOINTS, [])
+    progress = [r for r in _load_lines(PROGRESS) if "battles" in r and "best_L" in r]
+    best_L = progress[-1].get("best_L") if progress else None
     lines = [
         "# Cynthia's Gauntlet: team optimization",
         "",
-        "Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia "
-        "when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` "
-        "(read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three "
-        "official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is "
-        "`reports/PHASE3_PLAN.md`; the live status is `STATE.md`.",
+        "Find the 6-Pokemon team (4 moves each, total cost at most 40) with the highest win rate against Cynthia "
+        "when played by the organizers' default policy. Score = mean of the three official win rates "
+        "(public, aggressive, patient). The engine is the organizers' Gen 4 simulator (`vendor/sim/`, read-only); "
+        "our bit-exact fast copy (`fastsim/`) runs the search. Live status: `STATE.md`. Plans: `reports/`.",
         "",
-        f"**Battles simulated: {total:,}** (S1: {s1:,} reconstructed, a lower bound + S2: {s2:,} counted by `tools/simcount.py`).",
+        "## Best team and holdout scores",
         "",
-        f"**Best L so far:** {best_L:.1f}%" if best_L is not None else "**Best L so far:** not yet measured.",
+        _best_team_md(lb),
+        f"**Best L so far:** {best_L:.2f}%" if best_L is not None else "**Best L so far:** not yet measured.",
         "",
-        "## Current best team(s)",
+        "## Battles and compute",
         "",
-        _leaderboard_md(lb),
+        f"- **Battles simulated: {c['total']:,}** = S1 {c['s1']:,} (reconstructed, a lower bound) + "
+        f"S2/S3 local {c['local']:,} + GitHub Actions {c['actions']:,} (`tools/simcount.py total`).",
+        f"- **Actions minutes used: {m['minutes']:,.1f}** over {m['runs']} run(s). The repo is public, so standard "
+        "runners are free; minutes are logged for the record.",
+        "",
+        "## Per-lead public dashboard",
+        "",
+        "Public Cynthia leads with one of her six Pokemon, uniformly at random. Each column forces that lead.",
+        "",
+        _dashboard_md(dash),
         "## Key findings and exploits",
         "",
         _findings_md(findings),
@@ -193,18 +293,13 @@ def render() -> str:
         _breakpoints_md(breaks),
         "## Progress",
         "",
-        "![Best L vs battles simulated](notebooks/plots/progress.png)",
+        _progress_block(),
+        "## How to reproduce",
         "",
-        "## Results store",
+        _reproduce_md(),
+        "## Credits",
         "",
-        _index_md(),
-        "## Commands",
-        "",
-        "- `python tools/resultsdb.py rebuild` rebuilds the results index from the parquet shards and the session-1 JSONL files.",
-        "- `python tools/simcount.py total` prints the battle counts by kind.",
-        "- `tools/jobqueue.py add --name NAME -- \"<command>\"` queues a heavy simulation job (one at a time).",
-        "- `python tools/parity.py summary --tag telem` shows the telemetry-on parity gate.",
-        "",
+        _credits_md(),
     ]
     return "\n".join(lines)
 

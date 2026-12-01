@@ -1,0 +1,84 @@
+name: shard
+
+run-name: "shard ${{ inputs.spec }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Job spec committed on the dispatched ref, e.g. jobs/smoke.json"
+        required: true
+        type: string
+      shards:
+        description: "Optional shard count override (1-20); empty uses the spec's value"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    name: plan (validate spec, build matrix)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: plan
+        env:
+          SPEC: ${{ inputs.spec }}
+          SHARDS: ${{ inputs.shards }}
+        run: python3 tools/shard_run.py plan --spec "$SPEC" --shards "$SHARDS" --github-output "$GITHUB_OUTPUT"
+
+  shard:
+    name: shard ${{ matrix.shard }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      SPEC: ${{ inputs.spec }}
+      OF: ${{ needs.plan.outputs.shards }}
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements-ci.txt
+
+      - name: Runner, Python and core count
+        run: |
+          echo "runner: ${RUNNER_NAME:-?} nproc=$(nproc)"
+          python -V
+
+      - name: Parity smoke, 20 battles, fastsim vs vendor/sim (fails fast)
+        run: python tools/shard_run.py parity --n 20
+
+      - name: Run shard ${{ matrix.shard }} of ${{ needs.plan.outputs.shards }}
+        env:
+          RUNNER_LABEL: ${{ runner.name }}
+        run: python tools/shard_run.py run --spec "$SPEC" --shard "$SHARD" --of "$OF" --workers 0 --out "shard_out/shard-$SHARD" --runner "actions:${RUNNER_LABEL}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: shard_out/shard-${{ matrix.shard }}/
+          if-no-files-found: error
+          retention-days: 90

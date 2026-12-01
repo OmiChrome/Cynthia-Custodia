@@ -1,0 +1,1662 @@
+{
+ "seeds": [
+  8000000,
+  8009999
+ ],
+ "n": 10000,
+ "engine": "fastsim",
+ "leads": [
+  "spiritomb",
+  "roserade",
+  "gastrodon",
+  "lucario",
+  "milotic",
+  "garchomp"
+ ],
+ "teams": [
+  {
+   "name": "best-L (submitted)",
+   "hash": "0dc6e70ef1bf0935",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "night-shade",
+      "air-cutter",
+      "heat-wave"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8521,
+     "n": 10000,
+     "p": 0.8521,
+     "ci": [
+      0.8450067951683121,
+      0.8589227832448446
+     ],
+     "turns_in_wins": 12.41391855416031
+    },
+    "public_lead:spiritomb": {
+     "k": 8549,
+     "n": 10000,
+     "p": 0.8549,
+     "ci": [
+      0.8478605421022439,
+      0.8616668858410373
+     ],
+     "turns_in_wins": 12.735407650017546
+    },
+    "public_lead:roserade": {
+     "k": 9299,
+     "n": 10000,
+     "p": 0.9299,
+     "ci": [
+      0.924728967846205,
+      0.9347408582254113
+     ],
+     "turns_in_wins": 10.946876008172922
+    },
+    "public_lead:gastrodon": {
+     "k": 8525,
+     "n": 10000,
+     "p": 0.8525,
+     "ci": [
+      0.8454144203156041,
+      0.8593148508875704
+     ],
+     "turns_in_wins": 13.737008797653958
+    },
+    "public_lead:lucario": {
+     "k": 7143,
+     "n": 10000,
+     "p": 0.7143,
+     "ci": [
+      0.70536477923553,
+      0.7230706330164993
+     ],
+     "turns_in_wins": 12.430771384572308
+    },
+    "public_lead:milotic": {
+     "k": 8525,
+     "n": 10000,
+     "p": 0.8525,
+     "ci": [
+      0.8454144203156041,
+      0.8593148508875704
+     ],
+     "turns_in_wins": 13.737008797653958
+    },
+    "public_lead:garchomp": {
+     "k": 9146,
+     "n": 10000,
+     "p": 0.9146,
+     "ci": [
+      0.90896179677825,
+      0.9199197800751859
+     ],
+     "turns_in_wins": 11.371747211895912
+    }
+   },
+   "uniform_avg": 0.8531166666666667,
+   "uniform_vs_public": {
+    "diff": 0.0010166666666667767,
+    "se": 0.0014170605628867417
+   }
+  },
+  {
+   "name": "best-R (allrounder)",
+   "hash": "d92ee6b7a6961744",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "marill",
+     "moves": [
+      "brick-break",
+      "double-edge",
+      "ice-beam",
+      "surf"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "aqua-tail"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8611,
+     "n": 10000,
+     "p": 0.8611,
+     "ci": [
+      0.8541827102034293,
+      0.8677399559851277
+     ],
+     "turns_in_wins": 12.539542445708976
+    },
+    "public_lead:spiritomb": {
+     "k": 8092,
+     "n": 10000,
+     "p": 0.8092,
+     "ci": [
+      0.8013803644889328,
+      0.8167821621948164
+     ],
+     "turns_in_wins": 12.670909540286702
+    },
+    "public_lead:roserade": {
+     "k": 9615,
+     "n": 10000,
+     "p": 0.9615,
+     "ci": [
+      0.9575483000722104,
+      0.965097256410811
+     ],
+     "turns_in_wins": 11.046697867914716
+    },
+    "public_lead:gastrodon": {
+     "k": 8055,
+     "n": 10000,
+     "p": 0.8055,
+     "ci": [
+      0.7976253069322747,
+      0.8131400614438098
+     ],
+     "turns_in_wins": 13.669894475481067
+    },
+    "public_lead:lucario": {
+     "k": 8632,
+     "n": 10000,
+     "p": 0.8632,
+     "ci": [
+      0.8563251084852995,
+      0.8697959448508507
+     ],
+     "turns_in_wins": 12.733665430954588
+    },
+    "public_lead:milotic": {
+     "k": 8055,
+     "n": 10000,
+     "p": 0.8055,
+     "ci": [
+      0.7976253069322747,
+      0.8131400614438098
+     ],
+     "turns_in_wins": 13.669894475481067
+    },
+    "public_lead:garchomp": {
+     "k": 8920,
+     "n": 10000,
+     "p": 0.892,
+     "ci": [
+      0.885765316698882,
+      0.8979336175185489
+     ],
+     "turns_in_wins": 11.986547085201794
+    }
+   },
+   "uniform_avg": 0.85615,
+   "uniform_vs_public": {
+    "diff": -0.00495000000000001,
+    "se": 0.0014134024845504315
+   }
+  },
+  {
+   "name": "S2 top 1 (569730)",
+   "hash": "5697301d6f0b85b2",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "marill",
+     "moves": [
+      "brick-break",
+      "surf",
+      "ice-beam",
+      "double-edge"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "aqua-tail"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8610,
+     "n": 10000,
+     "p": 0.861,
+     "ci": [
+      0.8540807043315316,
+      0.8676420386595208
+     ],
+     "turns_in_wins": 12.538675958188154
+    },
+    "public_lead:spiritomb": {
+     "k": 8093,
+     "n": 10000,
+     "p": 0.8093,
+     "ci": [
+      0.801481867753677,
+      0.8168805821275766
+     ],
+     "turns_in_wins": 12.670950203879896
+    },
+    "public_lead:roserade": {
+     "k": 9618,
+     "n": 10000,
+     "p": 0.9618,
+     "ci": [
+      0.9578622962098103,
+      0.9653830298657243
+     ],
+     "turns_in_wins": 11.04730713245997
+    },
+    "public_lead:gastrodon": {
+     "k": 8058,
+     "n": 10000,
+     "p": 0.8058,
+     "ci": [
+      0.7979297304793567,
+      0.8134354074892411
+     ],
+     "turns_in_wins": 13.670389674857285
+    },
+    "public_lead:lucario": {
+     "k": 8614,
+     "n": 10000,
+     "p": 0.8614,
+     "ci": [
+      0.854488734922306,
+      0.8680337008587644
+     ],
+     "turns_in_wins": 12.73101927095426
+    },
+    "public_lead:milotic": {
+     "k": 8058,
+     "n": 10000,
+     "p": 0.8058,
+     "ci": [
+      0.7979297304793567,
+      0.8134354074892411
+     ],
+     "turns_in_wins": 13.670389674857285
+    },
+    "public_lead:garchomp": {
+     "k": 8922,
+     "n": 10000,
+     "p": 0.8922,
+     "ci": [
+      0.8859701896333546,
+      0.8981285909790852
+     ],
+     "turns_in_wins": 11.982963461107374
+    }
+   },
+   "uniform_avg": 0.8560500000000001,
+   "uniform_vs_public": {
+    "diff": -0.004949999999999899,
+    "se": 0.0014138365751072898
+   }
+  },
+  {
+   "name": "S2 top 2 (cc4083)",
+   "hash": "cc4083dc06512ce5",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "marill",
+     "moves": [
+      "brick-break",
+      "surf",
+      "ice-beam",
+      "double-edge"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "seed-bomb",
+      "aerial-ace"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "quick-attack",
+      "earthquake",
+      "fire-fang",
+      "ice-fang"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8610,
+     "n": 10000,
+     "p": 0.861,
+     "ci": [
+      0.8540807043315316,
+      0.8676420386595208
+     ],
+     "turns_in_wins": 12.538675958188154
+    },
+    "public_lead:spiritomb": {
+     "k": 8093,
+     "n": 10000,
+     "p": 0.8093,
+     "ci": [
+      0.801481867753677,
+      0.8168805821275766
+     ],
+     "turns_in_wins": 12.670950203879896
+    },
+    "public_lead:roserade": {
+     "k": 9618,
+     "n": 10000,
+     "p": 0.9618,
+     "ci": [
+      0.9578622962098103,
+      0.9653830298657243
+     ],
+     "turns_in_wins": 11.04730713245997
+    },
+    "public_lead:gastrodon": {
+     "k": 8058,
+     "n": 10000,
+     "p": 0.8058,
+     "ci": [
+      0.7979297304793567,
+      0.8134354074892411
+     ],
+     "turns_in_wins": 13.670389674857285
+    },
+    "public_lead:lucario": {
+     "k": 8614,
+     "n": 10000,
+     "p": 0.8614,
+     "ci": [
+      0.854488734922306,
+      0.8680337008587644
+     ],
+     "turns_in_wins": 12.73101927095426
+    },
+    "public_lead:milotic": {
+     "k": 8058,
+     "n": 10000,
+     "p": 0.8058,
+     "ci": [
+      0.7979297304793567,
+      0.8134354074892411
+     ],
+     "turns_in_wins": 13.670389674857285
+    },
+    "public_lead:garchomp": {
+     "k": 8922,
+     "n": 10000,
+     "p": 0.8922,
+     "ci": [
+      0.8859701896333546,
+      0.8981285909790852
+     ],
+     "turns_in_wins": 11.982963461107374
+    }
+   },
+   "uniform_avg": 0.8560500000000001,
+   "uniform_vs_public": {
+    "diff": -0.004949999999999899,
+    "se": 0.0014138365751072898
+   }
+  },
+  {
+   "name": "S2 top 3 (874077)",
+   "hash": "87407795dd7a6146",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "night-shade",
+      "air-cutter",
+      "heat-wave"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8521,
+     "n": 10000,
+     "p": 0.8521,
+     "ci": [
+      0.8450067951683121,
+      0.8589227832448446
+     ],
+     "turns_in_wins": 12.41391855416031
+    },
+    "public_lead:spiritomb": {
+     "k": 8549,
+     "n": 10000,
+     "p": 0.8549,
+     "ci": [
+      0.8478605421022439,
+      0.8616668858410373
+     ],
+     "turns_in_wins": 12.735407650017546
+    },
+    "public_lead:roserade": {
+     "k": 9299,
+     "n": 10000,
+     "p": 0.9299,
+     "ci": [
+      0.924728967846205,
+      0.9347408582254113
+     ],
+     "turns_in_wins": 10.946876008172922
+    },
+    "public_lead:gastrodon": {
+     "k": 8525,
+     "n": 10000,
+     "p": 0.8525,
+     "ci": [
+      0.8454144203156041,
+      0.8593148508875704
+     ],
+     "turns_in_wins": 13.737008797653958
+    },
+    "public_lead:lucario": {
+     "k": 7143,
+     "n": 10000,
+     "p": 0.7143,
+     "ci": [
+      0.70536477923553,
+      0.7230706330164993
+     ],
+     "turns_in_wins": 12.430771384572308
+    },
+    "public_lead:milotic": {
+     "k": 8525,
+     "n": 10000,
+     "p": 0.8525,
+     "ci": [
+      0.8454144203156041,
+      0.8593148508875704
+     ],
+     "turns_in_wins": 13.737008797653958
+    },
+    "public_lead:garchomp": {
+     "k": 9146,
+     "n": 10000,
+     "p": 0.9146,
+     "ci": [
+      0.90896179677825,
+      0.9199197800751859
+     ],
+     "turns_in_wins": 11.371747211895912
+    }
+   },
+   "uniform_avg": 0.8531166666666667,
+   "uniform_vs_public": {
+    "diff": 0.0010166666666667767,
+    "se": 0.0014170605628867417
+   }
+  },
+  {
+   "name": "S2 top 4 (de8184)",
+   "hash": "de8184cf273fd2e9",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "night-shade",
+      "air-cutter",
+      "heat-wave"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "fire-blast",
+      "dragon-claw"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "shock-wave",
+      "water-pulse",
+      "flamethrower",
+      "signal-beam"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8493,
+     "n": 10000,
+     "p": 0.8493,
+     "ci": [
+      0.8421539059981656,
+      0.8561778228848668
+     ],
+     "turns_in_wins": 12.411868597668668
+    },
+    "public_lead:spiritomb": {
+     "k": 8544,
+     "n": 10000,
+     "p": 0.8544,
+     "ci": [
+      0.8473508806209898,
+      0.8611769313347694
+     ],
+     "turns_in_wins": 12.735955056179776
+    },
+    "public_lead:roserade": {
+     "k": 9290,
+     "n": 10000,
+     "p": 0.929,
+     "ci": [
+      0.9237997627693337,
+      0.9338707545247427
+     ],
+     "turns_in_wins": 10.946286329386437
+    },
+    "public_lead:gastrodon": {
+     "k": 8450,
+     "n": 10000,
+     "p": 0.845,
+     "ci": [
+      0.8377743086372524,
+      0.8519607227530885
+     ],
+     "turns_in_wins": 13.721301775147928
+    },
+    "public_lead:lucario": {
+     "k": 7111,
+     "n": 10000,
+     "p": 0.7111,
+     "ci": [
+      0.7021365443929022,
+      0.7199013255389846
+     ],
+     "turns_in_wins": 12.427647306989172
+    },
+    "public_lead:milotic": {
+     "k": 8496,
+     "n": 10000,
+     "p": 0.8496,
+     "ci": [
+      0.8424595322675263,
+      0.8564719662080194
+     ],
+     "turns_in_wins": 13.731638418079097
+    },
+    "public_lead:garchomp": {
+     "k": 9113,
+     "n": 10000,
+     "p": 0.9113,
+     "ci": [
+      0.9055684067680502,
+      0.9167157045677391
+     ],
+     "turns_in_wins": 11.389772851969713
+    }
+   },
+   "uniform_avg": 0.8500666666666667,
+   "uniform_vs_public": {
+    "diff": 0.0007666666666666933,
+    "se": 0.001429241815322609
+   }
+  },
+  {
+   "name": "S2 top 5 (5e8eee)",
+   "hash": "5e8eee85c33df87a",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "bidoof",
+     "moves": [
+      "quick-attack",
+      "rock-smash",
+      "thunderbolt",
+      "thunder"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "ice-fang",
+      "fire-fang",
+      "earthquake",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "night-shade",
+      "air-cutter",
+      "heat-wave"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8475,
+     "n": 10000,
+     "p": 0.8475,
+     "ci": [
+      0.8403203495880686,
+      0.8544127617398837
+     ],
+     "turns_in_wins": 12.403185840707964
+    },
+    "public_lead:spiritomb": {
+     "k": 8494,
+     "n": 10000,
+     "p": 0.8494,
+     "ci": [
+      0.8422557803511965,
+      0.8562758717293402
+     ],
+     "turns_in_wins": 12.728043324699788
+    },
+    "public_lead:roserade": {
+     "k": 9295,
+     "n": 10000,
+     "p": 0.9295,
+     "ci": [
+      0.9243159586844091,
+      0.9343541745971894
+     ],
+     "turns_in_wins": 10.943410435718128
+    },
+    "public_lead:gastrodon": {
+     "k": 8469,
+     "n": 10000,
+     "p": 0.8469,
+     "ci": [
+      0.8397092402102704,
+      0.8538243319326551
+     ],
+     "turns_in_wins": 13.72912976738694
+    },
+    "public_lead:lucario": {
+     "k": 7114,
+     "n": 10000,
+     "p": 0.7114,
+     "ci": [
+      0.7024391684513795,
+      0.7201984710730207
+     ],
+     "turns_in_wins": 12.410458251335395
+    },
+    "public_lead:milotic": {
+     "k": 8469,
+     "n": 10000,
+     "p": 0.8469,
+     "ci": [
+      0.8397092402102704,
+      0.8538243319326551
+     ],
+     "turns_in_wins": 13.72912976738694
+    },
+    "public_lead:garchomp": {
+     "k": 9040,
+     "n": 10000,
+     "p": 0.904,
+     "ci": [
+      0.8980698950964894,
+      0.9096198228214754
+     ],
+     "turns_in_wins": 11.363827433628318
+    }
+   },
+   "uniform_avg": 0.8480166666666666,
+   "uniform_vs_public": {
+    "diff": 0.0005166666666666098,
+    "se": 0.001438425267436581
+   }
+  },
+  {
+   "name": "S2 top 6 (586ad9)",
+   "hash": "586ad9114aaa21a8",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "makuhita",
+     "moves": [
+      "feint",
+      "bullet-punch",
+      "vacuum-wave",
+      "surf"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "confusion",
+      "bullet-seed",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "ice-fang",
+      "fire-fang",
+      "earthquake",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "night-shade",
+      "aerial-ace",
+      "air-cutter",
+      "heat-wave"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8475,
+     "n": 10000,
+     "p": 0.8475,
+     "ci": [
+      0.8403203495880686,
+      0.8544127617398837
+     ],
+     "turns_in_wins": 12.400117994100295
+    },
+    "public_lead:spiritomb": {
+     "k": 8484,
+     "n": 10000,
+     "p": 0.8484,
+     "ci": [
+      0.8412370848178129,
+      0.8552953352876794
+     ],
+     "turns_in_wins": 12.717939651107969
+    },
+    "public_lead:roserade": {
+     "k": 9292,
+     "n": 10000,
+     "p": 0.9292,
+     "ci": [
+      0.9240062324369935,
+      0.9340641312520916
+     ],
+     "turns_in_wins": 10.941885492897116
+    },
+    "public_lead:gastrodon": {
+     "k": 8457,
+     "n": 10000,
+     "p": 0.8457,
+     "ci": [
+      0.8384871344952549,
+      0.8526473592776174
+     ],
+     "turns_in_wins": 13.716684403452762
+    },
+    "public_lead:lucario": {
+     "k": 7107,
+     "n": 10000,
+     "p": 0.7107,
+     "ci": [
+      0.7017330530096223,
+      0.7195051241322469
+     ],
+     "turns_in_wins": 12.40706345856198
+    },
+    "public_lead:milotic": {
+     "k": 8457,
+     "n": 10000,
+     "p": 0.8457,
+     "ci": [
+      0.8384871344952549,
+      0.8526473592776174
+     ],
+     "turns_in_wins": 13.716684403452762
+    },
+    "public_lead:garchomp": {
+     "k": 9012,
+     "n": 10000,
+     "p": 0.9012,
+     "ci": [
+      0.8951965193244679,
+      0.9068953490633721
+     ],
+     "turns_in_wins": 11.354638260097648
+    }
+   },
+   "uniform_avg": 0.8468166666666667,
+   "uniform_vs_public": {
+    "diff": -0.0006833333333333691,
+    "se": 0.0014434063588146847
+   }
+  },
+  {
+   "name": "S2 top 7 (378d7e)",
+   "hash": "378d7e24d45b0317",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "feebas",
+     "moves": [
+      "dragon-breath",
+      "secret-power",
+      "surf",
+      "waterfall"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "confusion",
+      "bullet-seed",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "ice-fang",
+      "fire-fang",
+      "earthquake",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "night-shade",
+      "air-cutter",
+      "heat-wave"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8473,
+     "n": 10000,
+     "p": 0.8473,
+     "ci": [
+      0.8401166422575247,
+      0.8542166226754188
+     ],
+     "turns_in_wins": 12.348754868405523
+    },
+    "public_lead:spiritomb": {
+     "k": 8434,
+     "n": 10000,
+     "p": 0.8434,
+     "ci": [
+      0.8361451819442216,
+      0.8503910782860484
+     ],
+     "turns_in_wins": 12.709390562010908
+    },
+    "public_lead:roserade": {
+     "k": 9315,
+     "n": 10000,
+     "p": 0.9315,
+     "ci": [
+      0.9263814782953678,
+      0.9362871189363197
+     ],
+     "turns_in_wins": 10.936446591519056
+    },
+    "public_lead:gastrodon": {
+     "k": 8430,
+     "n": 10000,
+     "p": 0.843,
+     "ci": [
+      0.835737941188153,
+      0.849998626252099
+     ],
+     "turns_in_wins": 13.709964412811388
+    },
+    "public_lead:lucario": {
+     "k": 7082,
+     "n": 10000,
+     "p": 0.7082,
+     "ci": [
+      0.699211421848756,
+      0.7170286753555022
+     ],
+     "turns_in_wins": 12.385907935611408
+    },
+    "public_lead:milotic": {
+     "k": 8430,
+     "n": 10000,
+     "p": 0.843,
+     "ci": [
+      0.835737941188153,
+      0.849998626252099
+     ],
+     "turns_in_wins": 13.709964412811388
+    },
+    "public_lead:garchomp": {
+     "k": 9090,
+     "n": 10000,
+     "p": 0.909,
+     "ci": [
+      0.9032046948136743,
+      0.9144811829795128
+     ],
+     "turns_in_wins": 11.12915291529153
+    }
+   },
+   "uniform_avg": 0.84635,
+   "uniform_vs_public": {
+    "diff": -0.0009500000000000064,
+    "se": 0.0014433352097755316
+   }
+  },
+  {
+   "name": "S2 top 8 (260f1f)",
+   "hash": "260f1ff636fc2f22",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "feebas",
+     "moves": [
+      "dragon-breath",
+      "secret-power",
+      "surf",
+      "waterfall"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "confusion",
+      "bullet-seed",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "ice-fang",
+      "fire-fang",
+      "earthquake",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "air-cutter",
+      "night-shade",
+      "heat-wave"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8473,
+     "n": 10000,
+     "p": 0.8473,
+     "ci": [
+      0.8401166422575247,
+      0.8542166226754188
+     ],
+     "turns_in_wins": 12.348754868405523
+    },
+    "public_lead:spiritomb": {
+     "k": 8434,
+     "n": 10000,
+     "p": 0.8434,
+     "ci": [
+      0.8361451819442216,
+      0.8503910782860484
+     ],
+     "turns_in_wins": 12.709390562010908
+    },
+    "public_lead:roserade": {
+     "k": 9315,
+     "n": 10000,
+     "p": 0.9315,
+     "ci": [
+      0.9263814782953678,
+      0.9362871189363197
+     ],
+     "turns_in_wins": 10.936446591519056
+    },
+    "public_lead:gastrodon": {
+     "k": 8430,
+     "n": 10000,
+     "p": 0.843,
+     "ci": [
+      0.835737941188153,
+      0.849998626252099
+     ],
+     "turns_in_wins": 13.709964412811388
+    },
+    "public_lead:lucario": {
+     "k": 7082,
+     "n": 10000,
+     "p": 0.7082,
+     "ci": [
+      0.699211421848756,
+      0.7170286753555022
+     ],
+     "turns_in_wins": 12.385907935611408
+    },
+    "public_lead:milotic": {
+     "k": 8430,
+     "n": 10000,
+     "p": 0.843,
+     "ci": [
+      0.835737941188153,
+      0.849998626252099
+     ],
+     "turns_in_wins": 13.709964412811388
+    },
+    "public_lead:garchomp": {
+     "k": 9090,
+     "n": 10000,
+     "p": 0.909,
+     "ci": [
+      0.9032046948136743,
+      0.9144811829795128
+     ],
+     "turns_in_wins": 11.12915291529153
+    }
+   },
+   "uniform_avg": 0.84635,
+   "uniform_vs_public": {
+    "diff": -0.0009500000000000064,
+    "se": 0.0014433352097755316
+   }
+  },
+  {
+   "name": "S2 top 9 (c528e2)",
+   "hash": "c528e2a38d311156",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "marill",
+     "moves": [
+      "brick-break",
+      "surf",
+      "ice-beam",
+      "double-edge"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "aqua-tail"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "bullet-seed",
+      "confusion",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 8373,
+     "n": 10000,
+     "p": 0.8373,
+     "ci": [
+      0.8299365039833787,
+      0.84440444119912
+     ],
+     "turns_in_wins": 12.461961065329033
+    },
+    "public_lead:spiritomb": {
+     "k": 7731,
+     "n": 10000,
+     "p": 0.7731,
+     "ci": [
+      0.7647870155034789,
+      0.7812032368811649
+     ],
+     "turns_in_wins": 12.584012417539775
+    },
+    "public_lead:roserade": {
+     "k": 9590,
+     "n": 10000,
+     "p": 0.959,
+     "ci": [
+      0.9549340011595042,
+      0.9627134753859059
+     ],
+     "turns_in_wins": 11.035974973931179
+    },
+    "public_lead:gastrodon": {
+     "k": 7704,
+     "n": 10000,
+     "p": 0.7704,
+     "ci": [
+      0.7620538099765225,
+      0.7785385160755013
+     ],
+     "turns_in_wins": 13.577102803738319
+    },
+    "public_lead:lucario": {
+     "k": 8436,
+     "n": 10000,
+     "p": 0.8436,
+     "ci": [
+      0.8363488084374546,
+      0.8505872981878242
+     ],
+     "turns_in_wins": 12.679706021811285
+    },
+    "public_lead:milotic": {
+     "k": 7704,
+     "n": 10000,
+     "p": 0.7704,
+     "ci": [
+      0.7620538099765225,
+      0.7785385160755013
+     ],
+     "turns_in_wins": 13.577102803738319
+    },
+    "public_lead:garchomp": {
+     "k": 8919,
+     "n": 10000,
+     "p": 0.8919,
+     "ci": [
+      0.8856628826871016,
+      0.8978361283328249
+     ],
+     "turns_in_wins": 11.978472922973427
+    }
+   },
+   "uniform_avg": 0.8347333333333333,
+   "uniform_vs_public": {
+    "diff": -0.002566666666666717,
+    "se": 0.0014877803190584888
+   }
+  },
+  {
+   "name": "S2 top 10 (e6fa0d)",
+   "hash": "e6fa0dd2aa9baecf",
+   "team": [
+    {
+     "species": "slaking",
+     "moves": [
+      "earthquake",
+      "ice-punch",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "hoppip",
+     "moves": [
+      "confusion",
+      "bullet-seed",
+      "aerial-ace",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "togepi",
+     "moves": [
+      "water-pulse",
+      "signal-beam",
+      "double-edge",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "moves": [
+      "ice-fang",
+      "fire-fang",
+      "earthquake",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "hoothoot",
+     "moves": [
+      "aerial-ace",
+      "night-shade",
+      "air-cutter",
+      "heat-wave"
+     ]
+    }
+   ],
+   "rates": {
+    "public": {
+     "k": 7903,
+     "n": 10000,
+     "p": 0.7903,
+     "ci": [
+      0.7822102228091902,
+      0.7981668195462185
+     ],
+     "turns_in_wins": 12.706567126407693
+    },
+    "public_lead:spiritomb": {
+     "k": 8549,
+     "n": 10000,
+     "p": 0.8549,
+     "ci": [
+      0.8478605421022439,
+      0.8616668858410373
+     ],
+     "turns_in_wins": 12.735524622762897
+    },
+    "public_lead:roserade": {
+     "k": 5568,
+     "n": 10000,
+     "p": 0.5568,
+     "ci": [
+      0.547043472954972,
+      0.5665129032275535
+     ],
+     "turns_in_wins": 12.431752873563218
+    },
+    "public_lead:gastrodon": {
+     "k": 8526,
+     "n": 10000,
+     "p": 0.8526,
+     "ci": [
+      0.8455163293442832,
+      0.8594128650563958
+     ],
+     "turns_in_wins": 13.737860661505982
+    },
+    "public_lead:lucario": {
+     "k": 7151,
+     "n": 10000,
+     "p": 0.7151,
+     "ci": [
+      0.7061719227152119,
+      0.7238628751168528
+     ],
+     "turns_in_wins": 12.429030904768563
+    },
+    "public_lead:milotic": {
+     "k": 8526,
+     "n": 10000,
+     "p": 0.8526,
+     "ci": [
+      0.8455163293442832,
+      0.8594128650563958
+     ],
+     "turns_in_wins": 13.737860661505982
+    },
+    "public_lead:garchomp": {
+     "k": 9146,
+     "n": 10000,
+     "p": 0.9146,
+     "ci": [
+      0.90896179677825,
+      0.9199197800751859
+     ],
+     "turns_in_wins": 11.380056855455937
+    }
+   },
+   "uniform_avg": 0.7911,
+   "uniform_vs_public": {
+    "diff": 0.0008000000000000229,
+    "se": 0.0015846530114402542
+   }
+  }
+ ]
+}

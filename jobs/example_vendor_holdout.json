@@ -1,0 +1,10 @@
+{
+  "name": "example_vendor_holdout",
+  "description": "Holdout check on the ORIGINAL vendor/sim (engine vendor, no fastsim) for submission/team.json, public variant, 40 holdout seeds. Run locally: python3 tools/shard_run.py run --spec jobs/example_vendor_holdout.json --shard 0 --of 1",
+  "engine": "vendor",
+  "teams_file": "submission/team.json",
+  "variants": ["public"],
+  "seed_start": 10000000,
+  "n": 40,
+  "shards": 1
+}

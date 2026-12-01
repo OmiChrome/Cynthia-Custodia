@@ -190,3 +190,14 @@
 {"ev": "done", "id": "1201105143-a39016", "rc": 0, "sec": 50.0, "ts": "2026-12-01T12:05:44"}
 {"ev": "start", "id": "1201105143-585466", "ts": "2026-12-01T12:05:44"}
 {"ev": "done", "id": "1201105143-585466", "rc": 0, "sec": 115.0, "ts": "2026-12-01T12:07:39"}
+{"ev": "add", "id": "1201125307-21f40a", "name": "S3-A-leads", "cmd": "python3 tools/lead_dashboard.py --teams checkpoints/S3_A_teams.json --seed-start 8000000 --n 10000 --run S3_leadA --workers 4", "prio": 0, "ts": "2026-12-01T12:53:07"}
+{"ev": "start", "id": "1201125307-21f40a", "ts": "2026-12-01T12:53:08"}
+{"ev": "add", "id": "1201125525-6c0dca", "name": "S3-infra-idxtest", "cmd": "python3 -m pytest -q -s -p no:cacheprovider tests/test_infra.py::test_index_matches_jsonl_rescan", "prio": -1, "ts": "2026-12-01T12:55:25"}
+{"ev": "add", "id": "1201125800-450ea3", "name": "S3-B-battery1", "cmd": "python3 tools/lever_test.py --spec checkpoints/S3_levers/battery1.json --n 10000 --seed-start 8100000 --workers 4", "prio": 0, "ts": "2026-12-01T12:58:00"}
+{"ev": "done", "id": "1201125307-21f40a", "rc": 0, "sec": 1274.3, "ts": "2026-12-01T13:14:22"}
+{"ev": "start", "id": "1201125525-6c0dca", "ts": "2026-12-01T13:14:22"}
+{"ev": "done", "id": "1201125525-6c0dca", "rc": 0, "sec": 217.9, "ts": "2026-12-01T13:18:00"}
+{"ev": "start", "id": "1201125800-450ea3", "ts": "2026-12-01T13:18:00"}
+{"ev": "start", "id": "1201125800-450ea3", "ts": "2026-12-01T15:14:22"}
+{"ev": "add", "id": "1201151546-7422b1", "name": "S3-B3-fillers", "cmd": "python3 search/race_pub.py --cands checkpoints/S3_C/fillers_gen0.json --run S3_C --block 82 --workers 4", "prio": 0, "ts": "2026-12-01T15:15:46"}
+{"ev": "add", "id": "1201152048-57fc1d", "name": "S3-infra-tests", "cmd": "python3 -m pytest -q -m 'not slow' -p no:cacheprovider tests/test_infra.py tests/test_shards.py tests/test_fastsim.py tests/test_variants_ext.py", "prio": -1, "ts": "2026-12-01T15:20:48"}
