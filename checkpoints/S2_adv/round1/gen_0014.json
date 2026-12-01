@@ -1,0 +1,5707 @@
+{
+ "gen": 14,
+ "next_id": 901,
+ "pop": [
+  {
+   "name": "t3_adv_r1_881",
+   "hash": "4776266048141d11",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-beam"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.27,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_881.json",
+   "k": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9933333333333333
+  },
+  {
+   "name": "t3_adv_r1_841",
+   "hash": "666a70c826b83602",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "ice-punch",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.2,
+     "priority_weight": 1.51,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_841.json",
+   "k": [
+    2,
+    1,
+    2,
+    3,
+    3
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9633333333333334
+  },
+  {
+   "name": "t3_adv_r1_884",
+   "hash": "eabaca3ce524be60",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.27,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      5,
+      1,
+      4
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_884.json",
+   "k": [
+    2,
+    5,
+    2,
+    2,
+    2
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9566666666666667
+  },
+  {
+   "name": "t3_adv_r1_895",
+   "hash": "2d03003fe9db82fc",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "dragon-pulse",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "sludge-bomb",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.03,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.61,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_895.json",
+   "k": [
+    2,
+    5,
+    2,
+    2,
+    2
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9566666666666667
+  },
+  {
+   "name": "t3_adv_r1_830",
+   "hash": "57c4a03a990fd078",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.27,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_830.json",
+   "k": [
+    2,
+    6,
+    2,
+    2,
+    2
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9533333333333334
+  },
+  {
+   "name": "t3_adv_r1_866",
+   "hash": "a07023100c20dac8",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.27,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      1,
+      4,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_866.json",
+   "k": [
+    2,
+    6,
+    2,
+    2,
+    2
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9533333333333334
+  },
+  {
+   "name": "t3_adv_r1_876",
+   "hash": "fe37658e1417824e",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.27,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.38,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_876.json",
+   "k": [
+    2,
+    6,
+    2,
+    2,
+    2
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9533333333333334
+  },
+  {
+   "name": "t3_adv_r1_890",
+   "hash": "37f4bae1c633d48a",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.27,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.57,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_890.json",
+   "k": [
+    2,
+    6,
+    2,
+    2,
+    2
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9533333333333334
+  },
+  {
+   "name": "t3_adv_r1_885",
+   "hash": "097ff1bd8c708fb4",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "sludge-bomb",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "patient",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.63,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.03,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.61,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_885.json",
+   "k": [
+    3,
+    4,
+    3,
+    3,
+    3
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9466666666666667
+  },
+  {
+   "name": "t3_adv_r1_856",
+   "hash": "7f9c1782e0c23c4a",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "zen-headbutt",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 0.79,
+     "priority_weight": 1.1,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_856.json",
+   "k": [
+    3,
+    6,
+    3,
+    3,
+    3
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.94
+  },
+  {
+   "name": "t3_adv_r1_657",
+   "hash": "47054973e889f4f9",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_657.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_679",
+   "hash": "06335643018244d8",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_679.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_728",
+   "hash": "9dca849bc459672c",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.2,
+     "priority_weight": 1.51,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_728.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_731",
+   "hash": "3bbb848af86d45da",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 4.27,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_731.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_739",
+   "hash": "dadef0aa208346da",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 0.57,
+     "priority_weight": 1.72,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_739.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_745",
+   "hash": "8ab3d476c8689aff",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      2,
+      4,
+      1,
+      0
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_745.json",
+   "k": [
+    3,
+    6,
+    3,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_753",
+   "hash": "b4c4f80dbdd057d9",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "discharge",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_753.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_769",
+   "hash": "deb960b8a31ba591",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "sludge-bomb",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.03,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.61,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_769.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_773",
+   "hash": "196fa172a60c44a2",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.53,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_773.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_784",
+   "hash": "420e2f9c53933f9b",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "twister",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "discharge",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_784.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_794",
+   "hash": "94494dd3807821e2",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "thunder",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_794.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_796",
+   "hash": "1a41e9b67a071dbb",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.57,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_796.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_821",
+   "hash": "dbba84014c8a5142",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "signal-beam",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_821.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_822",
+   "hash": "dde013c4da678197",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "sludge-bomb",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "patient",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.63,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.03,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.61,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_822.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_836",
+   "hash": "a33e21ee61faa71e",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "magical-leaf",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.53,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_836.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_845",
+   "hash": "3149b2a96a4c1b1f",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.85,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_845.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_850",
+   "hash": "ca42b1e8ae7544b7",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.57,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      5,
+      1,
+      4
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_850.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_852",
+   "hash": "667b30a5ab01aae1",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 3.46,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.49,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      5,
+      3,
+      2,
+      4,
+      1,
+      0
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_852.json",
+   "k": [
+    3,
+    6,
+    3,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_875",
+   "hash": "a805ca03d9b27d98",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "thunder",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      4,
+      2,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_875.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_877",
+   "hash": "fac1159b67672899",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.94,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 0.81,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_877.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_878",
+   "hash": "0904657668141889",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "signal-beam",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 0.89,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_878.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_879",
+   "hash": "006e1e6f9d3a4de3",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "sludge-bomb",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.03,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.61,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      5,
+      1
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_879.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_886",
+   "hash": "79106608748b5f6a",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "signal-beam",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 0.84,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_886.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_888",
+   "hash": "9874675cbb4e539b",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "patient",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.61,
+     "weak_offense_threshold": 0.36,
+     "aggression": 1.09,
+     "status_weight": 1.2,
+     "priority_weight": 1.51,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_888.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_889",
+   "hash": "53e88f41268de677",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "signal-beam",
+      "ice-beam",
+      "charge-beam"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_889.json",
+   "k": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9333333333333333
+  },
+  {
+   "name": "t3_adv_r1_854",
+   "hash": "7f59a0904a3dfb5b",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "sneasel",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "x-scissor",
+      "ice-punch",
+      "ice-beam",
+      "cut"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_854.json",
+   "k": [
+    4,
+    4,
+    4,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9266666666666666
+  },
+  {
+   "name": "t3_adv_r1_874",
+   "hash": "da1acc1221aae5ec",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "ice-beam",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_874.json",
+   "k": [
+    4,
+    6,
+    4,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9266666666666666
+  },
+  {
+   "name": "t3_adv_r1_723",
+   "hash": "7c232ea669d9ab60",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "shadow-ball",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_723.json",
+   "k": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9166666666666666
+  },
+  {
+   "name": "t3_adv_r1_793",
+   "hash": "9228489daaeec628",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "shadow-ball",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_793.json",
+   "k": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9166666666666666
+  },
+  {
+   "name": "t3_adv_r1_853",
+   "hash": "14964284597278be",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "shadow-ball",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.49,
+     "stall_penalty": 0.55,
+     "switch_cooldown": 4,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_853.json",
+   "k": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9166666666666666
+  },
+  {
+   "name": "t3_adv_r1_883",
+   "hash": "17a5a6c4a80faecb",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "twister",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "discharge",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ice-punch",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_883.json",
+   "k": [
+    5,
+    1,
+    5,
+    7,
+    7
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9166666666666666
+  },
+  {
+   "name": "t3_adv_r1_715",
+   "hash": "f6100d59eb6fe18d",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_715.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_744",
+   "hash": "4fd6d2c69ed10426",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_744.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_776",
+   "hash": "9adaf86a7944f677",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 0.79,
+     "priority_weight": 1.1,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_776.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_800",
+   "hash": "aa67b92a744e3c49",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 0.77,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.32,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_800.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_816",
+   "hash": "aaa423b3db9c37d6",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "zen-headbutt",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 0.79,
+     "priority_weight": 1.1,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_816.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_835",
+   "hash": "836ad2660ebf101c",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "bubble-beam",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_835.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_891",
+   "hash": "0c62f4c3eaef9bdc",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "zen-headbutt",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "night-shade",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 0.79,
+     "priority_weight": 1.1,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_891.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_892",
+   "hash": "15859759022ff869",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "zen-headbutt",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 0.79,
+     "priority_weight": 1.59,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 2,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_892.json",
+   "k": [
+    5,
+    6,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9133333333333333
+  },
+  {
+   "name": "t3_adv_r1_804",
+   "hash": "5313985ea5e384f1",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "water-pulse",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 0.57,
+     "priority_weight": 1.72,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_804.json",
+   "k": [
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.91
+  },
+  {
+   "name": "t3_adv_r1_894",
+   "hash": "af31af64177dda0c",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "water-pulse",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 0.57,
+     "priority_weight": 1.3,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.67,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_894.json",
+   "k": [
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.91
+  },
+  {
+   "name": "t3_adv_r1_897",
+   "hash": "bee4593e0a5c99c4",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "blizzard",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "water-pulse"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "offensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.46,
+     "aggression": 0.77,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.32,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_897.json",
+   "k": [
+    5,
+    7,
+    5,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.91
+  },
+  {
+   "name": "t3_adv_r1_795",
+   "hash": "619223669980499a",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "aerial-ace",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "water-gun",
+      "blizzard",
+      "flash-cannon",
+      "bubble-beam"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.3,
+     "aggression": 0.93,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.49,
+     "stall_penalty": 0.67,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_795.json",
+   "k": [
+    6,
+    9,
+    6,
+    4,
+    4
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9033333333333333
+  },
+  {
+   "name": "t3_adv_r1_858",
+   "hash": "5cfabc466d050d71",
+   "genome": {
+    "species": [
+     "treecko",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "bullet-seed",
+      "absorb",
+      "swift",
+      "thunder-punch"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.5,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.09,
+     "status_weight": 0.57,
+     "priority_weight": 1.72,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_858.json",
+   "k": [
+    6,
+    5,
+    6,
+    6,
+    6
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9033333333333333
+  },
+  {
+   "name": "t3_adv_r1_676",
+   "hash": "0b3ac2bfd8239ffa",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "aerial-ace",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "water-gun",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.3,
+     "aggression": 0.93,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.49,
+     "stall_penalty": 0.67,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_676.json",
+   "k": [
+    6,
+    8,
+    6,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9
+  },
+  {
+   "name": "t3_adv_r1_748",
+   "hash": "be59a965871631cb",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "punishment",
+      "double-edge",
+      "strength",
+      "bite"
+     ],
+     [
+      "waterfall",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "sludge-bomb",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.85,
+     "weak_offense_threshold": 0.46,
+     "aggression": 1.24,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.28,
+     "stall_penalty": 0.84,
+     "switch_cooldown": 3,
+     "shuffle_lead": true,
+     "lead_order": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_748.json",
+   "k": [
+    5,
+    7,
+    5,
+    7,
+    6
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9
+  },
+  {
+   "name": "t3_adv_r1_754",
+   "hash": "9eba3406b4ecefef",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "aerial-ace",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "water-gun",
+      "blizzard",
+      "flash-cannon",
+      "surf"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 3.19,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.3,
+     "aggression": 0.93,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.4,
+     "stall_penalty": 0.69,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_754.json",
+   "k": [
+    6,
+    8,
+    6,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9
+  },
+  {
+   "name": "t3_adv_r1_772",
+   "hash": "45a98ced6c5ac5fb",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "aerial-ace",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "water-gun",
+      "blizzard",
+      "flash-cannon",
+      "hydro-pump"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "charge-beam",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.3,
+     "aggression": 0.93,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.49,
+     "stall_penalty": 0.67,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_772.json",
+   "k": [
+    6,
+    8,
+    6,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9
+  },
+  {
+   "name": "t3_adv_r1_819",
+   "hash": "c1d6e7efab5b4f2e",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "aerial-ace",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "water-gun",
+      "blizzard",
+      "flash-cannon",
+      "hydro-pump"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "swift",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.3,
+     "aggression": 0.93,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.49,
+     "stall_penalty": 0.67,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_819.json",
+   "k": [
+    6,
+    8,
+    6,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9
+  },
+  {
+   "name": "t3_adv_r1_849",
+   "hash": "f4c8b0a6d5ea019c",
+   "genome": {
+    "species": [
+     "absol",
+     "seadra",
+     "gardevoir",
+     "porygon2",
+     "froslass",
+     "gengar"
+    ],
+    "moves": [
+     [
+      "aerial-ace",
+      "double-edge",
+      "strength",
+      "rock-smash"
+     ],
+     [
+      "water-gun",
+      "blizzard",
+      "flash-cannon",
+      "hydro-pump"
+     ],
+     [
+      "energy-ball",
+      "focus-blast",
+      "swift",
+      "psychic"
+     ],
+     [
+      "tri-attack",
+      "swift",
+      "ice-beam",
+      "secret-power"
+     ],
+     [
+      "blizzard",
+      "powder-snow",
+      "ominous-wind",
+      "ice-shard"
+     ],
+     [
+      "poison-jab",
+      "shadow-ball",
+      "lick",
+      "psychic"
+     ]
+    ],
+    "params": {
+     "style": "defensive",
+     "switch_threshold": 2.81,
+     "danger_threshold": 0.83,
+     "weak_offense_threshold": 0.3,
+     "aggression": 0.68,
+     "status_weight": 1.7,
+     "priority_weight": 1.48,
+     "endgame_closer_weight": 1.49,
+     "stall_penalty": 0.67,
+     "switch_cooldown": 3,
+     "shuffle_lead": false,
+     "lead_order": [
+      2,
+      3,
+      0,
+      4,
+      1,
+      5
+     ],
+     "closer_species": "froslass",
+     "level": 6,
+     "search_depth": 0,
+     "node_budget": 500,
+     "time_budget_ms": 50.0,
+     "p_predict": 0.0
+    }
+   },
+   "file": "checkpoints/S2_adv/cand/t3_adv_r1_849.json",
+   "k": [
+    6,
+    8,
+    6,
+    5,
+    5
+   ],
+   "k_n": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "fit": 0.9
+  }
+ ],
+ "elapsed_s": 423.53187131881714
+}
