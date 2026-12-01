@@ -194,3 +194,7 @@
 {"ev": "start", "id": "1201125307-21f40a", "ts": "2026-12-01T12:53:08"}
 {"ev": "add", "id": "1201125525-6c0dca", "name": "S3-infra-idxtest", "cmd": "python3 -m pytest -q -s -p no:cacheprovider tests/test_infra.py::test_index_matches_jsonl_rescan", "prio": -1, "ts": "2026-12-01T12:55:25"}
 {"ev": "add", "id": "1201125800-450ea3", "name": "S3-B-battery1", "cmd": "python3 tools/lever_test.py --spec checkpoints/S3_levers/battery1.json --n 10000 --seed-start 8100000 --workers 4", "prio": 0, "ts": "2026-12-01T12:58:00"}
+{"ev": "done", "id": "1201125307-21f40a", "rc": 0, "sec": 1274.3, "ts": "2026-12-01T13:14:22"}
+{"ev": "start", "id": "1201125525-6c0dca", "ts": "2026-12-01T13:14:22"}
+{"ev": "done", "id": "1201125525-6c0dca", "rc": 0, "sec": 217.9, "ts": "2026-12-01T13:18:00"}
+{"ev": "start", "id": "1201125800-450ea3", "ts": "2026-12-01T13:18:00"}
