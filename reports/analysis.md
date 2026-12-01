@@ -83,3 +83,50 @@ Luck share of losses by lead (flipped / losses): Roserade 10/71 (14%), Spiritomb
 **Where the structural public losses are.** Of the 106 structural losses, 61 come from the Roserade lead (58%), plus 13 Spiritomb, 12 Gastrodon, 9 Milotic, 6 Garchomp, 5 Lucario. Roserade is the largest single gap on public, and its losses are not explained by crit or miss luck. Roserade's Sludge Bomb (0.61 KOs per loss) is the killer to answer.
 
 **Caveats.** The flip counts are single-stream replays (see Luck in the earlier sections), so each per-battle classification is one realisation, and the ceiling is an estimate. Roll is left random, so the three-factor ceiling is not used. These are 1,000 battles, so the public breakdown by lead has N between 13 and 165 per cell; the lead-level luck shares are the least precise numbers in this section.
+
+## Finalist (d92ee6b7a6961744)
+
+Team: `checkpoints/S2_final/finalist_d92ee6.json` = Slaking (ice-punch, earthquake, fire-punch, strength), Marill (brick-break, double-edge, ice-beam, surf), Garchomp (surf, earthquake, dragon-claw, fire-blast), Hoppip, Gliscor (earthquake, fire-fang, ice-fang, aqua-tail), Togepi. Seeds 100000-101999 (2,000 per variant, CRN), fastsim, Wilson 95%. Run name `final_d92ee6`; outputs in `checkpoints/analysis/final_d92ee6/`.
+
+**Win rates.** Public **84.9%** [83.2, 86.4] (N=2,000), aggressive 99.9% [99.6, 99.9], patient 99.0% [98.4, 99.3], mean **94.5%** [94.0, 95.1]. These agree with the orchestrator's block-61 numbers (public 85.9, aggressive 99.9, patient 99.5) within sampling noise, and they are the N=2,000 search-seed block.
+
+**(1) Loss taxonomy.**
+
+*Public: 303 losses of 2,000.*
+- **By Cynthia lead.** Gastrodon 77 losses (win 78.8%), Spiritomb 68 (80.3%), Milotic 62 (81.8%), Lucario 50 (84.8%), Garchomp 31 (89.9%), Roserade 15 (95.2%).
+- **Killers, per public loss.** Garchomp Earthquake 1.04 (316 KOs), Roserade Sludge Bomb 0.90 (273), Garchomp Dragon Claw 0.87 (263), Lucario Aura Sphere 0.51, Roserade Energy Ball 0.48, Gastrodon Earthquake 0.48, Milotic Hydro Pump 0.42, Spiritomb Dark Pulse 0.34. Per public win, Garchomp Earthquake is 0.48 and Roserade Sludge Bomb 0.35; Lucario Aura Sphere is 0.00 per win.
+- **Our first faint.** Slaking is the first faint in all 303 public losses (median turn 5). In wins, slaking is the first faint in 5,651 of 5,673 battles across variants.
+- **Ties.** 2.93 pilot tie events per public loss against 1.83 per public win; 98.3% of losses have at least one.
+- **Phantom-KO switches.** Negligible. Public losses have 0.079 voluntary switches per battle (0.013 phantom); public wins have 0.003 phantom per battle.
+
+*Aggressive: 3 losses (all Salamence lead, slaking first faint, 12-13 turns).* Killers are the Gengar and Infernape/Electivire set. All three are flipped by removing crit and miss.
+
+*Patient: 21 losses (all Gliscor lead, slaking first faint, 19-23 turns).* Killers: Umbreon Dark Pulse (47 KOs over 21 losses), Hippowdon Earthquake (34), Vaporeon Surf (21). All 21 are flipped by removing crit and miss.
+
+**(2) Crit+miss luck ceiling** (crit and miss removed, roll random; N=2,000 per variant, Wilson 95%).
+
+| variant | real win | crit+miss removed | wins lost | losses gained | ceiling | losses (luck / structural) |
+|---|---|---|---|---|---|---|
+| public | 84.9% | 93.3% | 43 | 213 | **95.5%** [94.5, 96.3] | 303 (213 / 90) |
+| aggressive | 99.9% | 100.0% | 0 | 3 | 100.0% [99.8, 100] | 3 (3 / 0) |
+| patient | 99.0% | 100.0% | 0 | 21 | 100.0% [99.8, 100] | 21 (21 / 0) |
+| pooled | 94.5% | 97.8% | 43 | 237 | 98.5% [98.2, 98.8] | 327 (237 / 90) |
+
+Public structural losses by lead: Gastrodon 23, Spiritomb 22, Milotic 18, Garchomp 12, Lucario 10, Roserade 5. Public luck share of losses is 70.3%. The public ceiling is 95.5%, so public has about 4.5 pp left that crit and miss luck does not explain; the structural losses sit mostly in the Gastrodon, Spiritomb and Milotic leads.
+
+**(3) Slot contributions.** Leave-one-out, filler of the same role (Feebas, or Ralts for the special slot), 1,000 seeds per variant, paired. Positive delta = the swap wins more (the mon was hurting us). Negative = the mon carries the team.
+
+| slot | mon | public Δpp (z) | aggressive Δpp (z) | patient Δpp (z) | faints first |
+|---|---|---|---|---|---|
+| 0 | Slaking | −82.7 (−28.7) | −80.4 (−28.4) | −92.1 (−30.3) | 99.6% |
+| 1 | Marill | −3.9 (−5.6) | 0.0 | −0.3 (−0.8) | 0.0% |
+| 2 | Garchomp | −59.0 (−24.3) | −41.8 (−20.4) | −51.8 (−22.7) | 0.0% |
+| 3 | Hoppip | −1.7 (−1.9) | 0.0 | +1.0 (+2.7) | 0.0% |
+| 4 | Gliscor | −51.4 (−22.3) | −4.7 (−6.9) | −15.4 (−12.3) | 0.0% |
+| 5 | Togepi (Ralts filler) | −10.9 (−10.1) | 0.0 | −0.6 (−2.4) | 0.0% |
+
+Slaking, Garchomp and Gliscor carry the team; Gliscor's contribution is mostly public (and some patient), and aggressive barely needs it. Togepi and Marill add a few points on public only. Hoppip is neutral, and is slightly harmful to patient (its removal helps by 1.0 pp, z=+2.7). Fillers are the first cost-1 set of the same damage class, not optimal replacements.
+
+**(4) PP, Struggle and timeouts.** Zero across all 6,000 battles: no PP exhaustion, no Struggle, no 200-turn timeouts. Every battle ends with all opponents fainted (3 to 4 faints for wins in public). No losses come from a stall.
+
+**Caveat.** The crit+miss replay is a single-stream realisation (see the earlier caveat). The patient losses all flip, and that should not be read as "structural zero"; it means the patient losses are sensitive to crit and miss on this stream. Lead-level cells are 15 to 77 losses, so the lead-level structural counts are indicative only.
