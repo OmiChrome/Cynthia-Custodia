@@ -19,3 +19,6 @@ results/index.sqlite*
 checkpoints/mech/*.pkl
 checkpoints/**/*.pkl.big
 telemetry/logs/
+# raw mechanics rows (16 MB each): committed only as .gz
+results/S2_mech_order.jsonl
+results/S2_mech_lead.jsonl
