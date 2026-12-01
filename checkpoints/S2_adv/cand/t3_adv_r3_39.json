@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_39",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "weezing",
+   "moves": [
+    "smog",
+    "shadow-ball",
+    "thunderbolt",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "ponyta",
+   "moves": [
+    "stomp",
+    "secret-power",
+    "flare-blitz",
+    "double-kick"
+   ]
+  },
+  {
+   "species": "feebas",
+   "moves": [
+    "waterfall",
+    "surf",
+    "water-pulse",
+    "swift"
+   ]
+  },
+  {
+   "species": "hoothoot",
+   "moves": [
+    "aerial-ace",
+    "take-down",
+    "psychic",
+    "air-cutter"
+   ]
+  },
+  {
+   "species": "slugma",
+   "moves": [
+    "flamethrower",
+    "lava-plume",
+    "heat-wave",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "poochyena",
+   "moves": [
+    "headbutt",
+    "bite",
+    "fire-fang",
+    "dark-pulse"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 2.38,
+ "danger_threshold": 0.64,
+ "weak_offense_threshold": 0.59,
+ "aggression": 0.78,
+ "status_weight": 0.82,
+ "priority_weight": 1.61,
+ "endgame_closer_weight": 1.56,
+ "stall_penalty": 0.59,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  2,
+  4,
+  0,
+  1,
+  3,
+  5
+ ],
+ "closer_species": "hoothoot",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

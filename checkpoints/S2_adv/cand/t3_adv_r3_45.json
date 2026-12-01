@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_45",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "snover",
+   "moves": [
+    "seed-bomb",
+    "magical-leaf",
+    "bullet-seed",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "anorith",
+   "moves": [
+    "earth-power",
+    "rapid-spin",
+    "scratch",
+    "crush-claw"
+   ]
+  },
+  {
+   "species": "solrock",
+   "moves": [
+    "ancient-power",
+    "zen-headbutt",
+    "iron-head",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "gastrodon",
+   "moves": [
+    "water-pulse",
+    "rock-slide",
+    "surf",
+    "muddy-water"
+   ]
+  },
+  {
+   "species": "butterfree",
+   "moves": [
+    "shadow-ball",
+    "secret-power",
+    "signal-beam",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "shroomish",
+   "moves": [
+    "energy-ball",
+    "mega-drain",
+    "tackle",
+    "bullet-seed"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 3.35,
+ "danger_threshold": 0.6,
+ "weak_offense_threshold": 0.33,
+ "aggression": 1.4,
+ "status_weight": 1.71,
+ "priority_weight": 0.99,
+ "endgame_closer_weight": 1.48,
+ "stall_penalty": 0.63,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  5,
+  2,
+  3,
+  1,
+  0,
+  4
+ ],
+ "closer_species": "anorith",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

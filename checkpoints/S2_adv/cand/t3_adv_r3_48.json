@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_48",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "gengar",
+   "moves": [
+    "thunder-punch",
+    "ominous-wind",
+    "sludge-bomb",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "carvanha",
+   "moves": [
+    "surf",
+    "water-pulse",
+    "waterfall",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "seaking",
+   "moves": [
+    "surf",
+    "secret-power",
+    "aqua-tail",
+    "waterfall"
+   ]
+  },
+  {
+   "species": "combusken",
+   "moves": [
+    "double-kick",
+    "shadow-claw",
+    "flamethrower",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "charizard",
+   "moves": [
+    "air-cutter",
+    "strength",
+    "dragon-pulse",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "buizel",
+   "moves": [
+    "water-pulse",
+    "ice-beam",
+    "rock-smash",
+    "ice-punch"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 1.56,
+ "danger_threshold": 0.78,
+ "weak_offense_threshold": 0.24,
+ "aggression": 1.22,
+ "status_weight": 0.58,
+ "priority_weight": 0.97,
+ "endgame_closer_weight": 1.01,
+ "stall_penalty": 0.78,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  5,
+  4,
+  2,
+  0,
+  3
+ ],
+ "closer_species": "gengar",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

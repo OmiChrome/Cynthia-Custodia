@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_20",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "skorupi",
+   "moves": [
+    "aerial-ace",
+    "bug-bite",
+    "sludge-bomb",
+    "headbutt"
+   ]
+  },
+  {
+   "species": "spoink",
+   "moves": [
+    "shadow-ball",
+    "swift",
+    "zen-headbutt",
+    "psychic"
+   ]
+  },
+  {
+   "species": "luxray",
+   "moves": [
+    "crunch",
+    "discharge",
+    "spark",
+    "thunder"
+   ]
+  },
+  {
+   "species": "bagon",
+   "moves": [
+    "dragon-rage",
+    "dragon-pulse",
+    "dragon-breath",
+    "dragon-rush"
+   ]
+  },
+  {
+   "species": "lileep",
+   "moves": [
+    "giga-drain",
+    "seed-bomb",
+    "constrict",
+    "bullet-seed"
+   ]
+  },
+  {
+   "species": "nidorina",
+   "moves": [
+    "sludge-bomb",
+    "poison-jab",
+    "shock-wave",
+    "iron-tail"
+   ]
+  }
+ ],
+ "style": "status",
+ "switch_threshold": 3.99,
+ "danger_threshold": 0.63,
+ "weak_offense_threshold": 0.23,
+ "aggression": 0.75,
+ "status_weight": 1.65,
+ "priority_weight": 1.17,
+ "endgame_closer_weight": 1.12,
+ "stall_penalty": 0.61,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  2,
+  0,
+  4,
+  3,
+  1,
+  5
+ ],
+ "closer_species": "spoink",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

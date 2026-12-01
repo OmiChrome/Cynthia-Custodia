@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_23",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "remoraid",
+   "moves": [
+    "surf",
+    "charge-beam",
+    "psybeam",
+    "blizzard"
+   ]
+  },
+  {
+   "species": "magneton",
+   "moves": [
+    "thunder-shock",
+    "mirror-shot",
+    "zap-cannon",
+    "spark"
+   ]
+  },
+  {
+   "species": "stantler",
+   "moves": [
+    "signal-beam",
+    "swift",
+    "extrasensory",
+    "charge-beam"
+   ]
+  },
+  {
+   "species": "vaporeon",
+   "moves": [
+    "waterfall",
+    "muddy-water",
+    "ice-beam",
+    "swift"
+   ]
+  },
+  {
+   "species": "gastly",
+   "moves": [
+    "astonish",
+    "ominous-wind",
+    "night-shade",
+    "lick"
+   ]
+  },
+  {
+   "species": "vulpix",
+   "moves": [
+    "heat-wave",
+    "fire-blast",
+    "flare-blitz",
+    "dark-pulse"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 2.74,
+ "danger_threshold": 0.47,
+ "weak_offense_threshold": 0.41,
+ "aggression": 0.8,
+ "status_weight": 1.04,
+ "priority_weight": 0.97,
+ "endgame_closer_weight": 1.25,
+ "stall_penalty": 0.83,
+ "switch_cooldown": 6,
+ "shuffle_lead": true,
+ "lead_order": [
+  4,
+  0,
+  2,
+  5,
+  3,
+  1
+ ],
+ "closer_species": "stantler",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

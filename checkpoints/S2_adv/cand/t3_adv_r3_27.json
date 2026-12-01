@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_27",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "pachirisu",
+   "moves": [
+    "cut",
+    "seed-bomb",
+    "thunder",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "ledian",
+   "moves": [
+    "aerial-ace",
+    "bug-buzz",
+    "swift",
+    "bug-bite"
+   ]
+  },
+  {
+   "species": "carvanha",
+   "moves": [
+    "crunch",
+    "bite",
+    "hydro-pump",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "bagon",
+   "moves": [
+    "dragon-pulse",
+    "bite",
+    "dragon-rush",
+    "dragon-breath"
+   ]
+  },
+  {
+   "species": "poochyena",
+   "moves": [
+    "crunch",
+    "dark-pulse",
+    "bite",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "wigglytuff",
+   "moves": [
+    "headbutt",
+    "shock-wave",
+    "secret-power",
+    "drain-punch"
+   ]
+  }
+ ],
+ "style": "defensive",
+ "switch_threshold": 3.06,
+ "danger_threshold": 0.56,
+ "weak_offense_threshold": 0.22,
+ "aggression": 1.2,
+ "status_weight": 1.09,
+ "priority_weight": 1.6,
+ "endgame_closer_weight": 1.06,
+ "stall_penalty": 0.79,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  2,
+  4,
+  5,
+  1,
+  0,
+  3
+ ],
+ "closer_species": "carvanha",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

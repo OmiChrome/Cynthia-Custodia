@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_35",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "bastiodon",
+   "moves": [
+    "stone-edge",
+    "take-down",
+    "rock-slide",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "cloyster",
+   "moves": [
+    "ice-beam",
+    "water-pulse",
+    "surf",
+    "aurora-beam"
+   ]
+  },
+  {
+   "species": "phanpy",
+   "moves": [
+    "tackle",
+    "seed-bomb",
+    "fissure",
+    "double-edge"
+   ]
+  },
+  {
+   "species": "roselia",
+   "moves": [
+    "magical-leaf",
+    "seed-bomb",
+    "giga-drain",
+    "poison-jab"
+   ]
+  },
+  {
+   "species": "gastrodon",
+   "moves": [
+    "earthquake",
+    "muddy-water",
+    "headbutt",
+    "surf"
+   ]
+  },
+  {
+   "species": "dustox",
+   "moves": [
+    "u-turn",
+    "psybeam",
+    "sludge-bomb",
+    "twister"
+   ]
+  }
+ ],
+ "style": "offensive",
+ "switch_threshold": 4.18,
+ "danger_threshold": 0.55,
+ "weak_offense_threshold": 0.45,
+ "aggression": 1.75,
+ "status_weight": 1.39,
+ "priority_weight": 1.27,
+ "endgame_closer_weight": 1.4,
+ "stall_penalty": 0.85,
+ "switch_cooldown": 3,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  5,
+  0,
+  3,
+  4,
+  2
+ ],
+ "closer_species": "dustox",
+ "level": 6,
+ "search_depth": 1,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

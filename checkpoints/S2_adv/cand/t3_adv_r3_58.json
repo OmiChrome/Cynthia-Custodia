@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_58",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "donphan",
+   "moves": [
+    "earthquake",
+    "horn-attack",
+    "rock-slide",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "quagsire",
+   "moves": [
+    "secret-power",
+    "mud-bomb",
+    "surf",
+    "strength"
+   ]
+  },
+  {
+   "species": "pidgeotto",
+   "moves": [
+    "pluck",
+    "aerial-ace",
+    "heat-wave",
+    "tackle"
+   ]
+  },
+  {
+   "species": "tyranitar",
+   "moves": [
+    "rock-climb",
+    "ancient-power",
+    "thunder",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "yanmega",
+   "moves": [
+    "psychic",
+    "silver-wind",
+    "shadow-ball",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "buizel",
+   "moves": [
+    "surf",
+    "water-pulse",
+    "headbutt",
+    "waterfall"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 2.36,
+ "danger_threshold": 0.64,
+ "weak_offense_threshold": 0.53,
+ "aggression": 0.84,
+ "status_weight": 1.2,
+ "priority_weight": 1.8,
+ "endgame_closer_weight": 1.15,
+ "stall_penalty": 0.85,
+ "switch_cooldown": 2,
+ "shuffle_lead": true,
+ "lead_order": [
+  3,
+  4,
+  1,
+  5,
+  2,
+  0
+ ],
+ "closer_species": "quagsire",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

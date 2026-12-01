@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_15",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "drapion",
+   "moves": [
+    "secret-power",
+    "poison-fang",
+    "poison-jab",
+    "bite"
+   ]
+  },
+  {
+   "species": "ledian",
+   "moves": [
+    "silver-wind",
+    "ominous-wind",
+    "double-edge",
+    "air-cutter"
+   ]
+  },
+  {
+   "species": "metang",
+   "moves": [
+    "flash-cannon",
+    "iron-head",
+    "psychic",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "mareep",
+   "moves": [
+    "shock-wave",
+    "thunder",
+    "thunder-shock",
+    "charge-beam"
+   ]
+  },
+  {
+   "species": "ludicolo",
+   "moves": [
+    "brick-break",
+    "seed-bomb",
+    "mega-drain",
+    "fire-punch"
+   ]
+  },
+  {
+   "species": "porygon2",
+   "moves": [
+    "blizzard",
+    "thunderbolt",
+    "tri-attack",
+    "discharge"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 2.7,
+ "danger_threshold": 0.66,
+ "weak_offense_threshold": 0.23,
+ "aggression": 1.57,
+ "status_weight": 0.74,
+ "priority_weight": 1.15,
+ "endgame_closer_weight": 1.33,
+ "stall_penalty": 0.54,
+ "switch_cooldown": 2,
+ "shuffle_lead": false,
+ "lead_order": [
+  3,
+  2,
+  0,
+  4,
+  1,
+  5
+ ],
+ "closer_species": "drapion",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

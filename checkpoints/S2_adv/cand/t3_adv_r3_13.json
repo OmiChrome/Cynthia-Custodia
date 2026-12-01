@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_13",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "houndoom",
+   "moves": [
+    "feint-attack",
+    "ember",
+    "bite",
+    "crunch"
+   ]
+  },
+  {
+   "species": "drowzee",
+   "moves": [
+    "psycho-cut",
+    "psybeam",
+    "psychic",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "wartortle",
+   "moves": [
+    "strength",
+    "secret-power",
+    "aqua-tail",
+    "rapid-spin"
+   ]
+  },
+  {
+   "species": "lombre",
+   "moves": [
+    "hydro-pump",
+    "seed-bomb",
+    "surf",
+    "waterfall"
+   ]
+  },
+  {
+   "species": "fearow",
+   "moves": [
+    "drill-peck",
+    "aerial-ace",
+    "ominous-wind",
+    "steel-wing"
+   ]
+  },
+  {
+   "species": "bellsprout",
+   "moves": [
+    "magical-leaf",
+    "seed-bomb",
+    "energy-ball",
+    "razor-leaf"
+   ]
+  }
+ ],
+ "style": "aggressive",
+ "switch_threshold": 2.73,
+ "danger_threshold": 0.58,
+ "weak_offense_threshold": 0.22,
+ "aggression": 1.75,
+ "status_weight": 1.72,
+ "priority_weight": 1.39,
+ "endgame_closer_weight": 1.32,
+ "stall_penalty": 0.84,
+ "switch_cooldown": 4,
+ "shuffle_lead": false,
+ "lead_order": [
+  4,
+  2,
+  5,
+  0,
+  3,
+  1
+ ],
+ "closer_species": "drowzee",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}

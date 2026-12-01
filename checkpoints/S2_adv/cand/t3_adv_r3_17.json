@@ -1,0 +1,86 @@
+{
+ "variant": "t3_adv_r3_17",
+ "archetype": "adv",
+ "description": "adversarial opponent (stage 6, one-sided double oracle vs our top 5)",
+ "team": [
+  {
+   "species": "medicham",
+   "moves": [
+    "swift",
+    "focus-blast",
+    "drain-punch",
+    "energy-ball"
+   ]
+  },
+  {
+   "species": "gligar",
+   "moves": [
+    "rock-smash",
+    "cut",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "spearow",
+   "moves": [
+    "tri-attack",
+    "steel-wing",
+    "air-cutter",
+    "peck"
+   ]
+  },
+  {
+   "species": "growlithe",
+   "moves": [
+    "ember",
+    "bite",
+    "strength",
+    "swift"
+   ]
+  },
+  {
+   "species": "jigglypuff",
+   "moves": [
+    "hyper-voice",
+    "brick-break",
+    "strength",
+    "body-slam"
+   ]
+  },
+  {
+   "species": "yanma",
+   "moves": [
+    "ominous-wind",
+    "feint",
+    "bug-buzz",
+    "wing-attack"
+   ]
+  }
+ ],
+ "style": "balanced",
+ "switch_threshold": 2.36,
+ "danger_threshold": 0.83,
+ "weak_offense_threshold": 0.55,
+ "aggression": 0.82,
+ "status_weight": 1.63,
+ "priority_weight": 0.91,
+ "endgame_closer_weight": 1.56,
+ "stall_penalty": 0.88,
+ "switch_cooldown": 4,
+ "shuffle_lead": true,
+ "lead_order": [
+  1,
+  4,
+  0,
+  2,
+  3,
+  5
+ ],
+ "closer_species": "yanma",
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0
+}
