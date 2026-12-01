@@ -5,7 +5,7 @@ Agent A, session 1. All numbers come from this repo's tools. The commands to rep
 ## 1. Bottom line
 
 - `fastsim/` is a copy of `vendor/sim/engine` with only behavior-preserving changes. It is about **13.8x faster than stock on CPython 3.13** (7.3 ms vs 101 ms per battle, measured interleaved on the same core and seeds, debug=False, while the box was loaded at about 5.5 on 4 cores). That is about **490k battles/hour/core** under contention, and more on an idle core.
-- **Parity:** 11,000 battles compared bit-for-bit, **0 mismatches**: seeds 0–199 × 5 teams × (8 official variants + 3 synthetic configs passed as a dict or a path). The comparison covers the full `debug=True` log and every result field. The full 2,000-seed gate is in progress (section 3).
+- **Parity:** 11,000 battles compared bit-for-bit, **0 mismatches**: seeds 0–199 × 5 teams × (8 official variants + 3 synthetic configs passed as a dict or a path). The comparison covers the full `debug=True` log and every result field. **Full gate (seeds 0–1999 × 5 teams × 8 variants + 0–299 × 3 synthetic configs): 84,500 battles, 0 mismatches** (finished 2026-12-01; `python tools/parity.py summary`).
 - **PyPy 3.11 (portable tarball) works and its RNG matches CPython,** but fastsim is slower under PyPy (14.9 ms vs 7.3 ms). The stock engine is 2x faster under PyPy than under CPython, which is still about 7x slower than CPython fastsim. **Recommendation: CPython + fastsim.** No Rust port is needed at this stage: the brief's threshold of about 100k battles/hour is exceeded about 20x on 4 cores.
 
 ## 2. Profile of the stock engine (cProfile, MEOMEOW and DataSage × public/aggressive/patient, 8 seeds each)

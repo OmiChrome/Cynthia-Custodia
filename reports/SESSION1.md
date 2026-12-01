@@ -6,23 +6,23 @@ Scope: Phase 0 (setup), Phase 1 (fast evaluator + parity), Phase 2 (exploit audi
 
 | Platform | Engine | 1 worker (battles/s) | All workers (battles/s) | Battles/hour |
 |---|---|---|---|---|
-| This box (4 cores, Xeon 2.1 GHz) | stock `vendor/sim` | 11.8 | 45 (4 workers) | ~160k |
-| This box | **fastsim** | __LOCAL_FAST_1__ | __LOCAL_FAST_4__ (4 workers) | **__LOCAL_FAST_H__** |
+| This box (4 cores, Xeon 2.1 GHz) | stock `vendor/sim` | 11.8 | 45 (4 workers, box shared with agents) | ~160k |
+| This box | **fastsim** | 179 | 751 (4 workers) | **~2.7M** |
 | Kaggle CPU kernel (4 vCPU = 2 cores with hyperthreading, 31 GB) | stock | 6.1 | 11.9 (4 workers) | ~43k |
-| Kaggle CPU kernel | fastsim | __KAG_FAST_1__ | __KAG_FAST_4__ (4 workers) | __KAG_FAST_H__ |
-| Kaggle TPU v5e-8 VM (as a CPU box) | none | __TPU__ | | |
+| Kaggle CPU kernel | fastsim | 96 | 225 (4 workers) | ~810k per session |
+| Kaggle TPU v5e-8 VM (as a CPU box) | none | not measured: the TPU v5e-8 probe kernel has sat in Kaggle's queue for 5+ h (capacity). 0 TPU hours used. | | |
 
-Throughput is measured with `tools/probe_box.py` on MEOMEOW, cycling public/aggressive/patient, 60 s per setting. Agent A's same-core comparison of stock vs fast is **13.8x** (7.3 vs 101 ms/battle with the box loaded); `reports/parity.md` has the profile.
+Throughput is measured with `tools/probe_box.py` on MEOMEOW, cycling public/aggressive/patient, 60 s per setting, on an idle box (fastsim rows). Per core, fastsim is about 15x stock here (179 vs 11.8 battles/s). Agent A's same-core comparison of stock vs fast is **13.8x** (7.3 vs 101 ms/battle with the box loaded); `reports/parity.md` has the profile.
 
 - **fastsim** (`fastsim/`) is a copy of the engine with only behaviour-preserving optimizations: memoized `expected_damage`, damage and type lookups; copy-on-write state instead of deepcopy; data loaded once per process. It has the same API as `engine.runner.run_battle`; `variant` may also be a JSON path or dict, and `run_battle_teams` runs 1v1 and other non-6v6 matchups.
 - **Parity:**
   - Agent A's preliminary gate: 11,000 battles, **0 mismatches**. That is seeds 0–199 × 5 teams × (8 official variants + 3 synthetic configs), comparing the full `debug=True` log and every result field.
-  - Full gate: __FULL_PARITY__.
+  - Full gate: **84,500 battles, 0 mismatches** (seeds 0–1999 × 5 teams × 8 official variants + seeds 0–299 × 3 synthetic configs; `python tools/parity.py summary`).
   - My own spot-check (`tools/parity_spotcheck.py`): 4 new random legal teams plus both baselines with their move order reversed, × 8 variants × seeds 777000+. **720/720 identical.**
   - Agent C's check: 1v1 mode, 150 cells × 40 seeds, 0 mismatches.
   - Both engines also match under PyPy (same 11k battles), so the RNG is identical.
 - **PyPy 3.11 works but is not worth it.** The stock engine runs 2x faster under PyPy; fastsim runs 2x *slower* under PyPy (15 ms). Use CPython + fastsim.
-- **Rust is not needed.** The brief's threshold of about 100k battles/hour is beaten by about __X__x on this box alone.
+- **Rust is not needed.** The brief's threshold of about 100k battles/hour is beaten by about 27x on this box alone.
 - `tools/eval.py` is the CLI (multiprocess, CRN seeds, resumable, Wilson CIs). It takes `--team`, `--variants tier1|tier2|all|name|file:x.json`, `--n`, `--seed-start`, `--workers`, `--engine fast|vendor` and `--out`.
 
 ## 2. Exploit findings, ranked (Agent B; vendor/sim, seeds 0–299, paired z on shared seeds)
@@ -102,7 +102,7 @@ Best 1v1 performers (mean P(win) over each team's 6 mons, best set):
    - Slaking cores (Slaking is ≥ 0.98 vs every Tier 1 team in 1v1), filled to 40 points with answers from the 1v1 "threat → cheapest answer" table. Garchomp and Lucario answers are mandatory.
    - CP-SAT over the 1v1 table for coverage, cost ≤ 40.
 4. **Evaluation budget:**
-   - A Tier-1 rung of 3×1,000 battles costs about __RUNG__ s on this box, so roughly __TEAMS_H__ full-fidelity teams/hour.
+   - A Tier-1 rung of 3×1,000 battles costs about 4 s on this box, so roughly 900 full-fidelity teams/hour.
    - Use successive halving (60 → 240 → 1,000 → 4,000 per variant, CRN seeds, paired z / McNemar), with conservative elimination. The racing literature reports >20% losses from aggressive racing under heavy noise.
    - Rotate seed blocks every few generations. Holdout seeds start at 10,000,000.
 5. **Surrogate and diversity:**

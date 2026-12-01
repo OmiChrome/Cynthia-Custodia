@@ -35,14 +35,15 @@ r = run_battle(team, seed=s, variant="public")   # NEVER pass policy=
 - **`engine.data.load_all()` reads `cynthia_data` relative to the CWD**: chdir to `vendor/sim` (or pass an absolute `data_dir`) before running battles.
 - Kaggle: `kaggle/pack.sh` uploads code to the PRIVATE dataset `omichrome/cynthia-code`; `kaggle/launch.sh <slug> none|TpuV5E8 "<cmd>"` runs a job; fetch with `kaggle kernels output omichrome/<slug> -p <dir>`.
 - Kaggle CPU kernel (probe 2026-11-30): 4 vCPU = 2 physical cores (HT), 31 GB RAM, Xeon 2.20GHz, py3.13. Stock vendor sim (MEOMEOW, T1 mix): 6.1 battles/s on 1 worker, **11.9/s on 4 workers (~43k/h)** vs 45/s (~160k/h) on this 4-core box. A Kaggle CPU session ≈ 1/4 of local throughput.
-- Kaggle TPU v5e-8 probe: queued >40 min (capacity-contended); no data yet.
+- Kaggle CPU + fastsim: 96 battles/s (1 worker), 225/s (4 workers) ≈ 810k/h per session. This box + fastsim (idle): 179/s per core, **751/s on 4 workers ≈ 2.7M/h**.
+- Kaggle TPU v5e-8 probe (`omichrome/probe-tpu`): still QUEUED after 5+ h; no data, 0 TPU hours used.
 - 2026-11-30: results/*.jsonl re-keyed to order-sensitive team_hash v2 (`tools/migrate_hash.py`, rows carry "hv":2). J recomputed on v2: identical to D's v1 numbers.
 - Checkpointing: `tools/checkpoint.sh "msg"` (flock-serialized, pull --rebase --autostash, 4 push retries, privacy guard).
 
 ## Workstreams (each agent edits ONLY its own section below)
 
 ### A. Speed & parity
-status: deliverables done; full gate running. **fastsim parity: PASS (prelim, N=11,000 = seeds 0-199 x 5 teams x (8 official + 3 synthetic dict/path configs), 0 mismatches on the full debug log + all result fields)**. Also PASS under PyPy 3.11 (vendor AND fastsim vs the CPython reference, 11,000, 0 mismatches). Full gate (0-1999 x 5 x 8 + 0-299 custom) is running detached: `checkpoints/parity_full.log`; check with `python tools/parity.py summary`. Re-run the same command to resume if it dies.
+status: DONE. **fastsim parity: PASS (FULL, N=84,500 = seeds 0-1999 x 5 teams x 8 official + 0-299 x 3 synthetic, 0 mismatches; orchestrator spot-check 720 more, 0 mismatches)**. Earlier prelim: (N=11,000 = seeds 0-199 x 5 teams x (8 official + 3 synthetic dict/path configs), 0 mismatches on the full debug log + all result fields)**. Also PASS under PyPy 3.11 (vendor AND fastsim vs the CPython reference, 11,000, 0 mismatches). Full gate finished 2026-12-01 (`checkpoints/parity_full.log`, `python tools/parity.py summary`).
 - Use: `from fastsim.runner import run_battle` (same API as vendor; `variant` may also be a JSON path or a dict), `run_battle_teams(team_a, team_b, seed, variant_cfg)` for unvalidated 1v1/2v2. Docs: `fastsim/README.md`. Works from any CWD.
 - Speed: 13.8x vs stock on CPython (7.3 vs 101 ms/battle on a loaded box; about 490k battles/h/core). PyPy: stock 2x faster, fastsim slower -> use CPython+fastsim. Report: `reports/parity.md`.
 - Eval CLI: `tools/eval.py --team X.json --variants tier1 --n 1000 --seed-start S --workers 2 --out results/<agent>_<run>.jsonl` (resumable via common.done_keys, CRN, Wilson CI; `file:path.json` variants; `--engine vendor` for ground truth).
@@ -74,4 +75,4 @@ status: DONE (session 1). Report: `reports/pool.md`.
 - Findings: CVaR25 floors near 0 (ubers, ubers_d1, dpp_ou_bulky = 0% for both) -> consider a separate stretch bucket; Cynthia fixed leads swing the same team 6%..39% (MEOMEOW) / 64%..93% (DataSage); level/switch_threshold/time_budget_ms are inert; policy boss mode = 30% of seeds.
 - Next: adversarial `t3_adv_*` configs once Phase 3 has a best team.
 ## Next
-Phase 1/2 workstreams A–D in parallel, then `reports/SESSION1.md`, then STOP for user review.
+Session 1 (Phases 0–2) is DONE: see `reports/SESSION1.md`. Full parity PASS (84,500 battles, 0 mismatches). **STOPPED for user review before Phase 3.**
