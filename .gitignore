@@ -15,3 +15,6 @@ kaggle.json
 # local-only telemetry (see reports/PHASE3_PLAN.md)
 telemetry/summary/
 results/index.sqlite*
+# large local-only intermediates
+checkpoints/mech/*.pkl
+checkpoints/**/*.pkl.big
