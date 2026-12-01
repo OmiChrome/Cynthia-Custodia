@@ -72,9 +72,11 @@ def main():
     ap.add_argument("--n", type=int, default=3000)
     ap.add_argument("--seed", type=int, default=41)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--exclude", default="", help="species never allowed (e.g. slaking for the D1 fallback)")
     a = ap.parse_args()
     pool = Pool()
     rng = random.Random(a.seed)
+    excl = {x for x in a.exclude.split(",") if x}
     board = []
     for f in a.board.split(","):
         board += json.load(open(f))
@@ -95,6 +97,8 @@ def main():
             c2 = mutate(pool, c, rng)
             c = c2 if c2 is not None else c
         h = thash(c)
+        if excl and any(s in excl for s, _ in c):
+            continue
         if c == p or h in seen:
             continue
         seen.add(h)
