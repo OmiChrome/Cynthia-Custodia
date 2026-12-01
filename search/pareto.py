@@ -32,6 +32,7 @@ def main():
     recs = {}
     for f in a.boards.split(","):
         for r in json.load(open(f)):
+            r.setdefault("L", (r["public"] + r["aggressive"] + r["patient"]) / 3)  # boards before the L field
             if r["rung"] >= 5 and (r["hash"] not in recs or r["n"] > recs[r["hash"]]["n"]):
                 recs[r["hash"]] = r
     teams = sorted(recs.values(), key=lambda r: -r["L"])[: a.top]
