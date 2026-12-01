@@ -2,7 +2,7 @@
 
 Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate against Cynthia when played by the organizers' default policy. Simulator: the organizers' Gen 4 engine in `vendor/sim/` (read-only ground truth); our fast copy `fastsim/` is bit-exact with it. Score = mean of the three official win rates (public, aggressive, patient). The brief is `CLAUDE.md`; the plan is `reports/PHASE3_PLAN.md`; the live status is `STATE.md`.
 
-**Battles simulated: 9,396,941** (S1: 4,335,980 reconstructed, a lower bound + S2: 5,060,961 counted by `tools/simcount.py`).
+**Battles simulated: 9,417,041** (S1: 4,335,980 reconstructed, a lower bound + S2: 5,081,061 counted by `tools/simcount.py`).
 
 **Best L so far:** 90.6%
 
@@ -37,6 +37,10 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 12. **Phantom-KO switches pay off only when the switch-in out-damages the active.** 5,879 voluntary switches in 10,800 battles (seeds 100000-100299): switch-in offense >= 1.0 -> 96% KO (N=1,465); offense < 0.5 -> 79% free KO for Cynthia (N=2,363). (reports/mechanics.md task 3)
 13. **Lead choice is worth up to 26 pp vs patient; an Ice attacker is not why MEOMEOW beats aggressive.** DataSage with Weavile leading: patient 97.7% vs 71.9% with Slaking (1000 seeds/arm). MEOMEOW Ice Punch -> Aerial Ace: aggressive 99.9 vs 100.0 (z=-1.0). (reports/mechanics.md task 5)
 14. **+2 priority (Feint, Extreme Speed) is worth little under this pilot.** DataSage Makuhita Feint vs Cross Chop: mean +0.5 pp (aggressive +1.4 pp, z=+3.74; public/patient ~0), 1000 seeds/variant. (reports/mechanics.md task 6)
+15. **Luck removal with a fixed damage roll is not a valid luck ceiling (constant-dependent).** All three luck factors removed (crit never, always hit, fixed roll): MEOMEOW public structural win rate 34.3/8.9/8.9/0.0% for roll 85/92/93/100 (real 34.6%); DataSage public 31.3/47.0/83.0% for roll 85/92/100 (real 52.7%). N=1000 per cell, seeds 100000-100999, fastsim. The three-factor ceiling is therefore not reported as a bound. (checkpoints/analysis/*/luck.json; tools/analysis/counterfactual.py)
+16. **Crit and miss luck carry about 8 pp of MEOMEOW's public win rate; crit+miss ceiling 41.0% (DataSage 57.2%).** Public, roll left random, crit and miss removed: MEOMEOW 346 -> 266 wins (144 wins lost, 64 losses gained; ceiling 41.0% [38.0, 44.1]); DataSage 527 -> 506 (66 lost, 45 gained; ceiling 57.2% [54.1, 60.2]). N=1000 per team, seeds 100000-100999, single-stream replay (flips are one realisation per seed).
+17. **MEOMEOW public losses: Weavile is the first faint and Garchomp/Lucario are the killers.** N=929 losses of 3000 Tier-1 battles (seeds 100000-100999). Slot 0 Weavile is the first faint in 654 losses; Garchomp Earthquake 1.15 KOs per loss and Lucario Aura Sphere 1.02 (public Lucario lead wins 13.5%, N=148). Losses have 3.27 pilot tie events per battle vs 1.60 in wins. 0 PP exhaustion, 0 Struggle, 0 timeouts. (checkpoints/analysis/meomeow/losses.md)
+18. **DataSage public: Slaking faints first in 80% of battles; Spiritomb, Gastrodon and Milotic leads win 14-20%.** N=3000 Tier-1 battles (seeds 100000-100999). Slaking is the first faint in 80% of battles (1543/1952 wins, 870/1048 losses). Public win rate by Cynthia lead: Roserade 99.4% (N=165), Lucario 91.9%, Garchomp 84.1%, Spiritomb 13.8%, Gastrodon 19.9%, Milotic 20.0%. Lucario Aura Sphere: 0.40 KOs per loss, 0.00 per win. (checkpoints/analysis/datasage/losses.md)
 
 ## Major breaking points
 
@@ -74,7 +78,7 @@ Find the `team.json` (6 Pokemon x 4 moves, cost <= 40) with the highest win rate
 | search | S2_me1 | 3,612,960 |
 | search | S2_mech_lead | 97,550 |
 | search | S2_mech_order | 105,000 |
-| search | S2_race1 | 1,125,240 |
+| search | S2_race1 | 1,151,040 |
 
 ## Commands
 
