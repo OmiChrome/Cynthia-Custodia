@@ -1,0 +1,88 @@
+{
+ "variant": "g_098_balanced_uncapped",
+ "archetype": "balanced",
+ "cost": 47,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): balanced, cost 47",
+ "lead_order": [
+  5,
+  3,
+  4,
+  1,
+  2,
+  0
+ ],
+ "closer_species": "starmie",
+ "team": [
+  {
+   "species": "starmie",
+   "moves": [
+    "surf",
+    "psychic",
+    "ice-beam",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "drifblim",
+   "moves": [
+    "shadow-ball",
+    "air-cutter",
+    "thunderbolt",
+    "psychic"
+   ]
+  },
+  {
+   "species": "beautifly",
+   "moves": [
+    "bug-buzz",
+    "air-cutter",
+    "energy-ball",
+    "psychic"
+   ]
+  },
+  {
+   "species": "wormadam-plant",
+   "moves": [
+    "signal-beam",
+    "energy-ball",
+    "psychic",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "seviper",
+   "moves": [
+    "poison-jab",
+    "earthquake",
+    "rock-smash",
+    "crunch"
+   ]
+  },
+  {
+   "species": "octillery",
+   "moves": [
+    "waterfall",
+    "fire-blast",
+    "ice-beam",
+    "psychic"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.43,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.71,
+ "weak_offense_threshold": 0.24,
+ "aggression": 1.35,
+ "status_weight": 0.52,
+ "priority_weight": 1.36,
+ "endgame_closer_weight": 1.45,
+ "stall_penalty": 0.79
+}

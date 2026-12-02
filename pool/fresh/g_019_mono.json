@@ -1,0 +1,88 @@
+{
+ "variant": "g_019_mono",
+ "archetype": "mono",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 48",
+ "lead_order": [
+  0,
+  2,
+  4,
+  5,
+  3,
+  1
+ ],
+ "closer_species": "arcanine",
+ "team": [
+  {
+   "species": "magmortar",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "thunderbolt",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "arcanine",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "thunder-fang",
+    "bite"
+   ]
+  },
+  {
+   "species": "magcargo",
+   "moves": [
+    "fire-blast",
+    "stone-edge",
+    "earth-power",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "charizard",
+   "moves": [
+    "fire-blast",
+    "air-slash",
+    "earthquake",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "slugma",
+   "moves": [
+    "fire-blast",
+    "earth-power",
+    "rock-smash",
+    "ancient-power"
+   ]
+  },
+  {
+   "species": "blaziken",
+   "moves": [
+    "flare-blitz",
+    "sky-uppercut",
+    "earthquake",
+    "thunder-punch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.14,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.8,
+ "weak_offense_threshold": 0.2,
+ "aggression": 1.19,
+ "status_weight": 0.9,
+ "priority_weight": 1.26,
+ "endgame_closer_weight": 1.32,
+ "stall_penalty": 0.81
+}

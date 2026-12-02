@@ -1,0 +1,88 @@
+{
+ "variant": "g_007_speed",
+ "archetype": "speed",
+ "cost": 52,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 52",
+ "lead_order": [
+  4,
+  5,
+  2,
+  3,
+  0,
+  1
+ ],
+ "closer_species": "flygon",
+ "team": [
+  {
+   "species": "aerodactyl",
+   "moves": [
+    "stone-edge",
+    "aerial-ace",
+    "earthquake",
+    "crunch"
+   ]
+  },
+  {
+   "species": "purugly",
+   "moves": [
+    "body-slam",
+    "u-turn",
+    "water-pulse",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "flygon",
+   "moves": [
+    "earthquake",
+    "dragon-claw",
+    "stone-edge",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "ambipom",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "weavile",
+   "moves": [
+    "night-slash",
+    "ice-punch",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "houndoom",
+   "moves": [
+    "dark-pulse",
+    "fire-blast",
+    "rock-smash",
+    "thunder-fang"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.49,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.62,
+ "weak_offense_threshold": 0.31,
+ "aggression": 0.7,
+ "status_weight": 0.97,
+ "priority_weight": 1.69,
+ "endgame_closer_weight": 1.1,
+ "stall_penalty": 0.65
+}

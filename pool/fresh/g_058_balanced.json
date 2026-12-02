@@ -1,0 +1,88 @@
+{
+ "variant": "g_058_balanced",
+ "archetype": "balanced",
+ "cost": 46,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 46",
+ "lead_order": [
+  5,
+  0,
+  2,
+  1,
+  3,
+  4
+ ],
+ "closer_species": "kabutops",
+ "team": [
+  {
+   "species": "jumpluff",
+   "moves": [
+    "seed-bomb",
+    "aerial-ace",
+    "u-turn",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "kabutops",
+   "moves": [
+    "stone-edge",
+    "aqua-tail",
+    "x-scissor",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "bellossom",
+   "moves": [
+    "energy-ball",
+    "drain-punch",
+    "sludge-bomb",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "dustox",
+   "moves": [
+    "u-turn",
+    "sludge-bomb",
+    "energy-ball",
+    "psychic"
+   ]
+  },
+  {
+   "species": "kingler",
+   "moves": [
+    "crabhammer",
+    "brick-break",
+    "ice-beam",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "shelgon",
+   "moves": [
+    "dragon-claw",
+    "brick-break",
+    "rock-slide",
+    "crunch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.22,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.56,
+ "weak_offense_threshold": 0.28,
+ "aggression": 0.87,
+ "status_weight": 0.53,
+ "priority_weight": 0.97,
+ "endgame_closer_weight": 1.35,
+ "stall_penalty": 0.76
+}

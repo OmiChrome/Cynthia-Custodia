@@ -1,0 +1,88 @@
+{
+ "variant": "g_003_balanced",
+ "archetype": "balanced",
+ "cost": 45,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 45",
+ "lead_order": [
+  0,
+  1,
+  3,
+  4,
+  5,
+  2
+ ],
+ "closer_species": "dragonite",
+ "team": [
+  {
+   "species": "sharpedo",
+   "moves": [
+    "waterfall",
+    "crunch",
+    "rock-smash",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "buizel",
+   "moves": [
+    "waterfall",
+    "brick-break",
+    "ice-punch",
+    "strength"
+   ]
+  },
+  {
+   "species": "weepinbell",
+   "moves": [
+    "seed-bomb",
+    "sludge-bomb",
+    "secret-power",
+    "slam"
+   ]
+  },
+  {
+   "species": "weezing",
+   "moves": [
+    "sludge-bomb",
+    "fire-blast",
+    "thunderbolt",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "spiritomb",
+   "moves": [
+    "shadow-ball",
+    "dark-pulse",
+    "water-pulse",
+    "psychic"
+   ]
+  },
+  {
+   "species": "dragonite",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "speed",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.14,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.71,
+ "weak_offense_threshold": 0.54,
+ "aggression": 1.79,
+ "status_weight": 1.55,
+ "priority_weight": 1.07,
+ "endgame_closer_weight": 1.05,
+ "stall_penalty": 0.7
+}

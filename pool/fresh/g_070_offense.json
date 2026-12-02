@@ -1,0 +1,88 @@
+{
+ "variant": "g_070_offense",
+ "archetype": "offense",
+ "cost": 54,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 54",
+ "lead_order": [
+  0,
+  1,
+  5,
+  4,
+  3,
+  2
+ ],
+ "closer_species": "garchomp",
+ "team": [
+  {
+   "species": "shiftry",
+   "moves": [
+    "seed-bomb",
+    "dark-pulse",
+    "brick-break",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "ambipom",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "exeggutor",
+   "moves": [
+    "wood-hammer",
+    "psychic",
+    "ancient-power",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "garchomp",
+   "moves": [
+    "dragon-claw",
+    "earthquake",
+    "stone-edge",
+    "crunch"
+   ]
+  },
+  {
+   "species": "kingler",
+   "moves": [
+    "crabhammer",
+    "brick-break",
+    "ice-beam",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "arcanine",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "thunder-fang",
+    "bite"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.83,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.74,
+ "weak_offense_threshold": 0.27,
+ "aggression": 0.91,
+ "status_weight": 0.73,
+ "priority_weight": 1.64,
+ "endgame_closer_weight": 1.17,
+ "stall_penalty": 0.59
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_069_mono",
+ "archetype": "mono",
+ "cost": 49,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 49",
+ "lead_order": [
+  4,
+  3,
+  1,
+  2,
+  0,
+  5
+ ],
+ "closer_species": "lucario",
+ "team": [
+  {
+   "species": "gallade",
+   "moves": [
+    "zen-headbutt",
+    "brick-break",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "hitmonchan",
+   "moves": [
+    "sky-uppercut",
+    "ice-punch",
+    "earthquake",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "hitmontop",
+   "moves": [
+    "brick-break",
+    "earthquake",
+    "aerial-ace",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "medicham",
+   "moves": [
+    "brick-break",
+    "zen-headbutt",
+    "ice-punch",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "lucario",
+   "moves": [
+    "aura-sphere",
+    "flash-cannon",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "heracross",
+   "moves": [
+    "megahorn",
+    "brick-break",
+    "earthquake",
+    "stone-edge"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.37,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.68,
+ "weak_offense_threshold": 0.36,
+ "aggression": 1.16,
+ "status_weight": 0.78,
+ "priority_weight": 0.93,
+ "endgame_closer_weight": 1.25,
+ "stall_penalty": 0.6
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_093_balanced_uncapped",
+ "archetype": "balanced",
+ "cost": 59,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): balanced, cost 59",
+ "lead_order": [
+  1,
+  0,
+  5,
+  4,
+  2,
+  3
+ ],
+ "closer_species": "dialga",
+ "team": [
+  {
+   "species": "zapdos",
+   "moves": [
+    "thunderbolt",
+    "drill-peck",
+    "rock-smash",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "swampert",
+   "moves": [
+    "aqua-tail",
+    "earthquake",
+    "stone-edge",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "kyogre",
+   "moves": [
+    "hydro-pump",
+    "brick-break",
+    "ice-beam",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "wingull",
+   "moves": [
+    "water-pulse",
+    "air-slash",
+    "ice-beam",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "gengar",
+   "moves": [
+    "shadow-ball",
+    "sludge-bomb",
+    "focus-blast",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "dialga",
+   "moves": [
+    "flash-cannon",
+    "dragon-pulse",
+    "earth-power",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.34,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.83,
+ "weak_offense_threshold": 0.46,
+ "aggression": 1.38,
+ "status_weight": 1.78,
+ "priority_weight": 1.45,
+ "endgame_closer_weight": 1.49,
+ "stall_penalty": 0.63
+}

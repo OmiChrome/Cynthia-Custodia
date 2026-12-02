@@ -1,0 +1,88 @@
+{
+ "variant": "g_048_balanced",
+ "archetype": "balanced",
+ "cost": 52,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 52",
+ "lead_order": [
+  5,
+  0,
+  3,
+  1,
+  4,
+  2
+ ],
+ "closer_species": "electivire",
+ "team": [
+  {
+   "species": "tangrowth",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "earthquake",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "zangoose",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "night-slash"
+   ]
+  },
+  {
+   "species": "gastrodon",
+   "moves": [
+    "surf",
+    "earth-power",
+    "ice-beam",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "skarmory",
+   "moves": [
+    "steel-wing",
+    "brave-bird",
+    "rock-smash",
+    "night-slash"
+   ]
+  },
+  {
+   "species": "electivire",
+   "moves": [
+    "thunder-punch",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "spiritomb",
+   "moves": [
+    "shadow-ball",
+    "dark-pulse",
+    "water-pulse",
+    "psychic"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.63,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.49,
+ "weak_offense_threshold": 0.4,
+ "aggression": 1.16,
+ "status_weight": 1.4,
+ "priority_weight": 1.78,
+ "endgame_closer_weight": 1.53,
+ "stall_penalty": 0.56
+}

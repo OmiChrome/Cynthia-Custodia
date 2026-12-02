@@ -1,0 +1,88 @@
+{
+ "variant": "g_092_speed_uncapped",
+ "archetype": "speed",
+ "cost": 62,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): speed, cost 62",
+ "lead_order": [
+  5,
+  3,
+  0,
+  4,
+  1,
+  2
+ ],
+ "closer_species": "palkia",
+ "team": [
+  {
+   "species": "mew",
+   "moves": [
+    "zen-headbutt",
+    "brick-break",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "palkia",
+   "moves": [
+    "hydro-pump",
+    "spacial-rend",
+    "fire-blast",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "uxie",
+   "moves": [
+    "zen-headbutt",
+    "ice-punch",
+    "fire-punch",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "floatzel",
+   "moves": [
+    "aqua-tail",
+    "brick-break",
+    "ice-punch",
+    "crunch"
+   ]
+  },
+  {
+   "species": "ambipom",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "flare-blitz",
+    "brick-break",
+    "earthquake",
+    "thunder-punch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.44,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.72,
+ "weak_offense_threshold": 0.21,
+ "aggression": 0.91,
+ "status_weight": 1.7,
+ "priority_weight": 1.61,
+ "endgame_closer_weight": 1.46,
+ "stall_penalty": 0.59
+}

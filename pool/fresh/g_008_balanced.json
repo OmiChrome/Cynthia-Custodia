@@ -1,0 +1,88 @@
+{
+ "variant": "g_008_balanced",
+ "archetype": "balanced",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 48",
+ "lead_order": [
+  1,
+  2,
+  4,
+  3,
+  5,
+  0
+ ],
+ "closer_species": "infernape",
+ "team": [
+  {
+   "species": "surskit",
+   "moves": [
+    "signal-beam",
+    "hydro-pump",
+    "ice-beam",
+    "psybeam"
+   ]
+  },
+  {
+   "species": "rampardos",
+   "moves": [
+    "stone-edge",
+    "earthquake",
+    "ice-beam",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "armaldo",
+   "moves": [
+    "stone-edge",
+    "x-scissor",
+    "earthquake",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "weezing",
+   "moves": [
+    "sludge-bomb",
+    "fire-blast",
+    "thunderbolt",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "flare-blitz",
+    "brick-break",
+    "earthquake",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "ninetales",
+   "moves": [
+    "fire-blast",
+    "dark-pulse",
+    "zen-headbutt",
+    "iron-tail"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "speed",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.75,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.77,
+ "weak_offense_threshold": 0.32,
+ "aggression": 1.4,
+ "status_weight": 1.18,
+ "priority_weight": 1.42,
+ "endgame_closer_weight": 1.33,
+ "stall_penalty": 0.63
+}

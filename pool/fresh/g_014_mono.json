@@ -1,0 +1,88 @@
+{
+ "variant": "g_014_mono",
+ "archetype": "mono",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 48",
+ "lead_order": [
+  5,
+  2,
+  0,
+  4,
+  1,
+  3
+ ],
+ "closer_species": "salamence",
+ "team": [
+  {
+   "species": "jumpluff",
+   "moves": [
+    "seed-bomb",
+    "aerial-ace",
+    "u-turn",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "salamence",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "tropius",
+   "moves": [
+    "energy-ball",
+    "air-slash",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "noctowl",
+   "moves": [
+    "swift",
+    "air-slash",
+    "heat-wave",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "butterfree",
+   "moves": [
+    "bug-buzz",
+    "air-cutter",
+    "energy-ball",
+    "psychic"
+   ]
+  },
+  {
+   "species": "dodrio",
+   "moves": [
+    "secret-power",
+    "drill-peck",
+    "steel-wing",
+    "aerial-ace"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.11,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.47,
+ "weak_offense_threshold": 0.2,
+ "aggression": 1.09,
+ "status_weight": 1.08,
+ "priority_weight": 1.1,
+ "endgame_closer_weight": 1.1,
+ "stall_penalty": 0.61
+}

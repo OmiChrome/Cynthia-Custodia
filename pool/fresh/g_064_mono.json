@@ -1,0 +1,88 @@
+{
+ "variant": "g_064_mono",
+ "archetype": "mono",
+ "cost": 43,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 43",
+ "lead_order": [
+  1,
+  0,
+  4,
+  2,
+  3,
+  5
+ ],
+ "closer_species": "shuckle",
+ "team": [
+  {
+   "species": "shuckle",
+   "moves": [
+    "bug-bite",
+    "stone-edge",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "wormadam-plant",
+   "moves": [
+    "signal-beam",
+    "energy-ball",
+    "psychic",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "ninjask",
+   "moves": [
+    "x-scissor",
+    "aerial-ace",
+    "giga-drain",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "armaldo",
+   "moves": [
+    "stone-edge",
+    "x-scissor",
+    "earthquake",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "shedinja",
+   "moves": [
+    "x-scissor",
+    "shadow-claw",
+    "giga-drain",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "vespiquen",
+   "moves": [
+    "attack-order",
+    "aerial-ace",
+    "power-gem",
+    "ominous-wind"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.18,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.73,
+ "weak_offense_threshold": 0.52,
+ "aggression": 1.25,
+ "status_weight": 1.23,
+ "priority_weight": 1.36,
+ "endgame_closer_weight": 1.31,
+ "stall_penalty": 0.77
+}

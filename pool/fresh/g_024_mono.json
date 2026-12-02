@@ -1,0 +1,88 @@
+{
+ "variant": "g_024_mono",
+ "archetype": "mono",
+ "cost": 49,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 49",
+ "lead_order": [
+  1,
+  0,
+  3,
+  4,
+  2,
+  5
+ ],
+ "closer_species": "poliwrath",
+ "team": [
+  {
+   "species": "seaking",
+   "moves": [
+    "aqua-tail",
+    "megahorn",
+    "ice-beam",
+    "peck"
+   ]
+  },
+  {
+   "species": "poliwrath",
+   "moves": [
+    "waterfall",
+    "brick-break",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "crawdaunt",
+   "moves": [
+    "waterfall",
+    "crunch",
+    "brick-break",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "sharpedo",
+   "moves": [
+    "waterfall",
+    "crunch",
+    "rock-smash",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "mantine",
+   "moves": [
+    "hydro-pump",
+    "air-cutter",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "huntail",
+   "moves": [
+    "aqua-tail",
+    "ice-beam",
+    "crunch",
+    "secret-power"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.03,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.75,
+ "weak_offense_threshold": 0.34,
+ "aggression": 1.6,
+ "status_weight": 1.13,
+ "priority_weight": 0.93,
+ "endgame_closer_weight": 1.42,
+ "stall_penalty": 0.67
+}

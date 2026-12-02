@@ -1,0 +1,88 @@
+{
+ "variant": "g_089_mono",
+ "archetype": "mono",
+ "cost": 35,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 35",
+ "lead_order": [
+  5,
+  2,
+  4,
+  0,
+  3,
+  1
+ ],
+ "closer_species": "drapion",
+ "team": [
+  {
+   "species": "nidoran-m",
+   "moves": [
+    "poison-jab",
+    "rock-smash",
+    "ice-beam",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "drapion",
+   "moves": [
+    "poison-jab",
+    "crunch",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "stunky",
+   "moves": [
+    "sludge-bomb",
+    "crunch",
+    "rock-smash",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "grimer",
+   "moves": [
+    "gunk-shot",
+    "mud-bomb",
+    "ice-punch",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "venomoth",
+   "moves": [
+    "bug-buzz",
+    "sludge-bomb",
+    "energy-ball",
+    "psychic"
+   ]
+  },
+  {
+   "species": "arbok",
+   "moves": [
+    "gunk-shot",
+    "earthquake",
+    "rock-slide",
+    "seed-bomb"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.78,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.84,
+ "weak_offense_threshold": 0.2,
+ "aggression": 1.15,
+ "status_weight": 0.82,
+ "priority_weight": 1.79,
+ "endgame_closer_weight": 1.54,
+ "stall_penalty": 0.88
+}

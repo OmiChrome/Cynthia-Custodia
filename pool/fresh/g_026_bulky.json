@@ -1,0 +1,88 @@
+{
+ "variant": "g_026_bulky",
+ "archetype": "bulky",
+ "cost": 53,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 53",
+ "lead_order": [
+  0,
+  1,
+  2,
+  4,
+  3,
+  5
+ ],
+ "closer_species": "snorlax",
+ "team": [
+  {
+   "species": "altaria",
+   "moves": [
+    "dragon-claw",
+    "pluck",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "relicanth",
+   "moves": [
+    "aqua-tail",
+    "stone-edge",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "snorlax",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "torterra",
+   "moves": [
+    "wood-hammer",
+    "earthquake",
+    "stone-edge",
+    "crunch"
+   ]
+  },
+  {
+   "species": "tangrowth",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "earthquake",
+    "aerial-ace"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.8,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.71,
+ "weak_offense_threshold": 0.57,
+ "aggression": 1.63,
+ "status_weight": 0.62,
+ "priority_weight": 1.56,
+ "endgame_closer_weight": 1.44,
+ "stall_penalty": 0.78
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_036_bulky",
+ "archetype": "bulky",
+ "cost": 54,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 54",
+ "lead_order": [
+  2,
+  3,
+  5,
+  0,
+  4,
+  1
+ ],
+ "closer_species": "dragonite",
+ "team": [
+  {
+   "species": "hippowdon",
+   "moves": [
+    "earthquake",
+    "ice-fang",
+    "rock-smash",
+    "crunch"
+   ]
+  },
+  {
+   "species": "dragonite",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "miltank",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "milotic",
+   "moves": [
+    "hydro-pump",
+    "ice-beam",
+    "iron-head",
+    "dragon-pulse"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "dusclops",
+   "moves": [
+    "shadow-ball",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.83,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.53,
+ "weak_offense_threshold": 0.36,
+ "aggression": 1.65,
+ "status_weight": 0.84,
+ "priority_weight": 0.98,
+ "endgame_closer_weight": 1.58,
+ "stall_penalty": 0.73
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_083_balanced",
+ "archetype": "balanced",
+ "cost": 41,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 41",
+ "lead_order": [
+  4,
+  3,
+  2,
+  5,
+  0,
+  1
+ ],
+ "closer_species": "lickilicky",
+ "team": [
+  {
+   "species": "crawdaunt",
+   "moves": [
+    "waterfall",
+    "crunch",
+    "brick-break",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "hippopotas",
+   "moves": [
+    "earthquake",
+    "rock-slide",
+    "crunch",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "lickilicky",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "oddish",
+   "moves": [
+    "energy-ball",
+    "sludge-bomb",
+    "secret-power",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "fearow",
+   "moves": [
+    "secret-power",
+    "drill-peck",
+    "u-turn",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "mismagius",
+   "moves": [
+    "shadow-ball",
+    "energy-ball",
+    "aerial-ace",
+    "thunderbolt"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "speed",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.17,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.49,
+ "weak_offense_threshold": 0.28,
+ "aggression": 1.76,
+ "status_weight": 1.45,
+ "priority_weight": 1.31,
+ "endgame_closer_weight": 1.48,
+ "stall_penalty": 0.66
+}

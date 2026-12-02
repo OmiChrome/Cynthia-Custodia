@@ -1,0 +1,88 @@
+{
+ "variant": "g_066_bulky",
+ "archetype": "bulky",
+ "cost": 58,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 58",
+ "lead_order": [
+  5,
+  1,
+  2,
+  3,
+  4,
+  0
+ ],
+ "closer_species": "tyranitar",
+ "team": [
+  {
+   "species": "shuckle",
+   "moves": [
+    "bug-bite",
+    "stone-edge",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "miltank",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "milotic",
+   "moves": [
+    "hydro-pump",
+    "ice-beam",
+    "iron-head",
+    "dragon-pulse"
+   ]
+  },
+  {
+   "species": "walrein",
+   "moves": [
+    "ice-beam",
+    "surf",
+    "rock-smash",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "swampert",
+   "moves": [
+    "aqua-tail",
+    "earthquake",
+    "stone-edge",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "tyranitar",
+   "moves": [
+    "stone-edge",
+    "crunch",
+    "earthquake",
+    "ice-punch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.09,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.47,
+ "weak_offense_threshold": 0.55,
+ "aggression": 0.93,
+ "status_weight": 0.61,
+ "priority_weight": 1.43,
+ "endgame_closer_weight": 1.11,
+ "stall_penalty": 0.77
+}

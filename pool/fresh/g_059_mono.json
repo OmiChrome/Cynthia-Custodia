@@ -1,0 +1,88 @@
+{
+ "variant": "g_059_mono",
+ "archetype": "mono",
+ "cost": 43,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 43",
+ "lead_order": [
+  1,
+  0,
+  4,
+  3,
+  2,
+  5
+ ],
+ "closer_species": "gengar",
+ "team": [
+  {
+   "species": "spiritomb",
+   "moves": [
+    "shadow-ball",
+    "dark-pulse",
+    "water-pulse",
+    "psychic"
+   ]
+  },
+  {
+   "species": "mismagius",
+   "moves": [
+    "shadow-ball",
+    "energy-ball",
+    "aerial-ace",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "rotom",
+   "moves": [
+    "thunderbolt",
+    "shadow-ball",
+    "signal-beam",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "gengar",
+   "moves": [
+    "shadow-ball",
+    "sludge-bomb",
+    "focus-blast",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "froslass",
+   "moves": [
+    "ice-punch",
+    "shadow-ball",
+    "psychic",
+    "water-pulse"
+   ]
+  },
+  {
+   "species": "shedinja",
+   "moves": [
+    "x-scissor",
+    "shadow-claw",
+    "giga-drain",
+    "aerial-ace"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.72,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.67,
+ "weak_offense_threshold": 0.41,
+ "aggression": 1.04,
+ "status_weight": 1.53,
+ "priority_weight": 1.28,
+ "endgame_closer_weight": 1.5,
+ "stall_penalty": 0.88
+}

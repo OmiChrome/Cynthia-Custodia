@@ -1,0 +1,88 @@
+{
+ "variant": "g_028_balanced",
+ "archetype": "balanced",
+ "cost": 41,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 41",
+ "lead_order": [
+  5,
+  1,
+  2,
+  0,
+  4,
+  3
+ ],
+ "closer_species": "probopass",
+ "team": [
+  {
+   "species": "illumise",
+   "moves": [
+    "bug-buzz",
+    "brick-break",
+    "ice-punch",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "probopass",
+   "moves": [
+    "power-gem",
+    "flash-cannon",
+    "earth-power",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "sealeo",
+   "moves": [
+    "ice-beam",
+    "surf",
+    "rock-smash",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "swablu",
+   "moves": [
+    "take-down",
+    "aerial-ace",
+    "ice-beam",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "glalie",
+   "moves": [
+    "ice-beam",
+    "earthquake",
+    "crunch",
+    "iron-head"
+   ]
+  },
+  {
+   "species": "toxicroak",
+   "moves": [
+    "gunk-shot",
+    "brick-break",
+    "earthquake",
+    "ice-punch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.95,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.67,
+ "weak_offense_threshold": 0.4,
+ "aggression": 0.69,
+ "status_weight": 1.13,
+ "priority_weight": 1.5,
+ "endgame_closer_weight": 1.36,
+ "stall_penalty": 0.71
+}

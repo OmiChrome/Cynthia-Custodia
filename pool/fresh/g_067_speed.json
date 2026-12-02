@@ -1,0 +1,88 @@
+{
+ "variant": "g_067_speed",
+ "archetype": "speed",
+ "cost": 54,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 54",
+ "lead_order": [
+  0,
+  4,
+  1,
+  5,
+  3,
+  2
+ ],
+ "closer_species": "salamence",
+ "team": [
+  {
+   "species": "staraptor",
+   "moves": [
+    "take-down",
+    "brave-bird",
+    "u-turn",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "flare-blitz",
+    "brick-break",
+    "earthquake",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "salamence",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "froslass",
+   "moves": [
+    "ice-punch",
+    "shadow-ball",
+    "psychic",
+    "water-pulse"
+   ]
+  },
+  {
+   "species": "sceptile",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "earthquake",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "persian",
+   "moves": [
+    "slash",
+    "power-gem",
+    "seed-bomb",
+    "u-turn"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.64,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.76,
+ "weak_offense_threshold": 0.21,
+ "aggression": 1.18,
+ "status_weight": 1.63,
+ "priority_weight": 1.7,
+ "endgame_closer_weight": 1.38,
+ "stall_penalty": 0.85
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_094_mono_uncapped",
+ "archetype": "mono",
+ "cost": 47,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): mono, cost 47",
+ "lead_order": [
+  4,
+  3,
+  1,
+  0,
+  2,
+  5
+ ],
+ "closer_species": "palkia",
+ "team": [
+  {
+   "species": "seaking",
+   "moves": [
+    "aqua-tail",
+    "megahorn",
+    "ice-beam",
+    "peck"
+   ]
+  },
+  {
+   "species": "luvdisc",
+   "moves": [
+    "surf",
+    "ice-beam",
+    "swift",
+    "blizzard"
+   ]
+  },
+  {
+   "species": "gorebyss",
+   "moves": [
+    "hydro-pump",
+    "ice-beam",
+    "psychic",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "palkia",
+   "moves": [
+    "hydro-pump",
+    "spacial-rend",
+    "fire-blast",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "bibarel",
+   "moves": [
+    "strength",
+    "aqua-tail",
+    "rock-smash",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "sharpedo",
+   "moves": [
+    "waterfall",
+    "crunch",
+    "rock-smash",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.92,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.8,
+ "weak_offense_threshold": 0.59,
+ "aggression": 1.71,
+ "status_weight": 0.67,
+ "priority_weight": 1.27,
+ "endgame_closer_weight": 1.36,
+ "stall_penalty": 0.65
+}

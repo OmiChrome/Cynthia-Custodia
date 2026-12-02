@@ -1,0 +1,88 @@
+{
+ "variant": "g_002_speed",
+ "archetype": "speed",
+ "cost": 47,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 47",
+ "lead_order": [
+  3,
+  2,
+  5,
+  0,
+  4,
+  1
+ ],
+ "closer_species": "drapion",
+ "team": [
+  {
+   "species": "staraptor",
+   "moves": [
+    "take-down",
+    "brave-bird",
+    "u-turn",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "plusle",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "iron-tail",
+    "swift"
+   ]
+  },
+  {
+   "species": "mismagius",
+   "moves": [
+    "shadow-ball",
+    "energy-ball",
+    "aerial-ace",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "swellow",
+   "moves": [
+    "secret-power",
+    "aerial-ace",
+    "u-turn",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "drapion",
+   "moves": [
+    "poison-jab",
+    "crunch",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "sharpedo",
+   "moves": [
+    "waterfall",
+    "crunch",
+    "rock-smash",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.4,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.77,
+ "weak_offense_threshold": 0.36,
+ "aggression": 1.67,
+ "status_weight": 1.11,
+ "priority_weight": 1.08,
+ "endgame_closer_weight": 1.5,
+ "stall_penalty": 0.81
+}

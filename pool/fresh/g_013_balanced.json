@@ -1,0 +1,88 @@
+{
+ "variant": "g_013_balanced",
+ "archetype": "balanced",
+ "cost": 50,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 50",
+ "lead_order": [
+  4,
+  3,
+  1,
+  0,
+  5,
+  2
+ ],
+ "closer_species": "salamence",
+ "team": [
+  {
+   "species": "salamence",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "rapidash",
+   "moves": [
+    "flare-blitz",
+    "megahorn",
+    "iron-tail",
+    "strength"
+   ]
+  },
+  {
+   "species": "arbok",
+   "moves": [
+    "gunk-shot",
+    "earthquake",
+    "rock-slide",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "machamp",
+   "moves": [
+    "cross-chop",
+    "ice-punch",
+    "earthquake",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "lileep",
+   "moves": [
+    "ancient-power",
+    "energy-ball",
+    "earth-power",
+    "astonish"
+   ]
+  },
+  {
+   "species": "ninetales",
+   "moves": [
+    "fire-blast",
+    "dark-pulse",
+    "zen-headbutt",
+    "iron-tail"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.6,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.6,
+ "weak_offense_threshold": 0.3,
+ "aggression": 1.21,
+ "status_weight": 0.61,
+ "priority_weight": 1.0,
+ "endgame_closer_weight": 1.21,
+ "stall_penalty": 0.7
+}

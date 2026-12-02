@@ -1,0 +1,88 @@
+{
+ "variant": "g_049_mono",
+ "archetype": "mono",
+ "cost": 50,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 50",
+ "lead_order": [
+  2,
+  1,
+  4,
+  0,
+  3,
+  5
+ ],
+ "closer_species": "venusaur",
+ "team": [
+  {
+   "species": "seviper",
+   "moves": [
+    "poison-jab",
+    "earthquake",
+    "rock-smash",
+    "crunch"
+   ]
+  },
+  {
+   "species": "arbok",
+   "moves": [
+    "gunk-shot",
+    "earthquake",
+    "rock-slide",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "nidoking",
+   "moves": [
+    "poison-jab",
+    "earthquake",
+    "stone-edge",
+    "megahorn"
+   ]
+  },
+  {
+   "species": "venusaur",
+   "moves": [
+    "energy-ball",
+    "sludge-bomb",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "muk",
+   "moves": [
+    "gunk-shot",
+    "brick-break",
+    "ice-punch",
+    "mud-bomb"
+   ]
+  },
+  {
+   "species": "venomoth",
+   "moves": [
+    "bug-buzz",
+    "sludge-bomb",
+    "energy-ball",
+    "psychic"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.87,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.74,
+ "weak_offense_threshold": 0.2,
+ "aggression": 0.97,
+ "status_weight": 0.82,
+ "priority_weight": 1.39,
+ "endgame_closer_weight": 1.22,
+ "stall_penalty": 0.64
+}
