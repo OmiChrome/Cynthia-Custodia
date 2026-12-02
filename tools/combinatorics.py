@@ -71,13 +71,14 @@ STAGES: "OrderedDict[str, Tuple[str, Tuple[str, ...]]]" = OrderedDict([
 # Exact big-number helpers
 # ---------------------------------------------------------------------------
 def sci(n: int) -> str:
-    """Scientific notation 'a.bc x 10^k' (mantissa truncated to 2 decimals)."""
+    """Scientific notation 'a.bc x 10^k' (mantissa rounded half-up to 2 decimals, exact integer arithmetic)."""
     if n == 0:
         return "0"
-    s = str(n)
-    k = len(s) - 1
-    frac = s[1:3].ljust(2, "0")
-    return f"{s[0]}.{frac} x 10^{k}"
+    k = len(str(n)) - 1
+    m = (n * 1000 // 10 ** k + 5) // 10  # 3 significant digits, rounded
+    if m >= 1000:
+        m //= 10; k += 1
+    return f"{m // 100}.{m % 100:02d} x 10^{k}"
 
 
 def big(n: int) -> Dict[str, str]:
