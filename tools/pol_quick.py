@@ -1,12 +1,10 @@
-"""Quick local A/B of submission/policy.py vs baseline (fastsim). python tools/pol_quick.py [n] [ENABLE]"""
-import sys, json, importlib.util
-sys.path.insert(0, '.'); sys.path.insert(0, 'vendor/sim')
-spec = importlib.util.spec_from_file_location('pol', 'submission/policy.py'); pol = importlib.util.module_from_spec(spec); spec.loader.exec_module(pol)
-from fastsim.runner import run_battle
+"""Quick local A/B: python tools/pol_quick.py N [policy_file] -> wins on policy (Giratina) / aggressive / patient vs baseline."""
+import sys, json
+sys.path.insert(0, '.'); sys.path.insert(0, 'tools')
+from variants_ext import run_any
 n = int(sys.argv[1]) if len(sys.argv) > 1 else 200
-if len(sys.argv) > 2: pol.PARAMS["ENABLE"] = int(sys.argv[2])
+pf = sys.argv[2] if len(sys.argv) > 2 else 'submission/policy.py'
 t = json.load(open('submission/team.json'))['pokemon']
-for v in ['policy', 'aggressive', 'patient']:
-    w = sum(run_battle(t, seed=900000 + s, variant=('public' if v == 'policy' else v), policy=pol.choose_move)['winner'] == 'a' for s in range(n))
-    w0 = sum(run_battle(t, seed=900000 + s, variant=v)['winner'] == 'a' for s in range(n))
-    print(v, 'policy', w, 'base', w0)
+for v in ['public', 'aggressive', 'patient']:
+    w = sum(run_any(t, f'pol:{pf}|{v}', 900000 + s, 'fast')['winner'] == 'a' for s in range(n))
+    print(v if v != 'public' else 'giratina', 'policy', w, '/', n)

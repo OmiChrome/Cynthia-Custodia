@@ -17,9 +17,11 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO)); sys.path.insert(0, str(REPO / "tools"))
-SPACE = {  # name: (lo, hi, kind)
-    "KO_CONF": (0.5, 0.99, "f"), "DANGER": (0.2, 0.95, "f"), "SWITCH_MARGIN": (0.0, 3.0, "f"),
-    "CRIT_W": (0.0, 2.0, "f"), "ACC_W": (0.5, 3.0, "f"), "PRIO_CHIP": (0.0, 0.8, "f"), "ENABLE": (0, 15, "i"),
+SPACE = {  # name: (lo, hi, kind) ; kind "c" = categorical (lo = list of choices)
+    "MODE": ([1, 2], None, "c"), "ENABLE": ([13, 15], None, "c"),
+    "KO_CONF": (0.5, 0.99, "f"), "RISK": (0.8, 2.2, "f"), "KILL": (0.5, 3.0, "f"), "DEATH": (0.5, 3.0, "f"),
+    "W_MIN": (0.2, 1.0, "f"), "SW_STAY": (-1.5, 0.2, "f"), "SW_GAIN": (0.1, 1.5, "f"), "SWIN_DEATH": (0.5, 4.0, "f"),
+    "SURV": (0.6, 1.4, "f"), "SLOW_HIT": (0.0, 1.0, "f"), "SURE_KO": (0.0, 1.0, "f"), "HORIZON": (2, 6, "i"),
 }
 SRC = (REPO / "submission" / "policy.py").read_text()
 
@@ -43,6 +45,9 @@ def write_policy(name, params):
 def sample(rng, base, scale):
     out = {}
     for k, (lo, hi, kind) in SPACE.items():
+        if kind == "c":
+            out[k] = base[k] if rng.random() < 0.5 else rng.choice(lo)
+            continue
         if kind == "i":
             out[k] = base[k] if rng.random() < 0.6 else rng.randint(int(lo), int(hi))
             continue
@@ -102,8 +107,9 @@ def main():
         for rd in range(a.rounds):
             scale = 0.35 if rd == 0 else 0.15 / (1 + rd * 0.5)
             cands = {"inc": inc_path}
+            base = dict(inc)
             for i in range(a.k):
-                cands[f"r{rd}_{i}"] = write_policy(f"r{rd}_{i}", sample(rng, inc, scale))
+                cands[f"r{rd}_{i}"] = write_policy(f"r{rd}_{i}", {**base, **sample(rng, inc, scale)})
             s0 = (a.block + rd) * 100_000
             fin = race(ev, prefetch, team, cands, s0, rungs, f"rd{rd}")
             best = max(fin, key=lambda r: r["P"])
