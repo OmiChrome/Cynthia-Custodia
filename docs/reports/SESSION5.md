@@ -1,3 +1,5 @@
+![header](../../assets/docs/SESSION5.png)
+
 # Session 5: generalization check (unseen opponents)
 
 **Verdict: e96a49 stays final.** The adoption rule was fixed in advance: highest G among teams with L ≥ 95.5, adopted only if G beats e96a49 by ≥ 1 pp with z ≥ 3. The best challenger gained +0.76 pp (z +10.4): real, but under the 1 pp bar. No vendor/sim verification and no v1.1 release were needed.

@@ -1,3 +1,5 @@
+![header](../../assets/docs/parity.png)
+
 # Workstream A: fastsim speed and parity
 
 Agent A, session 1. All numbers come from this repo's tools. The commands to reproduce them are at the end.

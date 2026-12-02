@@ -1,3 +1,5 @@
+![header](../../assets/docs/SESSION2.png)
+
 # Session 2 report: Phase 3 (team search)
 
 Plan: `reports/PHASE3_PLAN.md`. Branch `claude/lucid-pascal-1zhtkj`.

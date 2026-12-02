@@ -1,3 +1,5 @@
+![header](../../assets/docs/adversary.png)
+
 # Stage 6: adversary (one-sided double oracle vs our top 5)
 
 Tool: `tools/adversary.py` (resumable; `round`, `validate`, `giratina`, `status`). Tests: `tests/test_adversary.py`. Run store: `results/runs/S2_adv` (search, block 70) and `results/runs/S2_adv_val` (fresh, block 71). Engine: fastsim (bit-exact with vendor/sim). No `policy=` was passed anywhere.

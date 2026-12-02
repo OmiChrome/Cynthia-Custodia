@@ -1,3 +1,5 @@
+![header](../../assets/docs/SESSION1.png)
+
 # Session 1 report: Phases 0–2
 
 Scope: Phase 0 (setup), Phase 1 (fast evaluator + parity), Phase 2 (exploit audit, candidates + 1v1 tables, opponent pool + objective). **No team search was run.** Detail is in `reports/parity.md`, `reports/exploits.md`, `reports/candidates.md` and `reports/pool.md`. Branch `claude/lucid-pascal-1zhtkj`, draft PR OmiChrome/Cynthia-Custodia#1.

@@ -1,3 +1,5 @@
+![header](../assets/docs/COMMITS.png)
+
 # Commit co-authorship
 
 Every commit from now on carries this trailer:

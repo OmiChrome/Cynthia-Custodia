@@ -1,3 +1,5 @@
+![header](../../assets/docs/FINAL_v2.png)
+
 # FINAL v2: Stage F independent verification (holdout 20,000,000+)
 
 Verifier: fresh session (session 3). Engine: ORIGINAL `vendor/sim` only, via GitHub Actions shards (`engine: vendor`, 20 shards per run). No fastsim, no `policy=`. `tools/verify_vendor.sh` OK before and after.

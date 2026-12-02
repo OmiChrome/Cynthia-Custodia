@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T03:28:24",
+ "generated_at": "2026-12-02T04:11:14",
  "battles": {
-  "grand_total": 101878177,
+  "grand_total": 102599177,
   "split": {
    "S1_reconstructed": 4335980,
    "local_S2_S3": 16356619,
-   "actions": 81185578
+   "actions": 81906578
   },
   "by_kind": {
    "search": {
@@ -37,18 +37,18 @@
     "s1_reconstructed": 0
    },
    "actions": {
-    "shards": 81185578,
+    "shards": 81906578,
     "s1_reconstructed": 0
    }
   },
   "method": "python tools/simcount.py total (per-process shards + S1 reconstruction, lower bound)"
  },
  "actions": {
-  "runs": 38,
-  "jobs": 782,
-  "minutes": 5388.0,
-  "hours": 89.8,
-  "battles_counted": 81185578,
+  "runs": 52,
+  "jobs": 1076,
+  "minutes": 5629.3,
+  "hours": 93.8,
+  "battles_counted": 81906578,
   "by_name_prefix": {
    "S3": {
     "battles_run": 59756000,
@@ -66,9 +66,9 @@
     "runs": 1
    },
    "S6": {
-    "battles_run": 24000,
-    "battles_new": 24000,
-    "runs": 1
+    "battles_run": 819400,
+    "battles_new": 745000,
+    "runs": 15
    },
    "official": {
     "battles_run": 1624000,
@@ -140,9 +140,9 @@
     "runs": 1
    },
    "S6": {
-    "battles_run": 24000,
-    "battles_new": 24000,
-    "runs": 1
+    "battles_run": 819400,
+    "battles_new": 745000,
+    "runs": 15
    },
    "official": {
     "battles_run": 1624000,
@@ -370,9 +370,379 @@
  ],
  "policy": {
   "files": [
-   "policy_ab.json"
+   "cotune.json",
+   "luck.json",
+   "policy_ab.json",
+   "tune.json",
+   "tune_best.json"
   ],
   "data": {
+   "cotune.json": {
+    "n": 2000,
+    "seeds": [
+     9900000,
+     9901999
+    ],
+    "teams": {
+     "521380d562db258d": {
+      "tag": null,
+      "L_search": 0.9651333333333333,
+      "policy_var": 0.5115,
+      "aggressive": 0.999,
+      "patient": 0.9985,
+      "P": 0.8363333333333333,
+      "dP_pp": 0.0,
+      "z": 0.0
+     },
+     "32d8cf3649a271c4": {
+      "tag": null,
+      "L_search": 0.9647111111111112,
+      "policy_var": 0.513,
+      "aggressive": 0.999,
+      "patient": 0.9985,
+      "P": 0.8368333333333333,
+      "dP_pp": 0.05,
+      "z": 0.3611313869024079
+     },
+     "86903e1481b2df0f": {
+      "tag": null,
+      "L_search": 0.9646055555555556,
+      "policy_var": 0.3815,
+      "aggressive": 0.999,
+      "patient": 0.991,
+      "P": 0.7905000000000001,
+      "dP_pp": -4.583333333333333,
+      "z": -13.193307177337086
+     },
+     "0c794f821bc182ea": {
+      "tag": null,
+      "L_search": 0.9642944444444445,
+      "policy_var": 0.5015,
+      "aggressive": 0.999,
+      "patient": 0.9955,
+      "P": 0.832,
+      "dP_pp": -0.4333333333333333,
+      "z": -2.805256609917159
+     },
+     "fd015fe49435954e": {
+      "tag": null,
+      "L_search": 0.9640777777777778,
+      "policy_var": 0.382,
+      "aggressive": 0.999,
+      "patient": 0.9965,
+      "P": 0.7925,
+      "dP_pp": -4.383333333333334,
+      "z": -12.779306596892294
+     },
+     "e96a4919c79cee4d": {
+      "tag": "e96a49",
+      "L_search": 0.9638277777777778,
+      "policy_var": 0.5115,
+      "aggressive": 0.999,
+      "patient": 0.9985,
+      "P": 0.8363333333333333,
+      "dP_pp": 0.0,
+      "z": 0.0
+     },
+     "8fee6bbe79658b99": {
+      "tag": null,
+      "L_search": 0.9636277777777779,
+      "policy_var": 0.5115,
+      "aggressive": 0.999,
+      "patient": 0.9985,
+      "P": 0.8363333333333333,
+      "dP_pp": 0.0,
+      "z": 0.0
+     },
+     "f226b898c978ede9": {
+      "tag": null,
+      "L_search": 0.9635666666666666,
+      "policy_var": 0.513,
+      "aggressive": 0.999,
+      "patient": 0.9985,
+      "P": 0.8368333333333333,
+      "dP_pp": 0.05,
+      "z": 0.3611313869024079
+     },
+     "9b3c6f77fec2d3dd": {
+      "tag": null,
+      "L_search": 0.96325,
+      "policy_var": 0.5145,
+      "aggressive": 0.999,
+      "patient": 0.995,
+      "P": 0.8361666666666666,
+      "dP_pp": -0.016666666666666666,
+      "z": -0.13017824532053426
+     },
+     "6c22697ec62cfde1": {
+      "tag": null,
+      "L_search": 0.9632222222222223,
+      "policy_var": 0.361,
+      "aggressive": 0.999,
+      "patient": 0.9995,
+      "P": 0.7865000000000001,
+      "dP_pp": -4.983333333333333,
+      "z": -14.092257429761963
+     },
+     "8083bf6ea9a8a794": {
+      "tag": null,
+      "L_search": 0.9631666666666666,
+      "policy_var": 0.5155,
+      "aggressive": 0.999,
+      "patient": 0.9945,
+      "P": 0.8363333333333333,
+      "dP_pp": 0.0,
+      "z": 0.0
+     },
+     "99f94344497f54e5": {
+      "tag": null,
+      "L_search": 0.9627666666666667,
+      "policy_var": 0.5135,
+      "aggressive": 0.999,
+      "patient": 0.9945,
+      "P": 0.8356666666666667,
+      "dP_pp": -0.06666666666666667,
+      "z": -0.46496018188408805
+     },
+     "eb3af5b031708043": {
+      "tag": null,
+      "L_search": 0.9627555555555555,
+      "policy_var": 0.5055,
+      "aggressive": 0.999,
+      "patient": 0.9925,
+      "P": 0.8323333333333333,
+      "dP_pp": -0.4,
+      "z": -2.2891186198848095
+     },
+     "0a96c9039795e52b": {
+      "tag": null,
+      "L_search": 0.9626666666666667,
+      "policy_var": 0.547,
+      "aggressive": 0.999,
+      "patient": 0.991,
+      "P": 0.8456666666666667,
+      "dP_pp": 0.9333333333333335,
+      "z": 4.0256571629862465
+     },
+     "70ca22b603d5d81b": {
+      "tag": null,
+      "L_search": 0.9624722222222223,
+      "policy_var": 0.4805,
+      "aggressive": 0.999,
+      "patient": 0.9995,
+      "P": 0.8263333333333334,
+      "dP_pp": -1.0,
+      "z": -3.6021502830753924
+     },
+     "454cb636ea19effd": {
+      "tag": null,
+      "L_search": 0.9623666666666667,
+      "policy_var": 0.5495,
+      "aggressive": 0.999,
+      "patient": 0.9885,
+      "P": 0.8456666666666667,
+      "dP_pp": 0.9333333333333335,
+      "z": 4.046626744809797
+     },
+     "9ac8b0d0ec5b101f": {
+      "tag": null,
+      "L_search": 0.9623111111111111,
+      "policy_var": 0.507,
+      "aggressive": 0.999,
+      "patient": 0.9915,
+      "P": 0.8325,
+      "dP_pp": -0.3833333333333333,
+      "z": -2.245325990959818
+     },
+     "9906fdd48ac29919": {
+      "tag": null,
+      "L_search": 0.9622166666666666,
+      "policy_var": 0.376,
+      "aggressive": 0.999,
+      "patient": 0.9995,
+      "P": 0.7915000000000001,
+      "dP_pp": -4.483333333333333,
+      "z": -12.987270807349141
+     },
+     "b634e462b92120b3": {
+      "tag": null,
+      "L_search": 0.96205,
+      "policy_var": 0.507,
+      "aggressive": 0.999,
+      "patient": 0.9955,
+      "P": 0.8338333333333333,
+      "dP_pp": -0.25,
+      "z": -1.5231867830380021
+     },
+     "8179fd49a9c16ada": {
+      "tag": null,
+      "L_search": 0.9619111111111112,
+      "policy_var": 0.5105,
+      "aggressive": 0.999,
+      "patient": 0.9955,
+      "P": 0.835,
+      "dP_pp": -0.13333333333333333,
+      "z": -0.808098668688175
+     },
+     "9541fa78970d2ecb": {
+      "tag": null,
+      "L_search": 0.9618500000000001,
+      "policy_var": 0.5515,
+      "aggressive": 0.999,
+      "patient": 0.9915,
+      "P": 0.8473333333333333,
+      "dP_pp": 1.0999999999999999,
+      "z": 4.901623870544219
+     },
+     "a9587bfbad8b9c4d": {
+      "tag": null,
+      "L_search": 0.9616527777777778,
+      "policy_var": 0.5055,
+      "aggressive": 0.999,
+      "patient": 0.9925,
+      "P": 0.8323333333333333,
+      "dP_pp": -0.4,
+      "z": -2.2891186198848095
+     },
+     "a9fcf47623afa078": {
+      "tag": null,
+      "L_search": 0.9616250000000001,
+      "policy_var": 0.5005,
+      "aggressive": 0.999,
+      "patient": 0.996,
+      "P": 0.8318333333333333,
+      "dP_pp": -0.44999999999999996,
+      "z": -3.3012948013991936
+     },
+     "c45e545c0e170665": {
+      "tag": null,
+      "L_search": 0.961438888888889,
+      "policy_var": 0.357,
+      "aggressive": 0.999,
+      "patient": 0.9985,
+      "P": 0.7848333333333333,
+      "dP_pp": -5.1499999999999995,
+      "z": -14.451838108048147
+     },
+     "d29d1150024fbdd3": {
+      "tag": null,
+      "L_search": 0.9614166666666667,
+      "policy_var": 0.5015,
+      "aggressive": 0.999,
+      "patient": 0.998,
+      "P": 0.8328333333333333,
+      "dP_pp": -0.35000000000000003,
+      "z": -2.2522002571198834
+     },
+     "35ac1a771efd26c7": {
+      "tag": null,
+      "L_search": 0.9612111111111111,
+      "policy_var": 0.5045,
+      "aggressive": 0.999,
+      "patient": 0.991,
+      "P": 0.8315,
+      "dP_pp": -0.48333333333333334,
+      "z": -1.996939346852743
+     },
+     "bb03e4fe49308d1d": {
+      "tag": null,
+      "L_search": 0.9609861111111111,
+      "policy_var": 0.5115,
+      "aggressive": 0.999,
+      "patient": 0.999,
+      "P": 0.8365,
+      "dP_pp": 0.016666666666666666,
+      "z": 0.4471837792724763
+     },
+     "e4439f58fc6f572c": {
+      "tag": null,
+      "L_search": 0.9609166666666668,
+      "policy_var": 0.5135,
+      "aggressive": 0.999,
+      "patient": 0.999,
+      "P": 0.8371666666666666,
+      "dP_pp": 0.08333333333333334,
+      "z": 0.5933587888186419
+     },
+     "a460479506dee08c": {
+      "tag": null,
+      "L_search": 0.9609027777777778,
+      "policy_var": 0.547,
+      "aggressive": 0.999,
+      "patient": 0.997,
+      "P": 0.8476666666666667,
+      "dP_pp": 1.1333333333333333,
+      "z": 4.969191950289029
+     },
+     "bda412c33f198de9": {
+      "tag": null,
+      "L_search": 0.960861111111111,
+      "policy_var": 0.513,
+      "aggressive": 0.999,
+      "patient": 0.999,
+      "P": 0.8370000000000001,
+      "dP_pp": 0.06666666666666667,
+      "z": 0.46496018188408805
+     },
+     "85b34023d2756e64": {
+      "tag": "no_slaking",
+      "L_search": null,
+      "policy_var": 0.5315,
+      "aggressive": 0.994,
+      "patient": 0.9435,
+      "P": 0.823,
+      "dP_pp": -1.3333333333333335,
+      "z": -2.9075351741895057
+     }
+    },
+    "secondary_e96a49": {
+     "T3core_policy": 0.5722222222222222,
+     "T3core_nopolicy": 0.5528888888888889,
+     "G_policy": 0.72642,
+     "G_nopolicy": 0.72386,
+     "n": 500,
+     "seeds": [
+      10000000,
+      10000499
+     ]
+    }
+   },
+   "luck.json": {
+    "policy_var": {
+     "real": 0.545,
+     "ceiling_cm": 0.554,
+     "luck_share": 0.0197802197802198
+    },
+    "aggressive": {
+     "real": 0.998,
+     "ceiling_cm": 1.0,
+     "luck_share": 1.0
+    },
+    "patient": {
+     "real": 0.999,
+     "ceiling_cm": 1.0,
+     "luck_share": 1.0
+    },
+    "policy_var_nopol": {
+     "real": 0.382,
+     "ceiling_cm": 0.379,
+     "luck_share": -0.00485436893203884
+    },
+    "public_nopol": {
+     "real": 0.885,
+     "ceiling_cm": 0.943,
+     "luck_share": 0.504347826086956
+    },
+    "P": {
+     "real": 0.8473333333333333,
+     "ceiling_cm": 0.8513333333333334
+    },
+    "n": 1000,
+    "seeds": [
+     100000,
+     100999
+    ]
+   },
    "policy_ab.json": {
     "n": 2000,
     "seeds": [
@@ -417,12 +787,150 @@
       "z": -15.236813378539477
      }
     }
+   },
+   "tune.json": [
+    {
+     "name": "r1_31",
+     "path": "policies/tune/r1_31.py",
+     "n": 5000,
+     "policy_var": 0.4874,
+     "aggressive": 0.9998,
+     "patient": 0.9974,
+     "P": 0.8281999999999999,
+     "dP_pp": 0.5266666666666667,
+     "z": 2.487462782427276
+    },
+    {
+     "name": "inc",
+     "path": "policies/tune/default.py",
+     "n": 5000,
+     "policy_var": 0.4716,
+     "aggressive": 0.9998,
+     "patient": 0.9974,
+     "P": 0.8229333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "r1_4",
+     "path": "policies/tune/r1_4.py",
+     "n": 5000,
+     "policy_var": 0.4716,
+     "aggressive": 0.9998,
+     "patient": 0.9974,
+     "P": 0.8229333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "r2_30",
+     "path": "policies/tune/r2_30.py",
+     "n": 5000,
+     "policy_var": 0.5282,
+     "aggressive": 0.9998,
+     "patient": 0.9978,
+     "P": 0.8419333333333334,
+     "dP_pp": 0.9199999999999999,
+     "z": 6.776129138767068
+    },
+    {
+     "name": "r2_7",
+     "path": "policies/tune/r2_7.py",
+     "n": 5000,
+     "policy_var": 0.5264,
+     "aggressive": 0.9998,
+     "patient": 0.9978,
+     "P": 0.8413333333333334,
+     "dP_pp": 0.86,
+     "z": 6.3714936401922175
+    },
+    {
+     "name": "r2_25",
+     "path": "policies/tune/r2_25.py",
+     "n": 5000,
+     "policy_var": 0.5022,
+     "aggressive": 0.9998,
+     "patient": 0.9978,
+     "P": 0.8332666666666667,
+     "dP_pp": 0.05333333333333334,
+     "z": 2.530277649480311
+    },
+    {
+     "name": "inc",
+     "path": "policies/tune/inc_after_r1.py",
+     "n": 5000,
+     "policy_var": 0.5006,
+     "aggressive": 0.9998,
+     "patient": 0.9978,
+     "P": 0.8327333333333334,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "inc",
+     "path": "policies/tune/inc_after_r2.py",
+     "n": 5000,
+     "policy_var": 0.5244,
+     "aggressive": 0.999,
+     "patient": 0.9976,
+     "P": 0.8403333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "r3_19",
+     "path": "policies/tune/r3_19.py",
+     "n": 5000,
+     "policy_var": 0.5236,
+     "aggressive": 0.999,
+     "patient": 0.9976,
+     "P": 0.8400666666666666,
+     "dP_pp": -0.02666666666666667,
+     "z": -1.4142607083255483
+    },
+    {
+     "name": "r3_18",
+     "path": "policies/tune/r3_18.py",
+     "n": 5000,
+     "policy_var": 0.4932,
+     "aggressive": 0.999,
+     "patient": 0.9976,
+     "P": 0.8299333333333334,
+     "dP_pp": -1.04,
+     "z": -7.554625339924411
+    }
+   ],
+   "tune_best.json": {
+    "params": {
+     "KO_CONF": 0.787,
+     "DANGER": 0.5,
+     "SWITCH_MARGIN": 1.0,
+     "CRIT_W": 1.0,
+     "ACC_W": 1.0,
+     "PRIO_CHIP": 0.25,
+     "ENABLE": 15,
+     "MODE": 2,
+     "RISK": 0.945,
+     "KILL": 2.914,
+     "DEATH": 2.983,
+     "W_MIN": 0.234,
+     "SW_STAY": -0.941,
+     "SW_GAIN": 0.516,
+     "HORIZON": 5,
+     "SURV": 0.656,
+     "SLOW_HIT": 0.878,
+     "SURE_KO": 0.771,
+     "SWIN_DEATH": 1.65,
+     "SCOPE": 1
+    },
+    "path": "policies/tune/inc_after_r2.py",
+    "round": 3
    }
   }
  },
  "combinatorics": {
   "generated_by": "tools/combinatorics.py",
-  "generated_at": "2026-12-02T03:28:23",
+  "generated_at": "2026-12-02T04:11:13",
   "rules": {
    "team_size": 6,
    "moves_per_mon": 4,

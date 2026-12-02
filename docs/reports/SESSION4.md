@@ -1,3 +1,5 @@
+![header](../../assets/docs/SESSION4.png)
+
 # Session 4 report: last targeted search, final ship
 
 **Verdict: no team beat `e96a49`, so it stays final** (adoption rule fixed in advance: paired public ≥ +0.3 pp with z ≥ 3 and higher L).
