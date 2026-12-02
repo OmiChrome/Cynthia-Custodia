@@ -73,11 +73,19 @@ def label_ok(label: str) -> bool:
     return False
 
 
+def _pol_sha(path):
+    import hashlib
+    p = Path(path)
+    if not p.is_absolute():
+        p = Path(__file__).resolve().parent.parent / p
+    return hashlib.sha256(p.read_bytes()).hexdigest()[:8]
+
+
 def norm_label(label: str) -> str:
     """Label as stored in the index (same rule as tools/simapi._norm_variant)."""
     if label.startswith("pol:"):
         path, inner = label[4:].split("|", 1)
-        return "pol:" + Path(path).stem + "|" + norm_label(inner)
+        return "pol:" + Path(path).stem + "@" + _pol_sha(path) + "|" + norm_label(inner)
     if label.startswith("file:"):
         return "file:" + Path(label[5:]).stem
     return label

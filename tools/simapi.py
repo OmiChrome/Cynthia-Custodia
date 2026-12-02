@@ -87,11 +87,19 @@ def _job(args: Tuple) -> List[Tuple]:
 
 
 # ---------------------------------------------------------------------------- driver side
+def _pol_sha(path):
+    import hashlib
+    p = Path(path)
+    if not p.is_absolute():
+        p = Path(__file__).resolve().parent.parent / p
+    return hashlib.sha256(p.read_bytes()).hexdigest()[:8]
+
+
 def _norm_variant(v: str) -> Tuple[str, str]:
     """-> (label recorded in the index, spec passed to fastsim)."""
     if v.startswith("pol:"):  # "pol:<policy.py>|<inner>" -> label "pol:<stem>|<inner label>", spec unchanged
         path, inner = v[4:].split("|", 1)
-        return "pol:" + Path(path).stem + "|" + _norm_variant(inner)[0], v
+        return "pol:" + Path(path).stem + "@" + _pol_sha(path) + "|" + _norm_variant(inner)[0], v
     if v.startswith("file:"):
         p = Path(v[5:])
         if not p.is_absolute():
