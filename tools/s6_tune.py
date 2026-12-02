@@ -18,7 +18,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO)); sys.path.insert(0, str(REPO / "tools"))
 SPACE = {  # name: (lo, hi, kind) ; kind "c" = categorical (lo = list of choices)
-    "MODE": ([1, 2], None, "c"), "ENABLE": ([13, 15], None, "c"),
+    "MODE": ([1, 2], None, "c"), "SCOPE": ([0, 1], None, "c"), "ENABLE": ([13, 15], None, "c"),
     "KO_CONF": (0.5, 0.99, "f"), "RISK": (0.8, 2.2, "f"), "KILL": (0.5, 3.0, "f"), "DEATH": (0.5, 3.0, "f"),
     "W_MIN": (0.2, 1.0, "f"), "SW_STAY": (-1.5, 0.2, "f"), "SW_GAIN": (0.1, 1.5, "f"), "SWIN_DEATH": (0.5, 4.0, "f"),
     "SURV": (0.6, 1.4, "f"), "SLOW_HIT": (0.0, 1.0, "f"), "SURE_KO": (0.0, 1.0, "f"), "HORIZON": (2, 6, "i"),
@@ -94,7 +94,7 @@ def race(ev, prefetch, team, cands, s0, rungs, tag):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--rounds", type=int, default=4); ap.add_argument("--k", type=int, default=36)
-    ap.add_argument("--block", type=int, default=96); ap.add_argument("--rungs", default="200,1000,5000")
+    ap.add_argument("--block", type=int, default=96); ap.add_argument("--rungs", default="200,1000,5000"); ap.add_argument("--start-round", type=int, default=0)
     a = ap.parse_args()
     from simapi import Evaluator
     from actions_prefetch import prefetch
@@ -104,7 +104,7 @@ def main():
     rungs = [int(x) for x in a.rungs.split(",")]
     hist, small = [], 0
     with Evaluator(workers=4, run="S6_tune") as ev:
-        for rd in range(a.rounds):
+        for rd in range(a.start_round, a.start_round + a.rounds):
             scale = 0.35 if rd == 0 else 0.15 / (1 + rd * 0.5)
             cands = {"inc": inc_path}
             base = dict(inc)
