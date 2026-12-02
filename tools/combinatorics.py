@@ -173,7 +173,8 @@ def count_teams_bruteforce(items: Sequence[Tuple[int, int]], team_size: int = TE
     """Reference implementation of count_teams_dp for tests on tiny tables."""
     n_sets = 0
     n_weighted = 0
-    for combo in combinations(items, team_size):
+    usable = [(c, w) for c, w in items if w > 0 and c >= 0]  # same exclusion as count_teams_dp
+    for combo in combinations(usable, team_size):
         if sum(c for c, _ in combo) <= budget:
             n_sets += 1
             prod = 1
