@@ -31,7 +31,7 @@ import random
 import shutil
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont, ImageSequence
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageSequence
 
 ROOT = Path(__file__).resolve().parent.parent
 VENDOR = ROOT / "vendor" / "sim"
@@ -282,10 +282,13 @@ def save_gif(frames: list[Image.Image], durations: list[int], path: Path,
             p.paste(255, mask=mask)
             p.info["transparency"] = 255
         out.append(p)
-    kwargs = {"transparency": 255} if transparent else {}
+    # Index 255 is never a real colour (the palette has 255 entries), so for opaque
+    # GIFs it can mark "unchanged since the previous frame". With disposal=1 the
+    # viewer keeps the old pixels there, which cuts the file size by about 9x.
+    # Transparent sprite GIFs keep disposal=2 so the background stays clear.
     path.parent.mkdir(parents=True, exist_ok=True)
     out[0].save(path, save_all=True, append_images=out[1:], duration=durations,
-                loop=0, disposal=2, **kwargs)
+                loop=0, disposal=2 if transparent else 1, transparency=255)
 
 
 # --------------------------------------------------------------------------
@@ -384,11 +387,11 @@ def _draw_team_base(team_name: str, team: list[Mon], W: int, header: int,
                     card_w: int, card_h: int, gap: int, margin: int, H: int) -> tuple[Image.Image, list[tuple[int, int]]]:
     base = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(base)
-    d.text((margin, 22), "OUR TEAM", font=font(78), fill=PLUM)
+    d.text((margin, 14), "OUR TEAM", font=font(78), fill=PLUM)
     total = sum(m.cost for m in team)
     sub = f"{team_name}  |  cost {total}/40"
-    d.text((margin, 104), sub, font=fit_font(d, sub, W - 2 * margin, 34), fill=INK)
-    d.rectangle([margin, header - 16, W - margin, header - 13], fill=INK)
+    d.text((margin, 96), sub, font=fit_font(d, sub, W - 2 * margin, 34), fill=INK)
+    d.rectangle([margin, header - 8, W - margin, header - 5], fill=INK)
 
     slots = []
     for i, m in enumerate(team):
@@ -399,9 +402,6 @@ def _draw_team_base(team_name: str, team: list[Mon], W: int, header: int,
         d.rectangle([x, y, x + card_w - 1, y + card_h - 1], fill=PAPER, outline=INK, width=3)
         sprite_top = y + 14
         name_y = sprite_top + 240 + 8
-        cx, cy, r = x + 40, y + 42, 30
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=PINK, outline=INK, width=3)
-        d.text((cx, cy), str(m.cost), font=font(36), fill=INK, anchor="mm")
         name = m.species.upper().replace("-", " ")
         d.text((x + card_w // 2, name_y + 24), name,
                font=fit_font(d, name, card_w - 30, 46), fill=PLUM, anchor="mm")
@@ -412,6 +412,15 @@ def _draw_team_base(team_name: str, team: list[Mon], W: int, header: int,
             d.text((x + 18, sep + 12 + j * 38), label,
                    font=fit_font(d, label, card_w - 36, 28), fill=INK)
     return base, slots
+
+
+def _badge(cost: int) -> Image.Image:
+    """Pink cost circle as an RGBA tile (60 px), for pasting over the card."""
+    tile = Image.new("RGBA", (64, 64), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tile)
+    d.ellipse([2, 2, 61, 61], fill=PINK + (255,), outline=INK + (255,), width=3)
+    d.text((32, 33), str(cost), font=font(36), fill=INK + (255,), anchor="mm")
+    return tile
 
 
 def render_team(team_name: str, team: list[Mon], path: Path) -> int:
@@ -430,19 +439,46 @@ def render_team(team_name: str, team: list[Mon], path: Path) -> int:
             False: (up(normal[0], IDLE_SCALE), up(normal[1], IDLE_SCALE)),
             True: (up(shiny[0], IDLE_SCALE), up(shiny[1], IDLE_SCALE)),
         })
+    badges = [_badge(m.cost) for m in team]
     petals = Petals(10, W, H, seed=11, size=(5, 8), loop_ticks=TEAM_LOOP)
 
     frames = []
     for t in range(TEAM_LOOP):
         im = base.copy()
-        for (x, y), pair_by_shiny in zip(slots, sprites):
-            is_shiny, step = pose(t)
+        is_shiny, step = pose(t)
+        for (x, y), pair_by_shiny, badge in zip(slots, sprites, badges):
             spr = pair_by_shiny[is_shiny][step]
             im.paste(spr, (x + (card_w - spr.width) // 2, y + 14), spr)
+            im.paste(badge, (x + 10, y + 10), badge)  # drawn last so sprites never hide it
         petals.draw(ImageDraw.Draw(im), t)
         frames.append(im)
     save_gif(frames, [TICK_MS] * TEAM_LOOP, path)
     return len(slots)
+
+
+def _knock_out_white(frame: Image.Image) -> Image.Image:
+    """Make the white background of an animated-GIF frame transparent.
+
+    The Crystal/Emerald animations are opaque: their background is pure white. A
+    flood fill from each corner that starts on near-white marks only the background
+    that touches the frame edge, so white inside the sprite itself is kept.
+    """
+    rgba = frame.convert("RGBA")
+    alpha = rgba.getchannel("A")
+    work = rgba.convert("RGB")
+    sentinel = (255, 0, 255)
+    corners = [(0, 0), (work.width - 1, 0), (0, work.height - 1), (work.width - 1, work.height - 1)]
+    for xy in corners:
+        if min(work.getpixel(xy)) >= 225:
+            ImageDraw.floodfill(work, xy, sentinel, thresh=40)
+    r, g, b = work.split()
+    is_bg = ImageChops.multiply(
+        ImageChops.multiply(r.point(lambda v: 255 if v == 255 else 0),
+                            g.point(lambda v: 255 if v == 0 else 0)),
+        b.point(lambda v: 255 if v == 255 else 0))
+    keep = ImageChops.darker(alpha, ImageChops.invert(is_bg))
+    rgba.putalpha(keep)
+    return rgba
 
 
 def _timeline(mon: Mon) -> list[tuple[Image.Image, int]]:
@@ -457,7 +493,7 @@ def _timeline(mon: Mon) -> list[tuple[Image.Image, int]]:
                 with Image.open(p) as im:
                     for fr in ImageSequence.Iterator(im):
                         dur = int(fr.info.get("duration") or 100)
-                        frames.append((fr.convert("RGBA"), max(20, dur)))
+                        frames.append((_knock_out_white(fr), max(20, dur)))
                 k = scale_for(frames[0][0].size, 104)
                 return [(up(f, k), d) for f, d in frames]
     normal, _ = get_pairs(mon)
@@ -471,10 +507,10 @@ def render_cynthia(panels: list[tuple[str, list[Mon], str]], path: Path) -> None
     H = header + 2 * PH + gut + margin
     base = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(base)
-    d.text((margin, 20), "CYNTHIA'S TEAMS", font=font(78), fill=PLUM)
-    d.text((margin, 100), "our win rate against each variant, default policy",
-           font=fit_font(d, "our win rate against each variant, default policy", W - 2 * margin, 30), fill=INK)
-    d.rectangle([margin, header - 16, W - margin, header - 13], fill=INK)
+    d.text((margin, 8), "CYNTHIA'S TEAMS", font=font(78), fill=PLUM)
+    sub = "our win rate against each variant, default policy"
+    d.text((margin, 90), sub, font=fit_font(d, sub, W - 2 * margin, 30), fill=INK)
+    d.rectangle([margin, header - 6, W - margin, header - 3], fill=INK)
 
     cell_w, cell_h = 147, 150
     cells = []  # per panel: list of (x, y_bottom, timeline, label)
@@ -494,7 +530,7 @@ def render_cynthia(panels: list[tuple[str, list[Mon], str]], path: Path) -> None
             cc, rr = n % 3, n // 3
             cx0 = grid_x + cc * cell_w
             cy0 = grid_y + rr * cell_h
-            label = mon.species.upper().replace("-", " ")
+            label = mon.species.split("-")[0].upper()
             d.text((cx0 + cell_w // 2, cy0 + cell_h - 12), label,
                    font=fit_font(d, label, cell_w - 8, 20, min_size=12), fill=PLUM, anchor="mm")
             entries.append((cx0, cy0 + cell_h - 26, cell_w, _timeline(mon)))
