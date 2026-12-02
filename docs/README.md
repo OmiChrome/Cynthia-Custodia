@@ -4,7 +4,7 @@ Everything behind the [main README](../README.md). `reports/` at the repo root i
 
 ## Start here
 - [Final verification (holdout, original simulator)](reports/FINAL_v2.md): the submitted team's scores, CIs and how it was picked.
-- [Session 3 / Phase 4 summary](reports/SESSION3.md) and the [last targeted search](reports/SESSION4.md).
+- [Session 3 / Phase 4 summary](reports/SESSION3.md) and the [last targeted search (Session 4)](reports/SESSION4.md).
 - [STATE.md](../STATE.md): project status and how to resume.
 
 ## Reports

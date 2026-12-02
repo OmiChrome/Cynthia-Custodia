@@ -5,7 +5,7 @@
 ### We took a 69% team to **96.5%** against Cynthia. Here's how.
 
 ![win rate](https://img.shields.io/badge/win%20rate-96.5%25-D9607F?style=for-the-badge)
-![battles](https://img.shields.io/badge/battles%20simulated-83.8M-4E3A5C?style=for-the-badge)
+![battles](https://img.shields.io/badge/battles%20simulated-98.8M-4E3A5C?style=for-the-badge)
 ![holdout](https://img.shields.io/badge/holdout-verified%20✓-EBCB82?style=for-the-badge&labelColor=231A1F)
 
 </div>
@@ -67,6 +67,7 @@ flowchart LR
 <img src="assets/where_we_lose.png" alt="Public win rate by Cynthia's lead, and the luck vs skill split of our losses" width="100%">
 
 - When Cynthia leads with **Garchomp** (83.9%), her Roserade cleans up our Water fillers late; that is the last real hole.
+- Our last search tried 4,779 filler fixes: Togepi + Budew lift the Garchomp lead to 93.6%, but they lose about 5 pp on three other leads. The hole moves; it doesn't close.
 - **63% of our public losses are crits and misses.** Without them we would hit about **98.7%**.
 
 ## 💡 Top 5 findings
@@ -80,10 +81,10 @@ flowchart LR
 ## 🔢 By the numbers
 
 <!-- COUNTER -->
-| 🧮 battles simulated | **83,824,255** |
+| 🧮 battles simulated | **98,754,175** |
 |---|---|
-| ☁️ on GitHub Actions | 63,131,660 (75%) |
-| ⏱️ Actions minutes | 4,464 over 35 workflow runs (719 runner jobs, 4 vCPU each) |
+| ☁️ on GitHub Actions | 78,061,580 (79%) |
+| ⏱️ Actions minutes | 5,246 over 36 workflow runs (740 runner jobs, 4 vCPU each) |
 | 🔒 final check | 50,000 battles per official variant on fresh seeds, original simulator |
 <!-- /COUNTER -->
 

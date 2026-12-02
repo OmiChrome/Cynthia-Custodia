@@ -19,7 +19,7 @@ PAPER, INK, MUTED, RULE = "#F8EEE2", "#231A1F", "#7A6A70", "#D9C9BE"
 SAKURA, SAKURA_D, BLONDE, PURPLE, STEEL = "#EE8FA8", "#D9607F", "#EBCB82", "#4E3A5C", "#6F7896"
 plt.rcParams.update({"figure.facecolor": PAPER, "axes.facecolor": PAPER, "savefig.facecolor": PAPER, "text.color": INK,
                      "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK, "axes.edgecolor": INK,
-                     "font.size": 15, "axes.titlesize": 21, "axes.titleweight": "bold",
+                     "font.size": 21, "axes.titlesize": 27, "axes.titleweight": "bold",
                      "axes.spines.top": False, "axes.spines.right": False, "axes.linewidth": 1.4})
 FINAL = json.load(open(REPO / "assets" / "final_scores.json"))
 TEAMS = [("Ours", FINAL["ours"], SAKURA_D), ("MEOMEOW", [34, 100, 76], PURPLE), ("DataSage", [52, 69, 73], STEEL),
@@ -32,7 +32,7 @@ def frame(fig):  # poster-style ink border
 
 
 def _score_axes():
-    fig, ax = plt.subplots(figsize=(11, 6.5)); frame(fig)
+    fig, ax = plt.subplots(figsize=(9.5, 7.5)); frame(fig)
     ax.set_xticks(range(4), VARIANTS); ax.set_ylim(0, 112); ax.set_ylabel("win rate vs Cynthia (%)")
     ax.yaxis.grid(True, color=RULE); ax.set_axisbelow(True); ax.set_title("Win rate per Cynthia variant")
     w = 0.2
@@ -40,8 +40,8 @@ def _score_axes():
     for i, (name, v, c) in enumerate(TEAMS):
         xs = [j + (i - 1.5) * w for j in range(4)]
         bars.append(ax.bar(xs, [0] * 4, w * 0.9, color=c, label=name, ec=INK, lw=1.1))
-    ax.legend(frameon=False, ncol=4, loc="upper center", bbox_to_anchor=(0.5, -0.08), fontsize=13)
-    labels = [ax.text(b.get_x() + b.get_width() / 2, 0, "", ha="center", fontsize=13, color=SAKURA_D, fontweight="bold")
+    ax.legend(frameon=False, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.08), fontsize=18)
+    labels = [ax.text(b.get_x() + b.get_width() / 2, 0, "", ha="center", fontsize=18, color=SAKURA_D, fontweight="bold")
               for b in bars[0]]
     fig.tight_layout()
     return fig, bars, labels
@@ -66,9 +66,9 @@ def score():
     anim.save(OUT / "score.gif", writer=PillowWriter(fps=20), dpi=70); plt.close(fig)
 
 
-MARKS = [(4.336, 69.2, "MEOMEOW (best public team) 69.2", (14, -6)), (4.629, 90.6, "Slaking + CP-SAT 90.6", (6, 14)),
-         (9.454, 92.6, "racing 92.6", (-95, 8)), (12.04, 95.12, "surrogate 95.1", (6, 14)),
-         (65.5, 96.51, "filler repurposing 96.5", (-160, 12))]
+MARKS = [(4.336, 69.2, "MEOMEOW 69.2", (14, -6)), (4.629, 90.6, "Slaking 90.6", (8, 14)),
+         (9.454, 92.6, "racing 92.6", (-120, 12)), (12.04, 95.12, "surrogate 95.1", (-60, 16)),
+         (65.5, 96.51, "fillers 96.5", (-95, 14))]
 
 
 def glowup():
@@ -81,14 +81,14 @@ def glowup():
     sx, sy = [xs[0]], [ys[0]]  # staircase points so a partial line can be drawn frame by frame
     for x, y in zip(xs[1:], ys[1:]):
         sx += [x, x]; sy += [sy[-1], y]
-    fig, ax = plt.subplots(figsize=(11, 6.5)); frame(fig)
+    fig, ax = plt.subplots(figsize=(9.5, 7.5)); frame(fig)
     ax.set_xscale("symlog", linthresh=10); ax.set_xlim(4, xs[-1] * 1.15)
-    ax.set_xticks([5, 10, 20, 40, 60]); ax.set_xticklabels(["5M", "10M", "20M", "40M", "60M"])
+    ax.set_xticks([5, 10, 20, 50, 100]); ax.set_xticklabels(["5M", "10M", "20M", "50M", "100M"])
     ax.set_ylim(65, 100); ax.set_ylabel("best team, mean win rate (%)"); ax.set_xlabel("battles simulated")
     ax.yaxis.grid(True, color=RULE); ax.set_axisbelow(True); ax.set_title("The glow-up: 69% → 96.5%")
     line, = ax.plot([], [], color=SAKURA_D, lw=4, solid_capstyle="round")
-    dots = [ax.scatter([x], [y], s=150, color=BLONDE, ec=INK, lw=1.6, zorder=3, alpha=0) for x, y, _, _ in MARKS]
-    texts = [ax.annotate(t, (x, y), xytext=o, textcoords="offset points", fontsize=13, alpha=0) for x, y, t, o in MARKS]
+    dots = [ax.scatter([x], [y], s=220, color=BLONDE, ec=INK, lw=1.6, zorder=3, alpha=0) for x, y, _, _ in MARKS]
+    texts = [ax.annotate(t, (x, y), xytext=o, textcoords="offset points", fontsize=18, alpha=0) for x, y, t, o in MARKS]
     fig.tight_layout()
 
     def draw(k):
@@ -108,21 +108,21 @@ def glowup():
 def where_we_lose():
     leads = FINAL["leads"]
     cmap = LinearSegmentedColormap.from_list("sakura", ["#C94F6D", "#F3B6C6", "#FBEFF1", "#BFD8B8"])
-    fig, (a1, a2) = plt.subplots(1, 2, figsize=(12, 6.2), gridspec_kw={"width_ratios": [1.15, 1]}); frame(fig)
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(10, 7.5), gridspec_kw={"width_ratios": [1.15, 1]}); frame(fig)
     names = list(leads); vals = [leads[n] for n in names]
     a1.imshow([[v] for v in vals], cmap=cmap, vmin=80, vmax=100, aspect=0.55)
     a1.set_yticks(range(len(names)), [n.capitalize() for n in names]); a1.set_xticks([])
     for i, v in enumerate(vals):
-        a1.text(0, i, f"{v:.1f}%", ha="center", va="center", fontsize=16, fontweight="bold", color=INK)
-    a1.set_title("Public win rate\nby Cynthia's lead", fontsize=17)
+        a1.text(0, i, f"{v:.1f}%", ha="center", va="center", fontsize=21, fontweight="bold", color=INK)
+    a1.set_title("Public win rate\nby Cynthia's lead", fontsize=22)
     luck, struct, ceil = FINAL["luck_pp"], FINAL["struct_pp"], FINAL["ceiling_L"]
     a2.bar([0], [luck], color=SAKURA, width=0.55, ec=INK, lw=1.2, label=f"crits + misses ({luck:.1f} pp)")
     a2.bar([0], [struct], bottom=[luck], color=PURPLE, width=0.55, ec=INK, lw=1.2, label=f"structural ({struct:.1f} pp)")
-    a2.text(0, luck / 2, f"{100*luck/(luck+struct):.0f}%\nluck", ha="center", va="center", fontsize=16, fontweight="bold")
-    a2.text(0, luck + struct / 2, "skill gap", ha="center", va="center", fontsize=14, color=PAPER, fontweight="bold")
-    a2.set_xticks([]); a2.set_xlim(-0.6, 1.6); a2.set_ylabel("public losses (percentage points)")
-    a2.legend(frameon=False, fontsize=12, loc="upper right")
-    a2.set_title(f"Luck vs skill\nmax reachable ≈ {ceil:.1f}%", fontsize=17)
+    a2.text(0, luck / 2, f"{100*luck/(luck+struct):.0f}%\nluck", ha="center", va="center", fontsize=21, fontweight="bold")
+    a2.text(0, luck + struct / 2, "skill\ngap", ha="center", va="center", fontsize=19, color=PAPER, fontweight="bold")
+    a2.set_xticks([]); a2.set_xlim(-0.7, 0.7); a2.set_ylim(0, 11); a2.set_ylabel("public losses (pp)")
+    a2.legend(frameon=False, fontsize=16, loc="upper center", bbox_to_anchor=(0.5, -0.02))
+    a2.set_title(f"Luck vs skill\nmax reachable ≈ {ceil:.1f}%", fontsize=22)
     fig.tight_layout(); fig.savefig(OUT / "where_we_lose.png", dpi=110); plt.close(fig)
 
 
