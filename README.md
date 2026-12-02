@@ -81,10 +81,10 @@ flowchart LR
 ## 🔢 By the numbers
 
 <!-- COUNTER -->
-| 🧮 battles simulated | **102,211,777** |
+| 🧮 battles simulated | **102,238,177** |
 |---|---|
-| ☁️ on GitHub Actions | 81,519,178 (80%) |
-| ⏱️ Actions minutes | 5,547 over 48 workflow runs (992 runner jobs, 4 vCPU each) |
+| ☁️ on GitHub Actions | 81,545,578 (80%) |
+| ⏱️ Actions minutes | 5,564 over 49 workflow runs (1,013 runner jobs, 4 vCPU each) |
 | 🆕 unseen opponents (100 fresh teams) | 72.3% win (worst quarter of opponents: 19.0%) |
 | 🔒 final check | 50,000 battles per official variant on fresh seeds, original simulator |
 <!-- /COUNTER -->
