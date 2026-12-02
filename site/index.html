@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cynthia Custodia</title>
+<meta name="description" content="How we took a 69% team to 96.5% against Cynthia in Cynthia's Gauntlet: 100M+ simulated battles, racing, surrogates and a holdout check.">
+<meta name="theme-color" content="#1A1416">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cynthia Custodia: 69% to 96.5% vs Cynthia">
+<meta property="og:description" content="100M+ simulated battles to find the team that beats Cynthia. Holdout-verified on the original simulator.">
+<meta property="og:url" content="https://omichrome.github.io/Cynthia-Custodia/">
+<meta property="og:image" content="https://omichrome.github.io/Cynthia-Custodia/assets/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cynthia Custodia: 69% to 96.5% vs Cynthia">
+<meta name="twitter:description" content="100M+ simulated battles to find the team that beats Cynthia.">
+<meta name="twitter:image" content="https://omichrome.github.io/Cynthia-Custodia/assets/poster.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>(function(){var n=navigator,c=n.hardwareConcurrency||8,m=n.deviceMemory||8;if(c<=4||m<=4)document.documentElement.classList.add('lite')})()</script>
+</head>
+<body>
+<div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<nav class="nav glass blur" aria-label="Sections">
+  <a href="#hero" title="Start"><span>Start</span></a>
+  <a href="#boss" title="The boss"><span>Boss</span></a>
+  <a href="#team" title="Our team"><span>Team</span></a>
+  <a href="#glow" title="The glow-up"><span>Glow-up</span></a>
+  <a href="#score" title="Scoreboard"><span>Score</span></a>
+  <a href="#numbers" title="By the numbers"><span>Numbers</span></a>
+  <a href="#exploits" title="Top exploits"><span>Exploits</span></a>
+  <a href="#lose" title="Where we lose"><span>Losses</span></a>
+  <a href="#replay" title="Replay"><span>Replay</span></a>
+  <a href="#search" title="How we searched"><span>Search</span></a>
+  <a href="#timeline" title="Timeline"><span>Timeline</span></a>
+</nav>
+
+<main>
+<!-- 1 HERO -->
+<section id="hero" class="panel hero">
+  <div class="drift" aria-hidden="true" data-cyn="public"></div>
+  <div class="hero-grid">
+    <figure class="poster manga">
+      <picture>
+        <source srcset="assets/poster.webp" type="image/webp">
+        <img src="assets/poster.jpg" alt="Cynthia's Gauntlet poster by Custodia x WiTS" width="720" height="1019" fetchpriority="high">
+      </picture>
+    </figure>
+    <div class="hero-copy">
+      <p class="kicker">Cynthia's Gauntlet · Custodia x WiTS</p>
+      <h1 class="big glitch"><span class="count" data-k="battles.grand_total">0</span><small>battles simulated</small></h1>
+      <p class="arc"><b data-k="progress.0.best_L" data-f="pct0">–</b> <span aria-hidden="true">→</span> <b class="pink" data-k="final.scores.L" data-f="pct1">–</b> <span>vs Cynthia</span></p>
+      <p class="lede">From the best known public team to ours, checked on fresh seeds in the organizers' own simulator.</p>
+      <a class="cta" href="#team">Meet the team ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2 BOSS -->
+<section id="boss" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">The boss</h2>
+    <ul class="punch reveal">
+      <li>6 Pokémon, 4 moves each, a <b><span data-k="combinatorics.rules.budget">40</span>-point</b> budget.</li>
+      <li>Our side is played by the organizers' simple AI. We only pick the team.</li>
+      <li>Score = average win rate over <b>3 Cynthias</b>: public, aggressive, patient.</li>
+    </ul>
+    <div class="glass blur rows reveal">
+      <div class="row" data-cyn="public"><h3>Public</h3></div>
+      <div class="row" data-cyn="aggressive"><h3>Aggressive <em>hidden</em></h3></div>
+      <div class="row" data-cyn="patient"><h3>Patient <em>hidden</em></h3></div>
+      <div class="row" data-cyn="giratina"><h3>Giratina mode <em>only with a custom policy</em></h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 TEAM -->
+<section id="team" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">Our team</h2>
+    <p class="sub reveal">Tap a card to flip it. Hover or tap the sprite for its shiny form. Slot 1 leads; move order matters.</p>
+    <div class="cards" id="cards"></div>
+    <p class="sub">Total cost <b data-k="facts.team.total_cost">–</b> / 40.</p>
+  </div>
+</section>
+
+<!-- 4 GLOW-UP -->
+<section id="glow" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">The glow-up</h2>
+    <p class="sub reveal">Best official score (L) after each breakthrough.</p>
+    <div class="glass blur chart reveal"><svg id="glowsvg" viewBox="0 0 800 420" role="img" aria-label="Line chart of best score over the project"></svg></div>
+  </div>
+</section>
+
+<!-- 5 SCOREBOARD -->
+<section id="score" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">Scoreboard</h2>
+    <div class="toggle" role="tablist">
+      <button role="tab" aria-selected="true" data-mode="team">Team only</button>
+      <button role="tab" aria-selected="false" data-mode="policy">With policy</button>
+    </div>
+    <div class="glass blur reveal" id="board"></div>
+    <p class="note" id="boardnote"></p>
+  </div>
+</section>
+
+<!-- 6 NUMBERS -->
+<section id="numbers" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">By the numbers</h2>
+    <div class="tiles">
+      <div class="glass tile reveal"><b class="count" data-k="battles.grand_total">0</b><span>battles simulated</span></div>
+      <div class="glass tile reveal"><b class="count" data-k="actions.minutes">0</b><span>GitHub Actions minutes</span></div>
+      <div class="glass tile reveal"><b class="count" data-k="combinatorics.checked.unique_teams_total">0</b><span>unique teams simulated</span></div>
+    </div>
+    <div class="funnel" id="funnel"></div>
+    <div class="fun reveal">
+      <p>We simulated <b data-k="combinatorics.fun.fraction_simulated.text">–</b> of all possible teams.</p>
+      <p>Brute force would take <b data-k="combinatorics.fun.brute_force.years_text">–</b> years, about <b data-k="combinatorics.fun.brute_force.multiple_of_universe_age_text">–</b> times the age of the universe.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 EXPLOITS -->
+<section id="exploits" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">Top exploits</h2>
+    <p class="sub">Swipe →</p>
+    <div class="snap" id="snap"></div>
+  </div>
+</section>
+
+<!-- 8 LOSE -->
+<section id="lose" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">Where we still lose</h2>
+    <p class="sub reveal">Our public win rate by Cynthia's lead. Tap a cell.</p>
+    <div class="heat reveal" id="heat"></div>
+    <div class="glass tip" id="tip" hidden></div>
+    <h3 class="h3 reveal">Luck vs skill (public)</h3>
+    <div class="luck reveal" id="luck"></div>
+    <p class="note" id="lucknote"></p>
+  </div>
+</section>
+
+<!-- 9 REPLAY -->
+<section id="replay" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">Replay</h2>
+    <div class="gameboy reveal">
+      <div class="screen manga"><img src="assets/replay.gif" alt="Replay of a winning battle against public Cynthia" loading="lazy" width="800" height="450"></div>
+      <div class="gb-label">CUSTODIA · SEED 1000 · PUBLIC CYNTHIA</div>
+    </div>
+    <p class="note">A real battle log from our fast engine, checked bit-exact against the organizers' simulator.</p>
+  </div>
+</section>
+
+<!-- 10 SEARCH -->
+<section id="search" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">How we searched</h2>
+    <ol class="stepper">
+      <li><b>1v1 tables</b><span>Every candidate set vs every Cynthia Pokémon, with the real AIs.</span></li>
+      <li><b>CP-SAT</b><span>An optimizer builds the first strong team from those tables.</span></li>
+      <li><b>MAP-Elites</b><span>Keeps many team styles alive, so we do not get stuck on one idea.</span></li>
+      <li><b>Racing</b><span>A few battles each; keep the best third; more battles; repeat.</span></li>
+      <li><b>Surrogate</b><span>A LightGBM model predicts win rates so only promising teams get simulated.</span></li>
+      <li><b>Holdout</b><span>Fresh seeds, original simulator, <span data-k="final.holdout.n_per_variant_tier1">–</span> battles per Cynthia. No overfitting.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 11 TIMELINE -->
+<section id="timeline" class="panel">
+  <div class="wrap">
+    <h2 class="title halftone reveal">Timeline</h2>
+    <p class="sub reveal">Battles per session.</p>
+    <div class="glass blur reveal" id="tl"></div>
+  </div>
+</section>
+</main>
+
+<!-- 12 FOOTER -->
+<footer class="foot">
+  <h2 class="title halftone">Everyone we tested</h2>
+  <img class="wall" src="assets/wall.png" alt="Sprites of every candidate species we tested" loading="lazy">
+  <p><a href="https://github.com/OmiChrome/Cynthia-Custodia">Source on GitHub</a> · <a href="https://github.com/OmiChrome/Cynthia-Custodia/tree/main/docs">Docs</a></p>
+  <p class="rights">Pokémon and Cynthia © Nintendo / Game Freak / Creatures / The Pokémon Company. All rights reserved to their owners. Sprites via PokéAPI from the organizers' simulator package. Poster: Custodia x WiTS. Fan project, non-commercial.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
