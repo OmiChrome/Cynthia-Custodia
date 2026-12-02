@@ -141,7 +141,7 @@ def test_pruned_counts(comb_json):
 def test_full_space_is_large_and_consistent(comb_json):
     space = int(comb_json["full_team_space"]["team_space"]["exact"])
     assert space > 10**20
-    assert comb_json["full_team_space"]["team_space"]["sci"].startswith("1.26 x 10^47")
+    assert comb_json["full_team_space"]["team_space"]["sci"].startswith("1.27 x 10^47")
     assert space == 720 * int(comb_json["full_team_space"]["sum_of_products_of_ordered_movesets"]["exact"])
 
 
@@ -183,7 +183,7 @@ def test_moveset_formulas():
 def test_sci_format():
     assert comb.sci(0) == "0"
     assert comb.sci(7) == "7.00 x 10^0"
-    assert comb.sci(126789120299444475402803703031436808939393515520) == "1.26 x 10^47"
+    assert comb.sci(126789120299444475402803703031436808939393515520) == "1.27 x 10^47"
 
 
 def test_stage_mapping_rules():

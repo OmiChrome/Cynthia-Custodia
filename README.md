@@ -111,8 +111,8 @@ Public Cynthia runs Spiritomb, Roserade, Gastrodon, Lucario, Milotic and Garchom
 **Combinatorics**
 
 - Legal species: 458. With 4 legal supported moves: 443.
-- Six-species sets with cost ≤ 40: 6.71 x 10^12.
-- Full team space: 1.26 x 10^47.
+- Six-species sets with cost ≤ 40: 6.72 x 10^12.
+- Full team space: 1.27 x 10^47.
 - Pruned space: 4.07 x 10^14.
 - Unique teams checked: 53,235, which is 1 in 10^42.4 of the space.
 - Brute force at 3,000 battles per team and 716 battles/s: 1.68 x 10^40 years, about 1.22 x 10^30 times the age of the universe (13,800,000,000 years).
