@@ -150,10 +150,10 @@ Seed 1000, 10 turns, public Cynthia. Real log from the fastsim event log, parity
 
 ## 🧭 How we searched
 
-```mermaid
-flowchart LR
-  A[1v1 tables] --> B[CP-SAT] --> C[MAP-Elites + racing] --> D[LightGBM surrogate] --> E[filler races] --> F[holdout] --> G[policy tuning]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow_dark.svg">
+  <img src="assets/flow_light.svg" alt="How we searched: 1v1 tables, CP-SAT, MAP-Elites + racing, LightGBM surrogate, filler races, holdout, policy tuning" width="520">
+</picture>
 
 ## ▶️ Run it
 
