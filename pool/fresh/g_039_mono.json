@@ -1,0 +1,88 @@
+{
+ "variant": "g_039_mono",
+ "archetype": "mono",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 48",
+ "lead_order": [
+  0,
+  5,
+  2,
+  1,
+  4,
+  3
+ ],
+ "closer_species": "crobat",
+ "team": [
+  {
+   "species": "vileplume",
+   "moves": [
+    "energy-ball",
+    "sludge-bomb",
+    "drain-punch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "nidoqueen",
+   "moves": [
+    "poison-jab",
+    "earthquake",
+    "stone-edge",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "drapion",
+   "moves": [
+    "poison-jab",
+    "crunch",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "venonat",
+   "moves": [
+    "bug-bite",
+    "sludge-bomb",
+    "giga-drain",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "crobat",
+   "moves": [
+    "cross-poison",
+    "pluck",
+    "giga-drain",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "skuntank",
+   "moves": [
+    "poison-jab",
+    "night-slash",
+    "rock-smash",
+    "fire-blast"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.8,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.66,
+ "weak_offense_threshold": 0.22,
+ "aggression": 0.86,
+ "status_weight": 0.86,
+ "priority_weight": 1.55,
+ "endgame_closer_weight": 1.43,
+ "stall_penalty": 0.66
+}

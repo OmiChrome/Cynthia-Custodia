@@ -1,0 +1,88 @@
+{
+ "variant": "g_011_bulky",
+ "archetype": "bulky",
+ "cost": 55,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 55",
+ "lead_order": [
+  3,
+  2,
+  0,
+  1,
+  4,
+  5
+ ],
+ "closer_species": "slaking",
+ "team": [
+  {
+   "species": "slowking",
+   "moves": [
+    "surf",
+    "psychic",
+    "fire-blast",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "slaking",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "vespiquen",
+   "moves": [
+    "attack-order",
+    "aerial-ace",
+    "power-gem",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "snorlax",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "slowbro",
+   "moves": [
+    "surf",
+    "psychic",
+    "fire-blast",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "speed",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.18,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.66,
+ "weak_offense_threshold": 0.33,
+ "aggression": 1.7,
+ "status_weight": 1.37,
+ "priority_weight": 1.08,
+ "endgame_closer_weight": 1.43,
+ "stall_penalty": 0.58
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_078_balanced",
+ "archetype": "balanced",
+ "cost": 52,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 52",
+ "lead_order": [
+  1,
+  5,
+  3,
+  0,
+  4,
+  2
+ ],
+ "closer_species": "magnezone",
+ "team": [
+  {
+   "species": "glaceon",
+   "moves": [
+    "ice-beam",
+    "rock-smash",
+    "shadow-ball",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "yanmega",
+   "moves": [
+    "bug-buzz",
+    "air-slash",
+    "ancient-power",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "bronzong",
+   "moves": [
+    "iron-head",
+    "zen-headbutt",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "volbeat",
+   "moves": [
+    "u-turn",
+    "brick-break",
+    "ice-punch",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "claydol",
+   "moves": [
+    "earthquake",
+    "zen-headbutt",
+    "ice-beam",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "magnezone",
+   "moves": [
+    "thunderbolt",
+    "flash-cannon",
+    "signal-beam",
+    "swift"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.98,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.5,
+ "weak_offense_threshold": 0.56,
+ "aggression": 1.01,
+ "status_weight": 1.27,
+ "priority_weight": 1.28,
+ "endgame_closer_weight": 1.06,
+ "stall_penalty": 0.54
+}

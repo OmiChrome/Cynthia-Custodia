@@ -1,0 +1,88 @@
+{
+ "variant": "g_029_mono",
+ "archetype": "mono",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 48",
+ "lead_order": [
+  5,
+  3,
+  2,
+  0,
+  1,
+  4
+ ],
+ "closer_species": "probopass",
+ "team": [
+  {
+   "species": "probopass",
+   "moves": [
+    "power-gem",
+    "flash-cannon",
+    "earth-power",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "steelix",
+   "moves": [
+    "iron-head",
+    "earthquake",
+    "ice-fang",
+    "crunch"
+   ]
+  },
+  {
+   "species": "bronzor",
+   "moves": [
+    "flash-cannon",
+    "psychic",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "lucario",
+   "moves": [
+    "aura-sphere",
+    "flash-cannon",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "scizor",
+   "moves": [
+    "x-scissor",
+    "iron-head",
+    "brick-break",
+    "aerial-ace"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.9,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.75,
+ "weak_offense_threshold": 0.58,
+ "aggression": 1.68,
+ "status_weight": 0.5,
+ "priority_weight": 0.96,
+ "endgame_closer_weight": 1.01,
+ "stall_penalty": 0.87
+}

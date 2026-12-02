@@ -1,0 +1,88 @@
+{
+ "variant": "g_073_balanced",
+ "archetype": "balanced",
+ "cost": 46,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 46",
+ "lead_order": [
+  0,
+  3,
+  1,
+  5,
+  4,
+  2
+ ],
+ "closer_species": "rhyperior",
+ "team": [
+  {
+   "species": "infernape",
+   "moves": [
+    "flare-blitz",
+    "brick-break",
+    "earthquake",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "rhyperior",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "megahorn",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "croconaw",
+   "moves": [
+    "aqua-tail",
+    "brick-break",
+    "ice-punch",
+    "crunch"
+   ]
+  },
+  {
+   "species": "exeggutor",
+   "moves": [
+    "wood-hammer",
+    "psychic",
+    "ancient-power",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "pelipper",
+   "moves": [
+    "hydro-pump",
+    "air-cutter",
+    "ice-beam",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "pineco",
+   "moves": [
+    "bug-bite",
+    "earthquake",
+    "rock-slide",
+    "giga-drain"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.5,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.66,
+ "weak_offense_threshold": 0.22,
+ "aggression": 1.24,
+ "status_weight": 0.99,
+ "priority_weight": 1.35,
+ "endgame_closer_weight": 1.11,
+ "stall_penalty": 0.57
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_044_mono",
+ "archetype": "mono",
+ "cost": 45,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 45",
+ "lead_order": [
+  3,
+  0,
+  2,
+  4,
+  5,
+  1
+ ],
+ "closer_species": "snorlax",
+ "team": [
+  {
+   "species": "furret",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "swellow",
+   "moves": [
+    "secret-power",
+    "aerial-ace",
+    "u-turn",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "bibarel",
+   "moves": [
+    "strength",
+    "aqua-tail",
+    "rock-smash",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "snorlax",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "miltank",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "wigglytuff",
+   "moves": [
+    "strength",
+    "focus-blast",
+    "ice-beam",
+    "psychic"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.01,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.74,
+ "weak_offense_threshold": 0.32,
+ "aggression": 0.77,
+ "status_weight": 1.12,
+ "priority_weight": 1.42,
+ "endgame_closer_weight": 1.58,
+ "stall_penalty": 0.62
+}

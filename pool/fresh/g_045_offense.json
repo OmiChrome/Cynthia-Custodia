@@ -1,0 +1,88 @@
+{
+ "variant": "g_045_offense",
+ "archetype": "offense",
+ "cost": 54,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 54",
+ "lead_order": [
+  0,
+  2,
+  4,
+  3,
+  5,
+  1
+ ],
+ "closer_species": "garchomp",
+ "team": [
+  {
+   "species": "carnivine",
+   "moves": [
+    "power-whip",
+    "bug-bite",
+    "crunch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "flareon",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "bite",
+    "strength"
+   ]
+  },
+  {
+   "species": "garchomp",
+   "moves": [
+    "dragon-claw",
+    "earthquake",
+    "stone-edge",
+    "crunch"
+   ]
+  },
+  {
+   "species": "yanmega",
+   "moves": [
+    "bug-buzz",
+    "air-slash",
+    "ancient-power",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "weavile",
+   "moves": [
+    "night-slash",
+    "ice-punch",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "manectric",
+   "moves": [
+    "thunderbolt",
+    "flamethrower",
+    "signal-beam",
+    "iron-tail"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.88,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.66,
+ "weak_offense_threshold": 0.23,
+ "aggression": 1.54,
+ "status_weight": 1.8,
+ "priority_weight": 1.19,
+ "endgame_closer_weight": 1.14,
+ "stall_penalty": 0.83
+}

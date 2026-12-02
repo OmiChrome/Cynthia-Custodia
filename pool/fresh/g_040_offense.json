@@ -1,0 +1,88 @@
+{
+ "variant": "g_040_offense",
+ "archetype": "offense",
+ "cost": 54,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 54",
+ "lead_order": [
+  4,
+  5,
+  3,
+  1,
+  0,
+  2
+ ],
+ "closer_species": "porygon-z",
+ "team": [
+  {
+   "species": "aggron",
+   "moves": [
+    "iron-head",
+    "stone-edge",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "kabutops",
+   "moves": [
+    "stone-edge",
+    "aqua-tail",
+    "x-scissor",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "banette",
+   "moves": [
+    "shadow-claw",
+    "thunderbolt",
+    "psychic",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "honchkrow",
+   "moves": [
+    "night-slash",
+    "aerial-ace",
+    "heat-wave",
+    "psychic"
+   ]
+  },
+  {
+   "species": "gorebyss",
+   "moves": [
+    "hydro-pump",
+    "ice-beam",
+    "psychic",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "porygon-z",
+   "moves": [
+    "tri-attack",
+    "ice-beam",
+    "psychic",
+    "shadow-ball"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.53,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.48,
+ "weak_offense_threshold": 0.26,
+ "aggression": 1.68,
+ "status_weight": 1.22,
+ "priority_weight": 0.97,
+ "endgame_closer_weight": 1.46,
+ "stall_penalty": 0.87
+}

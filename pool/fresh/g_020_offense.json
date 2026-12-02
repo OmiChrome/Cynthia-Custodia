@@ -1,0 +1,88 @@
+{
+ "variant": "g_020_offense",
+ "archetype": "offense",
+ "cost": 55,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 55",
+ "lead_order": [
+  1,
+  0,
+  3,
+  2,
+  5,
+  4
+ ],
+ "closer_species": "metagross",
+ "team": [
+  {
+   "species": "golem",
+   "moves": [
+    "stone-edge",
+    "earthquake",
+    "brick-break",
+    "fire-blast"
+   ]
+  },
+  {
+   "species": "luxray",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "iron-tail",
+    "crunch"
+   ]
+  },
+  {
+   "species": "shiftry",
+   "moves": [
+    "seed-bomb",
+    "dark-pulse",
+    "brick-break",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "metagross",
+   "moves": [
+    "meteor-mash",
+    "zen-headbutt",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "tyranitar",
+   "moves": [
+    "stone-edge",
+    "crunch",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "crawdaunt",
+   "moves": [
+    "waterfall",
+    "crunch",
+    "brick-break",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.32,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.59,
+ "weak_offense_threshold": 0.48,
+ "aggression": 1.7,
+ "status_weight": 0.56,
+ "priority_weight": 1.66,
+ "endgame_closer_weight": 1.2,
+ "stall_penalty": 0.69
+}

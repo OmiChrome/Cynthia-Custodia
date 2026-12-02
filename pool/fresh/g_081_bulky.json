@@ -1,0 +1,88 @@
+{
+ "variant": "g_081_bulky",
+ "archetype": "bulky",
+ "cost": 53,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 53",
+ "lead_order": [
+  3,
+  1,
+  0,
+  2,
+  4,
+  5
+ ],
+ "closer_species": "blastoise",
+ "team": [
+  {
+   "species": "blastoise",
+   "moves": [
+    "hydro-pump",
+    "focus-blast",
+    "ice-beam",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "altaria",
+   "moves": [
+    "dragon-claw",
+    "pluck",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "meganium",
+   "moves": [
+    "energy-ball",
+    "earthquake",
+    "ancient-power",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "shuckle",
+   "moves": [
+    "bug-bite",
+    "stone-edge",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "bastiodon",
+   "moves": [
+    "stone-edge",
+    "iron-head",
+    "earthquake",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "speed",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.61,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.62,
+ "weak_offense_threshold": 0.32,
+ "aggression": 1.56,
+ "status_weight": 1.39,
+ "priority_weight": 1.05,
+ "endgame_closer_weight": 1.02,
+ "stall_penalty": 0.66
+}

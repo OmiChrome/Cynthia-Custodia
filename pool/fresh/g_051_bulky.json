@@ -1,0 +1,88 @@
+{
+ "variant": "g_051_bulky",
+ "archetype": "bulky",
+ "cost": 54,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 54",
+ "lead_order": [
+  4,
+  0,
+  1,
+  2,
+  3,
+  5
+ ],
+ "closer_species": "aggron",
+ "team": [
+  {
+   "species": "bronzong",
+   "moves": [
+    "iron-head",
+    "zen-headbutt",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "aggron",
+   "moves": [
+    "iron-head",
+    "stone-edge",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "miltank",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "empoleon",
+   "moves": [
+    "hydro-pump",
+    "flash-cannon",
+    "ice-beam",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "torkoal",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "rock-smash",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "lickilicky",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.93,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.73,
+ "weak_offense_threshold": 0.37,
+ "aggression": 0.78,
+ "status_weight": 1.4,
+ "priority_weight": 0.95,
+ "endgame_closer_weight": 1.44,
+ "stall_penalty": 0.68
+}

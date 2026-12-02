@@ -1,0 +1,88 @@
+{
+ "variant": "g_056_bulky",
+ "archetype": "bulky",
+ "cost": 55,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 55",
+ "lead_order": [
+  2,
+  4,
+  3,
+  5,
+  0,
+  1
+ ],
+ "closer_species": "dragonite",
+ "team": [
+  {
+   "species": "mantine",
+   "moves": [
+    "hydro-pump",
+    "air-cutter",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "skarmory",
+   "moves": [
+    "steel-wing",
+    "brave-bird",
+    "rock-smash",
+    "night-slash"
+   ]
+  },
+  {
+   "species": "milotic",
+   "moves": [
+    "hydro-pump",
+    "ice-beam",
+    "iron-head",
+    "dragon-pulse"
+   ]
+  },
+  {
+   "species": "lickilicky",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "donphan",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "seed-bomb",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "dragonite",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.2,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.8,
+ "weak_offense_threshold": 0.47,
+ "aggression": 1.15,
+ "status_weight": 1.0,
+ "priority_weight": 1.21,
+ "endgame_closer_weight": 1.35,
+ "stall_penalty": 0.65
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_027_speed",
+ "archetype": "speed",
+ "cost": 54,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 54",
+ "lead_order": [
+  5,
+  0,
+  3,
+  2,
+  4,
+  1
+ ],
+ "closer_species": "arcanine",
+ "team": [
+  {
+   "species": "sceptile",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "earthquake",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "electrode",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "swift",
+    "thunder"
+   ]
+  },
+  {
+   "species": "arcanine",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "thunder-fang",
+    "bite"
+   ]
+  },
+  {
+   "species": "charizard",
+   "moves": [
+    "fire-blast",
+    "air-slash",
+    "earthquake",
+    "focus-blast"
+   ]
+  },
+  {
+   "species": "typhlosion",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "focus-blast",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "yanma",
+   "moves": [
+    "bug-buzz",
+    "air-slash",
+    "ancient-power",
+    "giga-drain"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.97,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.72,
+ "weak_offense_threshold": 0.53,
+ "aggression": 0.99,
+ "status_weight": 1.56,
+ "priority_weight": 1.45,
+ "endgame_closer_weight": 1.44,
+ "stall_penalty": 0.82
+}

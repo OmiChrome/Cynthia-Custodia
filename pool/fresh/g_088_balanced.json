@@ -1,0 +1,88 @@
+{
+ "variant": "g_088_balanced",
+ "archetype": "balanced",
+ "cost": 49,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 49",
+ "lead_order": [
+  4,
+  0,
+  5,
+  2,
+  3,
+  1
+ ],
+ "closer_species": "typhlosion",
+ "team": [
+  {
+   "species": "typhlosion",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "focus-blast",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "dewgong",
+   "moves": [
+    "aqua-tail",
+    "ice-beam",
+    "signal-beam",
+    "take-down"
+   ]
+  },
+  {
+   "species": "purugly",
+   "moves": [
+    "body-slam",
+    "u-turn",
+    "water-pulse",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "huntail",
+   "moves": [
+    "aqua-tail",
+    "ice-beam",
+    "crunch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "volbeat",
+   "moves": [
+    "u-turn",
+    "brick-break",
+    "ice-punch",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "leafeon",
+   "moves": [
+    "leaf-blade",
+    "rock-smash",
+    "aerial-ace",
+    "shadow-ball"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.14,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.73,
+ "weak_offense_threshold": 0.53,
+ "aggression": 0.68,
+ "status_weight": 1.48,
+ "priority_weight": 1.13,
+ "endgame_closer_weight": 1.58,
+ "stall_penalty": 0.69
+}

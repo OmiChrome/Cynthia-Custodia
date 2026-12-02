@@ -1,0 +1,88 @@
+{
+ "variant": "g_042_speed",
+ "archetype": "speed",
+ "cost": 46,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 46",
+ "lead_order": [
+  4,
+  3,
+  1,
+  0,
+  5,
+  2
+ ],
+ "closer_species": "weavile",
+ "team": [
+  {
+   "species": "lopunny",
+   "moves": [
+    "strength",
+    "focus-blast",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "weavile",
+   "moves": [
+    "night-slash",
+    "ice-punch",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "minun",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "iron-tail",
+    "swift"
+   ]
+  },
+  {
+   "species": "persian",
+   "moves": [
+    "slash",
+    "power-gem",
+    "seed-bomb",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "ambipom",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "electrode",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "swift",
+    "thunder"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.1,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.61,
+ "weak_offense_threshold": 0.5,
+ "aggression": 1.08,
+ "status_weight": 1.63,
+ "priority_weight": 1.64,
+ "endgame_closer_weight": 1.25,
+ "stall_penalty": 0.87
+}

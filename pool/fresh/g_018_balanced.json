@@ -1,0 +1,88 @@
+{
+ "variant": "g_018_balanced",
+ "archetype": "balanced",
+ "cost": 46,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 46",
+ "lead_order": [
+  3,
+  4,
+  0,
+  1,
+  2,
+  5
+ ],
+ "closer_species": "blastoise",
+ "team": [
+  {
+   "species": "marill",
+   "moves": [
+    "aqua-tail",
+    "brick-break",
+    "ice-punch",
+    "double-edge"
+   ]
+  },
+  {
+   "species": "blastoise",
+   "moves": [
+    "hydro-pump",
+    "focus-blast",
+    "ice-beam",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "grumpig",
+   "moves": [
+    "psychic",
+    "focus-blast",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "scizor",
+   "moves": [
+    "x-scissor",
+    "iron-head",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "exeggutor",
+   "moves": [
+    "wood-hammer",
+    "psychic",
+    "ancient-power",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "hitmontop",
+   "moves": [
+    "brick-break",
+    "earthquake",
+    "aerial-ace",
+    "stone-edge"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.3,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.46,
+ "weak_offense_threshold": 0.43,
+ "aggression": 1.44,
+ "status_weight": 0.95,
+ "priority_weight": 1.46,
+ "endgame_closer_weight": 1.37,
+ "stall_penalty": 0.67
+}

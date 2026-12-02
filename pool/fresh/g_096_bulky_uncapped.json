@@ -1,0 +1,88 @@
+{
+ "variant": "g_096_bulky_uncapped",
+ "archetype": "bulky",
+ "cost": 62,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): bulky, cost 62",
+ "lead_order": [
+  4,
+  5,
+  3,
+  0,
+  2,
+  1
+ ],
+ "closer_species": "arceus",
+ "team": [
+  {
+   "species": "meganium",
+   "moves": [
+    "energy-ball",
+    "earthquake",
+    "ancient-power",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "arceus",
+   "moves": [
+    "extreme-speed",
+    "earthquake",
+    "ice-beam",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "umbreon",
+   "moves": [
+    "dark-pulse",
+    "iron-tail",
+    "psychic",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "hypno",
+   "moves": [
+    "zen-headbutt",
+    "brick-break",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "rayquaza",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "torterra",
+   "moves": [
+    "wood-hammer",
+    "earthquake",
+    "stone-edge",
+    "crunch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.61,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.57,
+ "weak_offense_threshold": 0.42,
+ "aggression": 1.15,
+ "status_weight": 1.73,
+ "priority_weight": 1.46,
+ "endgame_closer_weight": 1.22,
+ "stall_penalty": 0.87
+}

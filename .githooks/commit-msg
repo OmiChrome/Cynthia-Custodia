@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Append the repo owner as co-author to every commit message (idempotent). Enable: git config core.hooksPath .githooks
+git interpret-trailers --in-place --if-exists addIfDifferent \
+  --trailer "Co-authored-by: OmiChrome <108952834+OmiChrome@users.noreply.github.com>" "$1"

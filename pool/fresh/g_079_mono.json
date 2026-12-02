@@ -1,0 +1,88 @@
+{
+ "variant": "g_079_mono",
+ "archetype": "mono",
+ "cost": 34,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 34",
+ "lead_order": [
+  3,
+  2,
+  4,
+  0,
+  1,
+  5
+ ],
+ "closer_species": "leafeon",
+ "team": [
+  {
+   "species": "leafeon",
+   "moves": [
+    "leaf-blade",
+    "rock-smash",
+    "aerial-ace",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "bellossom",
+   "moves": [
+    "energy-ball",
+    "drain-punch",
+    "sludge-bomb",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "lotad",
+   "moves": [
+    "surf",
+    "energy-ball",
+    "ice-beam",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "carnivine",
+   "moves": [
+    "power-whip",
+    "bug-bite",
+    "crunch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "hoppip",
+   "moves": [
+    "seed-bomb",
+    "aerial-ace",
+    "u-turn",
+    "confusion"
+   ]
+  },
+  {
+   "species": "lileep",
+   "moves": [
+    "ancient-power",
+    "energy-ball",
+    "earth-power",
+    "astonish"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.0,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.57,
+ "weak_offense_threshold": 0.36,
+ "aggression": 1.48,
+ "status_weight": 1.62,
+ "priority_weight": 1.42,
+ "endgame_closer_weight": 1.21,
+ "stall_penalty": 0.62
+}

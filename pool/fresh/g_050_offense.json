@@ -1,0 +1,88 @@
+{
+ "variant": "g_050_offense",
+ "archetype": "offense",
+ "cost": 53,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 53",
+ "lead_order": [
+  4,
+  2,
+  3,
+  1,
+  5,
+  0
+ ],
+ "closer_species": "electivire",
+ "team": [
+  {
+   "species": "magnezone",
+   "moves": [
+    "thunderbolt",
+    "flash-cannon",
+    "signal-beam",
+    "swift"
+   ]
+  },
+  {
+   "species": "mr-mime",
+   "moves": [
+    "psychic",
+    "focus-blast",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "manectric",
+   "moves": [
+    "thunderbolt",
+    "flamethrower",
+    "signal-beam",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "electivire",
+   "moves": [
+    "thunder-punch",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "dusknoir",
+   "moves": [
+    "shadow-ball",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "hitmonchan",
+   "moves": [
+    "sky-uppercut",
+    "ice-punch",
+    "earthquake",
+    "stone-edge"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.09,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.59,
+ "weak_offense_threshold": 0.31,
+ "aggression": 1.29,
+ "status_weight": 0.98,
+ "priority_weight": 1.06,
+ "endgame_closer_weight": 1.1,
+ "stall_penalty": 0.87
+}

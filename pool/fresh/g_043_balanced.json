@@ -1,0 +1,88 @@
+{
+ "variant": "g_043_balanced",
+ "archetype": "balanced",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 48",
+ "lead_order": [
+  3,
+  2,
+  1,
+  4,
+  0,
+  5
+ ],
+ "closer_species": "honchkrow",
+ "team": [
+  {
+   "species": "victreebel",
+   "moves": [
+    "leaf-blade",
+    "sludge-bomb",
+    "secret-power",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "carnivine",
+   "moves": [
+    "power-whip",
+    "bug-bite",
+    "crunch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "wailord",
+   "moves": [
+    "waterfall",
+    "rock-smash",
+    "ice-beam",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "kricketune",
+   "moves": [
+    "x-scissor",
+    "brick-break",
+    "aerial-ace",
+    "night-slash"
+   ]
+  },
+  {
+   "species": "vespiquen",
+   "moves": [
+    "attack-order",
+    "aerial-ace",
+    "power-gem",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "honchkrow",
+   "moves": [
+    "night-slash",
+    "aerial-ace",
+    "heat-wave",
+    "psychic"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.16,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.77,
+ "weak_offense_threshold": 0.28,
+ "aggression": 1.36,
+ "status_weight": 0.56,
+ "priority_weight": 1.46,
+ "endgame_closer_weight": 1.2,
+ "stall_penalty": 0.55
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_035_offense",
+ "archetype": "offense",
+ "cost": 57,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 57",
+ "lead_order": [
+  5,
+  2,
+  4,
+  3,
+  1,
+  0
+ ],
+ "closer_species": "togekiss",
+ "team": [
+  {
+   "species": "togekiss",
+   "moves": [
+    "swift",
+    "air-slash",
+    "aura-sphere",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "weavile",
+   "moves": [
+    "night-slash",
+    "ice-punch",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "rhyperior",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "megahorn",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "pinsir",
+   "moves": [
+    "x-scissor",
+    "earthquake",
+    "stone-edge",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "roserade",
+   "moves": [
+    "energy-ball",
+    "sludge-bomb",
+    "shadow-ball",
+    "swift"
+   ]
+  },
+  {
+   "species": "mamoswine",
+   "moves": [
+    "ice-beam",
+    "earthquake",
+    "rock-smash",
+    "peck"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.17,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.53,
+ "weak_offense_threshold": 0.29,
+ "aggression": 0.82,
+ "status_weight": 0.94,
+ "priority_weight": 1.55,
+ "endgame_closer_weight": 1.1,
+ "stall_penalty": 0.57
+}

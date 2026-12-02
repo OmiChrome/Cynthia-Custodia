@@ -1,0 +1,88 @@
+{
+ "variant": "g_057_speed",
+ "archetype": "speed",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 48",
+ "lead_order": [
+  1,
+  3,
+  0,
+  2,
+  4,
+  5
+ ],
+ "closer_species": "electivire",
+ "team": [
+  {
+   "species": "espeon",
+   "moves": [
+    "psychic",
+    "signal-beam",
+    "iron-tail",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "alakazam",
+   "moves": [
+    "psychic",
+    "focus-blast",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "electivire",
+   "moves": [
+    "thunder-punch",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "gengar",
+   "moves": [
+    "shadow-ball",
+    "sludge-bomb",
+    "focus-blast",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "purugly",
+   "moves": [
+    "body-slam",
+    "u-turn",
+    "water-pulse",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "luvdisc",
+   "moves": [
+    "surf",
+    "ice-beam",
+    "swift",
+    "blizzard"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.46,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.73,
+ "weak_offense_threshold": 0.43,
+ "aggression": 1.77,
+ "status_weight": 1.22,
+ "priority_weight": 1.32,
+ "endgame_closer_weight": 1.27,
+ "stall_penalty": 0.87
+}
