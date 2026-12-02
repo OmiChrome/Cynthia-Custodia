@@ -146,9 +146,10 @@ def build_frame(tiles, glow: Image.Image, frame_idx: int, title: str, sub: str, 
 def main() -> None:
     cands = json.loads(CAND.read_text(encoding="utf-8"))["candidates"]
     names = [c["species"] for c in cands]
-    n = len(names)
     team = json.loads(TEAM.read_text(encoding="utf-8"))["pokemon"]
     ours = {p["species"] for p in team}
+    names += [s for s in (p["species"] for p in team) if s not in names]  # fillers added after pruning (Delibird, Azurill)
+    n = len(names)
     counts, n_teams = count_top_teams()
     ids = species_ids()
 
