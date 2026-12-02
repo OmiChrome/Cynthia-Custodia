@@ -2129,7 +2129,7 @@ import math
 
 # ---------------------------------------------------------------------------------------------- tunables
 PARAMS = {
-    "KO_CONF": 0.723,
+    "KO_CONF": 0.688,
     "DANGER": 0.5,
     "SWITCH_MARGIN": 1.0,
     "CRIT_W": 1.0,
@@ -2137,17 +2137,18 @@ PARAMS = {
     "PRIO_CHIP": 0.25,
     "ENABLE": 13,
     "MODE": 2,
-    "RISK": 0.824,
-    "KILL": 2.844,
-    "DEATH": 2.936,
+    "RISK": 0.816,
+    "KILL": 2.676,
+    "DEATH": 2.896,
     "W_MIN": 0.2,
-    "SW_STAY": -0.889,
-    "SW_GAIN": 0.664,
+    "SW_STAY": -1.01,
+    "SW_GAIN": 0.487,
     "HORIZON": 5,
-    "SURV": 0.6,
-    "SLOW_HIT": 0.677,
-    "SURE_KO": 0.909,
-    "SWIN_DEATH": 0.831
+    "SURV": 0.664,
+    "SLOW_HIT": 0.55,
+    "SURE_KO": 0.836,
+    "SWIN_DEATH": 1.716,
+    "SCOPE": 1
 }
 
 # Public-variant movesets (from variants/public.json and variants/policy.json, which the rules let us model).
@@ -2557,6 +2558,10 @@ def _evaluator(obs):
 
 
 def choose_move(state):
+    if int(PARAMS.get("SCOPE", 0)) == 1:
+        opp_sp = ((state or {}).get("opponent_active") or {}).get("species")
+        if opp_sp not in KNOWN_SETS:
+            return _baseline(state)
     if int(PARAMS.get("MODE", 0)) >= 1:
         try:
             act = _evaluator(state)
