@@ -140,6 +140,11 @@ def save_gif(fig, anim, name: str, fps: int) -> None:
     plt.close(fig)
 
 
+def mathtext(text: str) -> str:
+    """'1.26 x 10^47' -> '1.26 x 10$^{47}$' so the exponent renders as a superscript."""
+    return re.sub(r"10\^(-?\d+)", r"10$^{\1}$", text)
+
+
 def sci_text(v: int) -> str:
     mant, exp = f"{v:.2e}".split("e")
     return f"{mant} x 10^{int(exp)}"
@@ -162,8 +167,8 @@ def score() -> None:
     ]
     P = policy_P(st)
     labels = ["public", "aggressive", "patient", "mean (L)"] + (["us + policy\n(P)"] if P is not None else [])
-    foot = ("P = mean of policy-variant, aggressive and patient win rates, 2000 seeds (stats.json policy); "
-            "not the official score." if P is not None else None)
+    foot = ("P = mean(policy-variant, aggressive, patient), 2000 seeds; not the official score."
+            if P is not None else None)
 
     fig, ax = new_fig()
     width = 0.2
@@ -172,11 +177,11 @@ def score() -> None:
         xs = [j + (i - 1.5) * width for j in range(len(cats))]
         bars = ax.bar(xs, [0] * len(cats), width * 0.92, color=colour, edgecolor=INK, linewidth=1.1, label=name)
         for bar, v in zip(bars, vals):
-            items.append((bar, v, ax.text(0, 0, "", ha="center", fontsize=16, fontweight="bold", color=INK)))
+            items.append((bar, v, ax.text(0, 0, "", ha="center", fontsize=12, fontweight="bold", color=INK)))
     if P is not None:
         bar = ax.bar([len(cats)], [0], 0.5, color=LSAKURA, edgecolor=INK, linewidth=1.1, hatch="//",
                      label="us + policy (P)")[0]
-        items.append((bar, P, ax.text(0, 0, "", ha="center", fontsize=16, fontweight="bold", color=INK)))
+        items.append((bar, P, ax.text(0, 0, "", ha="center", fontsize=12, fontweight="bold", color=INK)))
     ax.set_xticks(range(len(labels)), labels)
     ax.set_ylim(0, 135)
     ax.set_yticks(range(0, 101, 20))
@@ -190,7 +195,7 @@ def score() -> None:
             h = v * t
             bar.set_height(h)
             txt.set_position((bar.get_x() + bar.get_width() / 2, h + 1.5))
-            txt.set_text(f"{h:.1f}")
+            txt.set_text(f"{h:.0f}")
 
     draw(1.0)
     save_png_then_gif(fig, draw, "score.png", "score.gif", fps=20,
@@ -222,8 +227,8 @@ def glowup() -> None:
     # label text and offset (points) for each breakpoint, keyed by the value rounded to 0.1
     callouts = {
         69.2: ("S1 end: MEOMEOW", (14, 12), "left"),
-        90.6: ("CP-SAT warm start (Slaking core)", (16, -30), "left"),
-        92.6: ("racing, N=4000/variant", (-10, 14), "right"),
+        90.6: ("CP-SAT warm start (Slaking core)", (34, -40), "left"),
+        92.6: ("racing", (-10, 14), "right"),
         95.1: ("race gen 2", (-10, 16), "right"),
         96.5: ("S3 holdout, 50k/variant", (-12, 14), "right"),
     }
@@ -252,13 +257,12 @@ def glowup() -> None:
         texts.append(ax.annotate(f"{y:.1f}%  {label}", (x, y), xytext=offset, textcoords="offset points",
                                  fontsize=17, ha=ha, color=INK, alpha=0, zorder=6))
         if round(y, 1) == 90.6:  # the Slaking sprite marks the 90.6 point
-            slaking = AnnotationBbox(sprite_box("slaking", zoom=0.5), (x, y), xybox=(-44, 26),
-                                     xycoords="data", boxcoords="offset points", frameon=False, zorder=7)
+            slaking = AnnotationBbox(sprite_box("slaking", zoom=0.42), (x, y), frameon=False, zorder=7)
             ax.add_artist(slaking)
             slaking.set_visible(False)
     bx = [b[0] for b in breaks]
     slaking_x = [b[0] for b in breaks if round(b[1], 1) == 90.6]
-    finish(fig)
+    finish(fig, "Breakpoints: where best-so-far improves (stats.json progress). Dashed gold: P with policy (A/B).")
 
     def draw(k: int) -> None:
         k = max(1, min(len(sx), k))
@@ -287,7 +291,7 @@ def battles_over_time() -> None:
     ax.fill_between(x, 0, local_cum, color=GOLD, linewidth=0, label="local machine")
     ax.fill_between(x, local_cum, local_cum + act_cum, color=SAKURA, linewidth=0, label="GitHub Actions")
     ax.plot(x, local_cum + act_cum, color=PLUM, lw=3, marker="o", ms=8, label="total (cumulative)")
-    ax.set_xticks(x, [r[0] for r in rows])
+    ax.set_xticks(x, [r[0] if r[0] != "official+smoke" else "other" for r in rows])
     ax.set_ylabel("battles simulated (millions, cumulative)")
     ax.set_ylim(0, total / 1e6 * 1.14)
     ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}M"))
@@ -318,7 +322,7 @@ def winrate_sessions() -> None:
                 markeredgecolor=INK, label=names[k], zorder=3 if k == "L" else 2)
     for xi, v in zip(x, data["L"]):  # direct label on the L line only
         if not math.isnan(v):
-            ax.annotate(f"{v:.1f}", (xi, v), xytext=(0, 14), textcoords="offset points", ha="center",
+            ax.annotate(f"{v:.2f}", (xi, v), xytext=(16, -20), textcoords="offset points", ha="left",
                         fontsize=18, fontweight="bold", color=INK)
     g = st["fresh_pool_G"]["G"] * 100  # S5 fresh-pool robustness G, a different metric: separate marker
     ax.scatter([4], [g], marker="D", s=170, facecolor=CREAM, edgecolor=INK, linewidths=2.2, zorder=4,
@@ -387,7 +391,7 @@ def where_we_lose() -> None:
     a2.bar([0], [struct_pp], bottom=[luck_pp], color=PLUM, width=0.55, edgecolor=INK, lw=1.2,
            label=f"structural ({struct_pp:.1f} pp)")
     share = 100 * luck_pp / (luck_pp + struct_pp)
-    a2.text(0, luck_pp / 2, f"{share:.0f}%\nluck", ha="center", va="center", fontsize=20, fontweight="bold")
+    a2.text(0, luck_pp - 1.6, f"{share:.0f}%\nluck", ha="center", va="center", fontsize=20, fontweight="bold")
     a2.text(0, luck_pp + struct_pp / 2, "skill\ngap", ha="center", va="center", fontsize=18,
             color=CREAM, fontweight="bold")
     # Public-loss floor implied by the L ceiling: L = (public + aggressive + patient) / 3
@@ -426,16 +430,15 @@ def funnel() -> None:
     wmax = max(ws)
     for i, ((name, label, _), w) in enumerate(zip(rows, ws)):
         y = len(rows) - 1 - i
-        ax.barh(y, w, left=-w / 2, height=0.66, color=GOLD if i == len(rows) - 1 else SAKURA,
+        ax.barh(y, w, left=-w / 2, height=0.5, color=GOLD if i == len(rows) - 1 else SAKURA,
                 edgecolor=INK, linewidth=1.3)
-        ax.text(0, y + 0.44, name, ha="center", va="bottom", fontsize=17, color=INK)
-        ax.text(w / 2 + 0.6, y, label, ha="left", va="center", fontsize=19, fontweight="bold", color=INK)
+        ax.text(0, y + 0.3, name, ha="center", va="bottom", fontsize=17, color=INK)
+        ax.text(w / 2 + 0.6, y, mathtext(label), ha="left", va="center", fontsize=19, fontweight="bold", color=INK)
     ax.set_xlim(-wmax / 2 - 1, wmax / 2 + 26)
-    ax.set_ylim(-0.6, len(rows) - 0.1)
+    ax.set_ylim(-0.6, len(rows) - 0.2)
     ax.axis("off")
-    set_title(ax, f"Team-space funnel: {full['sci']} to 1 winner")
-    finish(fig, f"Bar width = log10(10 x count). Simulated fraction of the team space: {fun}. "
-                "Surrogate-screened stage omitted (no count in stats.json).")
+    set_title(ax, "Team-space funnel")
+    finish(fig, f"Width = log10(10 x count). Simulated: {fun}. Surrogate stage omitted (not in stats.json).")
     save(fig, "funnel.png")
 
 
