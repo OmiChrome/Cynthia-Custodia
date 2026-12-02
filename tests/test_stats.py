@@ -22,7 +22,7 @@ COMB = REPO / "assets" / "combinatorics.json"
 
 REQUIRED_TOP_KEYS = [
     "generated_at", "battles", "actions", "sessions", "throughput", "final", "fresh_pool_G",
-    "per_lead_public", "luck_split", "baselines", "progress", "policy", "combinatorics",
+    "per_lead_public", "luck_split", "baselines", "progress", "policy", "facts", "combinatorics",
 ]
 
 
@@ -112,7 +112,11 @@ def test_baselines_and_policy_placeholder(stats):
     assert base["N"] == 300
     names = [t["name"] for t in base["teams"]]
     assert "shiroanon/MEOMEOW" in names
-    assert stats["policy"] is None or "data" in stats["policy"]
+    policy = stats["policy"]
+    assert set(policy) >= {"holdout", "policy_ab", "luck", "cotune", "tune_best"}
+    # holdout.json is written by the Actions S6 holdout job; until it lands the key is null, not missing
+    assert policy["holdout"] is None or {"results", "paired_pick_vs_e96a49", "seeds"} <= set(policy["holdout"])
+    assert policy["luck"] is None or "P" in policy["luck"]
 
 
 def test_embedded_combinatorics_matches_asset(comb_json):
@@ -213,3 +217,43 @@ def test_dp_known_tiny_case():
     # pairs with cost <= 5: (1,2),(1,3),(1,4),(2,3) -> counts 4, weighted 6+10+14+15=45
     items = [(1, 2), (2, 3), (3, 5), (4, 7)]
     assert comb.count_teams_dp(items, team_size=2, budget=5) == (4, 45)
+
+
+# ---------------------------------------------------------------------------
+# README facts block (tools/build_stats.py facts_section)
+# ---------------------------------------------------------------------------
+def test_facts_team_costs_and_bst(stats):
+    team = stats["facts"]["team"]
+    cost = {m["species"]: m["cost"] for m in team["members"]}
+    assert cost == {"slaking": 13, "marill": 2, "garchomp": 11, "delibird": 4, "gliscor": 9, "azurill": 1}
+    assert team["total_cost"] == 40
+    slaking = next(m for m in team["members"] if m["species"] == "slaking")
+    assert slaking["bst"] == 670
+
+
+def test_facts_exploits_and_where_we_lose(stats):
+    f = stats["facts"]
+    assert f["exploits"]["fire_punch_first_public_pp"] == -28.5
+    assert f["exploits"]["pillar_loss_pp"] == [25, 42]
+    assert f["exploits"]["scout_loss_pp"] == [23, 42]
+    assert f["babies_public_gain_pp"] == round(stats["final"]["scores"]["public"] - 85.23, 1) == 4.6
+    w = f["where_we_lose"]
+    assert w["garchomp_lead_pct"] == stats["per_lead_public"]["garchomp"] == 83.9
+    assert w["crit_miss_share_pct"] == 63
+    assert w["ceiling_L"] == 98.7
+
+
+def test_facts_glowup_rows_are_increasing(stats):
+    rows = stats["facts"]["glowup"]
+    assert [r["best_L"] for r in rows][:2] == [69.2, 90.6]
+    assert all(a["best_L"] < b["best_L"] for a, b in zip(rows, rows[1:]))
+    assert rows[-1]["best_L"] == stats["final"]["scores"]["L"]
+    assert stats["facts"]["replay"]["seed"] == 1000
+
+
+def test_curated_facts_appear_in_their_sources():
+    """A quoted figure whose source text has changed must fail here, not drift silently."""
+    import importlib
+    bs = importlib.import_module("build_stats")
+    for key, spec in bs.CURATED_FACTS.items():
+        assert spec["needle"] in (REPO / spec["source"]).read_text(encoding="utf-8"), key

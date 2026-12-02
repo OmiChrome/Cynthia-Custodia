@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T04:11:14",
+ "generated_at": "2026-12-02T04:18:19",
  "battles": {
-  "grand_total": 102599177,
+  "grand_total": 102719177,
   "split": {
    "S1_reconstructed": 4335980,
    "local_S2_S3": 16356619,
-   "actions": 81906578
+   "actions": 82026578
   },
   "by_kind": {
    "search": {
@@ -37,18 +37,18 @@
     "s1_reconstructed": 0
    },
    "actions": {
-    "shards": 81906578,
+    "shards": 82026578,
     "s1_reconstructed": 0
    }
   },
   "method": "python tools/simcount.py total (per-process shards + S1 reconstruction, lower bound)"
  },
  "actions": {
-  "runs": 52,
-  "jobs": 1076,
-  "minutes": 5629.3,
-  "hours": 93.8,
-  "battles_counted": 81906578,
+  "runs": 53,
+  "jobs": 1097,
+  "minutes": 5671.8,
+  "hours": 94.5,
+  "battles_counted": 82026578,
   "by_name_prefix": {
    "S3": {
     "battles_run": 59756000,
@@ -66,9 +66,9 @@
     "runs": 1
    },
    "S6": {
-    "battles_run": 819400,
-    "battles_new": 745000,
-    "runs": 15
+    "battles_run": 939400,
+    "battles_new": 865000,
+    "runs": 16
    },
    "official": {
     "battles_run": 1624000,
@@ -140,9 +140,9 @@
     "runs": 1
    },
    "S6": {
-    "battles_run": 819400,
-    "battles_new": 745000,
-    "runs": 15
+    "battles_run": 939400,
+    "battles_new": 865000,
+    "runs": 16
    },
    "official": {
     "battles_run": 1624000,
@@ -369,568 +369,590 @@
   }
  ],
  "policy": {
-  "files": [
-   "cotune.json",
-   "luck.json",
-   "policy_ab.json",
-   "tune.json",
-   "tune_best.json"
-  ],
-  "data": {
-   "cotune.json": {
-    "n": 2000,
-    "seeds": [
-     9900000,
-     9901999
-    ],
-    "teams": {
-     "521380d562db258d": {
-      "tag": null,
-      "L_search": 0.9651333333333333,
-      "policy_var": 0.5115,
-      "aggressive": 0.999,
-      "patient": 0.9985,
-      "P": 0.8363333333333333,
-      "dP_pp": 0.0,
-      "z": 0.0
-     },
-     "32d8cf3649a271c4": {
-      "tag": null,
-      "L_search": 0.9647111111111112,
-      "policy_var": 0.513,
-      "aggressive": 0.999,
-      "patient": 0.9985,
-      "P": 0.8368333333333333,
-      "dP_pp": 0.05,
-      "z": 0.3611313869024079
-     },
-     "86903e1481b2df0f": {
-      "tag": null,
-      "L_search": 0.9646055555555556,
-      "policy_var": 0.3815,
-      "aggressive": 0.999,
-      "patient": 0.991,
-      "P": 0.7905000000000001,
-      "dP_pp": -4.583333333333333,
-      "z": -13.193307177337086
-     },
-     "0c794f821bc182ea": {
-      "tag": null,
-      "L_search": 0.9642944444444445,
-      "policy_var": 0.5015,
-      "aggressive": 0.999,
-      "patient": 0.9955,
-      "P": 0.832,
-      "dP_pp": -0.4333333333333333,
-      "z": -2.805256609917159
-     },
-     "fd015fe49435954e": {
-      "tag": null,
-      "L_search": 0.9640777777777778,
-      "policy_var": 0.382,
-      "aggressive": 0.999,
-      "patient": 0.9965,
-      "P": 0.7925,
-      "dP_pp": -4.383333333333334,
-      "z": -12.779306596892294
-     },
-     "e96a4919c79cee4d": {
-      "tag": "e96a49",
-      "L_search": 0.9638277777777778,
-      "policy_var": 0.5115,
-      "aggressive": 0.999,
-      "patient": 0.9985,
-      "P": 0.8363333333333333,
-      "dP_pp": 0.0,
-      "z": 0.0
-     },
-     "8fee6bbe79658b99": {
-      "tag": null,
-      "L_search": 0.9636277777777779,
-      "policy_var": 0.5115,
-      "aggressive": 0.999,
-      "patient": 0.9985,
-      "P": 0.8363333333333333,
-      "dP_pp": 0.0,
-      "z": 0.0
-     },
-     "f226b898c978ede9": {
-      "tag": null,
-      "L_search": 0.9635666666666666,
-      "policy_var": 0.513,
-      "aggressive": 0.999,
-      "patient": 0.9985,
-      "P": 0.8368333333333333,
-      "dP_pp": 0.05,
-      "z": 0.3611313869024079
-     },
-     "9b3c6f77fec2d3dd": {
-      "tag": null,
-      "L_search": 0.96325,
-      "policy_var": 0.5145,
-      "aggressive": 0.999,
-      "patient": 0.995,
-      "P": 0.8361666666666666,
-      "dP_pp": -0.016666666666666666,
-      "z": -0.13017824532053426
-     },
-     "6c22697ec62cfde1": {
-      "tag": null,
-      "L_search": 0.9632222222222223,
-      "policy_var": 0.361,
-      "aggressive": 0.999,
-      "patient": 0.9995,
-      "P": 0.7865000000000001,
-      "dP_pp": -4.983333333333333,
-      "z": -14.092257429761963
-     },
-     "8083bf6ea9a8a794": {
-      "tag": null,
-      "L_search": 0.9631666666666666,
-      "policy_var": 0.5155,
-      "aggressive": 0.999,
-      "patient": 0.9945,
-      "P": 0.8363333333333333,
-      "dP_pp": 0.0,
-      "z": 0.0
-     },
-     "99f94344497f54e5": {
-      "tag": null,
-      "L_search": 0.9627666666666667,
-      "policy_var": 0.5135,
-      "aggressive": 0.999,
-      "patient": 0.9945,
-      "P": 0.8356666666666667,
-      "dP_pp": -0.06666666666666667,
-      "z": -0.46496018188408805
-     },
-     "eb3af5b031708043": {
-      "tag": null,
-      "L_search": 0.9627555555555555,
-      "policy_var": 0.5055,
-      "aggressive": 0.999,
-      "patient": 0.9925,
-      "P": 0.8323333333333333,
-      "dP_pp": -0.4,
-      "z": -2.2891186198848095
-     },
-     "0a96c9039795e52b": {
-      "tag": null,
-      "L_search": 0.9626666666666667,
-      "policy_var": 0.547,
-      "aggressive": 0.999,
-      "patient": 0.991,
-      "P": 0.8456666666666667,
-      "dP_pp": 0.9333333333333335,
-      "z": 4.0256571629862465
-     },
-     "70ca22b603d5d81b": {
-      "tag": null,
-      "L_search": 0.9624722222222223,
-      "policy_var": 0.4805,
-      "aggressive": 0.999,
-      "patient": 0.9995,
-      "P": 0.8263333333333334,
-      "dP_pp": -1.0,
-      "z": -3.6021502830753924
-     },
-     "454cb636ea19effd": {
-      "tag": null,
-      "L_search": 0.9623666666666667,
-      "policy_var": 0.5495,
-      "aggressive": 0.999,
-      "patient": 0.9885,
-      "P": 0.8456666666666667,
-      "dP_pp": 0.9333333333333335,
-      "z": 4.046626744809797
-     },
-     "9ac8b0d0ec5b101f": {
-      "tag": null,
-      "L_search": 0.9623111111111111,
-      "policy_var": 0.507,
-      "aggressive": 0.999,
-      "patient": 0.9915,
-      "P": 0.8325,
-      "dP_pp": -0.3833333333333333,
-      "z": -2.245325990959818
-     },
-     "9906fdd48ac29919": {
-      "tag": null,
-      "L_search": 0.9622166666666666,
-      "policy_var": 0.376,
-      "aggressive": 0.999,
-      "patient": 0.9995,
-      "P": 0.7915000000000001,
-      "dP_pp": -4.483333333333333,
-      "z": -12.987270807349141
-     },
-     "b634e462b92120b3": {
-      "tag": null,
-      "L_search": 0.96205,
-      "policy_var": 0.507,
-      "aggressive": 0.999,
-      "patient": 0.9955,
-      "P": 0.8338333333333333,
-      "dP_pp": -0.25,
-      "z": -1.5231867830380021
-     },
-     "8179fd49a9c16ada": {
-      "tag": null,
-      "L_search": 0.9619111111111112,
-      "policy_var": 0.5105,
-      "aggressive": 0.999,
-      "patient": 0.9955,
-      "P": 0.835,
-      "dP_pp": -0.13333333333333333,
-      "z": -0.808098668688175
-     },
-     "9541fa78970d2ecb": {
-      "tag": null,
-      "L_search": 0.9618500000000001,
-      "policy_var": 0.5515,
-      "aggressive": 0.999,
-      "patient": 0.9915,
-      "P": 0.8473333333333333,
-      "dP_pp": 1.0999999999999999,
-      "z": 4.901623870544219
-     },
-     "a9587bfbad8b9c4d": {
-      "tag": null,
-      "L_search": 0.9616527777777778,
-      "policy_var": 0.5055,
-      "aggressive": 0.999,
-      "patient": 0.9925,
-      "P": 0.8323333333333333,
-      "dP_pp": -0.4,
-      "z": -2.2891186198848095
-     },
-     "a9fcf47623afa078": {
-      "tag": null,
-      "L_search": 0.9616250000000001,
-      "policy_var": 0.5005,
-      "aggressive": 0.999,
-      "patient": 0.996,
-      "P": 0.8318333333333333,
-      "dP_pp": -0.44999999999999996,
-      "z": -3.3012948013991936
-     },
-     "c45e545c0e170665": {
-      "tag": null,
-      "L_search": 0.961438888888889,
-      "policy_var": 0.357,
-      "aggressive": 0.999,
-      "patient": 0.9985,
-      "P": 0.7848333333333333,
-      "dP_pp": -5.1499999999999995,
-      "z": -14.451838108048147
-     },
-     "d29d1150024fbdd3": {
-      "tag": null,
-      "L_search": 0.9614166666666667,
-      "policy_var": 0.5015,
-      "aggressive": 0.999,
-      "patient": 0.998,
-      "P": 0.8328333333333333,
-      "dP_pp": -0.35000000000000003,
-      "z": -2.2522002571198834
-     },
-     "35ac1a771efd26c7": {
-      "tag": null,
-      "L_search": 0.9612111111111111,
-      "policy_var": 0.5045,
-      "aggressive": 0.999,
-      "patient": 0.991,
-      "P": 0.8315,
-      "dP_pp": -0.48333333333333334,
-      "z": -1.996939346852743
-     },
-     "bb03e4fe49308d1d": {
-      "tag": null,
-      "L_search": 0.9609861111111111,
-      "policy_var": 0.5115,
-      "aggressive": 0.999,
-      "patient": 0.999,
-      "P": 0.8365,
-      "dP_pp": 0.016666666666666666,
-      "z": 0.4471837792724763
-     },
-     "e4439f58fc6f572c": {
-      "tag": null,
-      "L_search": 0.9609166666666668,
-      "policy_var": 0.5135,
-      "aggressive": 0.999,
-      "patient": 0.999,
-      "P": 0.8371666666666666,
-      "dP_pp": 0.08333333333333334,
-      "z": 0.5933587888186419
-     },
-     "a460479506dee08c": {
-      "tag": null,
-      "L_search": 0.9609027777777778,
-      "policy_var": 0.547,
-      "aggressive": 0.999,
-      "patient": 0.997,
-      "P": 0.8476666666666667,
-      "dP_pp": 1.1333333333333333,
-      "z": 4.969191950289029
-     },
-     "bda412c33f198de9": {
-      "tag": null,
-      "L_search": 0.960861111111111,
-      "policy_var": 0.513,
-      "aggressive": 0.999,
-      "patient": 0.999,
-      "P": 0.8370000000000001,
-      "dP_pp": 0.06666666666666667,
-      "z": 0.46496018188408805
-     },
-     "85b34023d2756e64": {
-      "tag": "no_slaking",
-      "L_search": null,
-      "policy_var": 0.5315,
-      "aggressive": 0.994,
-      "patient": 0.9435,
-      "P": 0.823,
-      "dP_pp": -1.3333333333333335,
-      "z": -2.9075351741895057
-     }
+  "holdout": null,
+  "policy_ab": {
+   "n": 2000,
+   "seeds": [
+    9500000,
+    9501999
+   ],
+   "res": {
+    "none": {
+     "file": null,
+     "policy_var": 0.3445,
+     "aggressive": 0.9995,
+     "patient": 0.996,
+     "P": 0.7799999999999999,
+     "dP_pp": 0.0,
+     "z": 0.0
     },
-    "secondary_e96a49": {
-     "T3core_policy": 0.5722222222222222,
-     "T3core_nopolicy": 0.5528888888888889,
-     "G_policy": 0.72642,
-     "G_nopolicy": 0.72386,
-     "n": 500,
-     "seeds": [
-      10000000,
-      10000499
+    "ours": {
+     "file": "submission/policy.py",
+     "policy_var": 0.347,
+     "aggressive": 0.9945,
+     "patient": 0.9995,
+     "P": 0.7803333333333334,
+     "dP_pp": 0.03333333333333333,
+     "z": 0.16328607020047456
+    },
+    "meomeow": {
+     "file": "policies/rivals/meomeow_policy.py",
+     "policy_var": 0.5565,
+     "aggressive": 0.9725,
+     "patient": 0.9685,
+     "P": 0.8325,
+     "dP_pp": 5.25,
+     "z": 11.559448059329439
+    },
+    "datasage": {
+     "file": "policies/rivals/datasage_policy.py",
+     "policy_var": 0.373,
+     "aggressive": 0.794,
+     "patient": 0.9695,
+     "P": 0.7121666666666666,
+     "dP_pp": -6.783333333333333,
+     "z": -15.236813378539477
+    }
+   }
+  },
+  "luck": {
+   "policy_var": {
+    "real": 0.545,
+    "ceiling_cm": 0.554,
+    "luck_share": 0.0197802197802198
+   },
+   "aggressive": {
+    "real": 0.998,
+    "ceiling_cm": 1.0,
+    "luck_share": 1.0
+   },
+   "patient": {
+    "real": 0.999,
+    "ceiling_cm": 1.0,
+    "luck_share": 1.0
+   },
+   "policy_var_nopol": {
+    "real": 0.382,
+    "ceiling_cm": 0.379,
+    "luck_share": -0.00485436893203884
+   },
+   "public_nopol": {
+    "real": 0.885,
+    "ceiling_cm": 0.943,
+    "luck_share": 0.504347826086956
+   },
+   "P": {
+    "real": 0.8473333333333333,
+    "ceiling_cm": 0.8513333333333334
+   },
+   "n": 1000,
+   "seeds": [
+    100000,
+    100999
+   ]
+  },
+  "cotune": {
+   "n": 2000,
+   "seeds": [
+    9900000,
+    9901999
+   ],
+   "teams": {
+    "521380d562db258d": {
+     "tag": null,
+     "L_search": 0.9651333333333333,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "32d8cf3649a271c4": {
+     "tag": null,
+     "L_search": 0.9647111111111112,
+     "policy_var": 0.513,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8368333333333333,
+     "dP_pp": 0.05,
+     "z": 0.3611313869024079
+    },
+    "86903e1481b2df0f": {
+     "tag": null,
+     "L_search": 0.9646055555555556,
+     "policy_var": 0.3815,
+     "aggressive": 0.999,
+     "patient": 0.991,
+     "P": 0.7905000000000001,
+     "dP_pp": -4.583333333333333,
+     "z": -13.193307177337086
+    },
+    "0c794f821bc182ea": {
+     "tag": null,
+     "L_search": 0.9642944444444445,
+     "policy_var": 0.5015,
+     "aggressive": 0.999,
+     "patient": 0.9955,
+     "P": 0.832,
+     "dP_pp": -0.4333333333333333,
+     "z": -2.805256609917159
+    },
+    "fd015fe49435954e": {
+     "tag": null,
+     "L_search": 0.9640777777777778,
+     "policy_var": 0.382,
+     "aggressive": 0.999,
+     "patient": 0.9965,
+     "P": 0.7925,
+     "dP_pp": -4.383333333333334,
+     "z": -12.779306596892294
+    },
+    "e96a4919c79cee4d": {
+     "tag": "e96a49",
+     "L_search": 0.9638277777777778,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "8fee6bbe79658b99": {
+     "tag": null,
+     "L_search": 0.9636277777777779,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "f226b898c978ede9": {
+     "tag": null,
+     "L_search": 0.9635666666666666,
+     "policy_var": 0.513,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8368333333333333,
+     "dP_pp": 0.05,
+     "z": 0.3611313869024079
+    },
+    "9b3c6f77fec2d3dd": {
+     "tag": null,
+     "L_search": 0.96325,
+     "policy_var": 0.5145,
+     "aggressive": 0.999,
+     "patient": 0.995,
+     "P": 0.8361666666666666,
+     "dP_pp": -0.016666666666666666,
+     "z": -0.13017824532053426
+    },
+    "6c22697ec62cfde1": {
+     "tag": null,
+     "L_search": 0.9632222222222223,
+     "policy_var": 0.361,
+     "aggressive": 0.999,
+     "patient": 0.9995,
+     "P": 0.7865000000000001,
+     "dP_pp": -4.983333333333333,
+     "z": -14.092257429761963
+    },
+    "8083bf6ea9a8a794": {
+     "tag": null,
+     "L_search": 0.9631666666666666,
+     "policy_var": 0.5155,
+     "aggressive": 0.999,
+     "patient": 0.9945,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "99f94344497f54e5": {
+     "tag": null,
+     "L_search": 0.9627666666666667,
+     "policy_var": 0.5135,
+     "aggressive": 0.999,
+     "patient": 0.9945,
+     "P": 0.8356666666666667,
+     "dP_pp": -0.06666666666666667,
+     "z": -0.46496018188408805
+    },
+    "eb3af5b031708043": {
+     "tag": null,
+     "L_search": 0.9627555555555555,
+     "policy_var": 0.5055,
+     "aggressive": 0.999,
+     "patient": 0.9925,
+     "P": 0.8323333333333333,
+     "dP_pp": -0.4,
+     "z": -2.2891186198848095
+    },
+    "0a96c9039795e52b": {
+     "tag": null,
+     "L_search": 0.9626666666666667,
+     "policy_var": 0.547,
+     "aggressive": 0.999,
+     "patient": 0.991,
+     "P": 0.8456666666666667,
+     "dP_pp": 0.9333333333333335,
+     "z": 4.0256571629862465
+    },
+    "70ca22b603d5d81b": {
+     "tag": null,
+     "L_search": 0.9624722222222223,
+     "policy_var": 0.4805,
+     "aggressive": 0.999,
+     "patient": 0.9995,
+     "P": 0.8263333333333334,
+     "dP_pp": -1.0,
+     "z": -3.6021502830753924
+    },
+    "454cb636ea19effd": {
+     "tag": null,
+     "L_search": 0.9623666666666667,
+     "policy_var": 0.5495,
+     "aggressive": 0.999,
+     "patient": 0.9885,
+     "P": 0.8456666666666667,
+     "dP_pp": 0.9333333333333335,
+     "z": 4.046626744809797
+    },
+    "9ac8b0d0ec5b101f": {
+     "tag": null,
+     "L_search": 0.9623111111111111,
+     "policy_var": 0.507,
+     "aggressive": 0.999,
+     "patient": 0.9915,
+     "P": 0.8325,
+     "dP_pp": -0.3833333333333333,
+     "z": -2.245325990959818
+    },
+    "9906fdd48ac29919": {
+     "tag": null,
+     "L_search": 0.9622166666666666,
+     "policy_var": 0.376,
+     "aggressive": 0.999,
+     "patient": 0.9995,
+     "P": 0.7915000000000001,
+     "dP_pp": -4.483333333333333,
+     "z": -12.987270807349141
+    },
+    "b634e462b92120b3": {
+     "tag": null,
+     "L_search": 0.96205,
+     "policy_var": 0.507,
+     "aggressive": 0.999,
+     "patient": 0.9955,
+     "P": 0.8338333333333333,
+     "dP_pp": -0.25,
+     "z": -1.5231867830380021
+    },
+    "8179fd49a9c16ada": {
+     "tag": null,
+     "L_search": 0.9619111111111112,
+     "policy_var": 0.5105,
+     "aggressive": 0.999,
+     "patient": 0.9955,
+     "P": 0.835,
+     "dP_pp": -0.13333333333333333,
+     "z": -0.808098668688175
+    },
+    "9541fa78970d2ecb": {
+     "tag": null,
+     "L_search": 0.9618500000000001,
+     "policy_var": 0.5515,
+     "aggressive": 0.999,
+     "patient": 0.9915,
+     "P": 0.8473333333333333,
+     "dP_pp": 1.0999999999999999,
+     "z": 4.901623870544219
+    },
+    "a9587bfbad8b9c4d": {
+     "tag": null,
+     "L_search": 0.9616527777777778,
+     "policy_var": 0.5055,
+     "aggressive": 0.999,
+     "patient": 0.9925,
+     "P": 0.8323333333333333,
+     "dP_pp": -0.4,
+     "z": -2.2891186198848095
+    },
+    "a9fcf47623afa078": {
+     "tag": null,
+     "L_search": 0.9616250000000001,
+     "policy_var": 0.5005,
+     "aggressive": 0.999,
+     "patient": 0.996,
+     "P": 0.8318333333333333,
+     "dP_pp": -0.44999999999999996,
+     "z": -3.3012948013991936
+    },
+    "c45e545c0e170665": {
+     "tag": null,
+     "L_search": 0.961438888888889,
+     "policy_var": 0.357,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.7848333333333333,
+     "dP_pp": -5.1499999999999995,
+     "z": -14.451838108048147
+    },
+    "d29d1150024fbdd3": {
+     "tag": null,
+     "L_search": 0.9614166666666667,
+     "policy_var": 0.5015,
+     "aggressive": 0.999,
+     "patient": 0.998,
+     "P": 0.8328333333333333,
+     "dP_pp": -0.35000000000000003,
+     "z": -2.2522002571198834
+    },
+    "35ac1a771efd26c7": {
+     "tag": null,
+     "L_search": 0.9612111111111111,
+     "policy_var": 0.5045,
+     "aggressive": 0.999,
+     "patient": 0.991,
+     "P": 0.8315,
+     "dP_pp": -0.48333333333333334,
+     "z": -1.996939346852743
+    },
+    "bb03e4fe49308d1d": {
+     "tag": null,
+     "L_search": 0.9609861111111111,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.999,
+     "P": 0.8365,
+     "dP_pp": 0.016666666666666666,
+     "z": 0.4471837792724763
+    },
+    "e4439f58fc6f572c": {
+     "tag": null,
+     "L_search": 0.9609166666666668,
+     "policy_var": 0.5135,
+     "aggressive": 0.999,
+     "patient": 0.999,
+     "P": 0.8371666666666666,
+     "dP_pp": 0.08333333333333334,
+     "z": 0.5933587888186419
+    },
+    "a460479506dee08c": {
+     "tag": null,
+     "L_search": 0.9609027777777778,
+     "policy_var": 0.547,
+     "aggressive": 0.999,
+     "patient": 0.997,
+     "P": 0.8476666666666667,
+     "dP_pp": 1.1333333333333333,
+     "z": 4.969191950289029
+    },
+    "bda412c33f198de9": {
+     "tag": null,
+     "L_search": 0.960861111111111,
+     "policy_var": 0.513,
+     "aggressive": 0.999,
+     "patient": 0.999,
+     "P": 0.8370000000000001,
+     "dP_pp": 0.06666666666666667,
+     "z": 0.46496018188408805
+    },
+    "85b34023d2756e64": {
+     "tag": "no_slaking",
+     "L_search": null,
+     "policy_var": 0.5315,
+     "aggressive": 0.994,
+     "patient": 0.9435,
+     "P": 0.823,
+     "dP_pp": -1.3333333333333335,
+     "z": -2.9075351741895057
+    }
+   },
+   "secondary_e96a49": {
+    "T3core_policy": 0.5722222222222222,
+    "T3core_nopolicy": 0.5528888888888889,
+    "G_policy": 0.72642,
+    "G_nopolicy": 0.72386,
+    "n": 500,
+    "seeds": [
+     10000000,
+     10000499
+    ]
+   }
+  },
+  "tune_best": {
+   "params": {
+    "KO_CONF": 0.787,
+    "DANGER": 0.5,
+    "SWITCH_MARGIN": 1.0,
+    "CRIT_W": 1.0,
+    "ACC_W": 1.0,
+    "PRIO_CHIP": 0.25,
+    "ENABLE": 15,
+    "MODE": 2,
+    "RISK": 0.945,
+    "KILL": 2.914,
+    "DEATH": 2.983,
+    "W_MIN": 0.234,
+    "SW_STAY": -0.941,
+    "SW_GAIN": 0.516,
+    "HORIZON": 5,
+    "SURV": 0.656,
+    "SLOW_HIT": 0.878,
+    "SURE_KO": 0.771,
+    "SWIN_DEATH": 1.65,
+    "SCOPE": 1
+   },
+   "path": "policies/tune/inc_after_r2.py",
+   "round": 3
+  },
+  "source": "checkpoints/S6/{holdout,policy_ab,luck,cotune,tune_best}.json (null = not produced yet)"
+ },
+ "facts": {
+  "team": {
+   "members": [
+    {
+     "species": "slaking",
+     "name": "Slaking",
+     "cost": 13,
+     "bst": 670,
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "marill",
+     "name": "Marill",
+     "cost": 2,
+     "bst": 250,
+     "moves": [
+      "double-edge",
+      "surf",
+      "ice-beam",
+      "aqua-jet"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "name": "Garchomp",
+     "cost": 11,
+     "bst": 600,
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "delibird",
+     "name": "Delibird",
+     "cost": 4,
+     "bst": 330,
+     "moves": [
+      "ice-shard",
+      "water-pulse",
+      "brick-break",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "name": "Gliscor",
+     "cost": 9,
+     "bst": 510,
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "azurill",
+     "name": "Azurill",
+     "cost": 1,
+     "bst": 190,
+     "moves": [
+      "body-slam",
+      "headbutt",
+      "surf",
+      "blizzard"
      ]
     }
-   },
-   "luck.json": {
-    "policy_var": {
-     "real": 0.545,
-     "ceiling_cm": 0.554,
-     "luck_share": 0.0197802197802198
-    },
-    "aggressive": {
-     "real": 0.998,
-     "ceiling_cm": 1.0,
-     "luck_share": 1.0
-    },
-    "patient": {
-     "real": 0.999,
-     "ceiling_cm": 1.0,
-     "luck_share": 1.0
-    },
-    "policy_var_nopol": {
-     "real": 0.382,
-     "ceiling_cm": 0.379,
-     "luck_share": -0.00485436893203884
-    },
-    "public_nopol": {
-     "real": 0.885,
-     "ceiling_cm": 0.943,
-     "luck_share": 0.504347826086956
-    },
-    "P": {
-     "real": 0.8473333333333333,
-     "ceiling_cm": 0.8513333333333334
-    },
-    "n": 1000,
-    "seeds": [
-     100000,
-     100999
-    ]
-   },
-   "policy_ab.json": {
-    "n": 2000,
-    "seeds": [
-     9500000,
-     9501999
-    ],
-    "res": {
-     "none": {
-      "file": null,
-      "policy_var": 0.3445,
-      "aggressive": 0.9995,
-      "patient": 0.996,
-      "P": 0.7799999999999999,
-      "dP_pp": 0.0,
-      "z": 0.0
-     },
-     "ours": {
-      "file": "submission/policy.py",
-      "policy_var": 0.347,
-      "aggressive": 0.9945,
-      "patient": 0.9995,
-      "P": 0.7803333333333334,
-      "dP_pp": 0.03333333333333333,
-      "z": 0.16328607020047456
-     },
-     "meomeow": {
-      "file": "policies/rivals/meomeow_policy.py",
-      "policy_var": 0.5565,
-      "aggressive": 0.9725,
-      "patient": 0.9685,
-      "P": 0.8325,
-      "dP_pp": 5.25,
-      "z": 11.559448059329439
-     },
-     "datasage": {
-      "file": "policies/rivals/datasage_policy.py",
-      "policy_var": 0.373,
-      "aggressive": 0.794,
-      "patient": 0.9695,
-      "P": 0.7121666666666666,
-      "dP_pp": -6.783333333333333,
-      "z": -15.236813378539477
-     }
-    }
-   },
-   "tune.json": [
-    {
-     "name": "r1_31",
-     "path": "policies/tune/r1_31.py",
-     "n": 5000,
-     "policy_var": 0.4874,
-     "aggressive": 0.9998,
-     "patient": 0.9974,
-     "P": 0.8281999999999999,
-     "dP_pp": 0.5266666666666667,
-     "z": 2.487462782427276
-    },
-    {
-     "name": "inc",
-     "path": "policies/tune/default.py",
-     "n": 5000,
-     "policy_var": 0.4716,
-     "aggressive": 0.9998,
-     "patient": 0.9974,
-     "P": 0.8229333333333333,
-     "dP_pp": 0.0,
-     "z": 0.0
-    },
-    {
-     "name": "r1_4",
-     "path": "policies/tune/r1_4.py",
-     "n": 5000,
-     "policy_var": 0.4716,
-     "aggressive": 0.9998,
-     "patient": 0.9974,
-     "P": 0.8229333333333333,
-     "dP_pp": 0.0,
-     "z": 0.0
-    },
-    {
-     "name": "r2_30",
-     "path": "policies/tune/r2_30.py",
-     "n": 5000,
-     "policy_var": 0.5282,
-     "aggressive": 0.9998,
-     "patient": 0.9978,
-     "P": 0.8419333333333334,
-     "dP_pp": 0.9199999999999999,
-     "z": 6.776129138767068
-    },
-    {
-     "name": "r2_7",
-     "path": "policies/tune/r2_7.py",
-     "n": 5000,
-     "policy_var": 0.5264,
-     "aggressive": 0.9998,
-     "patient": 0.9978,
-     "P": 0.8413333333333334,
-     "dP_pp": 0.86,
-     "z": 6.3714936401922175
-    },
-    {
-     "name": "r2_25",
-     "path": "policies/tune/r2_25.py",
-     "n": 5000,
-     "policy_var": 0.5022,
-     "aggressive": 0.9998,
-     "patient": 0.9978,
-     "P": 0.8332666666666667,
-     "dP_pp": 0.05333333333333334,
-     "z": 2.530277649480311
-    },
-    {
-     "name": "inc",
-     "path": "policies/tune/inc_after_r1.py",
-     "n": 5000,
-     "policy_var": 0.5006,
-     "aggressive": 0.9998,
-     "patient": 0.9978,
-     "P": 0.8327333333333334,
-     "dP_pp": 0.0,
-     "z": 0.0
-    },
-    {
-     "name": "inc",
-     "path": "policies/tune/inc_after_r2.py",
-     "n": 5000,
-     "policy_var": 0.5244,
-     "aggressive": 0.999,
-     "patient": 0.9976,
-     "P": 0.8403333333333333,
-     "dP_pp": 0.0,
-     "z": 0.0
-    },
-    {
-     "name": "r3_19",
-     "path": "policies/tune/r3_19.py",
-     "n": 5000,
-     "policy_var": 0.5236,
-     "aggressive": 0.999,
-     "patient": 0.9976,
-     "P": 0.8400666666666666,
-     "dP_pp": -0.02666666666666667,
-     "z": -1.4142607083255483
-    },
-    {
-     "name": "r3_18",
-     "path": "policies/tune/r3_18.py",
-     "n": 5000,
-     "policy_var": 0.4932,
-     "aggressive": 0.999,
-     "patient": 0.9976,
-     "P": 0.8299333333333334,
-     "dP_pp": -1.04,
-     "z": -7.554625339924411
-    }
    ],
-   "tune_best.json": {
-    "params": {
-     "KO_CONF": 0.787,
-     "DANGER": 0.5,
-     "SWITCH_MARGIN": 1.0,
-     "CRIT_W": 1.0,
-     "ACC_W": 1.0,
-     "PRIO_CHIP": 0.25,
-     "ENABLE": 15,
-     "MODE": 2,
-     "RISK": 0.945,
-     "KILL": 2.914,
-     "DEATH": 2.983,
-     "W_MIN": 0.234,
-     "SW_STAY": -0.941,
-     "SW_GAIN": 0.516,
-     "HORIZON": 5,
-     "SURV": 0.656,
-     "SLOW_HIT": 0.878,
-     "SURE_KO": 0.771,
-     "SWIN_DEATH": 1.65,
-     "SCOPE": 1
-    },
-    "path": "policies/tune/inc_after_r2.py",
-    "round": 3
+   "total_cost": 40
+  },
+  "exploits": {
+   "fire_punch_first_public_pp": -28.5,
+   "pillar_loss_pp": [
+    25,
+    42
+   ],
+   "scout_loss_pp": [
+    23,
+    42
+   ],
+   "public_before_fillers": 85.23,
+   "competitor_claim_pct": 98
+  },
+  "exploit_sources": {
+   "fire_punch_first_public_pp": "docs/reports/SESSION3.md",
+   "pillar_loss_pp": "docs/reports/SESSION3.md",
+   "scout_loss_pp": "docs/reports/SESSION3.md",
+   "public_before_fillers": "docs/reports/SESSION3.md",
+   "competitor_claim_pct": "CLAUDE.md"
+  },
+  "babies_public_gain_pp": 4.6,
+  "where_we_lose": {
+   "garchomp_lead_pct": 83.9,
+   "crit_miss_share_pct": 63,
+   "ceiling_L": 98.7,
+   "source": "assets/final_scores.json (luck_pp, struct_pp, ceiling_L, leads)"
+  },
+  "glowup": [
+   {
+    "battles": 4335980,
+    "best_L": 69.2,
+    "note": "S1 end (lower bound), MEOMEOW Tier-1 mean"
+   },
+   {
+    "battles": 4629201,
+    "best_L": 90.6,
+    "note": "CP-SAT warm start Ludicolo/Slaking/Hippowdon, N=1000/variant search seeds 5.0M"
+   },
+   {
+    "battles": 9454341,
+    "best_L": 92.6,
+    "note": "race best (N=4000/variant, checkpoints/S2_race1/board_gen000.json)"
+   },
+   {
+    "battles": 12039781,
+    "best_L": 95.12,
+    "note": "race best (N=4000/variant, checkpoints/S2_race1/board_gen002.json)"
+   },
+   {
+    "battles": 65508015,
+    "best_L": 96.51,
+    "note": "S3 HOLDOUT verified (vendor/sim, 50k/variant, seeds 20M+)"
    }
+  ],
+  "reference_L": 69.2,
+  "replay": {
+   "seed": 1000,
+   "turns": 10,
+   "variant": "public",
+   "winner": "a",
+   "source": "fastsim.runner.run_battle(debug=True) event log, parity-verified vs vendor/sim"
   }
  },
  "combinatorics": {
   "generated_by": "tools/combinatorics.py",
-  "generated_at": "2026-12-02T04:11:13",
+  "generated_at": "2026-12-02T04:18:19",
   "rules": {
    "team_size": 6,
    "moves_per_mon": 4,

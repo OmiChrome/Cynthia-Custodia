@@ -8,7 +8,9 @@ Reads, never writes elsewhere:
   * checkpoints/stats/runs_summary.json  sqlite battles per run (from tools/combinatorics.py)
   * submission/team.json, docs/reports/FINAL_v2.md, assets/final_scores.json (final team, holdout)
   * checkpoints/S5_G/results.json     fresh-pool G for the final team
-  * baselines/*.json, checkpoints/progress.jsonl, checkpoints/S6/*.json (optional policy block)
+  * baselines/*.json, checkpoints/progress.jsonl
+  * checkpoints/S6/{holdout,policy_ab,luck,cotune,tune_best}.json (policy block; null when absent)
+  * assets/replay.json and CURATED_FACTS (README figures, each checked against its source text)
   * assets/combinatorics.json, embedded (built by tools/combinatorics.py)
 
 Usage:
@@ -18,7 +20,6 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import glob
 import json
 import re
 import subprocess
@@ -44,6 +45,24 @@ S5G = REPO / "checkpoints" / "S5_G" / "results.json"
 PROGRESS = REPO / "checkpoints" / "progress.jsonl"
 S6_DIR = REPO / "checkpoints" / "S6"
 S1_RECON = REPO / "checkpoints" / "simcount" / "S1_reconstructed.json"
+REPLAY = REPO / "assets" / "replay.json"
+S6_KEYS = ("holdout", "policy_ab", "luck", "cotune", "tune_best")
+
+# Figures quoted in README.md that no tool computes yet. Each must appear verbatim in its cited
+# source file; the build fails if it does not, so a stale number cannot drift into the README.
+CURATED_FACTS = {
+    "fire_punch_first_public_pp": {
+        "value": -28.5, "source": "docs/reports/SESSION3.md",
+        "needle": "B6 move order (Slaking Fire Punch in slot 1 / others) | −28.5"},
+    "pillar_loss_pp": {
+        "value": [25, 42], "source": "docs/reports/SESSION3.md", "needle": "−25 to −42 pp without them"},
+    "scout_loss_pp": {
+        "value": [23, 42], "source": "docs/reports/SESSION3.md", "needle": "all lose 23–42 pp"},
+    "public_before_fillers": {
+        "value": 85.23, "source": "docs/reports/SESSION3.md", "needle": "public 85.23 → **89.86**"},
+    "competitor_claim_pct": {
+        "value": 98, "source": "CLAUDE.md", "needle": '"98%" claims'},
+}
 
 FINAL_HASH = "e96a4919c79cee4d"
 HOLDOUT_SEED_START = 20_000_000
@@ -323,12 +342,56 @@ def progress_section() -> List[dict]:
     return _read_jsonl(PROGRESS)
 
 
-def policy_section() -> Optional[dict]:
-    files = sorted(glob.glob(str(S6_DIR / "*.json")))
-    if not files:
-        return None
-    return {"files": [Path(f).name for f in files],
-            "data": {Path(f).name: _read_json(Path(f)) for f in files}}
+def policy_section() -> dict:
+    """Policy block from checkpoints/S6/. Each file is read only if it exists; otherwise its key is null."""
+    out: Dict[str, Any] = {}
+    for key in S6_KEYS:
+        p = S6_DIR / f"{key}.json"
+        out[key] = _read_json(p) if p.exists() else None
+    out["source"] = "checkpoints/S6/{holdout,policy_ab,luck,cotune,tune_best}.json (null = not produced yet)"
+    return out
+
+
+def facts_section(final: dict, leads: dict, luck: dict, progress: List[dict]) -> dict:
+    """Numbers quoted in README.md: team costs and BST, exploit figures, where we lose, glow-up, replay."""
+    data = comb.load_sim_data()
+    members = []
+    for m in final["team"]:
+        p = data.pokemon[m["species"]]
+        members.append({"species": m["species"], "name": p.name, "cost": int(data.costs[m["species"]]),
+                        "bst": int(p.bst), "moves": m["moves"]})
+    curated = {}
+    for key, spec in CURATED_FACTS.items():
+        text = (REPO / spec["source"]).read_text(encoding="utf-8")
+        if spec["needle"] not in text:
+            raise ValueError(f"curated fact {key}: {spec['needle']!r} not found in {spec['source']}")
+        curated[key] = {"value": spec["value"], "source": spec["source"]}
+    public_before = curated["public_before_fillers"]["value"]
+    luck_pp, struct_pp = luck["luck_pp"], luck["struct_pp"]
+    milestones, best = [], None
+    for row in progress:  # keep only the rows that raised the best L (the glow-up breaking points)
+        if best is None or row["best_L"] > best:
+            best = row["best_L"]
+            milestones.append({"battles": row["battles"], "best_L": row["best_L"], "note": row["note"]})
+    replay = None
+    if REPLAY.exists():
+        rp = _read_json(REPLAY)
+        replay = {k: rp[k] for k in ("seed", "turns", "variant", "winner", "source")}
+    return {
+        "team": {"members": members, "total_cost": sum(x["cost"] for x in members)},
+        "exploits": {k: v["value"] for k, v in curated.items()},
+        "exploit_sources": {k: v["source"] for k, v in curated.items()},
+        "babies_public_gain_pp": round(final["scores"]["public"] - public_before, 1),
+        "where_we_lose": {
+            "garchomp_lead_pct": leads["garchomp"],
+            "crit_miss_share_pct": round(100 * luck_pp / (luck_pp + struct_pp)),
+            "ceiling_L": luck["ceiling_L"],
+            "source": "assets/final_scores.json (luck_pp, struct_pp, ceiling_L, leads)",
+        },
+        "glowup": milestones,
+        "reference_L": progress[0]["best_L"] if progress else None,
+        "replay": replay,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -351,6 +414,8 @@ def build(refresh_db: bool = False) -> dict:
     leads, luck = leads_and_luck()
 
     policy = policy_section()
+    progress = progress_section()
+    facts = facts_section(final, leads, luck, progress)
     out = {
         "generated_at": datetime.now().isoformat(timespec="seconds"),
         "battles": battles,
@@ -362,8 +427,9 @@ def build(refresh_db: bool = False) -> dict:
         "per_lead_public": leads,
         "luck_split": luck,
         "baselines": baselines_section(),
-        "progress": progress_section(),
+        "progress": progress,
         "policy": policy,
+        "facts": facts,
         "combinatorics": comb_res,
     }
     return out
