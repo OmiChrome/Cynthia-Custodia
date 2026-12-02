@@ -1,5 +1,13 @@
 # STATE.md: single source of truth
 
+## ✅ PROJECT COMPLETE (2026-12-02)
+- **Final team: `e96a4919c79cee4d`** (`submission/team.json` = `team_allrounder.json`): Slaking / Marill / Garchomp / Delibird / Gliscor / Azurill, cost 40, LEGAL.
+- **Holdout (original vendor/sim, seeds 20,000,000+, 50,000 per variant):** L **96.51%**, public 89.86 [89.59, 90.12], aggressive 99.98, patient 99.67; R 86.12.
+- Session 4 (last targeted search, `docs/reports/SESSION4.md`): the Roserade-answer filler race (4,779 candidates) and the exhaustive filler move order (13,824) found nothing better; e96a49 stays.
+- **Battles simulated: 98,754,175** (Actions 78,061,580; 5,246 Actions minutes over 36 runs).
+- Reports moved to `docs/reports/` (the `reports` symlink keeps old paths working). README: run `tools/readme_counter.py` and `tools/make_charts.py`.
+
+
 Last update: 2026-12-01 (session 2 = Phase 3, orchestrator)
 
 ## Session 2 scope (Phase 3)
