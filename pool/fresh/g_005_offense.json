@@ -1,0 +1,88 @@
+{
+ "variant": "g_005_offense",
+ "archetype": "offense",
+ "cost": 53,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 53",
+ "lead_order": [
+  3,
+  1,
+  2,
+  0,
+  4,
+  5
+ ],
+ "closer_species": "rhyperior",
+ "team": [
+  {
+   "species": "kadabra",
+   "moves": [
+    "psychic",
+    "drain-punch",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "glaceon",
+   "moves": [
+    "ice-beam",
+    "rock-smash",
+    "shadow-ball",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "rhyperior",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "megahorn",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "flareon",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "bite",
+    "strength"
+   ]
+  },
+  {
+   "species": "gardevoir",
+   "moves": [
+    "psychic",
+    "focus-blast",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "feraligatr",
+   "moves": [
+    "aqua-tail",
+    "brick-break",
+    "ice-punch",
+    "earthquake"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "speed",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.39,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.7,
+ "weak_offense_threshold": 0.22,
+ "aggression": 1.53,
+ "status_weight": 0.56,
+ "priority_weight": 1.08,
+ "endgame_closer_weight": 1.57,
+ "stall_penalty": 0.82
+}

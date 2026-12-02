@@ -1,0 +1,88 @@
+{
+ "variant": "g_001_bulky",
+ "archetype": "bulky",
+ "cost": 57,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 57",
+ "lead_order": [
+  2,
+  0,
+  4,
+  3,
+  5,
+  1
+ ],
+ "closer_species": "dragonite",
+ "team": [
+  {
+   "species": "cradily",
+   "moves": [
+    "stone-edge",
+    "seed-bomb",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "aggron",
+   "moves": [
+    "iron-head",
+    "stone-edge",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "hippowdon",
+   "moves": [
+    "earthquake",
+    "ice-fang",
+    "rock-smash",
+    "crunch"
+   ]
+  },
+  {
+   "species": "bronzong",
+   "moves": [
+    "iron-head",
+    "zen-headbutt",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "dragonite",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "bastiodon",
+   "moves": [
+    "stone-edge",
+    "iron-head",
+    "earthquake",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.78,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.56,
+ "weak_offense_threshold": 0.32,
+ "aggression": 1.78,
+ "status_weight": 1.31,
+ "priority_weight": 1.5,
+ "endgame_closer_weight": 1.15,
+ "stall_penalty": 0.69
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_061_bulky",
+ "archetype": "bulky",
+ "cost": 55,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 55",
+ "lead_order": [
+  2,
+  4,
+  3,
+  5,
+  0,
+  1
+ ],
+ "closer_species": "metagross",
+ "team": [
+  {
+   "species": "torkoal",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "rock-smash",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "claydol",
+   "moves": [
+    "earthquake",
+    "zen-headbutt",
+    "ice-beam",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "rhyperior",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "megahorn",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "metagross",
+   "moves": [
+    "meteor-mash",
+    "zen-headbutt",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "mantine",
+   "moves": [
+    "hydro-pump",
+    "air-cutter",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "muk",
+   "moves": [
+    "gunk-shot",
+    "brick-break",
+    "ice-punch",
+    "mud-bomb"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.42,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.5,
+ "weak_offense_threshold": 0.54,
+ "aggression": 1.79,
+ "status_weight": 1.21,
+ "priority_weight": 0.99,
+ "endgame_closer_weight": 1.23,
+ "stall_penalty": 0.8
+}

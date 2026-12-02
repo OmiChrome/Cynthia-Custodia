@@ -1,0 +1,88 @@
+{
+ "variant": "g_004_mono",
+ "archetype": "mono",
+ "cost": 41,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 41",
+ "lead_order": [
+  2,
+  1,
+  5,
+  3,
+  4,
+  0
+ ],
+ "closer_species": "torterra",
+ "team": [
+  {
+   "species": "ludicolo",
+   "moves": [
+    "surf",
+    "energy-ball",
+    "focus-blast",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "breloom",
+   "moves": [
+    "seed-bomb",
+    "sky-uppercut",
+    "stone-edge",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "victreebel",
+   "moves": [
+    "leaf-blade",
+    "sludge-bomb",
+    "secret-power",
+    "seed-bomb"
+   ]
+  },
+  {
+   "species": "torterra",
+   "moves": [
+    "wood-hammer",
+    "earthquake",
+    "stone-edge",
+    "crunch"
+   ]
+  },
+  {
+   "species": "snover",
+   "moves": [
+    "wood-hammer",
+    "ice-punch",
+    "shadow-ball",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "paras",
+   "moves": [
+    "x-scissor",
+    "seed-bomb",
+    "brick-break",
+    "aerial-ace"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.85,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.72,
+ "weak_offense_threshold": 0.34,
+ "aggression": 0.79,
+ "status_weight": 0.89,
+ "priority_weight": 1.54,
+ "endgame_closer_weight": 1.48,
+ "stall_penalty": 0.53
+}

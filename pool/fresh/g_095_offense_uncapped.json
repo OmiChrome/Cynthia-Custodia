@@ -1,0 +1,88 @@
+{
+ "variant": "g_095_offense_uncapped",
+ "archetype": "offense",
+ "cost": 51,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): offense, cost 51",
+ "lead_order": [
+  1,
+  5,
+  3,
+  0,
+  4,
+  2
+ ],
+ "closer_species": "flareon",
+ "team": [
+  {
+   "species": "granbull",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "flareon",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "bite",
+    "strength"
+   ]
+  },
+  {
+   "species": "dodrio",
+   "moves": [
+    "secret-power",
+    "drill-peck",
+    "steel-wing",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "yanmega",
+   "moves": [
+    "bug-buzz",
+    "air-slash",
+    "ancient-power",
+    "giga-drain"
+   ]
+  },
+  {
+   "species": "flygon",
+   "moves": [
+    "earthquake",
+    "dragon-claw",
+    "stone-edge",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "shiftry",
+   "moves": [
+    "seed-bomb",
+    "dark-pulse",
+    "brick-break",
+    "rock-slide"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.96,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.63,
+ "weak_offense_threshold": 0.5,
+ "aggression": 1.72,
+ "status_weight": 1.17,
+ "priority_weight": 1.23,
+ "endgame_closer_weight": 1.38,
+ "stall_penalty": 0.5
+}

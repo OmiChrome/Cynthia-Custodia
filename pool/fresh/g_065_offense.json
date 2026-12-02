@@ -1,0 +1,88 @@
+{
+ "variant": "g_065_offense",
+ "archetype": "offense",
+ "cost": 55,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 55",
+ "lead_order": [
+  4,
+  0,
+  1,
+  3,
+  5,
+  2
+ ],
+ "closer_species": "infernape",
+ "team": [
+  {
+   "species": "luxray",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "iron-tail",
+    "crunch"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "flare-blitz",
+    "brick-break",
+    "earthquake",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "weavile",
+   "moves": [
+    "night-slash",
+    "ice-punch",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "heracross",
+   "moves": [
+    "megahorn",
+    "brick-break",
+    "earthquake",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "flygon",
+   "moves": [
+    "earthquake",
+    "dragon-claw",
+    "stone-edge",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "honchkrow",
+   "moves": [
+    "night-slash",
+    "aerial-ace",
+    "heat-wave",
+    "psychic"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.63,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.54,
+ "weak_offense_threshold": 0.25,
+ "aggression": 0.75,
+ "status_weight": 1.41,
+ "priority_weight": 1.52,
+ "endgame_closer_weight": 1.29,
+ "stall_penalty": 0.53
+}

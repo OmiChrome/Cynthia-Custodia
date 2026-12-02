@@ -1,0 +1,88 @@
+{
+ "variant": "g_054_mono",
+ "archetype": "mono",
+ "cost": 51,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 51",
+ "lead_order": [
+  0,
+  3,
+  5,
+  4,
+  1,
+  2
+ ],
+ "closer_species": "magnezone",
+ "team": [
+  {
+   "species": "bronzong",
+   "moves": [
+    "iron-head",
+    "zen-headbutt",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "skarmory",
+   "moves": [
+    "steel-wing",
+    "brave-bird",
+    "rock-smash",
+    "night-slash"
+   ]
+  },
+  {
+   "species": "mawile",
+   "moves": [
+    "iron-head",
+    "ice-punch",
+    "brick-break",
+    "crunch"
+   ]
+  },
+  {
+   "species": "magnezone",
+   "moves": [
+    "thunderbolt",
+    "flash-cannon",
+    "signal-beam",
+    "swift"
+   ]
+  },
+  {
+   "species": "scizor",
+   "moves": [
+    "x-scissor",
+    "iron-head",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "lucario",
+   "moves": [
+    "aura-sphere",
+    "flash-cannon",
+    "ice-punch",
+    "earthquake"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.14,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.79,
+ "weak_offense_threshold": 0.25,
+ "aggression": 1.55,
+ "status_weight": 1.39,
+ "priority_weight": 1.26,
+ "endgame_closer_weight": 1.58,
+ "stall_penalty": 0.73
+}

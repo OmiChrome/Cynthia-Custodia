@@ -1,0 +1,88 @@
+{
+ "variant": "g_084_mono",
+ "archetype": "mono",
+ "cost": 51,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 51",
+ "lead_order": [
+  0,
+  3,
+  2,
+  5,
+  4,
+  1
+ ],
+ "closer_species": "slaking",
+ "team": [
+  {
+   "species": "slaking",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "ambipom",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "kangaskhan",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "delcatty",
+   "moves": [
+    "strength",
+    "rock-smash",
+    "ice-beam",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "lickilicky",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "noctowl",
+   "moves": [
+    "swift",
+    "air-slash",
+    "heat-wave",
+    "shadow-ball"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.43,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.58,
+ "weak_offense_threshold": 0.57,
+ "aggression": 0.8,
+ "status_weight": 0.91,
+ "priority_weight": 1.01,
+ "endgame_closer_weight": 1.33,
+ "stall_penalty": 0.55
+}

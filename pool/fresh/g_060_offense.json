@@ -1,0 +1,88 @@
+{
+ "variant": "g_060_offense",
+ "archetype": "offense",
+ "cost": 51,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 51",
+ "lead_order": [
+  5,
+  4,
+  1,
+  0,
+  2,
+  3
+ ],
+ "closer_species": "infernape",
+ "team": [
+  {
+   "species": "absol",
+   "moves": [
+    "night-slash",
+    "rock-smash",
+    "ice-beam",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "granbull",
+   "moves": [
+    "strength",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "leafeon",
+   "moves": [
+    "leaf-blade",
+    "rock-smash",
+    "aerial-ace",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "shiftry",
+   "moves": [
+    "seed-bomb",
+    "dark-pulse",
+    "brick-break",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "flare-blitz",
+    "brick-break",
+    "earthquake",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "sandslash",
+   "moves": [
+    "earthquake",
+    "x-scissor",
+    "stone-edge",
+    "brick-break"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.61,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.61,
+ "weak_offense_threshold": 0.23,
+ "aggression": 0.8,
+ "status_weight": 0.61,
+ "priority_weight": 1.42,
+ "endgame_closer_weight": 1.21,
+ "stall_penalty": 0.86
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_012_speed",
+ "archetype": "speed",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 48",
+ "lead_order": [
+  1,
+  4,
+  5,
+  3,
+  2,
+  0
+ ],
+ "closer_species": "sceptile",
+ "team": [
+  {
+   "species": "raichu",
+   "moves": [
+    "thunder-punch",
+    "brick-break",
+    "signal-beam",
+    "strength"
+   ]
+  },
+  {
+   "species": "jumpluff",
+   "moves": [
+    "seed-bomb",
+    "aerial-ace",
+    "u-turn",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "gliscor",
+   "moves": [
+    "earthquake",
+    "aerial-ace",
+    "brick-break",
+    "ice-fang"
+   ]
+  },
+  {
+   "species": "pachirisu",
+   "moves": [
+    "thunder-punch",
+    "u-turn",
+    "seed-bomb",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "persian",
+   "moves": [
+    "slash",
+    "power-gem",
+    "seed-bomb",
+    "u-turn"
+   ]
+  },
+  {
+   "species": "sceptile",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "earthquake",
+    "aerial-ace"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.65,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.83,
+ "weak_offense_threshold": 0.46,
+ "aggression": 0.73,
+ "status_weight": 0.57,
+ "priority_weight": 0.93,
+ "endgame_closer_weight": 1.36,
+ "stall_penalty": 0.59
+}

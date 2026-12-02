@@ -1,0 +1,88 @@
+{
+ "variant": "g_025_offense",
+ "archetype": "offense",
+ "cost": 53,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 53",
+ "lead_order": [
+  1,
+  4,
+  3,
+  0,
+  5,
+  2
+ ],
+ "closer_species": "metagross",
+ "team": [
+  {
+   "species": "flareon",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "bite",
+    "strength"
+   ]
+  },
+  {
+   "species": "dusknoir",
+   "moves": [
+    "shadow-ball",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "octillery",
+   "moves": [
+    "waterfall",
+    "fire-blast",
+    "ice-beam",
+    "psychic"
+   ]
+  },
+  {
+   "species": "carnivine",
+   "moves": [
+    "power-whip",
+    "bug-bite",
+    "crunch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "shiftry",
+   "moves": [
+    "seed-bomb",
+    "dark-pulse",
+    "brick-break",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "metagross",
+   "moves": [
+    "meteor-mash",
+    "zen-headbutt",
+    "ice-punch",
+    "earthquake"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.06,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.74,
+ "weak_offense_threshold": 0.58,
+ "aggression": 1.37,
+ "status_weight": 1.37,
+ "priority_weight": 1.77,
+ "endgame_closer_weight": 1.44,
+ "stall_penalty": 0.8
+}

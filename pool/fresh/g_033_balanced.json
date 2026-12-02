@@ -1,0 +1,88 @@
+{
+ "variant": "g_033_balanced",
+ "archetype": "balanced",
+ "cost": 46,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 46",
+ "lead_order": [
+  2,
+  5,
+  3,
+  0,
+  1,
+  4
+ ],
+ "closer_species": "gallade",
+ "team": [
+  {
+   "species": "golduck",
+   "moves": [
+    "hydro-pump",
+    "focus-blast",
+    "ice-beam",
+    "psychic"
+   ]
+  },
+  {
+   "species": "plusle",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "iron-tail",
+    "swift"
+   ]
+  },
+  {
+   "species": "solrock",
+   "moves": [
+    "stone-edge",
+    "zen-headbutt",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "mismagius",
+   "moves": [
+    "shadow-ball",
+    "energy-ball",
+    "aerial-ace",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "minun",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "iron-tail",
+    "swift"
+   ]
+  },
+  {
+   "species": "gallade",
+   "moves": [
+    "zen-headbutt",
+    "brick-break",
+    "ice-punch",
+    "earthquake"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.67,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.63,
+ "weak_offense_threshold": 0.46,
+ "aggression": 0.99,
+ "status_weight": 0.96,
+ "priority_weight": 1.78,
+ "endgame_closer_weight": 1.57,
+ "stall_penalty": 0.52
+}

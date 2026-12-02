@@ -1,0 +1,88 @@
+{
+ "variant": "g_071_bulky",
+ "archetype": "bulky",
+ "cost": 56,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 56",
+ "lead_order": [
+  5,
+  0,
+  2,
+  3,
+  1,
+  4
+ ],
+ "closer_species": "dragonite",
+ "team": [
+  {
+   "species": "dragonite",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "relicanth",
+   "moves": [
+    "aqua-tail",
+    "stone-edge",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "bronzong",
+   "moves": [
+    "iron-head",
+    "zen-headbutt",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "mantine",
+   "moves": [
+    "hydro-pump",
+    "air-cutter",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "aggron",
+   "moves": [
+    "iron-head",
+    "stone-edge",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "walrein",
+   "moves": [
+    "ice-beam",
+    "surf",
+    "rock-smash",
+    "earthquake"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.36,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.58,
+ "weak_offense_threshold": 0.41,
+ "aggression": 0.76,
+ "status_weight": 1.18,
+ "priority_weight": 1.0,
+ "endgame_closer_weight": 1.15,
+ "stall_penalty": 0.72
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_010_offense",
+ "archetype": "offense",
+ "cost": 57,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 57",
+ "lead_order": [
+  5,
+  2,
+  3,
+  1,
+  0,
+  4
+ ],
+ "closer_species": "garchomp",
+ "team": [
+  {
+   "species": "garchomp",
+   "moves": [
+    "dragon-claw",
+    "earthquake",
+    "stone-edge",
+    "crunch"
+   ]
+  },
+  {
+   "species": "ampharos",
+   "moves": [
+    "thunderbolt",
+    "focus-blast",
+    "signal-beam",
+    "power-gem"
+   ]
+  },
+  {
+   "species": "rampardos",
+   "moves": [
+    "stone-edge",
+    "earthquake",
+    "ice-beam",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "rapidash",
+   "moves": [
+    "flare-blitz",
+    "megahorn",
+    "iron-tail",
+    "strength"
+   ]
+  },
+  {
+   "species": "donphan",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "seed-bomb",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "rhyperior",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "megahorn",
+    "ice-punch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.01,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.49,
+ "weak_offense_threshold": 0.27,
+ "aggression": 0.89,
+ "status_weight": 0.69,
+ "priority_weight": 1.74,
+ "endgame_closer_weight": 1.0,
+ "stall_penalty": 0.77
+}

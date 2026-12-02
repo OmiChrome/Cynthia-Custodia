@@ -1,0 +1,88 @@
+{
+ "variant": "g_072_speed",
+ "archetype": "speed",
+ "cost": 51,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): speed, cost 51",
+ "lead_order": [
+  2,
+  0,
+  1,
+  5,
+  4,
+  3
+ ],
+ "closer_species": "salamence",
+ "team": [
+  {
+   "species": "salamence",
+   "moves": [
+    "dragon-claw",
+    "aerial-ace",
+    "earthquake",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "pachirisu",
+   "moves": [
+    "thunder-punch",
+    "u-turn",
+    "seed-bomb",
+    "iron-tail"
+   ]
+  },
+  {
+   "species": "ninjask",
+   "moves": [
+    "x-scissor",
+    "aerial-ace",
+    "giga-drain",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "typhlosion",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "focus-blast",
+    "thunder-punch"
+   ]
+  },
+  {
+   "species": "raichu",
+   "moves": [
+    "thunder-punch",
+    "brick-break",
+    "signal-beam",
+    "strength"
+   ]
+  },
+  {
+   "species": "electrode",
+   "moves": [
+    "thunderbolt",
+    "signal-beam",
+    "swift",
+    "thunder"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.33,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.83,
+ "weak_offense_threshold": 0.33,
+ "aggression": 1.8,
+ "status_weight": 1.55,
+ "priority_weight": 1.17,
+ "endgame_closer_weight": 1.12,
+ "stall_penalty": 0.56
+}

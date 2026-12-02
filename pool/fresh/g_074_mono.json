@@ -1,0 +1,88 @@
+{
+ "variant": "g_074_mono",
+ "archetype": "mono",
+ "cost": 50,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): mono, cost 50",
+ "lead_order": [
+  5,
+  4,
+  1,
+  3,
+  0,
+  2
+ ],
+ "closer_species": "magnezone",
+ "team": [
+  {
+   "species": "probopass",
+   "moves": [
+    "power-gem",
+    "flash-cannon",
+    "earth-power",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "magnezone",
+   "moves": [
+    "thunderbolt",
+    "flash-cannon",
+    "signal-beam",
+    "swift"
+   ]
+  },
+  {
+   "species": "shieldon",
+   "moves": [
+    "stone-edge",
+    "iron-head",
+    "earthquake",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "bronzong",
+   "moves": [
+    "iron-head",
+    "zen-headbutt",
+    "earthquake",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "lucario",
+   "moves": [
+    "aura-sphere",
+    "flash-cannon",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "patient",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.22,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.53,
+ "weak_offense_threshold": 0.29,
+ "aggression": 1.38,
+ "status_weight": 1.46,
+ "priority_weight": 1.06,
+ "endgame_closer_weight": 1.44,
+ "stall_penalty": 0.81
+}

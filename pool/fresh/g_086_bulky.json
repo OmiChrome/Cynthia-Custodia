@@ -1,0 +1,88 @@
+{
+ "variant": "g_086_bulky",
+ "archetype": "bulky",
+ "cost": 55,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 55",
+ "lead_order": [
+  3,
+  1,
+  5,
+  4,
+  2,
+  0
+ ],
+ "closer_species": "metagross",
+ "team": [
+  {
+   "species": "metagross",
+   "moves": [
+    "meteor-mash",
+    "zen-headbutt",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "meganium",
+   "moves": [
+    "energy-ball",
+    "earthquake",
+    "ancient-power",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "probopass",
+   "moves": [
+    "power-gem",
+    "flash-cannon",
+    "earth-power",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "glaceon",
+   "moves": [
+    "ice-beam",
+    "rock-smash",
+    "shadow-ball",
+    "aqua-tail"
+   ]
+  },
+  {
+   "species": "slowking",
+   "moves": [
+    "surf",
+    "psychic",
+    "fire-blast",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "vaporeon",
+   "moves": [
+    "hydro-pump",
+    "rock-smash",
+    "ice-beam",
+    "shadow-ball"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.49,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.51,
+ "weak_offense_threshold": 0.22,
+ "aggression": 1.33,
+ "status_weight": 1.55,
+ "priority_weight": 1.67,
+ "endgame_closer_weight": 1.59,
+ "stall_penalty": 0.8
+}

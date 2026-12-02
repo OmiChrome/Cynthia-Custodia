@@ -1,0 +1,88 @@
+{
+ "variant": "g_030_offense",
+ "archetype": "offense",
+ "cost": 52,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 52",
+ "lead_order": [
+  1,
+  4,
+  3,
+  0,
+  2,
+  5
+ ],
+ "closer_species": "exeggutor",
+ "team": [
+  {
+   "species": "kabutops",
+   "moves": [
+    "stone-edge",
+    "aqua-tail",
+    "x-scissor",
+    "earth-power"
+   ]
+  },
+  {
+   "species": "exeggutor",
+   "moves": [
+    "wood-hammer",
+    "psychic",
+    "ancient-power",
+    "sludge-bomb"
+   ]
+  },
+  {
+   "species": "weavile",
+   "moves": [
+    "night-slash",
+    "ice-punch",
+    "brick-break",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "alakazam",
+   "moves": [
+    "psychic",
+    "focus-blast",
+    "ice-punch",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "kingler",
+   "moves": [
+    "crabhammer",
+    "brick-break",
+    "ice-beam",
+    "x-scissor"
+   ]
+  },
+  {
+   "species": "omastar",
+   "moves": [
+    "ancient-power",
+    "hydro-pump",
+    "earth-power",
+    "ice-beam"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.59,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.55,
+ "weak_offense_threshold": 0.25,
+ "aggression": 1.16,
+ "status_weight": 0.58,
+ "priority_weight": 1.0,
+ "endgame_closer_weight": 1.51,
+ "stall_penalty": 0.83
+}

@@ -1,0 +1,88 @@
+{
+ "variant": "g_099_mono_uncapped",
+ "archetype": "mono",
+ "cost": 60,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): mono, cost 60",
+ "lead_order": [
+  5,
+  2,
+  1,
+  0,
+  3,
+  4
+ ],
+ "closer_species": "heatran",
+ "team": [
+  {
+   "species": "entei",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "stone-edge",
+    "bite"
+   ]
+  },
+  {
+   "species": "heatran",
+   "moves": [
+    "fire-blast",
+    "flash-cannon",
+    "earth-power",
+    "dark-pulse"
+   ]
+  },
+  {
+   "species": "moltres",
+   "moves": [
+    "fire-blast",
+    "air-slash",
+    "rock-smash",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "flareon",
+   "moves": [
+    "fire-blast",
+    "rock-smash",
+    "bite",
+    "strength"
+   ]
+  },
+  {
+   "species": "torkoal",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "rock-smash",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "infernape",
+   "moves": [
+    "flare-blitz",
+    "brick-break",
+    "earthquake",
+    "thunder-punch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.03,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.8,
+ "weak_offense_threshold": 0.43,
+ "aggression": 0.79,
+ "status_weight": 1.38,
+ "priority_weight": 1.67,
+ "endgame_closer_weight": 1.23,
+ "stall_penalty": 0.52
+}

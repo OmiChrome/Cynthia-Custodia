@@ -1,0 +1,88 @@
+{
+ "variant": "g_016_bulky",
+ "archetype": "bulky",
+ "cost": 55,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 55",
+ "lead_order": [
+  4,
+  1,
+  2,
+  5,
+  3,
+  0
+ ],
+ "closer_species": "tyranitar",
+ "team": [
+  {
+   "species": "rhyperior",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "megahorn",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "vespiquen",
+   "moves": [
+    "attack-order",
+    "aerial-ace",
+    "power-gem",
+    "ominous-wind"
+   ]
+  },
+  {
+   "species": "muk",
+   "moves": [
+    "gunk-shot",
+    "brick-break",
+    "ice-punch",
+    "mud-bomb"
+   ]
+  },
+  {
+   "species": "claydol",
+   "moves": [
+    "earthquake",
+    "zen-headbutt",
+    "ice-beam",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "tyranitar",
+   "moves": [
+    "stone-edge",
+    "crunch",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "defensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.07,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.57,
+ "weak_offense_threshold": 0.5,
+ "aggression": 1.02,
+ "status_weight": 1.26,
+ "priority_weight": 1.57,
+ "endgame_closer_weight": 1.5,
+ "stall_penalty": 0.68
+}

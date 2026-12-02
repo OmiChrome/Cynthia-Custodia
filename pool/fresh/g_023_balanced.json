@@ -1,0 +1,88 @@
+{
+ "variant": "g_023_balanced",
+ "archetype": "balanced",
+ "cost": 49,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 49",
+ "lead_order": [
+  3,
+  2,
+  4,
+  1,
+  5,
+  0
+ ],
+ "closer_species": "blissey",
+ "team": [
+  {
+   "species": "mismagius",
+   "moves": [
+    "shadow-ball",
+    "energy-ball",
+    "aerial-ace",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "muk",
+   "moves": [
+    "gunk-shot",
+    "brick-break",
+    "ice-punch",
+    "mud-bomb"
+   ]
+  },
+  {
+   "species": "kecleon",
+   "moves": [
+    "strength",
+    "brick-break",
+    "ice-punch",
+    "shadow-claw"
+   ]
+  },
+  {
+   "species": "raichu",
+   "moves": [
+    "thunder-punch",
+    "brick-break",
+    "signal-beam",
+    "strength"
+   ]
+  },
+  {
+   "species": "delcatty",
+   "moves": [
+    "strength",
+    "rock-smash",
+    "ice-beam",
+    "zen-headbutt"
+   ]
+  },
+  {
+   "species": "blissey",
+   "moves": [
+    "double-edge",
+    "focus-blast",
+    "ice-beam",
+    "earthquake"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.56,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.52,
+ "weak_offense_threshold": 0.26,
+ "aggression": 1.65,
+ "status_weight": 1.74,
+ "priority_weight": 1.39,
+ "endgame_closer_weight": 1.09,
+ "stall_penalty": 0.75
+}

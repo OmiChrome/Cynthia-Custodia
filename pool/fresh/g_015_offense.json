@@ -1,0 +1,88 @@
+{
+ "variant": "g_015_offense",
+ "archetype": "offense",
+ "cost": 48,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 48",
+ "lead_order": [
+  4,
+  1,
+  2,
+  0,
+  5,
+  3
+ ],
+ "closer_species": "hippowdon",
+ "team": [
+  {
+   "species": "huntail",
+   "moves": [
+    "aqua-tail",
+    "ice-beam",
+    "crunch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "tangela",
+   "moves": [
+    "energy-ball",
+    "ancient-power",
+    "rock-smash",
+    "confusion"
+   ]
+  },
+  {
+   "species": "hippowdon",
+   "moves": [
+    "earthquake",
+    "ice-fang",
+    "rock-smash",
+    "crunch"
+   ]
+  },
+  {
+   "species": "hitmonchan",
+   "moves": [
+    "sky-uppercut",
+    "ice-punch",
+    "earthquake",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "staraptor",
+   "moves": [
+    "take-down",
+    "brave-bird",
+    "u-turn",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "toxicroak",
+   "moves": [
+    "gunk-shot",
+    "brick-break",
+    "earthquake",
+    "ice-punch"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 4.34,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.7,
+ "weak_offense_threshold": 0.23,
+ "aggression": 1.09,
+ "status_weight": 0.63,
+ "priority_weight": 1.72,
+ "endgame_closer_weight": 1.28,
+ "stall_penalty": 0.71
+}

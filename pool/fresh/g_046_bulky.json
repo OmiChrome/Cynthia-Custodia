@@ -1,0 +1,88 @@
+{
+ "variant": "g_046_bulky",
+ "archetype": "bulky",
+ "cost": 56,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 56",
+ "lead_order": [
+  2,
+  5,
+  0,
+  4,
+  3,
+  1
+ ],
+ "closer_species": "garchomp",
+ "team": [
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "tangrowth",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "earthquake",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "garchomp",
+   "moves": [
+    "dragon-claw",
+    "earthquake",
+    "stone-edge",
+    "crunch"
+   ]
+  },
+  {
+   "species": "rhyperior",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "megahorn",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "skarmory",
+   "moves": [
+    "steel-wing",
+    "brave-bird",
+    "rock-smash",
+    "night-slash"
+   ]
+  },
+  {
+   "species": "dusknoir",
+   "moves": [
+    "shadow-ball",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "aggressive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.86,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.48,
+ "weak_offense_threshold": 0.36,
+ "aggression": 1.1,
+ "status_weight": 1.42,
+ "priority_weight": 1.32,
+ "endgame_closer_weight": 1.28,
+ "stall_penalty": 0.89
+}

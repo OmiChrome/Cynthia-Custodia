@@ -1,0 +1,88 @@
+{
+ "variant": "g_090_offense_uncapped",
+ "archetype": "offense",
+ "cost": 54,
+ "uncapped": true,
+ "description": "fresh pool (seed 40000000): offense, cost 54",
+ "lead_order": [
+  4,
+  0,
+  1,
+  2,
+  3,
+  5
+ ],
+ "closer_species": "aggron",
+ "team": [
+  {
+   "species": "houndoom",
+   "moves": [
+    "dark-pulse",
+    "fire-blast",
+    "rock-smash",
+    "thunder-fang"
+   ]
+  },
+  {
+   "species": "rapidash",
+   "moves": [
+    "flare-blitz",
+    "megahorn",
+    "iron-tail",
+    "strength"
+   ]
+  },
+  {
+   "species": "aerodactyl",
+   "moves": [
+    "stone-edge",
+    "aerial-ace",
+    "earthquake",
+    "crunch"
+   ]
+  },
+  {
+   "species": "aggron",
+   "moves": [
+    "iron-head",
+    "stone-edge",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "camerupt",
+   "moves": [
+    "fire-blast",
+    "earth-power",
+    "rock-smash",
+    "stone-edge"
+   ]
+  },
+  {
+   "species": "lucario",
+   "moves": [
+    "aura-sphere",
+    "flash-cannon",
+    "ice-punch",
+    "earthquake"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.67,
+ "switch_cooldown": 2,
+ "danger_threshold": 0.56,
+ "weak_offense_threshold": 0.42,
+ "aggression": 0.96,
+ "status_weight": 1.45,
+ "priority_weight": 1.68,
+ "endgame_closer_weight": 1.59,
+ "stall_penalty": 0.77
+}

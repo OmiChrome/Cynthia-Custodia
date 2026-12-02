@@ -1,0 +1,88 @@
+{
+ "variant": "g_000_offense",
+ "archetype": "offense",
+ "cost": 53,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): offense, cost 53",
+ "lead_order": [
+  2,
+  1,
+  5,
+  0,
+  4,
+  3
+ ],
+ "closer_species": "magnezone",
+ "team": [
+  {
+   "species": "starmie",
+   "moves": [
+    "surf",
+    "psychic",
+    "ice-beam",
+    "signal-beam"
+   ]
+  },
+  {
+   "species": "donphan",
+   "moves": [
+    "earthquake",
+    "stone-edge",
+    "seed-bomb",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "dodrio",
+   "moves": [
+    "secret-power",
+    "drill-peck",
+    "steel-wing",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "dusknoir",
+   "moves": [
+    "shadow-ball",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  },
+  {
+   "species": "vileplume",
+   "moves": [
+    "energy-ball",
+    "sludge-bomb",
+    "drain-punch",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "magnezone",
+   "moves": [
+    "thunderbolt",
+    "flash-cannon",
+    "signal-beam",
+    "swift"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 3.24,
+ "switch_cooldown": 6,
+ "danger_threshold": 0.51,
+ "weak_offense_threshold": 0.52,
+ "aggression": 1.0,
+ "status_weight": 0.54,
+ "priority_weight": 1.7,
+ "endgame_closer_weight": 1.44,
+ "stall_penalty": 0.67
+}

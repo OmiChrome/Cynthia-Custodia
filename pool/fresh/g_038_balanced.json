@@ -1,0 +1,88 @@
+{
+ "variant": "g_038_balanced",
+ "archetype": "balanced",
+ "cost": 51,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 51",
+ "lead_order": [
+  3,
+  2,
+  1,
+  5,
+  0,
+  4
+ ],
+ "closer_species": "magmortar",
+ "team": [
+  {
+   "species": "espeon",
+   "moves": [
+    "psychic",
+    "signal-beam",
+    "iron-tail",
+    "shadow-ball"
+   ]
+  },
+  {
+   "species": "politoed",
+   "moves": [
+    "surf",
+    "focus-blast",
+    "ice-beam",
+    "psychic"
+   ]
+  },
+  {
+   "species": "forretress",
+   "moves": [
+    "bug-bite",
+    "flash-cannon",
+    "earthquake",
+    "rock-slide"
+   ]
+  },
+  {
+   "species": "corsola",
+   "moves": [
+    "surf",
+    "power-gem",
+    "earth-power",
+    "ice-beam"
+   ]
+  },
+  {
+   "species": "gallade",
+   "moves": [
+    "zen-headbutt",
+    "brick-break",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "magmortar",
+   "moves": [
+    "fire-blast",
+    "earthquake",
+    "thunderbolt",
+    "focus-blast"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "offensive",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.81,
+ "switch_cooldown": 4,
+ "danger_threshold": 0.55,
+ "weak_offense_threshold": 0.49,
+ "aggression": 0.68,
+ "status_weight": 1.46,
+ "priority_weight": 1.77,
+ "endgame_closer_weight": 1.3,
+ "stall_penalty": 0.73
+}

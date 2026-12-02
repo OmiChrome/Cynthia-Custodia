@@ -1,0 +1,88 @@
+{
+ "variant": "g_076_bulky",
+ "archetype": "bulky",
+ "cost": 57,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): bulky, cost 57",
+ "lead_order": [
+  3,
+  4,
+  2,
+  1,
+  0,
+  5
+ ],
+ "closer_species": "blissey",
+ "team": [
+  {
+   "species": "blissey",
+   "moves": [
+    "double-edge",
+    "focus-blast",
+    "ice-beam",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "aggron",
+   "moves": [
+    "iron-head",
+    "stone-edge",
+    "earthquake",
+    "ice-punch"
+   ]
+  },
+  {
+   "species": "tangrowth",
+   "moves": [
+    "energy-ball",
+    "focus-blast",
+    "earthquake",
+    "aerial-ace"
+   ]
+  },
+  {
+   "species": "muk",
+   "moves": [
+    "gunk-shot",
+    "brick-break",
+    "ice-punch",
+    "mud-bomb"
+   ]
+  },
+  {
+   "species": "cradily",
+   "moves": [
+    "stone-edge",
+    "seed-bomb",
+    "earthquake",
+    "rock-smash"
+   ]
+  },
+  {
+   "species": "glaceon",
+   "moves": [
+    "ice-beam",
+    "rock-smash",
+    "shadow-ball",
+    "aqua-tail"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "status",
+ "shuffle_lead": true,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 2.96,
+ "switch_cooldown": 5,
+ "danger_threshold": 0.56,
+ "weak_offense_threshold": 0.54,
+ "aggression": 1.53,
+ "status_weight": 1.53,
+ "priority_weight": 0.98,
+ "endgame_closer_weight": 1.5,
+ "stall_penalty": 0.7
+}

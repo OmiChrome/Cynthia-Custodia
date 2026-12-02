@@ -1,0 +1,88 @@
+{
+ "variant": "g_068_balanced",
+ "archetype": "balanced",
+ "cost": 47,
+ "uncapped": false,
+ "description": "fresh pool (seed 40000000): balanced, cost 47",
+ "lead_order": [
+  1,
+  0,
+  5,
+  4,
+  2,
+  3
+ ],
+ "closer_species": "mamoswine",
+ "team": [
+  {
+   "species": "mismagius",
+   "moves": [
+    "shadow-ball",
+    "energy-ball",
+    "aerial-ace",
+    "thunderbolt"
+   ]
+  },
+  {
+   "species": "gallade",
+   "moves": [
+    "zen-headbutt",
+    "brick-break",
+    "ice-punch",
+    "earthquake"
+   ]
+  },
+  {
+   "species": "banette",
+   "moves": [
+    "shadow-claw",
+    "thunderbolt",
+    "psychic",
+    "secret-power"
+   ]
+  },
+  {
+   "species": "mamoswine",
+   "moves": [
+    "ice-beam",
+    "earthquake",
+    "rock-smash",
+    "peck"
+   ]
+  },
+  {
+   "species": "spearow",
+   "moves": [
+    "secret-power",
+    "drill-peck",
+    "u-turn",
+    "heat-wave"
+   ]
+  },
+  {
+   "species": "kangaskhan",
+   "moves": [
+    "double-edge",
+    "earthquake",
+    "ice-punch",
+    "brick-break"
+   ]
+  }
+ ],
+ "level": 6,
+ "search_depth": 0,
+ "node_budget": 500,
+ "style": "balanced",
+ "shuffle_lead": false,
+ "time_budget_ms": 50.0,
+ "p_predict": 0.0,
+ "switch_threshold": 1.5,
+ "switch_cooldown": 3,
+ "danger_threshold": 0.71,
+ "weak_offense_threshold": 0.26,
+ "aggression": 0.85,
+ "status_weight": 0.71,
+ "priority_weight": 1.09,
+ "endgame_closer_weight": 1.28,
+ "stall_penalty": 0.75
+}
