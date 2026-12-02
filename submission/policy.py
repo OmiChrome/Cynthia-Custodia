@@ -2128,26 +2128,26 @@ import math
 
 
 # ---------------------------------------------------------------------------------------------- tunables
-PARAMS = {
-    "KO_CONF": 0.732,         # min P(KO this turn) to override with a KO move
+PARAMS = {  # tuned on GitHub Actions (tools/s6_tune.py, checkpoints/S6/tune.json)
+    "KO_CONF": 0.787,         # min P(KO this turn) to override with a KO move
     "DANGER": 0.5,            # P(opponent KOs us before we act) that makes priority worth it
     "SWITCH_MARGIN": 1.0,     # turns: bench must win the race by this much (after the switch-in hit) to switch
     "CRIT_W": 1.0,            # weight on crit expectation in expected damage
     "ACC_W": 1.0,             # exponent on accuracy (risk aversion: >1 prefers sure moves)
     "PRIO_CHIP": 0.25,        # doomed mon: use priority if it deals >= this fraction of the opponent's HP
-    "ENABLE": 13,             # bitmask: 1 KO, 2 race switch, 4 doomed, 8 forced replacement
+    "ENABLE": 15,             # bitmask: 1 KO, 2 race switch, 4 doomed, 8 forced replacement
     "MODE": 2,                # 0 = baseline + overrides; 1 = full HP-aware evaluator (baseline only as crash fallback)
-    "RISK": 0.866,            # multiplier on the opponent's expected damage (risk aversion)
-    "KILL": 2.769,            # value of KOing the opponent's active mon
-    "DEATH": 2.843,           # cost of losing our active mon (times its weight)
-    "W_MIN": 0.2,             # weight of a 1-point mon (weights rise linearly to 1 at cost >= 10)
-    "SW_STAY": -0.826,        # consider a voluntary switch only if staying is worth less than this
-    "SW_GAIN": 0.611,         # ... and the best switch-in beats staying by this much
+    "RISK": 0.945,            # multiplier on the opponent's expected damage (risk aversion)
+    "KILL": 2.914,            # value of KOing the opponent's active mon
+    "DEATH": 2.983,           # cost of losing our active mon (times its weight)
+    "W_MIN": 0.234,           # weight of a 1-point mon (weights rise linearly to 1 at cost >= 10)
+    "SW_STAY": -0.941,        # consider a voluntary switch only if staying is worth less than this
+    "SW_GAIN": 0.516,         # ... and the best switch-in beats staying by this much
     "HORIZON": 5,             # exchange simulation turns
-    "SURV": 0.6,              # MODE 2: we still hit back if our HP > SURV x their (risk-weighted) damage
-    "SLOW_HIT": 0.6,          # MODE 2: else count this fraction of our damage
-    "SURE_KO": 0.752,         # MODE 2: bonus for a guaranteed KO
-    "SWIN_DEATH": 1.524,      # value of a switch-in that dies to the entry hit = -SWIN_DEATH x its weight (fodder pivots)
+    "SURV": 0.656,            # MODE 2: we still hit back if our HP > SURV x their (risk-weighted) damage
+    "SLOW_HIT": 0.878,        # MODE 2: else count this fraction of our damage
+    "SURE_KO": 0.771,         # MODE 2: bonus for a guaranteed KO
+    "SWIN_DEATH": 1.65,       # value of a switch-in that dies to the entry hit = -SWIN_DEATH x its weight (fodder pivots)
     "SCOPE": 1,               # 1 = evaluator only vs Cynthia's PUBLIC-variant species (public + Giratina team); others -> baseline
 }
 
