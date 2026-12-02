@@ -5,7 +5,7 @@
 ### We took a 69% team to **96.5%** against Cynthia. Here's how.
 
 ![win rate](https://img.shields.io/badge/win%20rate-96.5%25-D9607F?style=for-the-badge)
-![battles](https://img.shields.io/badge/battles%20simulated-102.0M-4E3A5C?style=for-the-badge)
+![battles](https://img.shields.io/badge/battles%20simulated-102.1M-4E3A5C?style=for-the-badge)
 ![holdout](https://img.shields.io/badge/holdout-verified%20✓-EBCB82?style=for-the-badge&labelColor=231A1F)
 
 </div>
@@ -81,10 +81,10 @@ flowchart LR
 ## 🔢 By the numbers
 
 <!-- COUNTER -->
-| 🧮 battles simulated | **102,030,577** |
+| 🧮 battles simulated | **102,090,577** |
 |---|---|
-| ☁️ on GitHub Actions | 81,337,978 (80%) |
-| ⏱️ Actions minutes | 5,466 over 43 workflow runs (887 runner jobs, 4 vCPU each) |
+| ☁️ on GitHub Actions | 81,397,978 (80%) |
+| ⏱️ Actions minutes | 5,484 over 44 workflow runs (908 runner jobs, 4 vCPU each) |
 | 🆕 unseen opponents (100 fresh teams) | 72.3% win (worst quarter of opponents: 19.0%) |
 | 🔒 final check | 50,000 battles per official variant on fresh seeds, original simulator |
 <!-- /COUNTER -->
