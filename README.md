@@ -24,8 +24,6 @@
 
 <img src="assets/panels/team.gif" width="100%">
 
-Slaking leads, and move order is part of the build.
-
 | Sprite | Pokémon | Cost | Moves (in order) | Role |
 |:-:|---|:-:|---|---|
 | <img src="assets/sprites/anim/slaking.gif" width="96"> | **Slaking** | 13 | Ice Punch · Earthquake · Fire Punch · Strength | Tank lead. No Truant in this engine, so it attacks every turn. |
@@ -35,7 +33,7 @@ Slaking leads, and move order is part of the build.
 | <img src="assets/sprites/anim/gliscor.gif" width="96"> | **Gliscor** | 9 | Earthquake · Fire Fang · Ice Fang · Guillotine | Second wall. Electric-immune. |
 | <img src="assets/sprites/anim/azurill.gif" width="96"> | **Azurill** | 1 | Body Slam · Headbutt · Surf · Blizzard | 1-point cleaner. |
 
-Total cost: 40 / 40. Copy-paste from [`submission/team.json`](submission/team.json):
+Total cost: 40 / 40. Slaking leads, and move order is part of the build. Copy-paste from [`submission/team.json`](submission/team.json):
 
 ```json
 {"pokemon": [
@@ -152,13 +150,7 @@ flowchart LR
 
 ```bash
 pip install -r requirements-ci.txt
-```
-
-```bash
 python tools/eval.py --team submission/team.json --variants public,aggressive,patient --n 1000 --engine vendor
-```
-
-```bash
 python tools/make_charts.py
 ```
 
