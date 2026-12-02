@@ -20,9 +20,9 @@ if command -v gh >/dev/null 2>&1 && [ -z "${CKPT_NO_PUSH:-}" ]; then
 fi
 
 # README regeneration before staging (idempotent; never fails the checkpoint).
-python3 tools/update_readme.py >/dev/null 2>&1 || echo "[ckpt] README regeneration skipped"
+python3 tools/readme_counter.py >/dev/null 2>&1 || echo "[ckpt] README regeneration skipped"
 
-PATHS=(results checkpoints reports STATE.md fastsim tools pool data baselines submission kaggle tests search notebooks telemetry README.md .claude .gitignore .github jobs requirements-ci.txt)
+PATHS=(results checkpoints reports STATE.md fastsim tools pool data baselines submission kaggle tests search notebooks telemetry README.md .claude .gitignore .github jobs requirements-ci.txt assets docs)
 EXIST=()
 for p in "${PATHS[@]}"; do [ -e "$p" ] && EXIST+=("$p"); done
 # Files > 95 MB go to Git LFS (GitHub blocks > 100 MB). No history rewrite.
