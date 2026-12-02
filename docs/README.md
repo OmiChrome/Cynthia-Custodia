@@ -23,5 +23,6 @@ Everything behind the [main README](../README.md). `reports/` at the repo root i
 | [findings.json](reports/findings.json), [breakpoints.json](reports/breakpoints.json) | Machine-readable findings |
 
 ## Technical notes
+- Commit co-authorship: [COMMITS.md](COMMITS.md).
 - Project brief: [CLAUDE.md](../CLAUDE.md). Actions shard jobs: [jobs/README.md](../jobs/README.md).
 - Charts: `python tools/make_charts.py` (data in `assets/final_scores.json`). README counter: `python tools/readme_counter.py`.
