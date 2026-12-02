@@ -5,7 +5,7 @@
 ### We took a 69% team to **96.5%** against Cynthia. Here's how.
 
 ![win rate](https://img.shields.io/badge/win%20rate-96.5%25-D9607F?style=for-the-badge)
-![battles](https://img.shields.io/badge/battles%20simulated-98.8M-4E3A5C?style=for-the-badge)
+![battles](https://img.shields.io/badge/battles%20simulated-101.9M-4E3A5C?style=for-the-badge)
 ![holdout](https://img.shields.io/badge/holdout-verified%20✓-EBCB82?style=for-the-badge&labelColor=231A1F)
 
 </div>
@@ -81,10 +81,11 @@ flowchart LR
 ## 🔢 By the numbers
 
 <!-- COUNTER -->
-| 🧮 battles simulated | **98,754,177** |
+| 🧮 battles simulated | **101,854,175** |
 |---|---|
-| ☁️ on GitHub Actions | 78,061,580 (79%) |
-| ⏱️ Actions minutes | 5,246 over 36 workflow runs (740 runner jobs, 4 vCPU each) |
+| ☁️ on GitHub Actions | 81,161,578 (80%) |
+| ⏱️ Actions minutes | 5,372 over 37 workflow runs (761 runner jobs, 4 vCPU each) |
+| 🆕 unseen opponents (100 fresh teams) | 72.3% win (worst quarter of opponents: 19.0%) |
 | 🔒 final check | 50,000 battles per official variant on fresh seeds, original simulator |
 <!-- /COUNTER -->
 
@@ -109,6 +110,7 @@ python tools/make_charts.py
 | **public / aggressive / patient** | The 3 Cynthia variants the organizers score. Public is her real team; the other two are hidden teams. |
 | **L** | The official score: average win rate over public, aggressive and patient. |
 | **R** | Our robustness score: 60% L + 25% T2 + 15% T3 core. It checks the team also beats Cynthias it was not tuned for. |
+| **G** | Generalization: average win rate against 100 brand-new Cynthia teams that were never used in the search. |
 | **T2 / T3** | Extra test opponents: T2 = the organizers' other known variants (incl. a Giratina team); T3 = 27 made-up Cynthias. |
 | **pp** | Percentage points: 85% → 90% is +5 pp. |
 | **lead / forced lead** | The first Pokémon sent out. A forced lead fixes which of her 6 Pokémon she opens with, so we can score each matchup. |

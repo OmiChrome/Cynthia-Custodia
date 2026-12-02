@@ -5,6 +5,7 @@
 - **Holdout (original vendor/sim, seeds 20,000,000+, 50,000 per variant):** L **96.51%**, public 89.86 [89.59, 90.12], aggressive 99.98, patient 99.67; R 86.12.
 - Session 4 (last targeted search, `docs/reports/SESSION4.md`): the Roserade-answer filler race (4,779 candidates) and the exhaustive filler move order (13,824) found nothing better; e96a49 stays.
 - **Battles simulated: 98,754,175** (Actions 78,061,580; 5,246 Actions minutes over 36 runs).
+- Session 5 (`docs/reports/SESSION5.md`): on 100 fresh unseen opponents, e96a49 scores **G 72.29%** (worst quarter 18.99%). The best finalist gains only +0.76 pp (< 1 pp bar), so e96a49 stays final. All commits are now co-authored by OmiChrome (`docs/COMMITS.md`).
 - Reports moved to `docs/reports/` (the `reports` symlink keeps old paths working). README: run `tools/readme_counter.py` and `tools/make_charts.py`.
 
 
