@@ -62,7 +62,8 @@ if [ -n "$PR_NUM" ]; then
 
   # 3. squash-merge, pinned to the reviewed head sha
   gh api -X PUT "repos/$SLUG/pulls/$PR_NUM/merge" -f merge_method=squash -f sha="$HEAD_SHA" \
-    -f commit_title="$(git log -1 --format=%s "origin/$BRANCH") (#$PR_NUM)" >/dev/null || fail "merge refused ($PR_URL)"
+    -f commit_title="$(git log -1 --format=%s "origin/$BRANCH") (#$PR_NUM)" \
+    -f commit_message="$(printf 'Co-authored-by: OmiChrome <108952834+OmiChrome@users.noreply.github.com>\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>')" >/dev/null || fail "merge refused ($PR_URL)"
   log "merged $PR_URL"
 fi
 
