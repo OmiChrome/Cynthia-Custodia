@@ -2129,13 +2129,25 @@ import math
 
 # ---------------------------------------------------------------------------------------------- tunables
 PARAMS = {
-    "KO_CONF": 0.804,
-    "DANGER": 0.512,
-    "SWITCH_MARGIN": 1.827,
-    "CRIT_W": 1.21,
-    "ACC_W": 3.0,
-    "PRIO_CHIP": 0.348,
-    "ENABLE": 0
+    "KO_CONF": 0.559,
+    "DANGER": 0.5,
+    "SWITCH_MARGIN": 1.0,
+    "CRIT_W": 1.0,
+    "ACC_W": 1.0,
+    "PRIO_CHIP": 0.25,
+    "ENABLE": 15,
+    "MODE": 2,
+    "RISK": 1.648,
+    "KILL": 0.5,
+    "DEATH": 1.601,
+    "W_MIN": 0.2,
+    "SW_STAY": -0.946,
+    "SW_GAIN": 0.292,
+    "HORIZON": 4,
+    "SURV": 1.112,
+    "SLOW_HIT": 0.645,
+    "SURE_KO": 0.058,
+    "SWIN_DEATH": 2.557
 }
 
 # Public-variant movesets (from variants/public.json and variants/policy.json, which the rules let us model).
@@ -2380,7 +2392,183 @@ def _policy(obs):
     return base
 
 
+def _w(sp):
+    p = _data().pokemon[sp]
+    bst = p.hp + p.attack + p.defense + p.sp_atk + p.sp_def + p.speed
+    cost = max(1, int(round((bst - 150) / 40.0)))
+    return PARAMS["W_MIN"] + (1.0 - PARAMS["W_MIN"]) * min(1.0, (cost - 1) / 9.0)
+
+
+def _ed(att, dfn, mid, a_st, d_st, cap):
+    prof = _dmg_profile(att, dfn, mid, a_st, d_st)
+    nc, cr, acc, pr, hits, cs = prof
+    pc = CRIT_P[min(cs, 4)]
+    e = ((1 - pc) * sum(min(x * hits, cap) for x in nc) + pc * sum(min(x * hits, cap) for x in cr)) / 16.0
+    return acc * e, prof
+
+
+def _opp_threat(opp_sp, me_sp, opp_moves, o_st, m_st, my_hp):
+    """-> (risk-weighted best expected damage, P(KO us) of the most dangerous move, priority of a damaging prio move)."""
+    best, pko, prio = 0.0, 0.0, 0
+    for m in opp_moves:
+        e, prof = _ed(opp_sp, me_sp, m, o_st, m_st, my_hp)
+        best = max(best, e)
+        pko = max(pko, _ko_prob(prof, my_hp))
+        if prof[3] > 0 and e > 0.15 * my_hp:
+            prio = max(prio, prof[3])
+    return best * PARAMS["RISK"], pko, prio
+
+
+def _exchange(me_sp, me_hp, me_max, me_spe, me_moves, m_st, opp_sp, opp_hp, opp_max, opp_spe, opp_moves, o_st, switch_in):
+    best_d, best_pr_d = 0.0, 0.0
+    for m in me_moves:
+        e, prof = _ed(me_sp, opp_sp, m, m_st, o_st, opp_hp)
+        best_d = max(best_d, e)
+        if prof[3] > 0:
+            best_pr_d = max(best_pr_d, e)
+    opp_d, _, oprio = _opp_threat(opp_sp, me_sp, opp_moves, o_st, m_st, me_hp)
+    w = _w(me_sp)
+    ca, cb = float(me_hp), float(opp_hp)
+    if switch_in:
+        ca -= opp_d
+        if ca <= 0:
+            return -PARAMS["SWIN_DEATH"] * w
+    faster = me_spe > opp_spe and oprio == 0
+    for _ in range(int(PARAMS["HORIZON"])):
+        if ca <= 0 or cb <= 0:
+            break
+        if best_pr_d >= cb > 0 and oprio == 0:
+            cb = 0.0
+            break
+        if faster:
+            cb -= best_d
+            if cb <= 0:
+                break
+            ca -= opp_d
+        else:
+            ca -= opp_d
+            if ca <= 0:
+                break
+            cb -= best_d
+    val = max(0.0, ca) / max(1, me_max) * w - max(0.0, cb) / max(1, opp_max)
+    if cb <= 0:
+        val += PARAMS["KILL"]
+    if ca <= 0:
+        val -= PARAMS["DEATH"] * w
+    return val
+
+
+_LAST_SW = [-99]
+
+
+def _bench_exchange(b, opp_sp, opp_hp, ost, opp_moves, o_st, switch_in):
+    return _exchange(b["species"], b["current_hp"], b["max_hp"], b["stats"]["spe"],
+                     [m["identifier"] for m in b["moves"] if m["pp"] > 0], b.get("stat_stages") or {},
+                     opp_sp, opp_hp, ost["hp"], ost["spe"], opp_moves, o_st, switch_in)
+
+
+def _evaluator(obs):
+    legal = obs.get("legal_actions", [])
+    moves_legal = [a for a in legal if a.get("action") == "move"]
+    switches = [a for a in legal if a.get("action") == "switch"]
+    if not moves_legal and not switches:
+        return _baseline(obs)
+    turn = obs.get("turn", 0)
+    if turn <= 1:
+        _LAST_SW[0] = -99
+    opp = obs["opponent_active"]
+    opp_sp = opp["species"]
+    ost = _stats(opp_sp)
+    opp_hp = max(1, int(round(ost["hp"] * opp.get("hp_percent", 100.0) / 100.0)))
+    o_st = opp.get("stat_stages") or {}
+    opp_moves = _opp_moves(opp)
+    bench = {b["index"]: b for b in obs.get("bench", [])}
+    if not moves_legal:  # forced replacement
+        best, bv = None, None
+        for a in switches:
+            b = bench.get(a["index"])
+            if not b or b.get("fainted"):
+                continue
+            v = _bench_exchange(b, opp_sp, opp_hp, ost, opp_moves, o_st, False)
+            if bv is None or v > bv + 1e-12:
+                best, bv = a, v
+        return best or _baseline(obs)
+    if any(a.get("action") == "struggle" for a in legal) and not moves_legal:
+        return {"action": "struggle"}
+    me = obs["active_pokemon"]
+    me_sp, me_hp, me_max = me["species"], me["current_hp"], me["max_hp"]
+    m_st = me.get("stat_stages") or {}
+    my_spe = me["stats"]["spe"]
+    opp_d, p_they_ko, oprio = _opp_threat(opp_sp, me_sp, opp_moves, o_st, m_st, me_hp)
+    w = _w(me_sp)
+    best, bv, can_ko_first = None, None, False
+    for a in moves_legal:
+        mv = me["moves"][a["index"]]
+        if mv["pp"] <= 0:
+            continue
+        e, prof = _ed(me_sp, opp_sp, mv["identifier"], m_st, o_st, opp_hp)
+        pk = _ko_prob(prof, opp_hp)
+        first = prof[3] > oprio or (prof[3] == oprio and my_spe > ost["spe"])
+        if first and pk >= PARAMS["KO_CONF"]:
+            can_ko_first = True
+        if int(PARAMS["MODE"]) == 2:  # threshold scoring (structure after MEOMEOW's evaluator; exact damage here)
+            recoil = 0.0
+            mvo = _data().moves.get(mv["identifier"])
+            if mvo is not None and (mvo.drain or 0) < 0:
+                recoil = min(opp_hp, e) * (-mvo.drain) / 100.0
+            opp_hit = opp_d * (1.0 - pk) if first else opp_d
+            my_after = max(0.0, me_hp - opp_hit - recoil)
+            dealt = e if (first or me_hp > opp_d * PARAMS["SURV"]) else e * PARAMS["SLOW_HIT"]
+            opp_after = max(0.0, opp_hp - dealt)
+            v = my_after / max(1, me_max) - opp_after / max(1, ost["hp"])
+            if opp_after <= 0:
+                v += PARAMS["KILL"]
+            if my_after <= 0:
+                v -= PARAMS["DEATH"]
+            if pk >= 0.99:
+                v += PARAMS["SURE_KO"] + 1e-3 * mv["pp"]
+        else:
+            p_kill = pk if first else pk * (1.0 - p_they_ko)
+            p_die = p_they_ko if not first else p_they_ko * (1.0 - pk)
+            opp_hit = opp_d * (1.0 - pk) if first else opp_d
+            dealt = e if first else e * (1.0 - p_they_ko)
+            v = (max(0.0, me_hp - opp_hit) / max(1, me_max)) * w - max(0.0, opp_hp - dealt) / max(1, ost["hp"])
+            v += PARAMS["KILL"] * p_kill - PARAMS["DEATH"] * w * p_die + 1e-4 * mv["pp"] * (pk >= 0.99)
+        if bv is None or v > bv + 1e-12:
+            best, bv = a, v
+    if best is None:
+        return _baseline(obs)
+    if not can_ko_first and switches and (int(PARAMS["ENABLE"]) & 2):
+        stay = _exchange(me_sp, me_hp, me_max, my_spe, [m["identifier"] for m in me["moves"] if m["pp"] > 0], m_st,
+                         opp_sp, opp_hp, ost["hp"], ost["spe"], opp_moves, o_st, False)
+        if stay < PARAMS["SW_STAY"]:
+            sw, sv = None, stay + PARAMS["SW_GAIN"]
+            for a in switches:
+                b = bench.get(a["index"])
+                if not b or b.get("fainted"):
+                    continue
+                v = _bench_exchange(b, opp_sp, opp_hp, ost, opp_moves, o_st, True)
+                if v > sv:
+                    sw, sv = a, v
+            if sw is not None:
+                _LAST_SW[0] = turn
+                return sw
+    return best
+
+
 def choose_move(state):
+    if int(PARAMS.get("MODE", 0)) >= 1:
+        try:
+            act = _evaluator(state)
+            if isinstance(act, dict) and act.get("action") in ("move", "switch", "struggle"):
+                return act
+        except Exception:
+            pass
+        return _baseline(state)
+    return _choose_mode0(state)
+
+
+def _choose_mode0(state):
     try:
         act = _policy(state)
         if isinstance(act, dict) and act.get("action") in ("move", "switch", "struggle"):
