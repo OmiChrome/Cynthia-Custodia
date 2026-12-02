@@ -231,5 +231,5 @@ def test_update_readme_never_fails_on_bad_inputs(tmp_path, monkeypatch):
 def test_checkpoint_script_has_readme_hook_and_parses():
     import subprocess
     text = (REPO / "tools" / "checkpoint.sh").read_text()
-    assert "update_readme.py" in text
+    assert "readme_counter.py" in text  # hand-written README since S4; the hook refreshes live numbers only
     subprocess.run(["bash", "-n", str(REPO / "tools" / "checkpoint.sh")], check=True)
