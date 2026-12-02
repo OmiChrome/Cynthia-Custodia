@@ -2,6 +2,7 @@
 
   python tools/build_site.py
 
+Renders site/index.html from tools/site/index.tmpl.html (tools/site_render.py) with every number baked in.
 Copies assets/stats.json -> site/data/stats.json and writes site/data/site.json (team lists, base stats,
 candidate names). Renders small 2-frame idle GIFs from the organizers' platinum sprites (normal + shiny for
 our team), a candidate-species sprite wall, and the poster as WebP + JPG. Only files the page uses are
@@ -19,6 +20,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import site_render  # noqa: E402
 SITE = ROOT / "site"
 DATA, OUT = SITE / "data", SITE / "assets"
 VENDOR = ROOT / "vendor" / "sim"
@@ -63,7 +65,7 @@ def main() -> int:
     (DATA / "stats.json").write_text(json.dumps(slim, separators=(",", ":")), encoding="utf-8")
     if not (VENDOR / "pokemon" / "main-sprites" / "platinum").is_dir():
         print("[site] vendor sprites missing; kept committed assets, refreshed stats.json")
-        return 0
+        return site_render.main()
     import make_sprites as ms  # noqa: PLC0415 - needs vendor data
 
     pk, costs = ms._index()
@@ -95,6 +97,7 @@ def main() -> int:
     poster.save(OUT / "poster.webp", quality=78, method=6)
     poster.save(OUT / "poster.jpg", quality=80, optimize=True, progressive=True)
     shutil.copyfile(ROOT / "assets" / "replay.gif", OUT / "replay.gif")
+    site_render.main()
     size = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())
     print(f"[site] built {sum(1 for _ in (OUT / 'sp').iterdir())} sprites, site total {size / 1024:.0f} KB")
     return 0
