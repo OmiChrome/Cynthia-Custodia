@@ -64,16 +64,21 @@ def test_readme_counter_renders_the_stats_numbers(stats):
     (72.3, 1, "%"),                                  # G as a percent (0.72286 x 100)
     (4.6, 1, ""),                                    # babies gain, a computed fact
     (-28.5, 1, ""),                                  # the sign is not written in prose
-    (102.7, 1, "M"),                                 # grand total in millions
 ])
 def test_format_aware_matches_accept_correct_renderings(leaves, value, decimals, suffix):
     assert cr.value_matches(value, decimals, suffix, leaves)
 
 
+def test_grand_total_matches_live_stats(leaves):
+    import json
+    total = json.load(open(REPO / "assets" / "stats.json"))["battles"]["grand_total"]
+    assert cr.value_matches(round(total / 1e6, 1), 1, "M", leaves)        # grand total in millions
+    assert not cr.value_matches(round(total / 1e6, 1) - 0.1, 1, "M", leaves)
+    assert not cr.value_matches(total + 1, 0, "", leaves)                 # off by one
+
+
 @pytest.mark.parametrize("value,decimals,suffix", [
     (96.7, 1, "%"),          # wrong L
-    (102.6, 1, "M"),         # wrong battle count in millions
-    (102719178, 0, ""),      # off by one
     (73.5, 1, "%"),          # wrong G (72.4 would match G_nopolicy 0.72386 in cotune.json)
 ])
 def test_format_aware_matches_reject_wrong_numbers(leaves, value, decimals, suffix):

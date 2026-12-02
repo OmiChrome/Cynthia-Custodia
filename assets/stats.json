@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T04:18:19",
+ "generated_at": "2026-12-02T04:22:50",
  "battles": {
-  "grand_total": 102719177,
+  "grand_total": 102809177,
   "split": {
    "S1_reconstructed": 4335980,
    "local_S2_S3": 16356619,
-   "actions": 82026578
+   "actions": 82116578
   },
   "by_kind": {
    "search": {
@@ -37,18 +37,18 @@
     "s1_reconstructed": 0
    },
    "actions": {
-    "shards": 82026578,
+    "shards": 82116578,
     "s1_reconstructed": 0
    }
   },
   "method": "python tools/simcount.py total (per-process shards + S1 reconstruction, lower bound)"
  },
  "actions": {
-  "runs": 53,
-  "jobs": 1097,
-  "minutes": 5671.8,
-  "hours": 94.5,
-  "battles_counted": 82026578,
+  "runs": 55,
+  "jobs": 1139,
+  "minutes": 5740.0,
+  "hours": 95.7,
+  "battles_counted": 82116578,
   "by_name_prefix": {
    "S3": {
     "battles_run": 59756000,
@@ -66,9 +66,9 @@
     "runs": 1
    },
    "S6": {
-    "battles_run": 939400,
-    "battles_new": 865000,
-    "runs": 16
+    "battles_run": 1029400,
+    "battles_new": 955000,
+    "runs": 18
    },
    "official": {
     "battles_run": 1624000,
@@ -140,9 +140,9 @@
     "runs": 1
    },
    "S6": {
-    "battles_run": 939400,
-    "battles_new": 865000,
-    "runs": 16
+    "battles_run": 1029400,
+    "battles_new": 955000,
+    "runs": 18
    },
    "official": {
     "battles_run": 1624000,
@@ -369,7 +369,59 @@
   }
  ],
  "policy": {
-  "holdout": null,
+  "holdout": {
+   "seeds": [
+    50000000,
+    50019999
+   ],
+   "engine": "vendor",
+   "results": {
+    "e96a49+policy": {
+     "giratina": 0.5227,
+     "aggressive": 0.9998,
+     "patient": 0.99705,
+     "P": 0.8398500000000001,
+     "n": 20000,
+     "P_ci95": 0.23219818124802116
+    },
+    "a46047+policy": {
+     "giratina": 0.55355,
+     "aggressive": 0.9998,
+     "patient": 0.99645,
+     "P": 0.8499333333333333,
+     "n": 20000,
+     "P_ci95": 0.23138967263135243
+    },
+    "e96a49 no policy": {
+     "giratina": 0.35225,
+     "aggressive": 0.9998,
+     "patient": 0.99705,
+     "P": 0.7830333333333334,
+     "n": 20000,
+     "P_ci95": 0.2221867441180454
+    },
+    "e96a49+meomeow policy": {
+     "giratina": 0.5898,
+     "aggressive": 0.9692,
+     "patient": 0.9682,
+     "P": 0.8423999999999999,
+     "n": 5000,
+     "P_ci95": 0.5082379733348893
+    },
+    "e96a49+datasage policy": {
+     "giratina": 0.377,
+     "aggressive": 0.7978,
+     "patient": 0.973,
+     "P": 0.7159333333333334,
+     "n": 5000,
+     "P_ci95": 0.600538910915484
+    }
+   },
+   "paired_pick_vs_e96a49": {
+    "dP_pp": 1.0083333333333333,
+    "z": 13.94242046858512
+   }
+  },
   "policy_ab": {
    "n": 2000,
    "seeds": [
@@ -952,7 +1004,7 @@
  },
  "combinatorics": {
   "generated_by": "tools/combinatorics.py",
-  "generated_at": "2026-12-02T04:18:19",
+  "generated_at": "2026-12-02T04:22:49",
   "rules": {
    "team_size": 6,
    "moves_per_mon": 4,

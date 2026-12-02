@@ -394,10 +394,8 @@ def where_we_lose() -> None:
     a2.text(0, luck_pp - 1.6, f"{share:.0f}%\nluck", ha="center", va="center", fontsize=20, fontweight="bold")
     a2.text(0, luck_pp + struct_pp / 2, "skill\ngap", ha="center", va="center", fontsize=18,
             color=CREAM, fontweight="bold")
-    # Public-loss floor implied by the L ceiling: L = (public + aggressive + patient) / 3
-    ceil_public = 3 * ceil_L - (fin["aggressive"] + fin["patient"])
-    floor_pp = 100 - ceil_public
-    a2.axhline(floor_pp, ls="--", color=GOLD, lw=3, label=f"L ceiling {ceil_L:.1f}% = {floor_pp:.2f} pp floor")
+    # Luck-free public ceiling: only the structural slice (plum) would remain once crits and misses are removed
+    a2.axhline(struct_pp, ls="--", color=GOLD, lw=3, label=f"luck-free public ceiling {100 - struct_pp:.1f}%")
     a2.set_xticks([])
     a2.set_xlim(-0.7, 0.7)
     a2.set_ylim(0, 12)

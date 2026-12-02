@@ -11,8 +11,9 @@
 ### We took a 69% team to **96.5%** vs Cynthia. Here's how.
 
 ![win rate](https://img.shields.io/badge/win%20rate-96.5%25-F08FA8?style=for-the-badge&labelColor=3A2540)
-![battles simulated](https://img.shields.io/badge/battles%20simulated-102.7M-D8B46A?style=for-the-badge&labelColor=3A2540)
+![battles simulated](https://img.shields.io/badge/battles%20simulated-102.8M-D8B46A?style=for-the-badge&labelColor=3A2540)
 ![holdout verified](https://img.shields.io/badge/holdout-verified%20%E2%9C%93-3A2540?style=for-the-badge&labelColor=F08FA8)
+![policy](https://img.shields.io/badge/with%20policy-P%2085.0%25-F6C1CE?style=for-the-badge&labelColor=3A2540)
 
 </td>
 </tr>
@@ -74,7 +75,15 @@ Total cost: 40 / 40. Slaking leads, and move order is part of the build. Copy-pa
 Ours: 50,000 battles per variant on fresh seeds (20,000,000+), original simulator, 95% CI on L 96.42–96.6.
 MEOMEOW, DataSage and the starter: 300 battles per variant on seeds 50,000+.
 
-With-policy results: see docs/POLICY.md. P is the mean of Giratina mode, aggressive and patient; a policy swaps public Cynthia for a Giratina team, so P is a different test from L.
+**Bonus round: a custom policy** ([docs/POLICY.md](docs/POLICY.md)). Passing a policy swaps public Cynthia for her Giratina boss team, so we score P = mean(Giratina, aggressive, patient) instead of L.
+
+| with a policy (holdout, original sim, seeds 50M+) | P |
+|---|:-:|
+| our team, no policy | 78.3% |
+| our team + DataSage's policy | 71.6% |
+| our team + MEOMEOW's policy | 84.2% |
+| our team + **our policy** | **84.0%** (tie with MEOMEOW on the same seeds) |
+| **`team_with_policy.json` + our policy** | **85.0%** (+0.9 pp vs MEOMEOW, z 3.6) |
 
 <img src="assets/panels/divider_4.gif" width="100%">
 
@@ -91,9 +100,9 @@ Public Cynthia runs Spiritomb, Roserade, Gastrodon, Lucario, Milotic and Garchom
 <img src="assets/sessions.svg" width="100%">
 
 <!-- COUNTER -->
-| 🧮 battles simulated (grand total) | **102,719,177** |
+| 🧮 battles simulated (grand total) | **102,809,177** |
 |---|---|
-| ⏱️ Actions minutes | 5,672 over 53 workflow runs (1,097 runner jobs) |
+| ⏱️ Actions minutes | 5,740 over 55 workflow runs (1,139 runner jobs) |
 | 🧠 unique teams checked | **53,235** |
 | 🔒 holdout size | 50,000 battles per official variant, seeds 20,000,000+, original simulator |
 | 🆕 fresh-pool G | **72.3%** over 100 unseen Cynthia teams (worst quarter: 19.0%) |
