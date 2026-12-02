@@ -1,31 +1,40 @@
-<div align="center">
+<img src="assets/hero.svg" width="100%">
 
-# 🌸 Cynthia Custodia
+<table>
+<tr>
+<td align="center" width="300">
+<img src="assets/inspo/poster.jpg" width="260"><br>
+<sub>Poster: Custodia x WiTS</sub>
+</td>
+<td>
 
-### We took a 69% team to **96.5%** against Cynthia. Here's how.
+### We took a 69% team to **96.5%** vs Cynthia. Here's how.
 
-![win rate](https://img.shields.io/badge/win%20rate-96.5%25-D9607F?style=for-the-badge)
-![battles](https://img.shields.io/badge/battles%20simulated-101.9M-4E3A5C?style=for-the-badge)
-![holdout](https://img.shields.io/badge/holdout-verified%20✓-EBCB82?style=for-the-badge&labelColor=231A1F)
+![win rate](https://img.shields.io/badge/win%20rate-96.5%25-F08FA8?style=for-the-badge&labelColor=3A2540)
+![battles simulated](https://img.shields.io/badge/battles%20simulated-102.8M-D8B46A?style=for-the-badge&labelColor=3A2540)
+![holdout verified](https://img.shields.io/badge/holdout-verified%20%E2%9C%93-3A2540?style=for-the-badge&labelColor=F08FA8)
+![policy](https://img.shields.io/badge/with%20policy-P%2085.0%25-F6C1CE?style=for-the-badge&labelColor=3A2540)
 
-</div>
+</td>
+</tr>
+</table>
 
----
+<img src="assets/panels/divider_1.gif" width="100%">
 
 ## 🃏 The team
 
-> Slot 1 leads. **Move order matters**: the AI picks the first move when two moves tie.
+<img src="assets/panels/team.gif" width="100%">
 
-| | Pokémon | Cost | Moves (in order) | Role |
+| Sprite | Pokémon | Cost | Moves (in order) | Role |
 |:-:|---|:-:|---|---|
-| <img src="assets/sprites/slaking.png" width="64"> | **Slaking** | 13 | Ice Punch · Earthquake · Fire Punch · Strength | The tank. Leads, takes the first hits, and never loafs (no abilities in this engine). |
-| <img src="assets/sprites/marill.png" width="64"> | **Marill** | 2 | Double-Edge · Surf · Ice Beam · Aqua Jet | Cheap finisher with priority (Aqua Jet) and Ice coverage. |
-| <img src="assets/sprites/garchomp.png" width="64"> | **Garchomp** | 11 | Surf · Earthquake · Dragon Claw · Fire Blast | Main sweeper; answers her Garchomp and Lucario. |
-| <img src="assets/sprites/delibird.png" width="64"> | **Delibird** | 4 | Ice Shard · Water Pulse · Brick Break · Seed Bomb | Ice Shard (a priority move) snipes her weakened Garchomp. |
-| <img src="assets/sprites/gliscor.png" width="64"> | **Gliscor** | 9 | Earthquake · Fire Fang · Ice Fang · Guillotine | Second wall; immune to Electric, hits Ground and Ice. |
-| <img src="assets/sprites/azurill.png" width="64"> | **Azurill** | 1 | Body Slam · Headbutt · Surf · Blizzard | 1-point cleaner; Blizzard finishes off Dragons late. |
+| <img src="assets/sprites/anim/slaking.gif" width="96"> | **Slaking** | 13 | Ice Punch · Earthquake · Fire Punch · Strength | Tank lead. No Truant in this engine, so it attacks every turn. |
+| <img src="assets/sprites/anim/marill.gif" width="96"> | **Marill** | 2 | Double-Edge · Surf · Ice Beam · Aqua Jet | Priority Aqua Jet finisher. |
+| <img src="assets/sprites/anim/garchomp.gif" width="96"> | **Garchomp** | 11 | Surf · Earthquake · Dragon Claw · Fire Blast | Main sweeper. |
+| <img src="assets/sprites/anim/delibird.gif" width="96"> | **Delibird** | 4 | Ice Shard · Water Pulse · Brick Break · Seed Bomb | Ice Shard sniper. |
+| <img src="assets/sprites/anim/gliscor.gif" width="96"> | **Gliscor** | 9 | Earthquake · Fire Fang · Ice Fang · Guillotine | Second wall. Electric-immune. |
+| <img src="assets/sprites/anim/azurill.gif" width="96"> | **Azurill** | 1 | Body Slam · Headbutt · Surf · Blizzard | 1-point cleaner. |
 
-**Total cost: 40 / 40.** Copy-paste [`submission/team.json`](submission/team.json):
+Total cost: 40 / 40. Slaking leads, and move order is part of the build. Copy-paste from [`submission/team.json`](submission/team.json):
 
 ```json
 {"pokemon": [
@@ -38,68 +47,119 @@
 ]}
 ```
 
-## 🏆 The score
-
-<img src="assets/score.gif" alt="Win rate per Cynthia variant: ours vs MEOMEOW, DataSage and the starter example" width="100%">
-
-| Cynthia variant | **Ours** | MEOMEOW | DataSage | Starter example |
-|---|:-:|:-:|:-:|:-:|
-| public | **89.9%** | 34% | 52% | 3% |
-| aggressive | **99.98%** | 100% | 69% | 0% |
-| patient | **99.7%** | 76% | 73% | 0% |
-| **official score (mean)** | **96.5%** | 70% | 64% | 1% |
-
-Ours: 50,000 battles per variant on fresh seeds (20,000,000+), original simulator, ±0.09 pp. Others: 300 battles per variant.
+<img src="assets/panels/divider_2.gif" width="100%">
 
 ## 📈 The glow-up
 
-<img src="assets/glowup.gif" alt="Best win rate vs battles simulated, with the breaking points" width="100%">
+<img src="assets/glowup.gif" width="100%">
 
-**69 → 90.6** Slaking + an optimizer-built core · **→ 92.6** racing · **→ 95.1** surrogate-guided search · **→ 96.5** cheap fillers that finish her off.
+- **69.2%** · MEOMEOW, the best known team before us (4.3M battles).
+- **90.6%** · CP-SAT warm start from the 1v1 tables (4.6M battles).
+- **92.6%** · Racing: a Slaking + Garchomp + Gliscor core with cheap fillers (9.5M battles).
+- **95.1%** · Move-order tie-break: Ice Punch in slot 1 (12.0M battles).
+- **96.5%** · Holdout-verified filler swap: Marill, Delibird, Azurill (65.5M battles).
 
-```mermaid
-flowchart LR
-  A[1v1 tables] --> B[CP-SAT warm start] --> C[MAP-Elites + racing] --> D[LightGBM surrogate] --> E[filler race] --> F[holdout check]
-```
+<img src="assets/panels/divider_3.gif" width="100%">
 
-## 💔 Where we still lose
+## 🏆 The score
 
-<img src="assets/where_we_lose.png" alt="Public win rate by Cynthia's lead, and the luck vs skill split of our losses" width="100%">
+<img src="assets/score.gif" width="100%">
 
-- When Cynthia leads with **Garchomp** (83.9%), her Roserade cleans up our Water fillers late; that is the last real hole.
-- Our last search tried 4,779 filler fixes: Togepi + Budew lift the Garchomp lead to 93.6%, but they lose about 5 pp on three other leads. The hole moves; it doesn't close.
-- **63% of our public losses are crits and misses.** Without them we would hit about **98.7%**.
+| Cynthia variant | **Ours** | MEOMEOW | DataSage | Starter |
+|---|:-:|:-:|:-:|:-:|
+| public | **89.86%** | 34% | 52% | 3% |
+| aggressive | **99.98%** | 100% | 69% | 0% |
+| patient | **99.67%** | 76% | 73% | 0% |
+| **official score (mean)** | **96.51%** | 70.0% | 64.67% | 1.0% |
 
-## 💡 Top 5 findings
+Ours: 50,000 battles per variant on fresh seeds (20,000,000+), original simulator, 95% CI on L 96.42–96.6.
+MEOMEOW, DataSage and the starter: 300 battles per variant on seeds 50,000+.
 
-- 🦥 **Slaking has no Truant here.** 670 base stats for 13 points, and it attacks every turn; removing any of our 3 big Pokémon costs 25–42 pp.
-- 🧊 **Move order is part of the team.** The AI can't see HP, and ties go to the first move; Fire Punch first instead of Ice Punch first = **−28.5 pp** public.
-- 🍼 **1–4 point babies decide the public fight.** Aqua Jet, Ice Shard and Blizzard finish her weakened Garchomp: **+4.6 pp** public.
-- 🎯 **Scout leads backfire.** Leading with a cheap sacrifice loses 23–42 pp; Slaking must lead and soak the first hits.
-- 🪤 **The "98%" claims online used the wrong Cynthia.** Passing a custom policy swaps public Cynthia for a Giratina team; the real official score is the 3-variant mean.
+**Bonus round: a custom policy** ([docs/POLICY.md](docs/POLICY.md)). Passing a policy swaps public Cynthia for her Giratina boss team, so we score P = mean(Giratina, aggressive, patient) instead of L.
+
+| with a policy (holdout, original sim, seeds 50M+) | P |
+|---|:-:|
+| our team, no policy | 78.3% |
+| our team + DataSage's policy | 71.6% |
+| our team + MEOMEOW's policy | 84.2% |
+| our team + **our policy** | **84.0%** (tie with MEOMEOW on the same seeds) |
+| **`team_with_policy.json` + our policy** | **85.0%** (+0.9 pp vs MEOMEOW, z 3.6) |
+
+<img src="assets/panels/divider_4.gif" width="100%">
+
+## 🎭 Cynthia's teams
+
+<img src="assets/panels/cynthia_teams.gif" width="100%">
+
+Public Cynthia runs Spiritomb, Roserade, Gastrodon, Lucario, Milotic and Garchomp. The hidden aggressive and patient teams are scored too.
+
+<img src="assets/panels/divider_5.gif" width="100%">
 
 ## 🔢 By the numbers
 
+<img src="assets/sessions.svg" width="100%">
+
 <!-- COUNTER -->
-| 🧮 battles simulated | **101,854,175** |
+| 🧮 battles simulated (grand total) | **102,809,177** |
 |---|---|
-| ☁️ on GitHub Actions | 81,161,578 (80%) |
-| ⏱️ Actions minutes | 5,372 over 37 workflow runs (761 runner jobs, 4 vCPU each) |
-| 🆕 unseen opponents (100 fresh teams) | 72.3% win (worst quarter of opponents: 19.0%) |
-| 🔒 final check | 50,000 battles per official variant on fresh seeds, original simulator |
+| ⏱️ Actions minutes | 5,740 over 55 workflow runs (1,139 runner jobs) |
+| 🧠 unique teams checked | **53,235** |
+| 🔒 holdout size | 50,000 battles per official variant, seeds 20,000,000+, original simulator |
+| 🆕 fresh-pool G | **72.3%** over 100 unseen Cynthia teams (worst quarter: 19.0%) |
 <!-- /COUNTER -->
 
-## ▶️ How to run
+**Combinatorics**
+
+- Legal species: 458. With 4 legal supported moves: 443.
+- Six-species sets with cost ≤ 40: 6.71 x 10^12.
+- Full team space: 1.26 x 10^47.
+- Pruned space: 4.07 x 10^14.
+- Unique teams checked: 53,235, which is 1 in 10^42.4 of the space.
+- Brute force at 3,000 battles per team and 716 battles/s: 1.68 x 10^40 years, about 1.22 x 10^30 times the age of the universe (13,800,000,000 years).
+
+<img src="assets/funnel.png" width="100%">
+
+<img src="assets/mosaic.gif" width="100%">
+
+<img src="assets/panels/divider_6.gif" width="100%">
+
+## 💥 Top 5 exploits
+
+- 🦥 **Slaking has no Truant here.** 670 BST for 13 points, and it attacks every turn. Losing a pillar costs 25–42 pp.
+- 🧊 **Move order is part of the team.** The AI can't see HP and ties go to the first slot. Fire Punch first instead of Ice Punch: −28.5 pp public.
+- 🍼 **1–4 point babies decide public.** Aqua Jet, Ice Shard and Blizzard finish her weakened Garchomp: +4.6 pp public.
+- 🎯 **Scout leads backfire.** Leading with a cheap sacrifice loses 23–42 pp.
+- 🪤 **The "98%" claims used the wrong Cynthia.** Passing a policy swaps public for Giratina mode.
+
+<img src="assets/panels/divider_7.gif" width="100%">
+
+## 🕳️ Where we still lose
+
+<img src="assets/where_we_lose.png" width="100%">
+
+- Her Garchomp lead is the last real hole: we win 83.9% of those games.
+- 63% of our public losses are crits and misses. Without that luck, the L ceiling is 98.7.
+
+<img src="assets/panels/divider_8.gif" width="100%">
+
+## 🎬 Battle replay
+
+<img src="assets/replay.gif" width="100%">
+
+Seed 1000, 10 turns, public Cynthia. Real log from the fastsim event log, parity-checked against `vendor/sim`.
+
+## 🧭 How we searched
+
+```mermaid
+flowchart LR
+  A[1v1 tables] --> B[CP-SAT] --> C[MAP-Elites + racing] --> D[LightGBM surrogate] --> E[filler races] --> F[holdout] --> G[policy tuning]
+```
+
+## ▶️ Run it
 
 ```bash
 pip install -r requirements-ci.txt
-```
-
-```bash
 python tools/eval.py --team submission/team.json --variants public,aggressive,patient --n 1000 --engine vendor
-```
-
-```bash
 python tools/make_charts.py
 ```
 
@@ -109,10 +169,13 @@ python tools/make_charts.py
 |---|---|
 | **public / aggressive / patient** | The 3 Cynthia variants the organizers score. Public is her real team; the other two are hidden teams. |
 | **L** | The official score: average win rate over public, aggressive and patient. |
-| **R** | Our robustness score: 60% L + 25% T2 + 15% T3 core. It checks the team also beats Cynthias it was not tuned for. |
-| **G** | Generalization: average win rate against 100 brand-new Cynthia teams that were never used in the search. |
-| **T2 / T3** | Extra test opponents: T2 = the organizers' other known variants (incl. a Giratina team); T3 = 27 made-up Cynthias. |
-| **pp** | Percentage points: 85% → 90% is +5 pp. |
+| **R** | Our robustness score: a weighted mix of L, T2 and the T3 core. It checks the team also beats Cynthias it was not tuned for. |
+| **G** | Generalization: average win rate against brand-new Cynthia teams that were never used in the search. |
+| **T2 / T3** | Extra test opponents: T2 = the organizers' other known variants (incl. a Giratina team); T3 = made-up Cynthias. |
+| **P** | Policy score: the mean of Giratina mode, aggressive and patient, with our policy passed in. |
+| **Giratina mode / boss mode** | What happens when a policy is passed: the runner swaps public Cynthia for a Giratina team. |
+| **policy** | A custom move picker we built as an optional backup. Official scoring always uses the baseline policy. |
+| **pp** | Percentage points: going from 85 to 90 is +5 pp. |
 | **lead / forced lead** | The first Pokémon sent out. A forced lead fixes which of her 6 Pokémon she opens with, so we can score each matchup. |
 | **pillar / filler** | Pillars: the 3 expensive Pokémon (Slaking, Garchomp, Gliscor). Fillers: the cheap 1–4 point ones. |
 | **priority move** | A move that always goes first (Aqua Jet, Ice Shard). |
@@ -123,13 +186,16 @@ python tools/make_charts.py
 | **racing** | Give every team a few battles, keep the best third, give them more battles, and repeat. |
 | **surrogate (LightGBM)** | A fast ML model that predicts a team's win rate, so only promising teams get simulated. |
 | **CP-SAT / MAP-Elites** | CP-SAT: an optimizer that built the first strong team from 1v1 results. MAP-Elites: a search that keeps many different team styles alive. |
-| **fastsim** | Our faster, bit-exact copy of the organizers' simulator (verified on 84,500 battles, 0 mismatches). |
-| **Actions shard** | One of up to 20 parallel GitHub Actions machines running battles for free. |
+| **fastsim** | Our faster copy of the organizers' simulator, checked bit-exact against `vendor/sim`. |
+| **Actions shard** | One of many parallel GitHub Actions machines running battles for free. |
 
 ## 🙏 Credits
 
-- Simulator, data and sprites: the **Cynthia's Gauntlet** organizers (`vendor/sim`, unchanged).
-- Ideas: successive halving / Hyperband, irace, MAP-Elites (pyribs, DSA-ME arXiv:2112.03534), VGC-Bench, Reis et al. 2023.
-- Libraries: OR-Tools (CP-SAT), LightGBM, NumPy, pandas, matplotlib. Compute: GitHub Actions.
+- Simulator, data and sprites: the Cynthia's Gauntlet organizers (`vendor/sim`, unchanged).
+- Sprites: PokéAPI sprites via the organizers' simulator package. Pokémon © Nintendo / Game Freak / The Pokémon Company. Poster: Custodia x WiTS.
+- Ideas: successive halving and Hyperband, irace, MAP-Elites (pyribs; DSA-ME `arXiv:2112.03534`), VGC-Bench, Reis et al. 2023.
+- Libraries: OR-Tools (CP-SAT), LightGBM, NumPy, matplotlib, Pillow. Compute: GitHub Actions.
+
+<img src="assets/panels/footer.gif" width="100%">
 
 📚 Everything in detail (plans, reports, verification, technical notes): **[docs/](docs/README.md)**

@@ -1,3 +1,5 @@
+![header](../../assets/docs/analysis.png)
+
 # Analysis, first pass (Stage 7, analyst)
 
 Scope: the MEOMEOW and DataSage baselines, Tier 1, seeds 100000–100999 (1,000 per variant, CRN). Engine: fastsim (bit-exact with vendor/sim). CIs are Wilson 95%. The analyst agent wrote this text; the orchestrator saved it after the agent's own write was refused.

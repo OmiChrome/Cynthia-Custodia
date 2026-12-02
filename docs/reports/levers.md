@@ -1,3 +1,5 @@
+![header](../../assets/docs/levers.png)
+
 # Phase 4 levers (Stage B)
 
 Base team: `0dc6e7` (best L, submitted). All tests are paired on CRN seeds 8,100,000–8,109,999: 10,000 battles per forced lead (6 leads), plus aggressive and patient. Engine: fastsim (bit-exact with vendor/sim).

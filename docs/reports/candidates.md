@@ -1,3 +1,5 @@
+![header](../../assets/docs/candidates.png)
+
 # Candidates & 1v1 matchups (Agent C)
 
 Engine: original `vendor/sim` (no fastsim yet). Code: `tools/candidates.py`, `tools/onevone.py`, `tools/matchups.py`.

@@ -1,3 +1,5 @@
+![header](../../assets/docs/FINAL.png)
+
 # FINAL: independent holdout verification (Stage 8, session 2)
 
 Verifier: independent Stage 8 agent. It did not take part in the search and did not read the search checkpoints (`checkpoints/S2_*`), the search directory, or any board or leaderboard. Its one exposure: `STATE.md` was read at startup, and its progress lines contain search-time L and R figures. No number in this report comes from those lines. Every number comes from the holdout rows. Inputs: the 5 candidate teams in `checkpoints/S2_final/verifier_candidates.json` (top 5 by L, and the top 3 by R within them), `pool/manifest.json`, and the bucket rules of `search/objectives.py`.

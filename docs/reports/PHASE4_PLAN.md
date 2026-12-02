@@ -1,3 +1,5 @@
+![header](../../assets/docs/PHASE4_PLAN.png)
+
 # Phase 4 plan (session 3): crack public
 
 The user's Phase 4 brief (2026-12-01), as amended by the user's STEERING UPDATE (the update wins where they conflict), plus the orchestrator's implementation decisions (**Impl**). Sources: CLAUDE.md < STATE.md < SESSION1 < SESSION2 < mechanics.md < FINAL.md (later overrides earlier). The orchestrator (Opus) makes the decisions. Sub-agents run on Haiku (effort high) and are trusted only after their tests pass.

@@ -1,3 +1,5 @@
+![header](../../assets/docs/PHASE3_PLAN.png)
+
 # Phase 3 plan (session 2): find the best team
 
 Source of truth: CLAUDE.md, overridden by `STATE.md` corrections and `reports/SESSION1.md`. This file is the user's Phase 3 brief (2026-12-01) plus the orchestrator's implementation decisions (marked **Impl**). The orchestrator (Opus) makes all final judgements. Sub-agents run on Haiku (effort high) and are trusted only after their acceptance tests pass.

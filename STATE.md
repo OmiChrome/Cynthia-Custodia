@@ -6,6 +6,7 @@
 - Session 4 (last targeted search, `docs/reports/SESSION4.md`): the Roserade-answer filler race (4,779 candidates) and the exhaustive filler move order (13,824) found nothing better; e96a49 stays.
 - **Battles simulated: 98,754,175** (Actions 78,061,580; 5,246 Actions minutes over 36 runs).
 - Session 5 (`docs/reports/SESSION5.md`): on 100 fresh unseen opponents, e96a49 scores **G 72.29%** (worst quarter 18.99%). The best finalist gains only +0.76 pp (< 1 pp bar), so e96a49 stays final. All commits are now co-authored by OmiChrome (`docs/COMMITS.md`).
+- Session 6 (policy backup + redesign): `submission/policy.py` is self-contained, sandbox-valid and tuned on Actions. Holdout (vendor/sim, seeds 50M+, 20k/variant): **P 84.99%** with `submission/team_with_policy.json` (a46047), 83.99% with e96a49, 78.30% with no policy; MEOMEOW's policy 84.24% (tie with ours on e96a49), DataSage's 71.59%. Details: `docs/POLICY.md`. Team-only `submission/team.json` (e96a49, L 96.51) stays primary. README redesigned in the poster theme; all numbers come from `assets/stats.json` (`tools/build_stats.py`, checked by `tools/check_readme.py`). Team space 1.27e47 (exact in assets/combinatorics.json); 53,235 unique teams simulated. **Battles: 102,809,177.**
 - Reports moved to `docs/reports/` (the `reports` symlink keeps old paths working). README: run `tools/readme_counter.py` and `tools/make_charts.py`.
 
 

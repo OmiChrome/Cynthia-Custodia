@@ -1,3 +1,5 @@
+![header](../../assets/docs/SESSION3.png)
+
 # Session 3 report: Phase 4 (crack public)
 
 Plan: `reports/PHASE4_PLAN.md`. Verification: `reports/FINAL_v2.md`. Levers: `reports/levers.md`. Analysis: `reports/analysis.md` (Phase 4 section).

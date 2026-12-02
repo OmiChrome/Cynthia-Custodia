@@ -1,0 +1,592 @@
+{
+ "db": "results/index.sqlite",
+ "built_at": "2026-12-02T03:28:17",
+ "scan_seconds": 208.7,
+ "battles_total": 96720372,
+ "unique_teams_total": 53235,
+ "runs": [
+  {
+   "run": "S1_A_eval_smoke",
+   "run_class": "search",
+   "battles": 60,
+   "unique_teams": 2,
+   "wins": 35
+  },
+  {
+   "run": "S1_B_cyn_noswitch_ds",
+   "run_class": "search",
+   "battles": 600,
+   "unique_teams": 1,
+   "wins": 351
+  },
+  {
+   "run": "S1_B_cyn_noswitch_ds_pat",
+   "run_class": "search",
+   "battles": 600,
+   "unique_teams": 1,
+   "wins": 499
+  },
+  {
+   "run": "S1_B_cyn_noswitch_meo",
+   "run_class": "search",
+   "battles": 600,
+   "unique_teams": 1,
+   "wins": 206
+  },
+  {
+   "run": "S1_B_moveorder_ds",
+   "run_class": "search",
+   "battles": 900,
+   "unique_teams": 1,
+   "wins": 620
+  },
+  {
+   "run": "S1_B_ohko_swinub_ds",
+   "run_class": "search",
+   "battles": 1200,
+   "unique_teams": 2,
+   "wins": 840
+  },
+  {
+   "run": "S2_adv",
+   "run_class": "search",
+   "battles": 900000,
+   "unique_teams": 12,
+   "wins": 418496
+  },
+  {
+   "run": "S2_adv_val",
+   "run_class": "search",
+   "battles": 45000,
+   "unique_teams": 12,
+   "wins": 1405
+  },
+  {
+   "run": "S2_analysis_best_gen1",
+   "run_class": "search",
+   "battles": 2820,
+   "unique_teams": 1,
+   "wins": 2597
+  },
+  {
+   "run": "S2_analysis_datasage_slot0",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 3
+  },
+  {
+   "run": "S2_analysis_datasage_slot1",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 228
+  },
+  {
+   "run": "S2_analysis_datasage_slot2",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 1100
+  },
+  {
+   "run": "S2_analysis_datasage_slot3",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 1407
+  },
+  {
+   "run": "S2_analysis_datasage_slot4",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 1809
+  },
+  {
+   "run": "S2_analysis_datasage_slot5",
+   "run_class": "search",
+   "battles": 6000,
+   "unique_teams": 2,
+   "wins": 4037
+  },
+  {
+   "run": "S2_analysis_final_d92ee6",
+   "run_class": "search",
+   "battles": 6000,
+   "unique_teams": 1,
+   "wins": 5673
+  },
+  {
+   "run": "S2_analysis_final_d92ee6_slot0",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 272
+  },
+  {
+   "run": "S2_analysis_final_d92ee6_slot1",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 2782
+  },
+  {
+   "run": "S2_analysis_final_d92ee6_slot2",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 1298
+  },
+  {
+   "run": "S2_analysis_final_d92ee6_slot3",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 2817
+  },
+  {
+   "run": "S2_analysis_final_d92ee6_slot4",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 2109
+  },
+  {
+   "run": "S2_analysis_final_d92ee6_slot5",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 2709
+  },
+  {
+   "run": "S2_analysis_meomeow_slot0",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 1083
+  },
+  {
+   "run": "S2_analysis_meomeow_slot1",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 561
+  },
+  {
+   "run": "S2_analysis_meomeow_slot2",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 1201
+  },
+  {
+   "run": "S2_analysis_meomeow_slot3",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 1235
+  },
+  {
+   "run": "S2_analysis_meomeow_slot4",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 2058
+  },
+  {
+   "run": "S2_analysis_meomeow_slot5",
+   "run_class": "search",
+   "battles": 3000,
+   "unique_teams": 1,
+   "wins": 2013
+  },
+  {
+   "run": "S2_analysis_p4_base",
+   "run_class": "search",
+   "battles": 12000,
+   "unique_teams": 1,
+   "wins": 10240
+  },
+  {
+   "run": "S2_analysis_p4_s3c",
+   "run_class": "search",
+   "battles": 12000,
+   "unique_teams": 1,
+   "wins": 10756
+  },
+  {
+   "run": "S2_final_rerace",
+   "run_class": "search",
+   "battles": 899100,
+   "unique_teams": 37,
+   "wins": 613362
+  },
+  {
+   "run": "S2_ft1",
+   "run_class": "search",
+   "battles": 2217000,
+   "unique_teams": 625,
+   "wins": 1935568
+  },
+  {
+   "run": "S2_me1",
+   "run_class": "search",
+   "battles": 3612960,
+   "unique_teams": 20072,
+   "wins": 1968860
+  },
+  {
+   "run": "S2_mech_lead",
+   "run_class": "search",
+   "battles": 97550,
+   "unique_teams": 33,
+   "wins": 40939
+  },
+  {
+   "run": "S2_mech_order",
+   "run_class": "search",
+   "battles": 105000,
+   "unique_teams": 35,
+   "wins": 62888
+  },
+  {
+   "run": "S2_race1",
+   "run_class": "search",
+   "battles": 3962340,
+   "unique_teams": 1200,
+   "wins": 2771688
+  },
+  {
+   "run": "S3_C",
+   "run_class": "search",
+   "battles": 1181580,
+   "unique_teams": 2444,
+   "wins": 1010423
+  },
+  {
+   "run": "S3_C_cands_gen1_r1",
+   "run_class": "search",
+   "battles": 327480,
+   "unique_teams": 683,
+   "wins": 276443
+  },
+  {
+   "run": "S3_C_cands_gen1_r2",
+   "run_class": "search",
+   "battles": 1797120,
+   "unique_teams": 1248,
+   "wins": 1597421
+  },
+  {
+   "run": "S3_C_cands_gen1_r3",
+   "run_class": "search",
+   "battles": 510720,
+   "unique_teams": 84,
+   "wins": 463231
+  },
+  {
+   "run": "S3_C_cands_gen1_r4",
+   "run_class": "search",
+   "battles": 888000,
+   "unique_teams": 37,
+   "wins": 812316
+  },
+  {
+   "run": "S3_C_cands_gen1_r5",
+   "run_class": "search",
+   "battles": 720000,
+   "unique_teams": 15,
+   "wins": 662103
+  },
+  {
+   "run": "S3_C_cands_gen2_r1",
+   "run_class": "search",
+   "battles": 1440000,
+   "unique_teams": 3000,
+   "wins": 1238427
+  },
+  {
+   "run": "S3_C_cands_gen2_r2",
+   "run_class": "search",
+   "battles": 2027520,
+   "unique_teams": 1408,
+   "wins": 1837571
+  },
+  {
+   "run": "S3_C_cands_gen2_r3",
+   "run_class": "search",
+   "battles": 297920,
+   "unique_teams": 49,
+   "wins": 271076
+  },
+  {
+   "run": "S3_C_cands_gen2_r4",
+   "run_class": "search",
+   "battles": 432000,
+   "unique_teams": 18,
+   "wins": 396046
+  },
+  {
+   "run": "S3_C_cands_gen2_r5",
+   "run_class": "search",
+   "battles": 336000,
+   "unique_teams": 7,
+   "wins": 309143
+  },
+  {
+   "run": "S3_C_fillers_gen0_r1",
+   "run_class": "search",
+   "battles": 1370940,
+   "unique_teams": 2857,
+   "wins": 1078219
+  },
+  {
+   "run": "S3_C_fillers_gen0_r2",
+   "run_class": "search",
+   "battles": 1609920,
+   "unique_teams": 1118,
+   "wins": 1347589
+  },
+  {
+   "run": "S3_C_fillers_gen0_r3",
+   "run_class": "search",
+   "battles": 2529280,
+   "unique_teams": 416,
+   "wins": 2179299
+  },
+  {
+   "run": "S3_C_fillers_gen0_r4",
+   "run_class": "search",
+   "battles": 3384000,
+   "unique_teams": 141,
+   "wins": 2968538
+  },
+  {
+   "run": "S3_C_fillers_gen0_r5",
+   "run_class": "search",
+   "battles": 2400000,
+   "unique_teams": 50,
+   "wins": 2135913
+  },
+  {
+   "run": "S3_D1_cands_gen0_r1",
+   "run_class": "search",
+   "battles": 1440000,
+   "unique_teams": 3000,
+   "wins": 864934
+  },
+  {
+   "run": "S3_D1_cands_gen0_r2",
+   "run_class": "search",
+   "battles": 1990080,
+   "unique_teams": 1382,
+   "wins": 1412064
+  },
+  {
+   "run": "S3_D1_cands_gen0_r3",
+   "run_class": "search",
+   "battles": 1787520,
+   "unique_teams": 294,
+   "wins": 1308636
+  },
+  {
+   "run": "S3_D1_cands_gen0_r4",
+   "run_class": "search",
+   "battles": 2904000,
+   "unique_teams": 121,
+   "wins": 2154283
+  },
+  {
+   "run": "S3_D1_cands_gen0_r5",
+   "run_class": "search",
+   "battles": 2544000,
+   "unique_teams": 53,
+   "wins": 1909999
+  },
+  {
+   "run": "S3_D1_cands_gen1_r1",
+   "run_class": "search",
+   "battles": 1440000,
+   "unique_teams": 3000,
+   "wins": 869062
+  },
+  {
+   "run": "S3_D1_cands_gen1_r2",
+   "run_class": "search",
+   "battles": 2007360,
+   "unique_teams": 1394,
+   "wins": 1517307
+  },
+  {
+   "run": "S3_D1_cands_gen1_r3",
+   "run_class": "search",
+   "battles": 1690240,
+   "unique_teams": 278,
+   "wins": 1265659
+  },
+  {
+   "run": "S3_D1_cands_gen1_r4",
+   "run_class": "search",
+   "battles": 2976000,
+   "unique_teams": 124,
+   "wins": 2261602
+  },
+  {
+   "run": "S3_D1_cands_gen1_r5",
+   "run_class": "search",
+   "battles": 3648000,
+   "unique_teams": 76,
+   "wins": 2793662
+  },
+  {
+   "run": "S3_D2_pareto_b87",
+   "run_class": "search",
+   "battles": 820000,
+   "unique_teams": 20,
+   "wins": 379728
+  },
+  {
+   "run": "S3_leadA",
+   "run_class": "search",
+   "battles": 980000,
+   "unique_teams": 14,
+   "wins": 822021
+  },
+  {
+   "run": "S3_levers",
+   "run_class": "search",
+   "battles": 1440000,
+   "unique_teams": 18,
+   "wins": 1077209
+  },
+  {
+   "run": "S4_cands_moveorder_r1",
+   "run_class": "search",
+   "battles": 6635520,
+   "unique_teams": 13824,
+   "wins": 6006528
+  },
+  {
+   "run": "S4_cands_moveorder_r2",
+   "run_class": "search",
+   "battles": 14929920,
+   "unique_teams": 10368,
+   "wins": 13803264
+  },
+  {
+   "run": "S4_cands_roserade_r1",
+   "run_class": "search",
+   "battles": 2293920,
+   "unique_teams": 4779,
+   "wins": 1934252
+  },
+  {
+   "run": "S4_cands_roserade_r2",
+   "run_class": "search",
+   "battles": 2700000,
+   "unique_teams": 1875,
+   "wins": 2360633
+  },
+  {
+   "run": "S4_cands_roserade_r3",
+   "run_class": "search",
+   "battles": 2188800,
+   "unique_teams": 360,
+   "wins": 1943266
+  },
+  {
+   "run": "S4_cands_roserade_r4",
+   "run_class": "search",
+   "battles": 2544000,
+   "unique_teams": 106,
+   "wins": 2303222
+  },
+  {
+   "run": "S4_cands_roserade_r5",
+   "run_class": "search",
+   "battles": 1824000,
+   "unique_teams": 38,
+   "wins": 1660896
+  },
+  {
+   "run": "S5_G_fresh",
+   "run_class": "search",
+   "battles": 3099998,
+   "unique_teams": 31,
+   "wins": 2222073
+  },
+  {
+   "run": "S5_smoke",
+   "run_class": "search",
+   "battles": 2,
+   "unique_teams": 1,
+   "wins": 1
+  },
+  {
+   "run": "S6_smoke",
+   "run_class": "search",
+   "battles": 2,
+   "unique_teams": 1,
+   "wins": 1
+  },
+  {
+   "run": "official_S1_baselines",
+   "run_class": "official",
+   "battles": 27000,
+   "unique_teams": 2,
+   "wins": 11983
+  },
+  {
+   "run": "official_S3_verify_rest",
+   "run_class": "official",
+   "battles": 574000,
+   "unique_teams": 7,
+   "wins": 266761
+  },
+  {
+   "run": "official_S3_verify_t1",
+   "run_class": "official",
+   "battles": 1050000,
+   "unique_teams": 7,
+   "wins": 998371
+  },
+  {
+   "run": "smoke",
+   "run_class": "search",
+   "battles": 800,
+   "unique_teams": 1,
+   "wins": 687
+  }
+ ],
+ "stages": {
+  "S1": {
+   "battles": 3960,
+   "unique_teams": 4
+  },
+  "S2": {
+   "battles": 11928770,
+   "unique_teams": 21695
+  },
+  "S3": {
+   "battles": 46919680,
+   "unique_teams": 14513
+  },
+  "S4": {
+   "battles": 33116160,
+   "unique_teams": 18602
+  },
+  "S5": {
+   "battles": 3100000,
+   "unique_teams": 31
+  },
+  "S6": {
+   "battles": 2,
+   "unique_teams": 1
+  },
+  "other": {
+   "battles": 1651800,
+   "unique_teams": 9
+  }
+ }
+}

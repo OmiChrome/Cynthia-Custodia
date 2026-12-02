@@ -1,3 +1,5 @@
+![header](../../assets/docs/pool.png)
+
 # Opponent pool and robust objective (workstream D)
 
 Author: Agent D. Date: 2026-11-30. All numbers come from `results/D_baselines.jsonl`.

@@ -54,7 +54,7 @@ def _winit(telemetry: bool) -> None:
     from variants_ext import run_any
 
     def _run(team, seed, variant, debug=False):
-        if variant.startswith("public_lead:"):  # Phase 4 forced-lead public (tools/variants_ext.py)
+        if variant.startswith("public_lead:") or variant.startswith("pol:"):  # forced leads / policy runs
             return run_any(team, variant, seed, "fast", debug=debug)
         return run_battle(team, seed=seed, variant=variant, debug=debug)
     _W["run"] = _run
@@ -87,8 +87,19 @@ def _job(args: Tuple) -> List[Tuple]:
 
 
 # ---------------------------------------------------------------------------- driver side
+def _pol_sha(path):
+    import hashlib
+    p = Path(path)
+    if not p.is_absolute():
+        p = Path(__file__).resolve().parent.parent / p
+    return hashlib.sha256(p.read_bytes()).hexdigest()[:8]
+
+
 def _norm_variant(v: str) -> Tuple[str, str]:
     """-> (label recorded in the index, spec passed to fastsim)."""
+    if v.startswith("pol:"):  # "pol:<policy.py>|<inner>" -> label "pol:<stem>|<inner label>", spec unchanged
+        path, inner = v[4:].split("|", 1)
+        return "pol:" + Path(path).stem + "@" + _pol_sha(path) + "|" + _norm_variant(inner)[0], v
     if v.startswith("file:"):
         p = Path(v[5:])
         if not p.is_absolute():

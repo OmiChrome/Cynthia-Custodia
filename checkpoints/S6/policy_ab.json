@@ -1,0 +1,45 @@
+{
+ "n": 2000,
+ "seeds": [
+  9500000,
+  9501999
+ ],
+ "res": {
+  "none": {
+   "file": null,
+   "policy_var": 0.3445,
+   "aggressive": 0.9995,
+   "patient": 0.996,
+   "P": 0.7799999999999999,
+   "dP_pp": 0.0,
+   "z": 0.0
+  },
+  "ours": {
+   "file": "submission/policy.py",
+   "policy_var": 0.347,
+   "aggressive": 0.9945,
+   "patient": 0.9995,
+   "P": 0.7803333333333334,
+   "dP_pp": 0.03333333333333333,
+   "z": 0.16328607020047456
+  },
+  "meomeow": {
+   "file": "policies/rivals/meomeow_policy.py",
+   "policy_var": 0.5565,
+   "aggressive": 0.9725,
+   "patient": 0.9685,
+   "P": 0.8325,
+   "dP_pp": 5.25,
+   "z": 11.559448059329439
+  },
+  "datasage": {
+   "file": "policies/rivals/datasage_policy.py",
+   "policy_var": 0.373,
+   "aggressive": 0.794,
+   "patient": 0.9695,
+   "P": 0.7121666666666666,
+   "dP_pp": -6.783333333333333,
+   "z": -15.236813378539477
+  }
+ }
+}

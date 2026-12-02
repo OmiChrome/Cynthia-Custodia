@@ -1,3 +1,5 @@
+![header](../../assets/docs/mechanics.png)
+
 # Mechanics (S2 Stage 1): pilot and Cynthia replicas, phantom-KO, move order, leads, +2 priority
 
 Engine for every number: fastsim (bit-exact with vendor/sim, `tools/parity.py` gate), except the

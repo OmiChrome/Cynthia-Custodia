@@ -1,0 +1,4805 @@
+{
+ "generated_at": "2026-12-02T04:22:50",
+ "battles": {
+  "grand_total": 102809177,
+  "split": {
+   "S1_reconstructed": 4335980,
+   "local_S2_S3": 16356619,
+   "actions": 82116578
+  },
+  "by_kind": {
+   "search": {
+    "shards": 15576428,
+    "s1_reconstructed": 0
+   },
+   "official": {
+    "shards": 560035,
+    "s1_reconstructed": 27000
+   },
+   "parity": {
+    "shards": 19976,
+    "s1_reconstructed": 192440
+   },
+   "onevone": {
+    "shards": 0,
+    "s1_reconstructed": 4108720
+   },
+   "analysis": {
+    "shards": 200180,
+    "s1_reconstructed": 6800
+   },
+   "probe": {
+    "shards": 0,
+    "s1_reconstructed": 1020
+   },
+   "adversary": {
+    "shards": 0,
+    "s1_reconstructed": 0
+   },
+   "actions": {
+    "shards": 82116578,
+    "s1_reconstructed": 0
+   }
+  },
+  "method": "python tools/simcount.py total (per-process shards + S1 reconstruction, lower bound)"
+ },
+ "actions": {
+  "runs": 55,
+  "jobs": 1139,
+  "minutes": 5740.0,
+  "hours": 95.7,
+  "battles_counted": 82116578,
+  "by_name_prefix": {
+   "S3": {
+    "battles_run": 59756000,
+    "battles_new": 43320620,
+    "runs": 26
+   },
+   "S4": {
+    "battles_run": 41748000,
+    "battles_new": 33116160,
+    "runs": 7
+   },
+   "S5": {
+    "battles_run": 3100000,
+    "battles_new": 3099998,
+    "runs": 1
+   },
+   "S6": {
+    "battles_run": 1029400,
+    "battles_new": 955000,
+    "runs": 18
+   },
+   "official": {
+    "battles_run": 1624000,
+    "battles_new": 1624000,
+    "runs": 2
+   },
+   "smoke": {
+    "battles_run": 800,
+    "battles_new": 800,
+    "runs": 1
+   }
+  },
+  "source": "checkpoints/actions/minutes.jsonl, checkpoints/actions/ingested.json"
+ },
+ "sessions": {
+  "note": "sqlite battles are the results/index.sqlite rows per stage (S1 = A-D and S1 runs); actions_* are GitHub Actions battles ingested under each run-name prefix.",
+  "S1_reconstructed_battles": 4335980,
+  "by_stage": {
+   "S1": {
+    "label": "S1 (1v1 tables, audits)",
+    "sqlite_battles": 3960,
+    "sqlite_unique_teams": 4
+   },
+   "S2": {
+    "label": "S2 search (CP-SAT, MAP-Elites, racing, surrogate)",
+    "sqlite_battles": 11928770,
+    "sqlite_unique_teams": 21695
+   },
+   "S3": {
+    "label": "S3 (filler races, Stage C)",
+    "sqlite_battles": 46919680,
+    "sqlite_unique_teams": 14513
+   },
+   "S4": {
+    "label": "S4 (Roserade race, move orders)",
+    "sqlite_battles": 33116160,
+    "sqlite_unique_teams": 18602
+   },
+   "S5": {
+    "label": "S5 fresh pool",
+    "sqlite_battles": 3100000,
+    "sqlite_unique_teams": 31
+   },
+   "S6": {
+    "label": "S6 policy tuning",
+    "sqlite_battles": 2,
+    "sqlite_unique_teams": 1
+   },
+   "other": {
+    "label": "other",
+    "sqlite_battles": 1651800,
+    "sqlite_unique_teams": 9
+   }
+  },
+  "actions_by_name_prefix": {
+   "S3": {
+    "battles_run": 59756000,
+    "battles_new": 43320620,
+    "runs": 26
+   },
+   "S4": {
+    "battles_run": 41748000,
+    "battles_new": 33116160,
+    "runs": 7
+   },
+   "S5": {
+    "battles_run": 3100000,
+    "battles_new": 3099998,
+    "runs": 1
+   },
+   "S6": {
+    "battles_run": 1029400,
+    "battles_new": 955000,
+    "runs": 18
+   },
+   "official": {
+    "battles_run": 1624000,
+    "battles_new": 1624000,
+    "runs": 2
+   },
+   "smoke": {
+    "battles_run": 800,
+    "battles_new": 800,
+    "runs": 1
+   }
+  },
+  "sqlite_battles_total": 96720372,
+  "sqlite_unique_teams_total": 53235
+ },
+ "throughput": {
+  "stock_python_s_per_battle": [
+   0.05,
+   0.1
+  ],
+  "stock_battles_per_s_per_core_approx": 13,
+  "fastsim_battles_per_s_per_core": 179,
+  "actions_shard_battles_per_s": [
+   350,
+   590
+  ],
+  "source": "docs/reports/SESSION3.md; project brief Section 3 and 8"
+ },
+ "final": {
+  "team_hash": "e96a4919c79cee4d",
+  "team_name": "Cynthia S3 verified (best L)",
+  "team": [
+   {
+    "species": "slaking",
+    "moves": [
+     "ice-punch",
+     "earthquake",
+     "fire-punch",
+     "strength"
+    ]
+   },
+   {
+    "species": "marill",
+    "moves": [
+     "double-edge",
+     "surf",
+     "ice-beam",
+     "aqua-jet"
+    ]
+   },
+   {
+    "species": "garchomp",
+    "moves": [
+     "surf",
+     "earthquake",
+     "dragon-claw",
+     "fire-blast"
+    ]
+   },
+   {
+    "species": "delibird",
+    "moves": [
+     "ice-shard",
+     "water-pulse",
+     "brick-break",
+     "seed-bomb"
+    ]
+   },
+   {
+    "species": "gliscor",
+    "moves": [
+     "earthquake",
+     "fire-fang",
+     "ice-fang",
+     "guillotine"
+    ]
+   },
+   {
+    "species": "azurill",
+    "moves": [
+     "body-slam",
+     "headbutt",
+     "surf",
+     "blizzard"
+    ]
+   }
+  ],
+  "validator": {
+   "legal": true,
+   "errors": []
+  },
+  "holdout": {
+   "seed_start": 20000000,
+   "n_per_variant_tier1": 50000,
+   "engine": "vendor/sim (original simulator)"
+  },
+  "scores": {
+   "L": 96.51,
+   "L_ci95": [
+    96.42,
+    96.6
+   ],
+   "public": 89.86,
+   "aggressive": 99.98,
+   "patient": 99.67,
+   "R": 86.12,
+   "T2": 79.62,
+   "policy_giratina": 37.05,
+   "T3core": 55.41,
+   "stretch": 20.87,
+   "adv": 1.36,
+   "gate": "PASS",
+   "turns_in_wins_T1_mean": 12.242
+  },
+  "source": "docs/reports/FINAL_v2.md; assets/final_scores.json; submission/team.json"
+ },
+ "fresh_pool_G": {
+  "team_hash": "e96a4919c79cee4d",
+  "G": 0.72286,
+  "worst25": 0.18992,
+  "L_search": 0.96383,
+  "opponents": 100,
+  "n_per_opponent": 1000,
+  "seeds": [
+   40000000,
+   40000999
+  ],
+  "source": "checkpoints/S5_G/results.json"
+ },
+ "per_lead_public": {
+  "spiritomb": 90.3,
+  "roserade": 97.4,
+  "gastrodon": 90.3,
+  "lucario": 86.2,
+  "milotic": 90.3,
+  "garchomp": 83.9
+ },
+ "luck_split": {
+  "luck_pp": 6.5,
+  "struct_pp": 3.8,
+  "ceiling_L": 98.7,
+  "note": "holdout vendor/sim seeds 20M+ 50k/variant; leads fastsim 10k each seeds 8M+; luck split = 63% of public losses (Stage E)",
+  "source": "assets/final_scores.json"
+ },
+ "baselines": {
+  "N": 300,
+  "seeds": [
+   50000,
+   50299
+  ],
+  "source": "project brief Section 2 (measured table)",
+  "teams": [
+   {
+    "name": "shiroanon/MEOMEOW",
+    "public": 34,
+    "aggressive": 100,
+    "patient": 76,
+    "mean": 70.0
+   },
+   {
+    "name": "DataSage-Parth/Cynthia-Gauntlet",
+    "public": 52,
+    "aggressive": 69,
+    "patient": 73,
+    "mean": 64.67
+   },
+   {
+    "name": "examples/best_team.json (starter)",
+    "public": 3,
+    "aggressive": 0,
+    "patient": 0,
+    "mean": 1.0
+   }
+  ]
+ },
+ "progress": [
+  {
+   "ts": "2026-11-30T23:59:00",
+   "battles": 4335980,
+   "best_L": 69.2,
+   "note": "S1 end (lower bound), MEOMEOW Tier-1 mean"
+  },
+  {
+   "ts": "2026-12-01T05:26:18",
+   "battles": 4629201,
+   "best_L": 90.6,
+   "note": "CP-SAT warm start Ludicolo/Slaking/Hippowdon, N=1000/variant search seeds 5.0M"
+  },
+  {
+   "ts": "2026-12-01T07:34:11",
+   "battles": 9454341,
+   "best_L": 92.6,
+   "note": "race best (N=4000/variant, checkpoints/S2_race1/board_gen000.json)"
+  },
+  {
+   "ts": "2026-12-01T08:47:30",
+   "battles": 12039781,
+   "best_L": 95.12,
+   "note": "race best (N=4000/variant, checkpoints/S2_race1/board_gen002.json)"
+  },
+  {
+   "ts": "2026-12-01T09:04:16",
+   "battles": 12653001,
+   "best_L": 94.97,
+   "note": "race best (N=4000/variant, checkpoints/S2_race1/board_gen003.json)"
+  },
+  {
+   "ts": "2026-12-01T10:46:58",
+   "battles": 16325321,
+   "best_L": 95.09,
+   "note": "re-race fresh block 61 (N=4000/variant T1, 300/config T2/T3)"
+  },
+  {
+   "ts": "2026-12-01T12:10:07",
+   "battles": 16939321,
+   "best_L": 95.07,
+   "note": "HOLDOUT verified (vendor/sim, 10k/variant, seeds 10M+)"
+  },
+  {
+   "ts": "2026-12-01T22:43:56",
+   "battles": 65508015,
+   "best_L": 96.51,
+   "note": "S3 HOLDOUT verified (vendor/sim, 50k/variant, seeds 20M+)"
+  }
+ ],
+ "policy": {
+  "holdout": {
+   "seeds": [
+    50000000,
+    50019999
+   ],
+   "engine": "vendor",
+   "results": {
+    "e96a49+policy": {
+     "giratina": 0.5227,
+     "aggressive": 0.9998,
+     "patient": 0.99705,
+     "P": 0.8398500000000001,
+     "n": 20000,
+     "P_ci95": 0.23219818124802116
+    },
+    "a46047+policy": {
+     "giratina": 0.55355,
+     "aggressive": 0.9998,
+     "patient": 0.99645,
+     "P": 0.8499333333333333,
+     "n": 20000,
+     "P_ci95": 0.23138967263135243
+    },
+    "e96a49 no policy": {
+     "giratina": 0.35225,
+     "aggressive": 0.9998,
+     "patient": 0.99705,
+     "P": 0.7830333333333334,
+     "n": 20000,
+     "P_ci95": 0.2221867441180454
+    },
+    "e96a49+meomeow policy": {
+     "giratina": 0.5898,
+     "aggressive": 0.9692,
+     "patient": 0.9682,
+     "P": 0.8423999999999999,
+     "n": 5000,
+     "P_ci95": 0.5082379733348893
+    },
+    "e96a49+datasage policy": {
+     "giratina": 0.377,
+     "aggressive": 0.7978,
+     "patient": 0.973,
+     "P": 0.7159333333333334,
+     "n": 5000,
+     "P_ci95": 0.600538910915484
+    }
+   },
+   "paired_pick_vs_e96a49": {
+    "dP_pp": 1.0083333333333333,
+    "z": 13.94242046858512
+   }
+  },
+  "policy_ab": {
+   "n": 2000,
+   "seeds": [
+    9500000,
+    9501999
+   ],
+   "res": {
+    "none": {
+     "file": null,
+     "policy_var": 0.3445,
+     "aggressive": 0.9995,
+     "patient": 0.996,
+     "P": 0.7799999999999999,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "ours": {
+     "file": "submission/policy.py",
+     "policy_var": 0.347,
+     "aggressive": 0.9945,
+     "patient": 0.9995,
+     "P": 0.7803333333333334,
+     "dP_pp": 0.03333333333333333,
+     "z": 0.16328607020047456
+    },
+    "meomeow": {
+     "file": "policies/rivals/meomeow_policy.py",
+     "policy_var": 0.5565,
+     "aggressive": 0.9725,
+     "patient": 0.9685,
+     "P": 0.8325,
+     "dP_pp": 5.25,
+     "z": 11.559448059329439
+    },
+    "datasage": {
+     "file": "policies/rivals/datasage_policy.py",
+     "policy_var": 0.373,
+     "aggressive": 0.794,
+     "patient": 0.9695,
+     "P": 0.7121666666666666,
+     "dP_pp": -6.783333333333333,
+     "z": -15.236813378539477
+    }
+   }
+  },
+  "luck": {
+   "policy_var": {
+    "real": 0.545,
+    "ceiling_cm": 0.554,
+    "luck_share": 0.0197802197802198
+   },
+   "aggressive": {
+    "real": 0.998,
+    "ceiling_cm": 1.0,
+    "luck_share": 1.0
+   },
+   "patient": {
+    "real": 0.999,
+    "ceiling_cm": 1.0,
+    "luck_share": 1.0
+   },
+   "policy_var_nopol": {
+    "real": 0.382,
+    "ceiling_cm": 0.379,
+    "luck_share": -0.00485436893203884
+   },
+   "public_nopol": {
+    "real": 0.885,
+    "ceiling_cm": 0.943,
+    "luck_share": 0.504347826086956
+   },
+   "P": {
+    "real": 0.8473333333333333,
+    "ceiling_cm": 0.8513333333333334
+   },
+   "n": 1000,
+   "seeds": [
+    100000,
+    100999
+   ]
+  },
+  "cotune": {
+   "n": 2000,
+   "seeds": [
+    9900000,
+    9901999
+   ],
+   "teams": {
+    "521380d562db258d": {
+     "tag": null,
+     "L_search": 0.9651333333333333,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "32d8cf3649a271c4": {
+     "tag": null,
+     "L_search": 0.9647111111111112,
+     "policy_var": 0.513,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8368333333333333,
+     "dP_pp": 0.05,
+     "z": 0.3611313869024079
+    },
+    "86903e1481b2df0f": {
+     "tag": null,
+     "L_search": 0.9646055555555556,
+     "policy_var": 0.3815,
+     "aggressive": 0.999,
+     "patient": 0.991,
+     "P": 0.7905000000000001,
+     "dP_pp": -4.583333333333333,
+     "z": -13.193307177337086
+    },
+    "0c794f821bc182ea": {
+     "tag": null,
+     "L_search": 0.9642944444444445,
+     "policy_var": 0.5015,
+     "aggressive": 0.999,
+     "patient": 0.9955,
+     "P": 0.832,
+     "dP_pp": -0.4333333333333333,
+     "z": -2.805256609917159
+    },
+    "fd015fe49435954e": {
+     "tag": null,
+     "L_search": 0.9640777777777778,
+     "policy_var": 0.382,
+     "aggressive": 0.999,
+     "patient": 0.9965,
+     "P": 0.7925,
+     "dP_pp": -4.383333333333334,
+     "z": -12.779306596892294
+    },
+    "e96a4919c79cee4d": {
+     "tag": "e96a49",
+     "L_search": 0.9638277777777778,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "8fee6bbe79658b99": {
+     "tag": null,
+     "L_search": 0.9636277777777779,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "f226b898c978ede9": {
+     "tag": null,
+     "L_search": 0.9635666666666666,
+     "policy_var": 0.513,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.8368333333333333,
+     "dP_pp": 0.05,
+     "z": 0.3611313869024079
+    },
+    "9b3c6f77fec2d3dd": {
+     "tag": null,
+     "L_search": 0.96325,
+     "policy_var": 0.5145,
+     "aggressive": 0.999,
+     "patient": 0.995,
+     "P": 0.8361666666666666,
+     "dP_pp": -0.016666666666666666,
+     "z": -0.13017824532053426
+    },
+    "6c22697ec62cfde1": {
+     "tag": null,
+     "L_search": 0.9632222222222223,
+     "policy_var": 0.361,
+     "aggressive": 0.999,
+     "patient": 0.9995,
+     "P": 0.7865000000000001,
+     "dP_pp": -4.983333333333333,
+     "z": -14.092257429761963
+    },
+    "8083bf6ea9a8a794": {
+     "tag": null,
+     "L_search": 0.9631666666666666,
+     "policy_var": 0.5155,
+     "aggressive": 0.999,
+     "patient": 0.9945,
+     "P": 0.8363333333333333,
+     "dP_pp": 0.0,
+     "z": 0.0
+    },
+    "99f94344497f54e5": {
+     "tag": null,
+     "L_search": 0.9627666666666667,
+     "policy_var": 0.5135,
+     "aggressive": 0.999,
+     "patient": 0.9945,
+     "P": 0.8356666666666667,
+     "dP_pp": -0.06666666666666667,
+     "z": -0.46496018188408805
+    },
+    "eb3af5b031708043": {
+     "tag": null,
+     "L_search": 0.9627555555555555,
+     "policy_var": 0.5055,
+     "aggressive": 0.999,
+     "patient": 0.9925,
+     "P": 0.8323333333333333,
+     "dP_pp": -0.4,
+     "z": -2.2891186198848095
+    },
+    "0a96c9039795e52b": {
+     "tag": null,
+     "L_search": 0.9626666666666667,
+     "policy_var": 0.547,
+     "aggressive": 0.999,
+     "patient": 0.991,
+     "P": 0.8456666666666667,
+     "dP_pp": 0.9333333333333335,
+     "z": 4.0256571629862465
+    },
+    "70ca22b603d5d81b": {
+     "tag": null,
+     "L_search": 0.9624722222222223,
+     "policy_var": 0.4805,
+     "aggressive": 0.999,
+     "patient": 0.9995,
+     "P": 0.8263333333333334,
+     "dP_pp": -1.0,
+     "z": -3.6021502830753924
+    },
+    "454cb636ea19effd": {
+     "tag": null,
+     "L_search": 0.9623666666666667,
+     "policy_var": 0.5495,
+     "aggressive": 0.999,
+     "patient": 0.9885,
+     "P": 0.8456666666666667,
+     "dP_pp": 0.9333333333333335,
+     "z": 4.046626744809797
+    },
+    "9ac8b0d0ec5b101f": {
+     "tag": null,
+     "L_search": 0.9623111111111111,
+     "policy_var": 0.507,
+     "aggressive": 0.999,
+     "patient": 0.9915,
+     "P": 0.8325,
+     "dP_pp": -0.3833333333333333,
+     "z": -2.245325990959818
+    },
+    "9906fdd48ac29919": {
+     "tag": null,
+     "L_search": 0.9622166666666666,
+     "policy_var": 0.376,
+     "aggressive": 0.999,
+     "patient": 0.9995,
+     "P": 0.7915000000000001,
+     "dP_pp": -4.483333333333333,
+     "z": -12.987270807349141
+    },
+    "b634e462b92120b3": {
+     "tag": null,
+     "L_search": 0.96205,
+     "policy_var": 0.507,
+     "aggressive": 0.999,
+     "patient": 0.9955,
+     "P": 0.8338333333333333,
+     "dP_pp": -0.25,
+     "z": -1.5231867830380021
+    },
+    "8179fd49a9c16ada": {
+     "tag": null,
+     "L_search": 0.9619111111111112,
+     "policy_var": 0.5105,
+     "aggressive": 0.999,
+     "patient": 0.9955,
+     "P": 0.835,
+     "dP_pp": -0.13333333333333333,
+     "z": -0.808098668688175
+    },
+    "9541fa78970d2ecb": {
+     "tag": null,
+     "L_search": 0.9618500000000001,
+     "policy_var": 0.5515,
+     "aggressive": 0.999,
+     "patient": 0.9915,
+     "P": 0.8473333333333333,
+     "dP_pp": 1.0999999999999999,
+     "z": 4.901623870544219
+    },
+    "a9587bfbad8b9c4d": {
+     "tag": null,
+     "L_search": 0.9616527777777778,
+     "policy_var": 0.5055,
+     "aggressive": 0.999,
+     "patient": 0.9925,
+     "P": 0.8323333333333333,
+     "dP_pp": -0.4,
+     "z": -2.2891186198848095
+    },
+    "a9fcf47623afa078": {
+     "tag": null,
+     "L_search": 0.9616250000000001,
+     "policy_var": 0.5005,
+     "aggressive": 0.999,
+     "patient": 0.996,
+     "P": 0.8318333333333333,
+     "dP_pp": -0.44999999999999996,
+     "z": -3.3012948013991936
+    },
+    "c45e545c0e170665": {
+     "tag": null,
+     "L_search": 0.961438888888889,
+     "policy_var": 0.357,
+     "aggressive": 0.999,
+     "patient": 0.9985,
+     "P": 0.7848333333333333,
+     "dP_pp": -5.1499999999999995,
+     "z": -14.451838108048147
+    },
+    "d29d1150024fbdd3": {
+     "tag": null,
+     "L_search": 0.9614166666666667,
+     "policy_var": 0.5015,
+     "aggressive": 0.999,
+     "patient": 0.998,
+     "P": 0.8328333333333333,
+     "dP_pp": -0.35000000000000003,
+     "z": -2.2522002571198834
+    },
+    "35ac1a771efd26c7": {
+     "tag": null,
+     "L_search": 0.9612111111111111,
+     "policy_var": 0.5045,
+     "aggressive": 0.999,
+     "patient": 0.991,
+     "P": 0.8315,
+     "dP_pp": -0.48333333333333334,
+     "z": -1.996939346852743
+    },
+    "bb03e4fe49308d1d": {
+     "tag": null,
+     "L_search": 0.9609861111111111,
+     "policy_var": 0.5115,
+     "aggressive": 0.999,
+     "patient": 0.999,
+     "P": 0.8365,
+     "dP_pp": 0.016666666666666666,
+     "z": 0.4471837792724763
+    },
+    "e4439f58fc6f572c": {
+     "tag": null,
+     "L_search": 0.9609166666666668,
+     "policy_var": 0.5135,
+     "aggressive": 0.999,
+     "patient": 0.999,
+     "P": 0.8371666666666666,
+     "dP_pp": 0.08333333333333334,
+     "z": 0.5933587888186419
+    },
+    "a460479506dee08c": {
+     "tag": null,
+     "L_search": 0.9609027777777778,
+     "policy_var": 0.547,
+     "aggressive": 0.999,
+     "patient": 0.997,
+     "P": 0.8476666666666667,
+     "dP_pp": 1.1333333333333333,
+     "z": 4.969191950289029
+    },
+    "bda412c33f198de9": {
+     "tag": null,
+     "L_search": 0.960861111111111,
+     "policy_var": 0.513,
+     "aggressive": 0.999,
+     "patient": 0.999,
+     "P": 0.8370000000000001,
+     "dP_pp": 0.06666666666666667,
+     "z": 0.46496018188408805
+    },
+    "85b34023d2756e64": {
+     "tag": "no_slaking",
+     "L_search": null,
+     "policy_var": 0.5315,
+     "aggressive": 0.994,
+     "patient": 0.9435,
+     "P": 0.823,
+     "dP_pp": -1.3333333333333335,
+     "z": -2.9075351741895057
+    }
+   },
+   "secondary_e96a49": {
+    "T3core_policy": 0.5722222222222222,
+    "T3core_nopolicy": 0.5528888888888889,
+    "G_policy": 0.72642,
+    "G_nopolicy": 0.72386,
+    "n": 500,
+    "seeds": [
+     10000000,
+     10000499
+    ]
+   }
+  },
+  "tune_best": {
+   "params": {
+    "KO_CONF": 0.787,
+    "DANGER": 0.5,
+    "SWITCH_MARGIN": 1.0,
+    "CRIT_W": 1.0,
+    "ACC_W": 1.0,
+    "PRIO_CHIP": 0.25,
+    "ENABLE": 15,
+    "MODE": 2,
+    "RISK": 0.945,
+    "KILL": 2.914,
+    "DEATH": 2.983,
+    "W_MIN": 0.234,
+    "SW_STAY": -0.941,
+    "SW_GAIN": 0.516,
+    "HORIZON": 5,
+    "SURV": 0.656,
+    "SLOW_HIT": 0.878,
+    "SURE_KO": 0.771,
+    "SWIN_DEATH": 1.65,
+    "SCOPE": 1
+   },
+   "path": "policies/tune/inc_after_r2.py",
+   "round": 3
+  },
+  "source": "checkpoints/S6/{holdout,policy_ab,luck,cotune,tune_best}.json (null = not produced yet)"
+ },
+ "facts": {
+  "team": {
+   "members": [
+    {
+     "species": "slaking",
+     "name": "Slaking",
+     "cost": 13,
+     "bst": 670,
+     "moves": [
+      "ice-punch",
+      "earthquake",
+      "fire-punch",
+      "strength"
+     ]
+    },
+    {
+     "species": "marill",
+     "name": "Marill",
+     "cost": 2,
+     "bst": 250,
+     "moves": [
+      "double-edge",
+      "surf",
+      "ice-beam",
+      "aqua-jet"
+     ]
+    },
+    {
+     "species": "garchomp",
+     "name": "Garchomp",
+     "cost": 11,
+     "bst": 600,
+     "moves": [
+      "surf",
+      "earthquake",
+      "dragon-claw",
+      "fire-blast"
+     ]
+    },
+    {
+     "species": "delibird",
+     "name": "Delibird",
+     "cost": 4,
+     "bst": 330,
+     "moves": [
+      "ice-shard",
+      "water-pulse",
+      "brick-break",
+      "seed-bomb"
+     ]
+    },
+    {
+     "species": "gliscor",
+     "name": "Gliscor",
+     "cost": 9,
+     "bst": 510,
+     "moves": [
+      "earthquake",
+      "fire-fang",
+      "ice-fang",
+      "guillotine"
+     ]
+    },
+    {
+     "species": "azurill",
+     "name": "Azurill",
+     "cost": 1,
+     "bst": 190,
+     "moves": [
+      "body-slam",
+      "headbutt",
+      "surf",
+      "blizzard"
+     ]
+    }
+   ],
+   "total_cost": 40
+  },
+  "exploits": {
+   "fire_punch_first_public_pp": -28.5,
+   "pillar_loss_pp": [
+    25,
+    42
+   ],
+   "scout_loss_pp": [
+    23,
+    42
+   ],
+   "public_before_fillers": 85.23,
+   "competitor_claim_pct": 98
+  },
+  "exploit_sources": {
+   "fire_punch_first_public_pp": "docs/reports/SESSION3.md",
+   "pillar_loss_pp": "docs/reports/SESSION3.md",
+   "scout_loss_pp": "docs/reports/SESSION3.md",
+   "public_before_fillers": "docs/reports/SESSION3.md",
+   "competitor_claim_pct": "CLAUDE.md"
+  },
+  "babies_public_gain_pp": 4.6,
+  "where_we_lose": {
+   "garchomp_lead_pct": 83.9,
+   "crit_miss_share_pct": 63,
+   "ceiling_L": 98.7,
+   "source": "assets/final_scores.json (luck_pp, struct_pp, ceiling_L, leads)"
+  },
+  "glowup": [
+   {
+    "battles": 4335980,
+    "best_L": 69.2,
+    "note": "S1 end (lower bound), MEOMEOW Tier-1 mean"
+   },
+   {
+    "battles": 4629201,
+    "best_L": 90.6,
+    "note": "CP-SAT warm start Ludicolo/Slaking/Hippowdon, N=1000/variant search seeds 5.0M"
+   },
+   {
+    "battles": 9454341,
+    "best_L": 92.6,
+    "note": "race best (N=4000/variant, checkpoints/S2_race1/board_gen000.json)"
+   },
+   {
+    "battles": 12039781,
+    "best_L": 95.12,
+    "note": "race best (N=4000/variant, checkpoints/S2_race1/board_gen002.json)"
+   },
+   {
+    "battles": 65508015,
+    "best_L": 96.51,
+    "note": "S3 HOLDOUT verified (vendor/sim, 50k/variant, seeds 20M+)"
+   }
+  ],
+  "reference_L": 69.2,
+  "replay": {
+   "seed": 1000,
+   "turns": 10,
+   "variant": "public",
+   "winner": "a",
+   "source": "fastsim.runner.run_battle(debug=True) event log, parity-verified vs vendor/sim"
+  }
+ },
+ "combinatorics": {
+  "generated_by": "tools/combinatorics.py",
+  "generated_at": "2026-12-02T04:22:49",
+  "rules": {
+   "team_size": 6,
+   "moves_per_mon": 4,
+   "budget": 40,
+   "legality": "engine/validator.py rules 2-6 on vendor/sim data (costs.csv, learnsets.csv, unsupported_moves.json)"
+  },
+  "legal_species": {
+   "count": 458,
+   "with_4_legal_supported_moves": 443,
+   "legal_supported_moves_per_species": {
+    "min": 0,
+    "median": 19.0,
+    "max": 39
+   },
+   "cost_min": 1,
+   "cost_max": 13
+  },
+  "moveset_totals": {
+   "unordered_C_m_4_sum": {
+    "exact": "3746377",
+    "sci": "3.74 x 10^6"
+   },
+   "ordered_m_over_m_minus_4_sum": {
+    "exact": "89913048",
+    "sci": "8.99 x 10^7"
+   }
+  },
+  "six_species_sets_cost_le_40": {
+   "count": {
+    "exact": "6715276992856",
+    "sci": "6.71 x 10^12"
+   }
+  },
+  "full_team_space": {
+   "orderings_6_factorial": 720,
+   "sum_of_products_of_ordered_movesets": {
+    "exact": "176096000415895104726116254210328901304713216",
+    "sci": "1.76 x 10^44"
+   },
+   "team_space": {
+    "exact": "126789120299444475402803703031436808939393515520",
+    "sci": "1.26 x 10^47"
+   }
+  },
+  "species": [
+   {
+    "species": "abomasnow",
+    "name": "Abomasnow",
+    "cost": 9,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "abra",
+    "name": "Abra",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "absol",
+    "name": "Absol",
+    "cost": 8,
+    "legal_moves": 35,
+    "c4": "52360",
+    "ordered": "1256640"
+   },
+   {
+    "species": "aerodactyl",
+    "name": "Aerodactyl",
+    "cost": 9,
+    "legal_moves": 31,
+    "c4": "31465",
+    "ordered": "755160"
+   },
+   {
+    "species": "aggron",
+    "name": "Aggron",
+    "cost": 10,
+    "legal_moves": 38,
+    "c4": "73815",
+    "ordered": "1771560"
+   },
+   {
+    "species": "aipom",
+    "name": "Aipom",
+    "cost": 5,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "alakazam",
+    "name": "Alakazam",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "altaria",
+    "name": "Altaria",
+    "cost": 8,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "ambipom",
+    "name": "Ambipom",
+    "cost": 8,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "ampharos",
+    "name": "Ampharos",
+    "cost": 9,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "anorith",
+    "name": "Anorith",
+    "cost": 5,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "arbok",
+    "name": "Arbok",
+    "cost": 7,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "arcanine",
+    "name": "Arcanine",
+    "cost": 10,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "ariados",
+    "name": "Ariados",
+    "cost": 6,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "armaldo",
+    "name": "Armaldo",
+    "cost": 9,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "aron",
+    "name": "Aron",
+    "cost": 4,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "azumarill",
+    "name": "Azumarill",
+    "cost": 6,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "azurill",
+    "name": "Azurill",
+    "cost": 1,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "bagon",
+    "name": "Bagon",
+    "cost": 4,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "baltoy",
+    "name": "Baltoy",
+    "cost": 4,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "banette",
+    "name": "Banette",
+    "cost": 8,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "barboach",
+    "name": "Barboach",
+    "cost": 3,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "bastiodon",
+    "name": "Bastiodon",
+    "cost": 9,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "bayleef",
+    "name": "Bayleef",
+    "cost": 6,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "beautifly",
+    "name": "Beautifly",
+    "cost": 6,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "beedrill",
+    "name": "Beedrill",
+    "cost": 6,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "beldum",
+    "name": "Beldum",
+    "cost": 4,
+    "legal_moves": 4,
+    "c4": "1",
+    "ordered": "24"
+   },
+   {
+    "species": "bellossom",
+    "name": "Bellossom",
+    "cost": 8,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "bellsprout",
+    "name": "Bellsprout",
+    "cost": 4,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "bibarel",
+    "name": "Bibarel",
+    "cost": 6,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "bidoof",
+    "name": "Bidoof",
+    "cost": 2,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "blastoise",
+    "name": "Blastoise",
+    "cost": 10,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "blaziken",
+    "name": "Blaziken",
+    "cost": 10,
+    "legal_moves": 31,
+    "c4": "31465",
+    "ordered": "755160"
+   },
+   {
+    "species": "blissey",
+    "name": "Blissey",
+    "cost": 10,
+    "legal_moves": 30,
+    "c4": "27405",
+    "ordered": "657720"
+   },
+   {
+    "species": "bonsly",
+    "name": "Bonsly",
+    "cost": 4,
+    "legal_moves": 9,
+    "c4": "126",
+    "ordered": "3024"
+   },
+   {
+    "species": "breloom",
+    "name": "Breloom",
+    "cost": 8,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "bronzong",
+    "name": "Bronzong",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "bronzor",
+    "name": "Bronzor",
+    "cost": 4,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "budew",
+    "name": "Budew",
+    "cost": 3,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "buizel",
+    "name": "Buizel",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "bulbasaur",
+    "name": "Bulbasaur",
+    "cost": 4,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "buneary",
+    "name": "Buneary",
+    "cost": 5,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "burmy",
+    "name": "Burmy",
+    "cost": 2,
+    "legal_moves": 2,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "butterfree",
+    "name": "Butterfree",
+    "cost": 6,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "cacnea",
+    "name": "Cacnea",
+    "cost": 5,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "cacturne",
+    "name": "Cacturne",
+    "cost": 8,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "camerupt",
+    "name": "Camerupt",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "carnivine",
+    "name": "Carnivine",
+    "cost": 8,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "carvanha",
+    "name": "Carvanha",
+    "cost": 4,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "cascoon",
+    "name": "Cascoon",
+    "cost": 1,
+    "legal_moves": 1,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "castform",
+    "name": "Castform",
+    "cost": 7,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "caterpie",
+    "name": "Caterpie",
+    "cost": 1,
+    "legal_moves": 2,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "chansey",
+    "name": "Chansey",
+    "cost": 8,
+    "legal_moves": 30,
+    "c4": "27405",
+    "ordered": "657720"
+   },
+   {
+    "species": "charizard",
+    "name": "Charizard",
+    "cost": 10,
+    "legal_moves": 32,
+    "c4": "35960",
+    "ordered": "863040"
+   },
+   {
+    "species": "charmander",
+    "name": "Charmander",
+    "cost": 4,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "charmeleon",
+    "name": "Charmeleon",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "chatot",
+    "name": "Chatot",
+    "cost": 7,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "cherrim",
+    "name": "Cherrim",
+    "cost": 8,
+    "legal_moves": 8,
+    "c4": "70",
+    "ordered": "1680"
+   },
+   {
+    "species": "cherubi",
+    "name": "Cherubi",
+    "cost": 3,
+    "legal_moves": 9,
+    "c4": "126",
+    "ordered": "3024"
+   },
+   {
+    "species": "chikorita",
+    "name": "Chikorita",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "chimchar",
+    "name": "Chimchar",
+    "cost": 4,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "chimecho",
+    "name": "Chimecho",
+    "cost": 7,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "chinchou",
+    "name": "Chinchou",
+    "cost": 4,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "chingling",
+    "name": "Chingling",
+    "cost": 3,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "clamperl",
+    "name": "Clamperl",
+    "cost": 5,
+    "legal_moves": 9,
+    "c4": "126",
+    "ordered": "3024"
+   },
+   {
+    "species": "claydol",
+    "name": "Claydol",
+    "cost": 9,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "clefable",
+    "name": "Clefable",
+    "cost": 8,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "clefairy",
+    "name": "Clefairy",
+    "cost": 4,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "cleffa",
+    "name": "Cleffa",
+    "cost": 2,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "cloyster",
+    "name": "Cloyster",
+    "cost": 9,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "combee",
+    "name": "Combee",
+    "cost": 2,
+    "legal_moves": 5,
+    "c4": "5",
+    "ordered": "120"
+   },
+   {
+    "species": "combusken",
+    "name": "Combusken",
+    "cost": 6,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "corphish",
+    "name": "Corphish",
+    "cost": 4,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "corsola",
+    "name": "Corsola",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "cradily",
+    "name": "Cradily",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "cranidos",
+    "name": "Cranidos",
+    "cost": 5,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "crawdaunt",
+    "name": "Crawdaunt",
+    "cost": 8,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "croagunk",
+    "name": "Croagunk",
+    "cost": 4,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "crobat",
+    "name": "Crobat",
+    "cost": 10,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "croconaw",
+    "name": "Croconaw",
+    "cost": 6,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "cubone",
+    "name": "Cubone",
+    "cost": 4,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "cyndaquil",
+    "name": "Cyndaquil",
+    "cost": 4,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "delcatty",
+    "name": "Delcatty",
+    "cost": 6,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "delibird",
+    "name": "Delibird",
+    "cost": 4,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "dewgong",
+    "name": "Dewgong",
+    "cost": 8,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "diglett",
+    "name": "Diglett",
+    "cost": 3,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "ditto",
+    "name": "Ditto",
+    "cost": 3,
+    "legal_moves": 0,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "dodrio",
+    "name": "Dodrio",
+    "cost": 8,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "doduo",
+    "name": "Doduo",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "donphan",
+    "name": "Donphan",
+    "cost": 9,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "dragonair",
+    "name": "Dragonair",
+    "cost": 7,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "dragonite",
+    "name": "Dragonite",
+    "cost": 11,
+    "legal_moves": 39,
+    "c4": "82251",
+    "ordered": "1974024"
+   },
+   {
+    "species": "drapion",
+    "name": "Drapion",
+    "cost": 9,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "dratini",
+    "name": "Dratini",
+    "cost": 4,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "drifblim",
+    "name": "Drifblim",
+    "cost": 9,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "drifloon",
+    "name": "Drifloon",
+    "cost": 5,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "drowzee",
+    "name": "Drowzee",
+    "cost": 4,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "dugtrio",
+    "name": "Dugtrio",
+    "cost": 6,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "dunsparce",
+    "name": "Dunsparce",
+    "cost": 7,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "dusclops",
+    "name": "Dusclops",
+    "cost": 8,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "dusknoir",
+    "name": "Dusknoir",
+    "cost": 9,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "duskull",
+    "name": "Duskull",
+    "cost": 4,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "dustox",
+    "name": "Dustox",
+    "cost": 6,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "eevee",
+    "name": "Eevee",
+    "cost": 4,
+    "legal_moves": 9,
+    "c4": "126",
+    "ordered": "3024"
+   },
+   {
+    "species": "ekans",
+    "name": "Ekans",
+    "cost": 3,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "electabuzz",
+    "name": "Electabuzz",
+    "cost": 8,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "electivire",
+    "name": "Electivire",
+    "cost": 10,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "electrike",
+    "name": "Electrike",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "electrode",
+    "name": "Electrode",
+    "cost": 8,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "elekid",
+    "name": "Elekid",
+    "cost": 5,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "empoleon",
+    "name": "Empoleon",
+    "cost": 10,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "espeon",
+    "name": "Espeon",
+    "cost": 9,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "exeggcute",
+    "name": "Exeggcute",
+    "cost": 4,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "exeggutor",
+    "name": "Exeggutor",
+    "cost": 9,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "exploud",
+    "name": "Exploud",
+    "cost": 8,
+    "legal_moves": 30,
+    "c4": "27405",
+    "ordered": "657720"
+   },
+   {
+    "species": "farfetchd",
+    "name": "Farfetch’d",
+    "cost": 5,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "fearow",
+    "name": "Fearow",
+    "cost": 7,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "feebas",
+    "name": "Feebas",
+    "cost": 1,
+    "legal_moves": 9,
+    "c4": "126",
+    "ordered": "3024"
+   },
+   {
+    "species": "feraligatr",
+    "name": "Feraligatr",
+    "cost": 10,
+    "legal_moves": 31,
+    "c4": "31465",
+    "ordered": "755160"
+   },
+   {
+    "species": "finneon",
+    "name": "Finneon",
+    "cost": 4,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "flaaffy",
+    "name": "Flaaffy",
+    "cost": 5,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "flareon",
+    "name": "Flareon",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "floatzel",
+    "name": "Floatzel",
+    "cost": 9,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "flygon",
+    "name": "Flygon",
+    "cost": 9,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "forretress",
+    "name": "Forretress",
+    "cost": 8,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "froslass",
+    "name": "Froslass",
+    "cost": 8,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "furret",
+    "name": "Furret",
+    "cost": 7,
+    "legal_moves": 30,
+    "c4": "27405",
+    "ordered": "657720"
+   },
+   {
+    "species": "gabite",
+    "name": "Gabite",
+    "cost": 6,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "gallade",
+    "name": "Gallade",
+    "cost": 9,
+    "legal_moves": 32,
+    "c4": "35960",
+    "ordered": "863040"
+   },
+   {
+    "species": "garchomp",
+    "name": "Garchomp",
+    "cost": 11,
+    "legal_moves": 31,
+    "c4": "31465",
+    "ordered": "755160"
+   },
+   {
+    "species": "gardevoir",
+    "name": "Gardevoir",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "gastly",
+    "name": "Gastly",
+    "cost": 4,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "gastrodon",
+    "name": "Gastrodon",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "gengar",
+    "name": "Gengar",
+    "cost": 9,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "geodude",
+    "name": "Geodude",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "gible",
+    "name": "Gible",
+    "cost": 4,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "girafarig",
+    "name": "Girafarig",
+    "cost": 8,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "glaceon",
+    "name": "Glaceon",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "glalie",
+    "name": "Glalie",
+    "cost": 8,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "glameow",
+    "name": "Glameow",
+    "cost": 4,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "gligar",
+    "name": "Gligar",
+    "cost": 7,
+    "legal_moves": 31,
+    "c4": "31465",
+    "ordered": "755160"
+   },
+   {
+    "species": "gliscor",
+    "name": "Gliscor",
+    "cost": 9,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "gloom",
+    "name": "Gloom",
+    "cost": 6,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "golbat",
+    "name": "Golbat",
+    "cost": 8,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "goldeen",
+    "name": "Goldeen",
+    "cost": 4,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "golduck",
+    "name": "Golduck",
+    "cost": 9,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "golem",
+    "name": "Golem",
+    "cost": 8,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "gorebyss",
+    "name": "Gorebyss",
+    "cost": 8,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "granbull",
+    "name": "Granbull",
+    "cost": 8,
+    "legal_moves": 31,
+    "c4": "31465",
+    "ordered": "755160"
+   },
+   {
+    "species": "graveler",
+    "name": "Graveler",
+    "cost": 6,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "grimer",
+    "name": "Grimer",
+    "cost": 4,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "grotle",
+    "name": "Grotle",
+    "cost": 6,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "grovyle",
+    "name": "Grovyle",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "growlithe",
+    "name": "Growlithe",
+    "cost": 5,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "grumpig",
+    "name": "Grumpig",
+    "cost": 8,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "gulpin",
+    "name": "Gulpin",
+    "cost": 4,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "gyarados",
+    "name": "Gyarados",
+    "cost": 10,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "happiny",
+    "name": "Happiny",
+    "cost": 2,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "hariyama",
+    "name": "Hariyama",
+    "cost": 8,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "haunter",
+    "name": "Haunter",
+    "cost": 6,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "heracross",
+    "name": "Heracross",
+    "cost": 9,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "hippopotas",
+    "name": "Hippopotas",
+    "cost": 4,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "hippowdon",
+    "name": "Hippowdon",
+    "cost": 9,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "hitmonchan",
+    "name": "Hitmonchan",
+    "cost": 8,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "hitmonlee",
+    "name": "Hitmonlee",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "hitmontop",
+    "name": "Hitmontop",
+    "cost": 8,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "honchkrow",
+    "name": "Honchkrow",
+    "cost": 9,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "hoothoot",
+    "name": "Hoothoot",
+    "cost": 3,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "hoppip",
+    "name": "Hoppip",
+    "cost": 2,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "horsea",
+    "name": "Horsea",
+    "cost": 4,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "houndoom",
+    "name": "Houndoom",
+    "cost": 9,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "houndour",
+    "name": "Houndour",
+    "cost": 4,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "huntail",
+    "name": "Huntail",
+    "cost": 8,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "hypno",
+    "name": "Hypno",
+    "cost": 8,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "igglybuff",
+    "name": "Igglybuff",
+    "cost": 2,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "illumise",
+    "name": "Illumise",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "infernape",
+    "name": "Infernape",
+    "cost": 10,
+    "legal_moves": 32,
+    "c4": "35960",
+    "ordered": "863040"
+   },
+   {
+    "species": "ivysaur",
+    "name": "Ivysaur",
+    "cost": 6,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "jigglypuff",
+    "name": "Jigglypuff",
+    "cost": 3,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "jolteon",
+    "name": "Jolteon",
+    "cost": 9,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "jumpluff",
+    "name": "Jumpluff",
+    "cost": 8,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "jynx",
+    "name": "Jynx",
+    "cost": 8,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "kabuto",
+    "name": "Kabuto",
+    "cost": 5,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "kabutops",
+    "name": "Kabutops",
+    "cost": 9,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "kadabra",
+    "name": "Kadabra",
+    "cost": 6,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "kakuna",
+    "name": "Kakuna",
+    "cost": 1,
+    "legal_moves": 1,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "kangaskhan",
+    "name": "Kangaskhan",
+    "cost": 8,
+    "legal_moves": 38,
+    "c4": "73815",
+    "ordered": "1771560"
+   },
+   {
+    "species": "kecleon",
+    "name": "Kecleon",
+    "cost": 7,
+    "legal_moves": 37,
+    "c4": "66045",
+    "ordered": "1585080"
+   },
+   {
+    "species": "kingdra",
+    "name": "Kingdra",
+    "cost": 10,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "kingler",
+    "name": "Kingler",
+    "cost": 8,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "kirlia",
+    "name": "Kirlia",
+    "cost": 3,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "koffing",
+    "name": "Koffing",
+    "cost": 5,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "krabby",
+    "name": "Krabby",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "kricketot",
+    "name": "Kricketot",
+    "cost": 1,
+    "legal_moves": 1,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "kricketune",
+    "name": "Kricketune",
+    "cost": 6,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "lairon",
+    "name": "Lairon",
+    "cost": 7,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "lanturn",
+    "name": "Lanturn",
+    "cost": 8,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "lapras",
+    "name": "Lapras",
+    "cost": 10,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "larvitar",
+    "name": "Larvitar",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "leafeon",
+    "name": "Leafeon",
+    "cost": 9,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "ledian",
+    "name": "Ledian",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "ledyba",
+    "name": "Ledyba",
+    "cost": 3,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "lickilicky",
+    "name": "Lickilicky",
+    "cost": 9,
+    "legal_moves": 30,
+    "c4": "27405",
+    "ordered": "657720"
+   },
+   {
+    "species": "lickitung",
+    "name": "Lickitung",
+    "cost": 6,
+    "legal_moves": 31,
+    "c4": "31465",
+    "ordered": "755160"
+   },
+   {
+    "species": "lileep",
+    "name": "Lileep",
+    "cost": 5,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "linoone",
+    "name": "Linoone",
+    "cost": 7,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "lombre",
+    "name": "Lombre",
+    "cost": 5,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "lopunny",
+    "name": "Lopunny",
+    "cost": 8,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "lotad",
+    "name": "Lotad",
+    "cost": 2,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "loudred",
+    "name": "Loudred",
+    "cost": 5,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "lucario",
+    "name": "Lucario",
+    "cost": 9,
+    "legal_moves": 32,
+    "c4": "35960",
+    "ordered": "863040"
+   },
+   {
+    "species": "ludicolo",
+    "name": "Ludicolo",
+    "cost": 8,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "lumineon",
+    "name": "Lumineon",
+    "cost": 8,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "lunatone",
+    "name": "Lunatone",
+    "cost": 7,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "luvdisc",
+    "name": "Luvdisc",
+    "cost": 4,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "luxio",
+    "name": "Luxio",
+    "cost": 5,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "luxray",
+    "name": "Luxray",
+    "cost": 9,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "machamp",
+    "name": "Machamp",
+    "cost": 9,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "machoke",
+    "name": "Machoke",
+    "cost": 6,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "machop",
+    "name": "Machop",
+    "cost": 4,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "magby",
+    "name": "Magby",
+    "cost": 5,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "magcargo",
+    "name": "Magcargo",
+    "cost": 6,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "magikarp",
+    "name": "Magikarp",
+    "cost": 1,
+    "legal_moves": 1,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "magmar",
+    "name": "Magmar",
+    "cost": 9,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "magmortar",
+    "name": "Magmortar",
+    "cost": 10,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "magnemite",
+    "name": "Magnemite",
+    "cost": 4,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "magneton",
+    "name": "Magneton",
+    "cost": 8,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "magnezone",
+    "name": "Magnezone",
+    "cost": 10,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "makuhita",
+    "name": "Makuhita",
+    "cost": 2,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "mamoswine",
+    "name": "Mamoswine",
+    "cost": 10,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "manectric",
+    "name": "Manectric",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "mankey",
+    "name": "Mankey",
+    "cost": 4,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "mantine",
+    "name": "Mantine",
+    "cost": 8,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "mantyke",
+    "name": "Mantyke",
+    "cost": 5,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "mareep",
+    "name": "Mareep",
+    "cost": 3,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "marill",
+    "name": "Marill",
+    "cost": 2,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "marowak",
+    "name": "Marowak",
+    "cost": 7,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "marshtomp",
+    "name": "Marshtomp",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "masquerain",
+    "name": "Masquerain",
+    "cost": 7,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "mawile",
+    "name": "Mawile",
+    "cost": 6,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "medicham",
+    "name": "Medicham",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "meditite",
+    "name": "Meditite",
+    "cost": 3,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "meganium",
+    "name": "Meganium",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "meowth",
+    "name": "Meowth",
+    "cost": 4,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "metagross",
+    "name": "Metagross",
+    "cost": 11,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "metang",
+    "name": "Metang",
+    "cost": 7,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "metapod",
+    "name": "Metapod",
+    "cost": 1,
+    "legal_moves": 1,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "mightyena",
+    "name": "Mightyena",
+    "cost": 7,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "milotic",
+    "name": "Milotic",
+    "cost": 10,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "miltank",
+    "name": "Miltank",
+    "cost": 8,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "mime-jr",
+    "name": "Mime Jr.",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "minun",
+    "name": "Minun",
+    "cost": 6,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "misdreavus",
+    "name": "Misdreavus",
+    "cost": 7,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "mismagius",
+    "name": "Mismagius",
+    "cost": 9,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "monferno",
+    "name": "Monferno",
+    "cost": 6,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "mothim",
+    "name": "Mothim",
+    "cost": 7,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "mr-mime",
+    "name": "Mr. Mime",
+    "cost": 8,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "mudkip",
+    "name": "Mudkip",
+    "cost": 4,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "muk",
+    "name": "Muk",
+    "cost": 9,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "munchlax",
+    "name": "Munchlax",
+    "cost": 6,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "murkrow",
+    "name": "Murkrow",
+    "cost": 6,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "natu",
+    "name": "Natu",
+    "cost": 4,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "nidoking",
+    "name": "Nidoking",
+    "cost": 9,
+    "legal_moves": 35,
+    "c4": "52360",
+    "ordered": "1256640"
+   },
+   {
+    "species": "nidoqueen",
+    "name": "Nidoqueen",
+    "cost": 9,
+    "legal_moves": 36,
+    "c4": "58905",
+    "ordered": "1413720"
+   },
+   {
+    "species": "nidoran-f",
+    "name": "Nidoran♀",
+    "cost": 3,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "nidoran-m",
+    "name": "Nidoran♂",
+    "cost": 3,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "nidorina",
+    "name": "Nidorina",
+    "cost": 5,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "nidorino",
+    "name": "Nidorino",
+    "cost": 5,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "nincada",
+    "name": "Nincada",
+    "cost": 3,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "ninetales",
+    "name": "Ninetales",
+    "cost": 9,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "ninjask",
+    "name": "Ninjask",
+    "cost": 8,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "noctowl",
+    "name": "Noctowl",
+    "cost": 7,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "nosepass",
+    "name": "Nosepass",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "numel",
+    "name": "Numel",
+    "cost": 4,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "nuzleaf",
+    "name": "Nuzleaf",
+    "cost": 5,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "octillery",
+    "name": "Octillery",
+    "cost": 8,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "oddish",
+    "name": "Oddish",
+    "cost": 4,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "omanyte",
+    "name": "Omanyte",
+    "cost": 5,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "omastar",
+    "name": "Omastar",
+    "cost": 9,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "onix",
+    "name": "Onix",
+    "cost": 6,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "pachirisu",
+    "name": "Pachirisu",
+    "cost": 6,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "paras",
+    "name": "Paras",
+    "cost": 3,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "parasect",
+    "name": "Parasect",
+    "cost": 6,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "pelipper",
+    "name": "Pelipper",
+    "cost": 7,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "persian",
+    "name": "Persian",
+    "cost": 7,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "phanpy",
+    "name": "Phanpy",
+    "cost": 4,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "pichu",
+    "name": "Pichu",
+    "cost": 1,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "pidgeot",
+    "name": "Pidgeot",
+    "cost": 8,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "pidgeotto",
+    "name": "Pidgeotto",
+    "cost": 5,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "pidgey",
+    "name": "Pidgey",
+    "cost": 3,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "pikachu",
+    "name": "Pikachu",
+    "cost": 4,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "piloswine",
+    "name": "Piloswine",
+    "cost": 8,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "pineco",
+    "name": "Pineco",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "pinsir",
+    "name": "Pinsir",
+    "cost": 9,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "piplup",
+    "name": "Piplup",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "plusle",
+    "name": "Plusle",
+    "cost": 6,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "politoed",
+    "name": "Politoed",
+    "cost": 9,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "poliwag",
+    "name": "Poliwag",
+    "cost": 4,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "poliwhirl",
+    "name": "Poliwhirl",
+    "cost": 6,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "poliwrath",
+    "name": "Poliwrath",
+    "cost": 9,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "ponyta",
+    "name": "Ponyta",
+    "cost": 6,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "poochyena",
+    "name": "Poochyena",
+    "cost": 2,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "porygon",
+    "name": "Porygon",
+    "cost": 6,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "porygon-z",
+    "name": "Porygon-Z",
+    "cost": 10,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "porygon2",
+    "name": "Porygon2",
+    "cost": 9,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "primeape",
+    "name": "Primeape",
+    "cost": 8,
+    "legal_moves": 30,
+    "c4": "27405",
+    "ordered": "657720"
+   },
+   {
+    "species": "prinplup",
+    "name": "Prinplup",
+    "cost": 6,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "probopass",
+    "name": "Probopass",
+    "cost": 9,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "psyduck",
+    "name": "Psyduck",
+    "cost": 4,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "pupitar",
+    "name": "Pupitar",
+    "cost": 6,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "purugly",
+    "name": "Purugly",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "quagsire",
+    "name": "Quagsire",
+    "cost": 7,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "quilava",
+    "name": "Quilava",
+    "cost": 6,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "qwilfish",
+    "name": "Qwilfish",
+    "cost": 7,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "raichu",
+    "name": "Raichu",
+    "cost": 8,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "ralts",
+    "name": "Ralts",
+    "cost": 1,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "rampardos",
+    "name": "Rampardos",
+    "cost": 9,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "rapidash",
+    "name": "Rapidash",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "raticate",
+    "name": "Raticate",
+    "cost": 7,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "rattata",
+    "name": "Rattata",
+    "cost": 3,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "relicanth",
+    "name": "Relicanth",
+    "cost": 8,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "remoraid",
+    "name": "Remoraid",
+    "cost": 4,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "rhydon",
+    "name": "Rhydon",
+    "cost": 8,
+    "legal_moves": 36,
+    "c4": "58905",
+    "ordered": "1413720"
+   },
+   {
+    "species": "rhyhorn",
+    "name": "Rhyhorn",
+    "cost": 5,
+    "legal_moves": 34,
+    "c4": "46376",
+    "ordered": "1113024"
+   },
+   {
+    "species": "rhyperior",
+    "name": "Rhyperior",
+    "cost": 10,
+    "legal_moves": 38,
+    "c4": "73815",
+    "ordered": "1771560"
+   },
+   {
+    "species": "riolu",
+    "name": "Riolu",
+    "cost": 3,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "roselia",
+    "name": "Roselia",
+    "cost": 6,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "roserade",
+    "name": "Roserade",
+    "cost": 9,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "rotom",
+    "name": "Rotom",
+    "cost": 7,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "sableye",
+    "name": "Sableye",
+    "cost": 6,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "salamence",
+    "name": "Salamence",
+    "cost": 11,
+    "legal_moves": 32,
+    "c4": "35960",
+    "ordered": "863040"
+   },
+   {
+    "species": "sandshrew",
+    "name": "Sandshrew",
+    "cost": 4,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "sandslash",
+    "name": "Sandslash",
+    "cost": 8,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "sceptile",
+    "name": "Sceptile",
+    "cost": 10,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "scizor",
+    "name": "Scizor",
+    "cost": 9,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "scyther",
+    "name": "Scyther",
+    "cost": 9,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "seadra",
+    "name": "Seadra",
+    "cost": 7,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "seaking",
+    "name": "Seaking",
+    "cost": 8,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "sealeo",
+    "name": "Sealeo",
+    "cost": 6,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "seedot",
+    "name": "Seedot",
+    "cost": 2,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "seel",
+    "name": "Seel",
+    "cost": 4,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "sentret",
+    "name": "Sentret",
+    "cost": 2,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "seviper",
+    "name": "Seviper",
+    "cost": 8,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "sharpedo",
+    "name": "Sharpedo",
+    "cost": 8,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "shedinja",
+    "name": "Shedinja",
+    "cost": 2,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "shelgon",
+    "name": "Shelgon",
+    "cost": 7,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "shellder",
+    "name": "Shellder",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "shellos",
+    "name": "Shellos",
+    "cost": 4,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "shieldon",
+    "name": "Shieldon",
+    "cost": 5,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "shiftry",
+    "name": "Shiftry",
+    "cost": 8,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "shinx",
+    "name": "Shinx",
+    "cost": 3,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "shroomish",
+    "name": "Shroomish",
+    "cost": 4,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "shuckle",
+    "name": "Shuckle",
+    "cost": 9,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "shuppet",
+    "name": "Shuppet",
+    "cost": 4,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "silcoon",
+    "name": "Silcoon",
+    "cost": 1,
+    "legal_moves": 1,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "skarmory",
+    "name": "Skarmory",
+    "cost": 8,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "skiploom",
+    "name": "Skiploom",
+    "cost": 5,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "skitty",
+    "name": "Skitty",
+    "cost": 3,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "skorupi",
+    "name": "Skorupi",
+    "cost": 4,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "skuntank",
+    "name": "Skuntank",
+    "cost": 8,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "slaking",
+    "name": "Slaking",
+    "cost": 13,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "slakoth",
+    "name": "Slakoth",
+    "cost": 3,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "slowbro",
+    "name": "Slowbro",
+    "cost": 8,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "slowking",
+    "name": "Slowking",
+    "cost": 8,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "slowpoke",
+    "name": "Slowpoke",
+    "cost": 4,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "slugma",
+    "name": "Slugma",
+    "cost": 2,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "smeargle",
+    "name": "Smeargle",
+    "cost": 2,
+    "legal_moves": 0,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "smoochum",
+    "name": "Smoochum",
+    "cost": 4,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "sneasel",
+    "name": "Sneasel",
+    "cost": 7,
+    "legal_moves": 29,
+    "c4": "23751",
+    "ordered": "570024"
+   },
+   {
+    "species": "snorlax",
+    "name": "Snorlax",
+    "cost": 10,
+    "legal_moves": 33,
+    "c4": "40920",
+    "ordered": "982080"
+   },
+   {
+    "species": "snorunt",
+    "name": "Snorunt",
+    "cost": 4,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "snover",
+    "name": "Snover",
+    "cost": 5,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "snubbull",
+    "name": "Snubbull",
+    "cost": 4,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "solrock",
+    "name": "Solrock",
+    "cost": 7,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "spearow",
+    "name": "Spearow",
+    "cost": 3,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "spheal",
+    "name": "Spheal",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "spinarak",
+    "name": "Spinarak",
+    "cost": 2,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "spinda",
+    "name": "Spinda",
+    "cost": 5,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "spiritomb",
+    "name": "Spiritomb",
+    "cost": 8,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "spoink",
+    "name": "Spoink",
+    "cost": 4,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "squirtle",
+    "name": "Squirtle",
+    "cost": 4,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "stantler",
+    "name": "Stantler",
+    "cost": 8,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "staraptor",
+    "name": "Staraptor",
+    "cost": 8,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "staravia",
+    "name": "Staravia",
+    "cost": 5,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "starly",
+    "name": "Starly",
+    "cost": 2,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "starmie",
+    "name": "Starmie",
+    "cost": 9,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "staryu",
+    "name": "Staryu",
+    "cost": 5,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "steelix",
+    "name": "Steelix",
+    "cost": 9,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "stunky",
+    "name": "Stunky",
+    "cost": 4,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "sudowoodo",
+    "name": "Sudowoodo",
+    "cost": 6,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "sunflora",
+    "name": "Sunflora",
+    "cost": 7,
+    "legal_moves": 12,
+    "c4": "495",
+    "ordered": "11880"
+   },
+   {
+    "species": "sunkern",
+    "name": "Sunkern",
+    "cost": 1,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "surskit",
+    "name": "Surskit",
+    "cost": 3,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "swablu",
+    "name": "Swablu",
+    "cost": 4,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "swalot",
+    "name": "Swalot",
+    "cost": 8,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "swampert",
+    "name": "Swampert",
+    "cost": 10,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "swellow",
+    "name": "Swellow",
+    "cost": 7,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "swinub",
+    "name": "Swinub",
+    "cost": 2,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "taillow",
+    "name": "Taillow",
+    "cost": 3,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "tangela",
+    "name": "Tangela",
+    "cost": 7,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "tangrowth",
+    "name": "Tangrowth",
+    "cost": 10,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "tauros",
+    "name": "Tauros",
+    "cost": 8,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "teddiursa",
+    "name": "Teddiursa",
+    "cost": 4,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "tentacool",
+    "name": "Tentacool",
+    "cost": 5,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "tentacruel",
+    "name": "Tentacruel",
+    "cost": 9,
+    "legal_moves": 15,
+    "c4": "1365",
+    "ordered": "32760"
+   },
+   {
+    "species": "togekiss",
+    "name": "Togekiss",
+    "cost": 10,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "togepi",
+    "name": "Togepi",
+    "cost": 2,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "togetic",
+    "name": "Togetic",
+    "cost": 6,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "torchic",
+    "name": "Torchic",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "torkoal",
+    "name": "Torkoal",
+    "cost": 8,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "torterra",
+    "name": "Torterra",
+    "cost": 9,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "totodile",
+    "name": "Totodile",
+    "cost": 4,
+    "legal_moves": 27,
+    "c4": "17550",
+    "ordered": "421200"
+   },
+   {
+    "species": "toxicroak",
+    "name": "Toxicroak",
+    "cost": 8,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "trapinch",
+    "name": "Trapinch",
+    "cost": 4,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "treecko",
+    "name": "Treecko",
+    "cost": 4,
+    "legal_moves": 26,
+    "c4": "14950",
+    "ordered": "358800"
+   },
+   {
+    "species": "tropius",
+    "name": "Tropius",
+    "cost": 8,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "turtwig",
+    "name": "Turtwig",
+    "cost": 4,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "typhlosion",
+    "name": "Typhlosion",
+    "cost": 10,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "tyranitar",
+    "name": "Tyranitar",
+    "cost": 11,
+    "legal_moves": 38,
+    "c4": "73815",
+    "ordered": "1771560"
+   },
+   {
+    "species": "tyrogue",
+    "name": "Tyrogue",
+    "cost": 2,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "umbreon",
+    "name": "Umbreon",
+    "cost": 9,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "unown",
+    "name": "Unown",
+    "cost": 5,
+    "legal_moves": 0,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "ursaring",
+    "name": "Ursaring",
+    "cost": 9,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "vaporeon",
+    "name": "Vaporeon",
+    "cost": 9,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "venomoth",
+    "name": "Venomoth",
+    "cost": 8,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "venonat",
+    "name": "Venonat",
+    "cost": 4,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "venusaur",
+    "name": "Venusaur",
+    "cost": 9,
+    "legal_moves": 17,
+    "c4": "2380",
+    "ordered": "57120"
+   },
+   {
+    "species": "vespiquen",
+    "name": "Vespiquen",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "vibrava",
+    "name": "Vibrava",
+    "cost": 5,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "victreebel",
+    "name": "Victreebel",
+    "cost": 8,
+    "legal_moves": 10,
+    "c4": "210",
+    "ordered": "5040"
+   },
+   {
+    "species": "vigoroth",
+    "name": "Vigoroth",
+    "cost": 7,
+    "legal_moves": 28,
+    "c4": "20475",
+    "ordered": "491400"
+   },
+   {
+    "species": "vileplume",
+    "name": "Vileplume",
+    "cost": 8,
+    "legal_moves": 9,
+    "c4": "126",
+    "ordered": "3024"
+   },
+   {
+    "species": "volbeat",
+    "name": "Volbeat",
+    "cost": 6,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "voltorb",
+    "name": "Voltorb",
+    "cost": 4,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "vulpix",
+    "name": "Vulpix",
+    "cost": 4,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "wailmer",
+    "name": "Wailmer",
+    "cost": 6,
+    "legal_moves": 16,
+    "c4": "1820",
+    "ordered": "43680"
+   },
+   {
+    "species": "wailord",
+    "name": "Wailord",
+    "cost": 9,
+    "legal_moves": 14,
+    "c4": "1001",
+    "ordered": "24024"
+   },
+   {
+    "species": "walrein",
+    "name": "Walrein",
+    "cost": 10,
+    "legal_moves": 22,
+    "c4": "7315",
+    "ordered": "175560"
+   },
+   {
+    "species": "wartortle",
+    "name": "Wartortle",
+    "cost": 6,
+    "legal_moves": 20,
+    "c4": "4845",
+    "ordered": "116280"
+   },
+   {
+    "species": "weavile",
+    "name": "Weavile",
+    "cost": 9,
+    "legal_moves": 25,
+    "c4": "12650",
+    "ordered": "303600"
+   },
+   {
+    "species": "weedle",
+    "name": "Weedle",
+    "cost": 1,
+    "legal_moves": 2,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "weepinbell",
+    "name": "Weepinbell",
+    "cost": 6,
+    "legal_moves": 11,
+    "c4": "330",
+    "ordered": "7920"
+   },
+   {
+    "species": "weezing",
+    "name": "Weezing",
+    "cost": 8,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "whiscash",
+    "name": "Whiscash",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "whismur",
+    "name": "Whismur",
+    "cost": 2,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "wigglytuff",
+    "name": "Wigglytuff",
+    "cost": 7,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "wingull",
+    "name": "Wingull",
+    "cost": 3,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "wobbuffet",
+    "name": "Wobbuffet",
+    "cost": 6,
+    "legal_moves": 0,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "wooper",
+    "name": "Wooper",
+    "cost": 2,
+    "legal_moves": 21,
+    "c4": "5985",
+    "ordered": "143640"
+   },
+   {
+    "species": "wormadam-plant",
+    "name": "Wormadam",
+    "cost": 7,
+    "legal_moves": 13,
+    "c4": "715",
+    "ordered": "17160"
+   },
+   {
+    "species": "wurmple",
+    "name": "Wurmple",
+    "cost": 1,
+    "legal_moves": 3,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "wynaut",
+    "name": "Wynaut",
+    "cost": 3,
+    "legal_moves": 0,
+    "c4": "0",
+    "ordered": "0"
+   },
+   {
+    "species": "xatu",
+    "name": "Xatu",
+    "cost": 8,
+    "legal_moves": 18,
+    "c4": "3060",
+    "ordered": "73440"
+   },
+   {
+    "species": "yanma",
+    "name": "Yanma",
+    "cost": 6,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   },
+   {
+    "species": "yanmega",
+    "name": "Yanmega",
+    "cost": 9,
+    "legal_moves": 23,
+    "c4": "8855",
+    "ordered": "212520"
+   },
+   {
+    "species": "zangoose",
+    "name": "Zangoose",
+    "cost": 8,
+    "legal_moves": 36,
+    "c4": "58905",
+    "ordered": "1413720"
+   },
+   {
+    "species": "zigzagoon",
+    "name": "Zigzagoon",
+    "cost": 2,
+    "legal_moves": 19,
+    "c4": "3876",
+    "ordered": "93024"
+   },
+   {
+    "species": "zubat",
+    "name": "Zubat",
+    "cost": 2,
+    "legal_moves": 24,
+    "c4": "10626",
+    "ordered": "255024"
+   }
+  ],
+  "pruned": {
+   "source": "data/candidates.json",
+   "species": 83,
+   "sets": 292,
+   "cost_mismatch_vs_costs_csv": 0,
+   "six_species_subsets_cost_le_40": {
+    "exact": "317511690",
+    "sci": "3.17 x 10^8"
+   },
+   "sum_of_products_of_set_counts": {
+    "exact": "565350228331",
+    "sci": "5.65 x 10^11"
+   },
+   "team_space": {
+    "exact": "407052164398320",
+    "sci": "4.07 x 10^14"
+   }
+  },
+  "checked": {
+   "source": "results/index.sqlite battles table (GROUP BY run; stages by run prefix)",
+   "cache": "checkpoints/stats/runs_summary.json",
+   "built_at": "2026-12-02T03:28:17",
+   "battles_total": 96720372,
+   "unique_teams_total": 53235,
+   "runs_total": 79,
+   "stages": {
+    "S1": {
+     "label": "S1 (1v1 tables, audits)",
+     "battles": 3960,
+     "unique_teams": 4,
+     "runs": 6
+    },
+    "S2": {
+     "label": "S2 search (CP-SAT, MAP-Elites, racing, surrogate)",
+     "battles": 11928770,
+     "unique_teams": 21695,
+     "runs": 30
+    },
+    "S3": {
+     "label": "S3 (filler races, Stage C)",
+     "battles": 46919680,
+     "unique_teams": 14513,
+     "runs": 29
+    },
+    "S4": {
+     "label": "S4 (Roserade race, move orders)",
+     "battles": 33116160,
+     "unique_teams": 18602,
+     "runs": 7
+    },
+    "S5": {
+     "label": "S5 fresh pool",
+     "battles": 3100000,
+     "unique_teams": 31,
+     "runs": 2
+    },
+    "S6": {
+     "label": "S6 policy tuning",
+     "battles": 2,
+     "unique_teams": 1,
+     "runs": 1
+    },
+    "other": {
+     "label": "other",
+     "battles": 1651800,
+     "unique_teams": 9,
+     "runs": 4
+    }
+   }
+  },
+  "fun": {
+   "fraction_simulated": {
+    "unique_teams": 53235,
+    "text": "1 in 10^42.4",
+    "log10_space_over_unique": 42.377
+   },
+   "brute_force": {
+    "battles_per_team": 3000,
+    "battles_per_second": 716,
+    "years": "1.68e+40",
+    "years_text": "1.68 x 10^40",
+    "multiple_of_universe_age": "1.22e+30",
+    "multiple_of_universe_age_text": "1.22 x 10^30",
+    "universe_age_years": 13800000000.0
+   }
+  }
+ }
+}

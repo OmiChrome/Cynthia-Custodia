@@ -210,11 +210,15 @@ def test_simcount_counts_each_battle_once(tmp_path, monkeypatch):
 
 # ---------------------------------------------------------------------------- 5. README generator
 def test_update_readme_is_idempotent(tmp_path, monkeypatch):
+    # The legacy generator writes to a temp file: the hand-designed README.md (S6) is maintained by
+    # tools/readme_counter.py + tools/check_readme.py and must never be overwritten by this test.
+    out = tmp_path / "README.md"
+    monkeypatch.setattr(update_readme, "README", out)
     assert update_readme.main() == 0
-    first = (REPO / "README.md").read_bytes()
+    first = out.read_bytes()
     plot1 = hashlib.sha256((REPO / "notebooks/plots/progress.png").read_bytes()).hexdigest()
     assert update_readme.main() == 0
-    assert (REPO / "README.md").read_bytes() == first
+    assert out.read_bytes() == first
     assert hashlib.sha256((REPO / "notebooks/plots/progress.png").read_bytes()).hexdigest() == plot1
     text = first.decode()
     assert "**Battles simulated:" in text
@@ -225,6 +229,7 @@ def test_update_readme_never_fails_on_bad_inputs(tmp_path, monkeypatch):
     bad = tmp_path / "findings.json"
     bad.write_text("{not json")
     monkeypatch.setattr(update_readme, "FINDINGS", bad)
+    monkeypatch.setattr(update_readme, "README", tmp_path / "README.md")
     assert update_readme.main() == 0
 
 

@@ -1,0 +1,46 @@
+# Cynthia's Gauntlet chart theme (poster / manga-panel style), used by tools/make_charts.py.
+# Colours are written without a leading '#' because matplotlib treats '#' as a comment in style files.
+# Titles use assets/fonts/DejaVuSans-Bold.ttf, registered by tools/make_charts.py (fontManager.addfont).
+
+# figure / axes surfaces
+figure.facecolor: F6EEE3
+figure.edgecolor: F6EEE3
+figure.dpi: 110
+savefig.dpi: 110
+savefig.facecolor: F6EEE3
+savefig.edgecolor: F6EEE3
+axes.facecolor: F6EEE3
+axes.edgecolor: 1A1416
+axes.linewidth: 1.6
+
+# ink text
+text.color: 1A1416
+axes.labelcolor: 1A1416
+axes.titlecolor: 1A1416
+xtick.color: 1A1416
+ytick.color: 1A1416
+patch.edgecolor: 1A1416
+
+# type scale: base 20, titles 26 bold
+font.size: 20
+axes.labelsize: 22
+axes.titlesize: 26
+axes.titleweight: bold
+xtick.labelsize: 18
+ytick.labelsize: 18
+legend.fontsize: 17
+
+# recessive grid, no top/right spines
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.axisbelow: True
+grid.color: E6D8CC
+grid.linewidth: 1.0
+legend.frameon: False
+
+# colour cycle: sakura, plum, gold, light sakura, slate
+axes.prop_cycle: cycler('color', ['F08FA8', '3A2540', 'D8B46A', 'F6C1CE', '6F7896'])
+
+lines.linewidth: 3
+lines.markersize: 9
