@@ -1,5 +1,7 @@
 <img src="assets/hero.svg" width="100%">
 
+<p align="center"><a href="https://omichrome.github.io/Cynthia-Custodia/"><img src="https://img.shields.io/badge/%F0%9F%8C%B8%20Live%20site-omichrome.github.io%2FCynthia--Custodia-F08FA8?style=for-the-badge&labelColor=3A2540" alt="🌸 Live site"></a></p>
+
 <table>
 <tr>
 <td align="center" width="300">
