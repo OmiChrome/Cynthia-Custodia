@@ -41,7 +41,34 @@ def _vendor_public():
     return CynthiaBot(variant="public")
 
 
+_POL = {}
+
+
+def load_policy(path: str, engine: str = "fast"):
+    """Load a policy file's choose_move (cached). In vendor mode the policy's optional fastsim imports are swapped for
+    the organizers' engine, so vendor runs use only vendor/sim code."""
+    key = (path, engine)
+    if key not in _POL:
+        import importlib.util
+        import types
+        if str(VENDOR) not in sys.path:  # the policy imports engine.* (organizers' modules)
+            sys.path.append(str(VENDOR))
+        src = (REPO / path).read_text()
+        if engine != "fast":
+            src = src.replace("from fastsim.baseline_policy import", "from engine.baseline_policy import")
+            src = src.replace("from fastsim.runner import _get_data as _load", "from engine.data import load_all as _load")
+        mod = types.ModuleType("pol_" + Path(path).stem)
+        mod.__file__ = str(REPO / path)
+        code = compile(src, str(REPO / path), "exec")
+        exec(code, mod.__dict__)  # noqa: S102 - our own policy files (submission/, policies/)
+        _POL[key] = mod.choose_move
+    return _POL[key]
+
+
 def run_any(team, label: str, seed: int, engine: str = "fast", debug: bool = False):
+    if label.startswith("pol:"):  # "pol:<policy.py>|<inner label>" (inner "public" -> engine swaps to "policy")
+        path, inner = label[4:].split("|", 1)
+        return _run_pol(team, inner, seed, engine, debug, load_policy(path, engine))
     if engine == "fast":
         if str(REPO) not in sys.path:
             sys.path.insert(0, str(REPO))
@@ -69,5 +96,26 @@ def run_any(team, label: str, seed: int, engine: str = "fast", debug: bool = Fal
             sys.path.insert(0, str(VENDOR))
         from engine.runner import run_battle
         return run_battle(team, seed=seed, variant=label, debug=debug)
+    finally:
+        os.chdir(cwd)
+
+
+def _run_pol(team, label, seed, engine, debug, policy):
+    if engine == "fast":
+        if str(REPO) not in sys.path:
+            sys.path.insert(0, str(REPO))
+        from fastsim.runner import run_battle
+        if label.startswith("file:"):
+            return run_battle(team, seed=seed, variant=str(REPO / label[5:]), debug=debug, policy=policy)
+        return run_battle(team, seed=seed, variant=label, debug=debug, policy=policy)
+    if label.startswith("file:") or label.startswith("public_lead:"):
+        raise ValueError("vendor policy runs support official variants only")
+    cwd = os.getcwd()
+    try:
+        os.chdir(VENDOR)
+        if str(VENDOR) not in sys.path:
+            sys.path.insert(0, str(VENDOR))
+        from engine.runner import run_battle
+        return run_battle(team, seed=seed, variant=label, debug=debug, policy=policy)
     finally:
         os.chdir(cwd)

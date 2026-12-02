@@ -81,7 +81,7 @@ flowchart LR
 ## 🔢 By the numbers
 
 <!-- COUNTER -->
-| 🧮 battles simulated | **101,854,175** |
+| 🧮 battles simulated | **101,854,177** |
 |---|---|
 | ☁️ on GitHub Actions | 81,161,578 (80%) |
 | ⏱️ Actions minutes | 5,372 over 37 workflow runs (761 runner jobs, 4 vCPU each) |

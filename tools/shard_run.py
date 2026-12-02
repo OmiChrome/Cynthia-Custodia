@@ -56,6 +56,13 @@ class SpecError(ValueError):
 
 # ---------------------------------------------------------------------------- spec
 def label_ok(label: str) -> bool:
+    if label.startswith("pol:"):
+        if "|" not in label:
+            return False
+        path, inner = label[4:].split("|", 1)
+        pp = Path(path)
+        return (path.endswith(".py") and not pp.is_absolute() and ".." not in pp.parts
+                and pp.parts[0] in ("submission", "policies") and label_ok(inner))
     if label in OFFICIAL:
         return True
     if label.startswith("public_lead:"):
@@ -68,6 +75,9 @@ def label_ok(label: str) -> bool:
 
 def norm_label(label: str) -> str:
     """Label as stored in the index (same rule as tools/simapi._norm_variant)."""
+    if label.startswith("pol:"):
+        path, inner = label[4:].split("|", 1)
+        return "pol:" + Path(path).stem + "|" + norm_label(inner)
     if label.startswith("file:"):
         return "file:" + Path(label[5:]).stem
     return label
