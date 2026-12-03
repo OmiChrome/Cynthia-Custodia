@@ -32,8 +32,8 @@ S_STEER = {"public_canonical": 0.6, **{o: 0.3 / 8 for o in CORE[1:]}, **{o: 0.1 
 
 def units(spec):
     s0, n, ch = spec["seed_start"], spec["n"], spec.get("chunk", 250)
-    return [(e["id"], e["team"], e.get("policy"), o, s, min(ch, s0 + n - s))
-            for e in spec["entries"] for o in spec["opps"] for s in range(s0, s0 + n, ch)]
+    return [(e["id"], e["team"], e.get("policy"), o, s, min(ch, s0 + e.get("n", n) - s))
+            for e in spec["entries"] for o in spec["opps"] for s in range(s0, s0 + e.get("n", n), ch)]
 
 
 def run_unit(u):

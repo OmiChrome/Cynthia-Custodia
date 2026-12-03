@@ -1,130 +1,8 @@
 {
- "name": "bench2",
- "seed_start": 1000000,
- "n": 500,
+ "name": "holdout",
+ "seed_start": 60000000,
+ "n": 10000,
  "chunk": 250,
- "entries": [
-  {
-   "id": "e96a49+twk",
-   "team": "submission/team.json",
-   "policy": "policies/rivals/twinkle_policy.py"
-  },
-  {
-   "id": "e96a49+gal",
-   "team": "submission/team.json",
-   "policy": "policies/rivals/galaxy_policy.py"
-  },
-  {
-   "id": "a46047+twk",
-   "team": "submission/team_with_policy.json",
-   "policy": "policies/rivals/twinkle_policy.py"
-  },
-  {
-   "id": "a46047+gal",
-   "team": "submission/team_with_policy.json",
-   "policy": "policies/rivals/galaxy_policy.py"
-  },
-  {
-   "id": "meo+twk",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": "policies/rivals/twinkle_policy.py"
-  },
-  {
-   "id": "meo+gal",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": "policies/rivals/galaxy_policy.py"
-  },
-  {
-   "id": "ds+twk",
-   "team": "jobs/org/team_datasage.json",
-   "policy": "policies/rivals/twinkle_policy.py"
-  },
-  {
-   "id": "ds+gal",
-   "team": "jobs/org/team_datasage.json",
-   "policy": "policies/rivals/galaxy_policy.py"
-  },
-  {
-   "id": "pcsd+twk",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "policies/rivals/twinkle_policy.py"
-  },
-  {
-   "id": "pcsd+gal",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "policies/rivals/galaxy_policy.py"
-  },
-  {
-   "id": "twk+none",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": null
-  },
-  {
-   "id": "twk+ours",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": "submission/policy.py"
-  },
-  {
-   "id": "twk+meo",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": "policies/rivals/meomeow_policy.py"
-  },
-  {
-   "id": "twk+ds",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": "policies/rivals/datasage_policy.py"
-  },
-  {
-   "id": "twk+pcsd",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": "policies/rivals/pcsd_policy.py"
-  },
-  {
-   "id": "twk+twk",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": "policies/rivals/twinkle_policy.py"
-  },
-  {
-   "id": "twk+gal",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": "policies/rivals/galaxy_policy.py"
-  },
-  {
-   "id": "gal+none",
-   "team": "jobs/org/team_galaxy.json",
-   "policy": null
-  },
-  {
-   "id": "gal+ours",
-   "team": "jobs/org/team_galaxy.json",
-   "policy": "submission/policy.py"
-  },
-  {
-   "id": "gal+meo",
-   "team": "jobs/org/team_galaxy.json",
-   "policy": "policies/rivals/meomeow_policy.py"
-  },
-  {
-   "id": "gal+ds",
-   "team": "jobs/org/team_galaxy.json",
-   "policy": "policies/rivals/datasage_policy.py"
-  },
-  {
-   "id": "gal+pcsd",
-   "team": "jobs/org/team_galaxy.json",
-   "policy": "policies/rivals/pcsd_policy.py"
-  },
-  {
-   "id": "gal+twk",
-   "team": "jobs/org/team_galaxy.json",
-   "policy": "policies/rivals/twinkle_policy.py"
-  },
-  {
-   "id": "gal+gal",
-   "team": "jobs/org/team_galaxy.json",
-   "policy": "policies/rivals/galaxy_policy.py"
-  }
- ],
  "opps": [
   "public_canonical",
   "glaceon",
@@ -137,5 +15,48 @@
   "status",
   "aggressive",
   "patient"
+ ],
+ "entries": [
+  {
+   "id": "v2sac",
+   "team": "jobs/org/team_v2_sac.json",
+   "policy": "policies/dev/v2_c2.py"
+  },
+  {
+   "id": "v2nonsac",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/dev/v2_c2.py",
+   "n": 4000
+  },
+  {
+   "id": "v2ralts",
+   "team": "jobs/org/team_v2_ralts.json",
+   "policy": "policies/dev/v2_c2.py",
+   "n": 4000
+  },
+  {
+   "id": "ds+ds",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "policies/rivals/datasage_policy.py",
+   "n": 2000
+  },
+  {
+   "id": "meo+meo",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/meomeow_policy.py",
+   "n": 2000
+  },
+  {
+   "id": "twk+twk",
+   "team": "jobs/org/team_twinkle.json",
+   "policy": "policies/rivals/twinkle_policy.py",
+   "n": 2000
+  },
+  {
+   "id": "pcsd+pcsd",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/rivals/pcsd_policy.py",
+   "n": 2000
+  }
  ]
 }
