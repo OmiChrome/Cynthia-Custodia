@@ -13,11 +13,11 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO)); sys.path.insert(0, str(REPO / "tools"))
-from org_bench import CORE, SIDE  # noqa: E402
+from org_bench import CORE, SIDE, S_WEIGHTS  # noqa: E402
 
 FILE = {o: f"file:pool/real/{o}.json" for o in CORE[:5]}
 LABELS = [FILE.get(o, o) for o in CORE + SIDE]
-WTS = [0.8 / len(CORE)] * len(CORE) + [0.2 / len(SIDE)] * len(SIDE)
+WTS = [S_WEIGHTS[o] for o in CORE + SIDE]
 
 
 def main():
@@ -46,7 +46,7 @@ def main():
                 wins = [x["win"] for x in rows]
                 w = [sum(wins[i * n:(i + 1) * n]) / n for i in range(len(labels))]
                 vec[c] = [sum(WTS[i] * wins[i * n + j] for i in range(len(labels))) for j in range(n)]
-                recs[c] = {"name": c, "tags": names[c].get("tags", []), "team": names[c]["team"], "n": n,
+                recs[c] = {"name": c, "tags": names[c].get("tags", []), "team": names[c]["team"], "n": n, "turns_win": (sum(x["turns"] for x in rows if x["win"]) / max(1, sum(x["win"] for x in rows))),
                            "S": 100 * sum(x * y for x, y in zip(WTS, w)), "per": {o: round(100 * v, 2) for o, v in zip(CORE + SIDE, w)}}
             order = sorted(alive, key=lambda c: -recs[c]["S"])
             ref = order[0]

@@ -26,10 +26,10 @@ SPACE = {  # name: (lo, hi, kind) ; kind "c" = categorical (lo = list of choices
 }
 SRC = (REPO / "policies" / "dev" / "v2_base.py").read_text()
 sys.path.insert(0, str(REPO / "tools"))
-from org_bench import CORE, SIDE  # noqa: E402
+from org_bench import CORE, SIDE, S_WEIGHTS  # noqa: E402
 FILE = {o: f"file:pool/real/{o}.json" for o in CORE[:5]}
 LABELS = [FILE.get(o, o) for o in CORE + SIDE]
-WTS = [0.8 / len(CORE)] * len(CORE) + [0.2 / len(SIDE)] * len(SIDE)
+WTS = [S_WEIGHTS[o] for o in CORE + SIDE]
 
 
 def default_params():
@@ -82,7 +82,7 @@ def race(ev, prefetch, team, cands, s0, rungs, tag):
             wins = [x["win"] for x in rows]
             w = [sum(wins[i * n:(i + 1) * n]) / n for i in range(L)]
             vec[c] = [sum(WTS[i] * wins[i * n + j] for i in range(L)) for j in range(n)]  # per-seed S contribution
-            recs[c] = {"name": c, "path": cands[c], "n": n, "per": dict(zip(CORE + SIDE, w)), "P": sum(a * b for a, b in zip(WTS, w))}
+            recs[c] = {"name": c, "path": cands[c], "n": n, "turns_win": (sum(x["turns"] for x in rows if x["win"]) / max(1, sum(x["win"] for x in rows))), "per": dict(zip(CORE + SIDE, w)), "P": sum(a * b for a, b in zip(WTS, w))}
         ref = "inc" if "inc" in vec else alive[0]
         for c in alive:
             d = [x - y for x, y in zip(vec[c], vec[ref])]; m = sum(d) / len(d)

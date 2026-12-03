@@ -21,6 +21,9 @@ from org_repro import ROOT, RELOAD, build_sim, _init  # noqa: E402
 CORE = ["public_canonical", "glaceon", "salamence", "glaceon_salamence", "glaceon_for_roserade_salamence",
         "offensive", "defensive", "speed", "status"]
 SIDE = ["aggressive", "patient"]
+# Objective S (steering update, docs/POSTMORTEM.md best fit): public dominates the board.
+# S = 0.6*public + 0.3*mean(4 Glaceon/Salamence swaps + offensive/defensive/speed/status) + 0.1*mean(aggressive, patient)
+S_WEIGHTS = {"public_canonical": 0.6, **{o: 0.3 / 8 for o in CORE[1:]}, **{o: 0.1 / 2 for o in SIDE}}
 
 
 def units(spec):
