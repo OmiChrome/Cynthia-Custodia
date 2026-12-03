@@ -2129,28 +2129,31 @@ import math
 
 # ---------------------------------------------------------------------------------------------- tunables
 PARAMS = {
-    "KO_CONF": 0.787,
+    "KO_CONF": 0.744,
     "DANGER": 0.5,
     "SWITCH_MARGIN": 1.0,
     "CRIT_W": 1.0,
     "ACC_W": 1.0,
     "PRIO_CHIP": 0.25,
-    "ENABLE": 15,
+    "ENABLE": 13,
     "MODE": 2,
-    "RISK": 0.945,
-    "KILL": 2.914,
-    "DEATH": 2.983,
-    "W_MIN": 0.234,
-    "SW_STAY": -0.941,
-    "SW_GAIN": 0.516,
+    "RISK": 1.0,
+    "KILL": 3.0,
+    "DEATH": 2.65,
+    "W_MIN": 0.759,
+    "SW_STAY": -1.5,
+    "SW_GAIN": 0.965,
     "HORIZON": 5,
-    "SURV": 0.656,
-    "SLOW_HIT": 0.878,
-    "SURE_KO": 0.771,
-    "SWIN_DEATH": 1.65,
+    "SURV": 1.115,
+    "SLOW_HIT": 0.903,
+    "SURE_KO": 1.0,
+    "SWIN_DEATH": 2.622,
     "GUESS": 1,
-    "GUARD": 0.0,
+    "GUARD": 0.308,
     "SW_COOL": 0,
+    "PIVOT": 0,
+    "PIVOT_PKO": 0.6,
+    "PIVOT_CMAX": 2,
     "SCOPE": 0
 }
 
@@ -2396,10 +2399,14 @@ def _policy(obs):
     return base
 
 
-def _w(sp):
+def _cost(sp):
     p = _data().pokemon[sp]
     bst = p.hp + p.attack + p.defense + p.sp_atk + p.sp_def + p.speed
-    cost = max(1, int(round((bst - 150) / 40.0)))
+    return max(1, int(round((bst - 150) / 40.0)))
+
+
+def _w(sp):
+    cost = _cost(sp)
     return PARAMS["W_MIN"] + (1.0 - PARAMS["W_MIN"]) * min(1.0, (cost - 1) / 9.0)
 
 
@@ -2549,6 +2556,20 @@ def _evaluator(obs):
                 and bv - vals[base["index"]] <= PARAMS["GUARD"]:
             best = base
     cool = turn - _LAST_SW[0] < int(PARAMS.get("SW_COOL", 0))
+    if int(PARAMS.get("PIVOT", 0)) and not can_ko_first and switches and turn - _LAST_SW[0] > 1:
+        they_first = oprio > 0 or ost["spe"] >= my_spe
+        if they_first and p_they_ko >= PARAMS["PIVOT_PKO"] and _cost(me_sp) >= 6:
+            fod, fw = None, None
+            for a in switches:
+                b = bench.get(a["index"])
+                if not b or b.get("fainted"):
+                    continue
+                bw = _cost(b["species"])
+                if bw <= PARAMS["PIVOT_CMAX"] and (fw is None or bw < fw):
+                    fod, fw = a, bw
+            if fod is not None:
+                _LAST_SW[0] = turn
+                return fod
     if not can_ko_first and not cool and switches and (int(PARAMS["ENABLE"]) & 2):
         stay = _exchange(me_sp, me_hp, me_max, my_spe, [m["identifier"] for m in me["moves"] if m["pp"] > 0], m_st,
                          opp_sp, opp_hp, ost["hp"], ost["spe"], opp_moves, o_st, False)
