@@ -108,6 +108,16 @@ def main():
             fm = (f1, rng.choice(sets[f1]))
             mons = [fm] + others if kind == "sac1" else others[:2] + [fm] + others[2:]
             made += add(f"{kind}:{len(pool)}", mons, [kind])
+    made, tries = 0, 0  # non-sac: no fodder at all (every member costs >= 4)
+    while made < a.n_sac // 3 and tries < 200000:
+        tries += 1
+        pick = set()
+        while len(pick) < 6:
+            pick.add(rng.choices(rest, weights=wts)[0])
+        pick = sorted(pick, key=lambda s: -cost[s])
+        if not (36 <= sum(cost[s] for s in pick) <= 40):
+            continue
+        made += add(f"nonsac:{len(pool)}", [(s, rng.choice(sets[s])) for s in pick], ["nonsac"])
     json.dump(pool, open(REPO / a.out, "w"), indent=0)
     print(f"[pool] {len(pool)} teams ({sum('sac' in t['tags'] for t in pool)} sac, {sum('nonsac' in t['tags'] for t in pool)} non-sac); "
           f"fodder species {len(fodder)}, others {len(rest)}")
