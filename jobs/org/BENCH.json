@@ -1,0 +1,146 @@
+{
+ "name": "bench1",
+ "seed_start": 1000000,
+ "n": 500,
+ "chunk": 250,
+ "entries": [
+  {
+   "id": "e96a49+none",
+   "team": "submission/team.json",
+   "policy": null
+  },
+  {
+   "id": "e96a49+ours",
+   "team": "submission/team.json",
+   "policy": "submission/policy.py"
+  },
+  {
+   "id": "e96a49+meo",
+   "team": "submission/team.json",
+   "policy": "policies/rivals/meomeow_policy.py"
+  },
+  {
+   "id": "e96a49+ds",
+   "team": "submission/team.json",
+   "policy": "policies/rivals/datasage_policy.py"
+  },
+  {
+   "id": "e96a49+pcsd",
+   "team": "submission/team.json",
+   "policy": "policies/rivals/pcsd_policy.py"
+  },
+  {
+   "id": "a46047+none",
+   "team": "submission/team_with_policy.json",
+   "policy": null
+  },
+  {
+   "id": "a46047+ours",
+   "team": "submission/team_with_policy.json",
+   "policy": "submission/policy.py"
+  },
+  {
+   "id": "a46047+meo",
+   "team": "submission/team_with_policy.json",
+   "policy": "policies/rivals/meomeow_policy.py"
+  },
+  {
+   "id": "a46047+ds",
+   "team": "submission/team_with_policy.json",
+   "policy": "policies/rivals/datasage_policy.py"
+  },
+  {
+   "id": "a46047+pcsd",
+   "team": "submission/team_with_policy.json",
+   "policy": "policies/rivals/pcsd_policy.py"
+  },
+  {
+   "id": "meo+none",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": null
+  },
+  {
+   "id": "meo+ours",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "submission/policy.py"
+  },
+  {
+   "id": "meo+meo",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/meomeow_policy.py"
+  },
+  {
+   "id": "meo+ds",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/datasage_policy.py"
+  },
+  {
+   "id": "meo+pcsd",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/pcsd_policy.py"
+  },
+  {
+   "id": "ds+none",
+   "team": "jobs/org/team_datasage.json",
+   "policy": null
+  },
+  {
+   "id": "ds+ours",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "submission/policy.py"
+  },
+  {
+   "id": "ds+meo",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "policies/rivals/meomeow_policy.py"
+  },
+  {
+   "id": "ds+ds",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "policies/rivals/datasage_policy.py"
+  },
+  {
+   "id": "ds+pcsd",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "policies/rivals/pcsd_policy.py"
+  },
+  {
+   "id": "pcsd+none",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": null
+  },
+  {
+   "id": "pcsd+ours",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "submission/policy.py"
+  },
+  {
+   "id": "pcsd+meo",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/rivals/meomeow_policy.py"
+  },
+  {
+   "id": "pcsd+ds",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/rivals/datasage_policy.py"
+  },
+  {
+   "id": "pcsd+pcsd",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/rivals/pcsd_policy.py"
+  }
+ ],
+ "opps": [
+  "public_canonical",
+  "glaceon",
+  "salamence",
+  "glaceon_salamence",
+  "glaceon_for_roserade_salamence",
+  "offensive",
+  "defensive",
+  "speed",
+  "status",
+  "aggressive",
+  "patient"
+ ]
+}
