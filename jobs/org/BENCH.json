@@ -1,133 +1,128 @@
 {
- "name": "bench1",
+ "name": "bench2",
  "seed_start": 1000000,
  "n": 500,
  "chunk": 250,
  "entries": [
   {
-   "id": "e96a49+none",
+   "id": "e96a49+twk",
    "team": "submission/team.json",
+   "policy": "policies/rivals/twinkle_policy.py"
+  },
+  {
+   "id": "e96a49+gal",
+   "team": "submission/team.json",
+   "policy": "policies/rivals/galaxy_policy.py"
+  },
+  {
+   "id": "a46047+twk",
+   "team": "submission/team_with_policy.json",
+   "policy": "policies/rivals/twinkle_policy.py"
+  },
+  {
+   "id": "a46047+gal",
+   "team": "submission/team_with_policy.json",
+   "policy": "policies/rivals/galaxy_policy.py"
+  },
+  {
+   "id": "meo+twk",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/twinkle_policy.py"
+  },
+  {
+   "id": "meo+gal",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/galaxy_policy.py"
+  },
+  {
+   "id": "ds+twk",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "policies/rivals/twinkle_policy.py"
+  },
+  {
+   "id": "ds+gal",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "policies/rivals/galaxy_policy.py"
+  },
+  {
+   "id": "pcsd+twk",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/rivals/twinkle_policy.py"
+  },
+  {
+   "id": "pcsd+gal",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/rivals/galaxy_policy.py"
+  },
+  {
+   "id": "twk+none",
+   "team": "jobs/org/team_twinkle.json",
    "policy": null
   },
   {
-   "id": "e96a49+ours",
-   "team": "submission/team.json",
+   "id": "twk+ours",
+   "team": "jobs/org/team_twinkle.json",
    "policy": "submission/policy.py"
   },
   {
-   "id": "e96a49+meo",
-   "team": "submission/team.json",
+   "id": "twk+meo",
+   "team": "jobs/org/team_twinkle.json",
    "policy": "policies/rivals/meomeow_policy.py"
   },
   {
-   "id": "e96a49+ds",
-   "team": "submission/team.json",
+   "id": "twk+ds",
+   "team": "jobs/org/team_twinkle.json",
    "policy": "policies/rivals/datasage_policy.py"
   },
   {
-   "id": "e96a49+pcsd",
-   "team": "submission/team.json",
+   "id": "twk+pcsd",
+   "team": "jobs/org/team_twinkle.json",
    "policy": "policies/rivals/pcsd_policy.py"
   },
   {
-   "id": "a46047+none",
-   "team": "submission/team_with_policy.json",
+   "id": "twk+twk",
+   "team": "jobs/org/team_twinkle.json",
+   "policy": "policies/rivals/twinkle_policy.py"
+  },
+  {
+   "id": "twk+gal",
+   "team": "jobs/org/team_twinkle.json",
+   "policy": "policies/rivals/galaxy_policy.py"
+  },
+  {
+   "id": "gal+none",
+   "team": "jobs/org/team_galaxy.json",
    "policy": null
   },
   {
-   "id": "a46047+ours",
-   "team": "submission/team_with_policy.json",
+   "id": "gal+ours",
+   "team": "jobs/org/team_galaxy.json",
    "policy": "submission/policy.py"
   },
   {
-   "id": "a46047+meo",
-   "team": "submission/team_with_policy.json",
+   "id": "gal+meo",
+   "team": "jobs/org/team_galaxy.json",
    "policy": "policies/rivals/meomeow_policy.py"
   },
   {
-   "id": "a46047+ds",
-   "team": "submission/team_with_policy.json",
+   "id": "gal+ds",
+   "team": "jobs/org/team_galaxy.json",
    "policy": "policies/rivals/datasage_policy.py"
   },
   {
-   "id": "a46047+pcsd",
-   "team": "submission/team_with_policy.json",
+   "id": "gal+pcsd",
+   "team": "jobs/org/team_galaxy.json",
    "policy": "policies/rivals/pcsd_policy.py"
   },
   {
-   "id": "meo+none",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": null
+   "id": "gal+twk",
+   "team": "jobs/org/team_galaxy.json",
+   "policy": "policies/rivals/twinkle_policy.py"
   },
   {
-   "id": "meo+ours",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": "submission/policy.py"
-  },
-  {
-   "id": "meo+meo",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": "policies/rivals/meomeow_policy.py"
-  },
-  {
-   "id": "meo+ds",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": "policies/rivals/datasage_policy.py"
-  },
-  {
-   "id": "meo+pcsd",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": "policies/rivals/pcsd_policy.py"
-  },
-  {
-   "id": "ds+none",
-   "team": "jobs/org/team_datasage.json",
-   "policy": null
-  },
-  {
-   "id": "ds+ours",
-   "team": "jobs/org/team_datasage.json",
-   "policy": "submission/policy.py"
-  },
-  {
-   "id": "ds+meo",
-   "team": "jobs/org/team_datasage.json",
-   "policy": "policies/rivals/meomeow_policy.py"
-  },
-  {
-   "id": "ds+ds",
-   "team": "jobs/org/team_datasage.json",
-   "policy": "policies/rivals/datasage_policy.py"
-  },
-  {
-   "id": "ds+pcsd",
-   "team": "jobs/org/team_datasage.json",
-   "policy": "policies/rivals/pcsd_policy.py"
-  },
-  {
-   "id": "pcsd+none",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": null
-  },
-  {
-   "id": "pcsd+ours",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "submission/policy.py"
-  },
-  {
-   "id": "pcsd+meo",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "policies/rivals/meomeow_policy.py"
-  },
-  {
-   "id": "pcsd+ds",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "policies/rivals/datasage_policy.py"
-  },
-  {
-   "id": "pcsd+pcsd",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "policies/rivals/pcsd_policy.py"
+   "id": "gal+gal",
+   "team": "jobs/org/team_galaxy.json",
+   "policy": "policies/rivals/galaxy_policy.py"
   }
  ],
  "opps": [
