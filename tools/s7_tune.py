@@ -7,6 +7,7 @@ incumbent by < 0.3 pp in 2 consecutive rounds.
   python tools/s6_tune.py --rounds 4 --k 36 --block 96
 -> checkpoints/S6/tune.json (all records), checkpoints/S6/tune_best.json (best PARAMS + paired stats vs default)
 """
+import os
 import argparse
 import json
 import math
@@ -25,7 +26,7 @@ SPACE = {  # name: (lo, hi, kind) ; kind "c" = categorical (lo = list of choices
     "W_MIN": (0.2, 1.0, "f"), "SW_STAY": (-1.5, 0.2, "f"), "SW_GAIN": (0.1, 1.5, "f"), "SWIN_DEATH": (0.5, 4.0, "f"),
     "SURV": (0.6, 1.4, "f"), "SLOW_HIT": (0.0, 1.0, "f"), "SURE_KO": (0.0, 1.0, "f"), "HORIZON": (2, 6, "i"),
 }
-SRC = (REPO / "policies" / "dev" / "v2_base.py").read_text()
+SRC = (REPO / os.environ.get("S7_SRC", "policies/dev/v2_base.py")).read_text()
 sys.path.insert(0, str(REPO / "tools"))
 from org_bench import CORE, SIDE, S_WEIGHTS  # noqa: E402
 FILE = {o: f"file:pool/real/{o}.json" for o in CORE[:5]}
