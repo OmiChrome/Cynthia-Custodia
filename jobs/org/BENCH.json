@@ -1,0 +1,62 @@
+{
+ "name": "holdout",
+ "seed_start": 60000000,
+ "n": 10000,
+ "chunk": 250,
+ "opps": [
+  "public_canonical",
+  "glaceon",
+  "salamence",
+  "glaceon_salamence",
+  "glaceon_for_roserade_salamence",
+  "offensive",
+  "defensive",
+  "speed",
+  "status",
+  "aggressive",
+  "patient"
+ ],
+ "entries": [
+  {
+   "id": "v2sac",
+   "team": "jobs/org/team_v2_sac.json",
+   "policy": "policies/dev/v2_c2.py"
+  },
+  {
+   "id": "v2nonsac",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/dev/v2_c2.py",
+   "n": 4000
+  },
+  {
+   "id": "v2ralts",
+   "team": "jobs/org/team_v2_ralts.json",
+   "policy": "policies/dev/v2_c2.py",
+   "n": 4000
+  },
+  {
+   "id": "ds+ds",
+   "team": "jobs/org/team_datasage.json",
+   "policy": "policies/rivals/datasage_policy.py",
+   "n": 2000
+  },
+  {
+   "id": "meo+meo",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/meomeow_policy.py",
+   "n": 2000
+  },
+  {
+   "id": "twk+twk",
+   "team": "jobs/org/team_twinkle.json",
+   "policy": "policies/rivals/twinkle_policy.py",
+   "n": 2000
+  },
+  {
+   "id": "pcsd+pcsd",
+   "team": "jobs/org/team_pcsd.json",
+   "policy": "policies/rivals/pcsd_policy.py",
+   "n": 2000
+  }
+ ]
+}

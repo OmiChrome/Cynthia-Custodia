@@ -1,0 +1,191 @@
+{
+ "points": {
+  "ds+ds": 97.72,
+  "meo+meo": 97.44,
+  "twk+twk": 97.44,
+  "pcsd+pcsd": 92.72
+ },
+ "opponents": [
+  "aggressive",
+  "defensive",
+  "glaceon",
+  "glaceon_for_roserade_salamence",
+  "glaceon_salamence",
+  "offensive",
+  "patient",
+  "public_canonical",
+  "salamence",
+  "speed",
+  "status"
+ ],
+ "best": [
+  {
+   "rmse": 0.107,
+   "k": 9,
+   "mix": [
+    "defensive",
+    "glaceon_salamence",
+    "offensive",
+    "offensive",
+    "public_canonical",
+    "public_canonical",
+    "public_canonical",
+    "speed",
+    "speed"
+   ],
+   "pred": {
+    "ds+ds": 97.73,
+    "meo+meo": 97.38,
+    "twk+twk": 97.24,
+    "pcsd+pcsd": 92.78
+   }
+  },
+  {
+   "rmse": 0.127,
+   "k": 9,
+   "mix": [
+    "glaceon_salamence",
+    "public_canonical",
+    "public_canonical",
+    "speed",
+    "speed",
+    "speed",
+    "speed",
+    "speed",
+    "speed"
+   ],
+   "pred": {
+    "ds+ds": 97.73,
+    "meo+meo": 97.64,
+    "twk+twk": 97.29,
+    "pcsd+pcsd": 92.73
+   }
+  },
+  {
+   "rmse": 0.132,
+   "k": 9,
+   "mix": [
+    "defensive",
+    "glaceon_salamence",
+    "offensive",
+    "offensive",
+    "public_canonical",
+    "public_canonical",
+    "public_canonical",
+    "public_canonical",
+    "speed"
+   ],
+   "pred": {
+    "ds+ds": 97.93,
+    "meo+meo": 97.42,
+    "twk+twk": 97.29,
+    "pcsd+pcsd": 92.76
+   }
+  },
+  {
+   "rmse": 0.158,
+   "k": 9,
+   "mix": [
+    "glaceon_salamence",
+    "public_canonical",
+    "speed",
+    "speed",
+    "speed",
+    "speed",
+    "speed",
+    "speed",
+    "speed"
+   ],
+   "pred": {
+    "ds+ds": 97.53,
+    "meo+meo": 97.6,
+    "twk+twk": 97.24,
+    "pcsd+pcsd": 92.76
+   }
+  },
+  {
+   "rmse": 0.166,
+   "k": 9,
+   "mix": [
+    "defensive",
+    "glaceon_salamence",
+    "offensive",
+    "offensive",
+    "public_canonical",
+    "public_canonical",
+    "speed",
+    "speed",
+    "speed"
+   ],
+   "pred": {
+    "ds+ds": 97.53,
+    "meo+meo": 97.33,
+    "twk+twk": 97.2,
+    "pcsd+pcsd": 92.8
+   }
+  },
+  {
+   "rmse": 0.172,
+   "k": 9,
+   "mix": [
+    "glaceon_salamence",
+    "public_canonical",
+    "public_canonical",
+    "public_canonical",
+    "speed",
+    "speed",
+    "speed",
+    "speed",
+    "speed"
+   ],
+   "pred": {
+    "ds+ds": 97.93,
+    "meo+meo": 97.69,
+    "twk+twk": 97.33,
+    "pcsd+pcsd": 92.71
+   }
+  },
+  {
+   "rmse": 0.173,
+   "k": 9,
+   "mix": [
+    "defensive",
+    "glaceon",
+    "glaceon_salamence",
+    "offensive",
+    "public_canonical",
+    "public_canonical",
+    "public_canonical",
+    "public_canonical",
+    "public_canonical"
+   ],
+   "pred": {
+    "ds+ds": 97.62,
+    "meo+meo": 97.24,
+    "twk+twk": 97.18,
+    "pcsd+pcsd": 92.78
+   }
+  },
+  {
+   "rmse": 0.181,
+   "k": 9,
+   "mix": [
+    "glaceon_salamence",
+    "offensive",
+    "public_canonical",
+    "public_canonical",
+    "speed",
+    "speed",
+    "speed",
+    "speed",
+    "status"
+   ],
+   "pred": {
+    "ds+ds": 97.71,
+    "meo+meo": 97.58,
+    "twk+twk": 97.11,
+    "pcsd+pcsd": 92.78
+   }
+  }
+ ]
+}

@@ -14,6 +14,7 @@ import copy
 import difflib
 import importlib.util
 import json
+import re
 import random
 import subprocess
 import sys
@@ -26,7 +27,9 @@ REPO = Path(__file__).resolve().parent.parent
 VENDOR = REPO / "vendor" / "sim"
 TOOLS = REPO / "tools"
 GEN_PATH = REPO / "submission" / "policy.py"
-DEV_PATH = REPO / "policies" / "dev" / "policy_engine_import.py"
+# Parity reference: the released v1 policy (submission/policy.py at v1.2, commit 2d533dc). The generated file must
+# decide exactly like it while every v2 option (GUESS, GUARD, SW_COOL, PIVOT) is at its default (off).
+DEV_PATH = REPO / "policies" / "dev" / "v1_released.py"
 TEAM_PATH = REPO / "submission" / "team.json"
 BASELINE_TEAMS = [REPO / "baselines" / "meomeow.json", REPO / "baselines" / "datasage.json"]
 # The engine's public Cynthia by file path: identical to the name 'public', but run_battle()
@@ -251,7 +254,21 @@ def test_params_only_change_params_line():
     tuned = build_policy.build_text({"KO_CONF": 0.9})
     changed = [ln for ln in difflib.unified_diff(base.split("\n"), tuned.split("\n"), lineterm="", n=0)
                if ln[:1] in "+-" and not ln.startswith(("+++", "---"))]
-    assert changed == ['-    "KO_CONF": 0.80,        # min P(KO this turn) to override with a KO move',
-                       '+    "KO_CONF": 0.9,        # min P(KO this turn) to override with a KO move'], changed
+    old = next(ln for ln in base.split("\n") if ln.lstrip().startswith('"KO_CONF":'))
+    assert changed == ["-" + old, "+" + re.sub(r'("KO_CONF": )[0-9.]+', r"\g<1>0.9", old)], changed
     with pytest.raises(ValueError):
         build_policy.build_text({"NOT_A_KEY": 1})
+
+
+def test_v2_submission_is_the_benchmarked_policy():
+    """submission/policy_v2.py = policies/dev/v2_c2.py (the file the holdout bench ran) up to formatting."""
+    import ast
+    a = ast.dump(ast.parse((REPO / "submission" / "policy_v2.py").read_text(encoding="utf-8")))
+    b = ast.dump(ast.parse((REPO / "policies" / "dev" / "v2_c2.py").read_text(encoding="utf-8")))
+    assert a == b
+
+
+def test_policies_fit_the_sandbox_argv_limit():
+    """The sandbox passes harness + source as one argv string; Linux caps one argument at 128 KiB."""
+    for p in (REPO / "submission").glob("policy*.py"):
+        assert len(p.read_bytes()) < 120_000, p

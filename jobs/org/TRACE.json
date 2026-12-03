@@ -1,0 +1,31 @@
+{
+ "name": "trace1",
+ "seed_start": 1100000,
+ "n": 500,
+ "chunk": 50,
+ "entries": [
+  {
+   "id": "meo+meo",
+   "team": "jobs/org/team_meomeow.json",
+   "policy": "policies/rivals/meomeow_policy.py"
+  },
+  {
+   "id": "twk+twk",
+   "team": "jobs/org/team_twinkle.json",
+   "policy": "policies/rivals/twinkle_policy.py"
+  },
+  {
+   "id": "e96a49+meo",
+   "team": "submission/team.json",
+   "policy": "policies/rivals/meomeow_policy.py"
+  },
+  {
+   "id": "e96a49+pcsd",
+   "team": "submission/team.json",
+   "policy": "policies/rivals/pcsd_policy.py"
+  }
+ ],
+ "opps": [
+  "public_canonical"
+ ]
+}

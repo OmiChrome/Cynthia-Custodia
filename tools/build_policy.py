@@ -298,6 +298,22 @@ PILOT_NOTE = ("# ---------------------------------------------------------------
               "# ---------------------------------------------------------------------------------------------\n\n")
 
 
+def _rows(out, rows, width=118):
+    """Pack tuple literals several per line, no spaces (the sandbox passes the whole file as one argv string,
+    capped at 128 KiB on Linux, so the data tables are kept compact). Same values as one row per line."""
+    line = ""
+    for r in rows:
+        if line and len(line) + len(r) > width:
+            out.append(line); line = ""
+        line += r
+    if line:
+        out.append(line)
+
+
+def _t(*vals) -> str:
+    return "(" + ",".join(repr(v) for v in vals) + "),"
+
+
 def _data_block() -> str:
     """DATA literals from vendor/sim (engine tables read at build time)."""
     sys.path.insert(0, str(VENDOR))
@@ -316,24 +332,19 @@ def _data_block() -> str:
            "",
            "# species: (identifier, hp, attack, defense, sp_atk, sp_def, speed, type1, type2)"]
     out.append("_SPECIES = (")
-    for ident in sorted(d.pokemon):
-        p = d.pokemon[ident]
-        out.append(f"    ({p.identifier!r}, {p.hp!r}, {p.attack!r}, {p.defense!r}, {p.sp_atk!r}, "
-                   f"{p.sp_def!r}, {p.speed!r}, {p.type1!r}, {p.type2!r}),")
+    _rows(out, [_t(p.identifier, p.hp, p.attack, p.defense, p.sp_atk, p.sp_def, p.speed, p.type1, p.type2)
+                for p in (d.pokemon[i] for i in sorted(d.pokemon))])
     out.append(")")
     out.append("")
     out.append("# moves: (identifier, type, category, power, accuracy, pp, priority, drain, crit_rate, min_hits, max_hits)")
     out.append("_MOVES = (")
-    for ident in sorted(d.moves):
-        m = d.moves[ident]
-        out.append(f"    ({m.identifier!r}, {m.type!r}, {m.category!r}, {m.power!r}, {m.accuracy!r}, {m.pp!r}, "
-                   f"{m.priority!r}, {m.drain!r}, {m.crit_rate!r}, {m.min_hits!r}, {m.max_hits!r}),")
+    _rows(out, [_t(m.identifier, m.type, m.category, m.power, m.accuracy, m.pp, m.priority, m.drain, m.crit_rate,
+                   m.min_hits, m.max_hits) for m in (d.moves[i] for i in sorted(d.moves))])
     out.append(")")
     out.append("")
     out.append("# type chart: (attacking type, defending type, damage factor)")
     out.append("_TYPE_CHART = (")
-    for (atk, dfn), factor in sorted(d.type_chart._chart.items()):
-        out.append(f"    ({atk!r}, {dfn!r}, {factor!r}),")
+    _rows(out, [_t(atk, dfn, factor) for (atk, dfn), factor in sorted(d.type_chart._chart.items())])
     out.append(")")
     out.append("")
     out.append("class _Mech(object):")
@@ -374,9 +385,10 @@ def load_params(arg: str) -> Dict[str, Any]:
 def apply_params(core: str, overrides: Dict[str, Any]) -> str:
     """Replace the values in the PARAMS block (one key per line, closing brace at column 0)."""
     lines = core.split("\n")
-    if lines.count("PARAMS = {") != 1:
+    starts = [i for i, ln in enumerate(lines) if ln.split("#")[0].rstrip() == "PARAMS = {"]
+    if len(starts) != 1:
         raise ValueError("PARAMS block not found exactly once in the core")
-    start = lines.index("PARAMS = {")
+    start = starts[0]
     end = lines.index("}", start)
     seen = set()
     for i in range(start + 1, end):
