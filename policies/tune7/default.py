@@ -2129,7 +2129,7 @@ import math
 
 # ---------------------------------------------------------------------------------------------- tunables
 PARAMS = {
-    "KO_CONF": 0.744,
+    "KO_CONF": 0.765,
     "DANGER": 0.5,
     "SWITCH_MARGIN": 1.0,
     "CRIT_W": 1.0,
@@ -2137,24 +2137,24 @@ PARAMS = {
     "PRIO_CHIP": 0.25,
     "ENABLE": 13,
     "MODE": 2,
-    "RISK": 1.0,
+    "RISK": 0.981,
     "KILL": 3.0,
-    "DEATH": 2.65,
-    "W_MIN": 0.759,
-    "SW_STAY": -1.5,
-    "SW_GAIN": 0.965,
+    "DEATH": 2.49,
+    "W_MIN": 0.707,
+    "SW_STAY": -1.301,
+    "SW_GAIN": 0.932,
     "HORIZON": 5,
-    "SURV": 1.115,
-    "SLOW_HIT": 0.903,
-    "SURE_KO": 1.0,
-    "SWIN_DEATH": 2.622,
-    "GUESS": 1,
-    "GUARD": 0.308,
-    "SW_COOL": 0,
-    "PIVOT": 0,
-    "PIVOT_PKO": 0.6,
+    "SURV": 1.136,
+    "SLOW_HIT": 0.865,
+    "SURE_KO": 0.939,
+    "SWIN_DEATH": 2.219,
+    "GUESS": 0,
+    "GUARD": 0.299,
+    "SW_COOL": 2,
+    "PIVOT": 1,
+    "PIVOT_PKO": 0.589,
     "PIVOT_CMAX": 2,
-    "SCOPE": 0
+    "SCOPE": 1
 }
 
 # Public-variant movesets (from variants/public.json and variants/policy.json, which the rules let us model).
