@@ -21,9 +21,13 @@ from org_repro import ROOT, RELOAD, build_sim, _init  # noqa: E402
 CORE = ["public_canonical", "glaceon", "salamence", "glaceon_salamence", "glaceon_for_roserade_salamence",
         "offensive", "defensive", "speed", "status"]
 SIDE = ["aggressive", "patient"]
-# Objective S (steering update, docs/POSTMORTEM.md best fit): public dominates the board.
-# S = 0.6*public + 0.3*mean(4 Glaceon/Salamence swaps + offensive/defensive/speed/status) + 0.1*mean(aggressive, patient)
-S_WEIGHTS = {"public_canonical": 0.6, **{o: 0.3 / 8 for o in CORE[1:]}, **{o: 0.1 / 2 for o in SIDE}}
+# Objective S = the fitted board mix (tools/mix_fit.py, checkpoints/org/mix_fit.json; RMSE 0.11 pp over the 4 entrants
+# with known board scores): k=9 equal-weight variants, 1,800 battles = 9 x 200.
+FIT_MIX = ["defensive", "glaceon_salamence", "offensive", "offensive", "public_canonical", "public_canonical",
+           "public_canonical", "speed", "speed"]
+S_WEIGHTS = {o: FIT_MIX.count(o) / len(FIT_MIX) for o in CORE + SIDE}
+# Steering-update S, kept for reporting: 0.6*public + 0.3*mean(8 others) + 0.1*mean(aggressive, patient)
+S_STEER = {"public_canonical": 0.6, **{o: 0.3 / 8 for o in CORE[1:]}, **{o: 0.1 / 2 for o in SIDE}}
 
 
 def units(spec):
