@@ -352,6 +352,26 @@ def policy_section() -> dict:
     return out
 
 
+def v2_section() -> dict:
+    """v2 = team + policy under the organizers' real setup (docs/POSTMORTEM.md section 4): holdout bench
+    checkpoints/org/holdout.json (seeds 60,000,000+, original sim, sandboxed) and rank bootstrap rank_holdout_v2sac.json.
+    Only the numbers quoted in README.md and on the site are copied here (the full tables stay in checkpoints/org/)."""
+    hold = REPO / "checkpoints" / "org" / "holdout.json"
+    rank = REPO / "checkpoints" / "org" / "rank_holdout_v2sac.json"
+    if not hold.exists() or not rank.exists():
+        return None
+    h, r = _read_json(hold), _read_json(rank)
+    team = _read_json(REPO / "submission" / "team_v2.json")
+    me = h["v2sac"]["per_variant"]
+    return {"team": [m["species"] for m in team["pokemon"]],
+            "entries": {k: {"S": v["S"], "S_ci95": v["S_ci95"], "turns_win": round(v["turns_win_public"] + 1e-9, 1),
+                            "n": v["n"]} for k, v in h.items()},
+            "S": h["v2sac"]["S"], "board_top": r["board_top"], "board_battles": 1800, "holdout_seed_start": 60000000,
+            "bootstrap_samples": r["B"], "p_rank1": r["p_rank1_strict"], "p_rank1_pct": round(100 * r["p_rank1_strict"], 1),
+            "weak_spots": {"patient": me["pat"], "glaceon_for_roserade_salamence": me["g1s5"]},
+            "source": "checkpoints/org/holdout.json; checkpoints/org/rank_holdout_v2sac.json; submission/team_v2.json"}
+
+
 def facts_section(final: dict, leads: dict, luck: dict, progress: List[dict]) -> dict:
     """Numbers quoted in README.md: team costs and BST, exploit figures, where we lose, glow-up, replay."""
     data = comb.load_sim_data()
@@ -429,6 +449,7 @@ def build(refresh_db: bool = False) -> dict:
         "baselines": baselines_section(),
         "progress": progress,
         "policy": policy,
+        "v2": v2_section(),
         "facts": facts,
         "combinatorics": comb_res,
     }

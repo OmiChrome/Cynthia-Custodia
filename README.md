@@ -13,7 +13,7 @@
 ### We took a 69% team to **96.5%** vs Cynthia. Here's how.
 
 ![win rate](https://img.shields.io/badge/win%20rate-96.5%25-F08FA8?style=for-the-badge&labelColor=3A2540)
-![battles simulated](https://img.shields.io/badge/battles%20simulated-102.8M-D8B46A?style=for-the-badge&labelColor=3A2540)
+![battles simulated](https://img.shields.io/badge/battles%20simulated-109.6M-D8B46A?style=for-the-badge&labelColor=3A2540)
 ![holdout verified](https://img.shields.io/badge/holdout-verified%20%E2%9C%93-3A2540?style=for-the-badge&labelColor=F08FA8)
 ![policy](https://img.shields.io/badge/with%20policy-P%2085.0%25-F6C1CE?style=for-the-badge&labelColor=3A2540)
 
@@ -87,6 +87,19 @@ MEOMEOW, DataSage and the starter: 300 battles per variant on seeds 50,000+.
 | our team + **our policy** | **84.0%** (tie with MEOMEOW on the same seeds) |
 | **`team_with_policy.json` + our policy** | **85.0%** (+0.9 pp vs MEOMEOW, z 3.6) |
 
+**v2: the organizers' real setup** ([docs/POSTMORTEM.md](docs/POSTMORTEM.md#4-v2-team--policy-for-the-real-setup)). The leaderboard turned out to run team + policy against the public roster without the Giratina swap. `submission/team_v2.json` + `submission/policy_v2.py`, holdout seeds 60,000,000+, original simulator, policies sandboxed:
+
+| entry (S = fitted board mix, 1,800-battle board score) | battles / variant | **S** | turns per win (public) |
+|---|:-:|:-:|:-:|
+| **v2: Swinub lead (sacrifice) + our v2 policy** | 10,000 | **98.81 ± 0.11** | 12.7 |
+| same team, Slaking lead (no sacrifice) + our v2 policy | 4,000 | 97.16 ± 0.26 | 13.6 |
+| Twinkle (team + policy) | 2,000 | 97.42 | 11.8 |
+| MEOMEOW (team + policy) | 2,000 | 97.38 | 15.5 |
+| DataSage (team + policy) | 2,000 | 97.36 | 13.7 |
+| board #1 today | | 98.11 | |
+
+Bootstrapping 1,800-battle board samples from our holdout: **rank 1 with probability 99.6%**. The weak spot is the hidden `patient` Cynthia (68.9%), which the board mix does not seem to use.
+
 <img src="assets/panels/divider_4.gif" width="100%">
 
 ## 🎭 Cynthia's teams
@@ -102,9 +115,9 @@ Public Cynthia runs Spiritomb, Roserade, Gastrodon, Lucario, Milotic and Garchom
 <img src="assets/sessions.svg" width="100%">
 
 <!-- COUNTER -->
-| 🧮 battles simulated (grand total) | **102,809,177** |
+| 🧮 battles simulated (grand total) | **109,590,231** |
 |---|---|
-| ⏱️ Actions minutes | 5,740 over 55 workflow runs (1,139 runner jobs) |
+| ⏱️ Actions minutes | 7,171 over 85 workflow runs (1,769 runner jobs) |
 | 🧠 unique teams checked | **53,235** |
 | 🔒 holdout size | 50,000 battles per official variant, seeds 20,000,000+, original simulator |
 | 🆕 fresh-pool G | **72.3%** over 100 unseen Cynthia teams (worst quarter: 19.0%) |

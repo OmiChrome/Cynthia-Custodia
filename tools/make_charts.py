@@ -72,6 +72,7 @@ def session_split(st: dict) -> list[tuple[str, int, int]]:
         ("S4", 0, act["S4"]["battles_new"]),
         ("S5", 0, act["S5"]["battles_new"]),
         ("S6", 0, act["S6"]["battles_new"]),
+        ("S7", 0, act.get("S7", {}).get("battles_new", 0)),
         ("official+smoke", 0, act["official"]["battles_new"] + act["smoke"]["battles_new"]),
     ]
     local = sum(r[1] for r in rows)

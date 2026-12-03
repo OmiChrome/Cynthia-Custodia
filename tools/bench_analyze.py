@@ -10,6 +10,7 @@ import json
 import math
 import subprocess
 import sys
+import time
 import zipfile
 from collections import defaultdict
 from pathlib import Path
@@ -34,7 +35,14 @@ def load(run, name):
         raw.mkdir(parents=True, exist_ok=True)
         arts = json.loads(subprocess.check_output(["gh", "api", f"repos/{SLUG}/actions/runs/{run}/artifacts?per_page=100"]))
         for a in arts["artifacts"]:
-            zipfile.ZipFile(io.BytesIO(subprocess.check_output(["gh", "api", f"repos/{SLUG}/actions/artifacts/{a['id']}/zip"]))).extractall(raw)
+            for k in range(5):  # transient 5xx from the artifacts API
+                try:
+                    blob = subprocess.check_output(["gh", "api", f"repos/{SLUG}/actions/artifacts/{a['id']}/zip"]); break
+                except subprocess.CalledProcessError:
+                    if k == 4:
+                        raise
+                    time.sleep(10 * (k + 1))
+            zipfile.ZipFile(io.BytesIO(blob)).extractall(raw)
     cell, fb, tw = defaultdict(list), defaultdict(int), defaultdict(list)
     for f in raw.glob("*.jsonl"):
         for line in f.open():

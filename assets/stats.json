@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-02T04:36:45",
+ "generated_at": "2026-12-03T16:39:26",
  "battles": {
-  "grand_total": 102809177,
+  "grand_total": 109590231,
   "split": {
    "S1_reconstructed": 4335980,
-   "local_S2_S3": 16356619,
-   "actions": 82116578
+   "local_S2_S3": 16357053,
+   "actions": 88897198
   },
   "by_kind": {
    "search": {
-    "shards": 15576428,
+    "shards": 15576862,
     "s1_reconstructed": 0
    },
    "official": {
@@ -37,18 +37,18 @@
     "s1_reconstructed": 0
    },
    "actions": {
-    "shards": 82116578,
+    "shards": 88897198,
     "s1_reconstructed": 0
    }
   },
   "method": "python tools/simcount.py total (per-process shards + S1 reconstruction, lower bound)"
  },
  "actions": {
-  "runs": 55,
-  "jobs": 1139,
-  "minutes": 5740.0,
-  "hours": 95.7,
-  "battles_counted": 82116578,
+  "runs": 85,
+  "jobs": 1769,
+  "minutes": 7171.0,
+  "hours": 119.5,
+  "battles_counted": 88897198,
   "by_name_prefix": {
    "S3": {
     "battles_run": 59756000,
@@ -69,6 +69,11 @@
     "battles_run": 1029400,
     "battles_new": 955000,
     "runs": 18
+   },
+   "S7": {
+    "battles_run": 8967860,
+    "battles_new": 6780620,
+    "runs": 30
    },
    "official": {
     "battles_run": 1624000,
@@ -143,6 +148,11 @@
     "battles_run": 1029400,
     "battles_new": 955000,
     "runs": 18
+   },
+   "S7": {
+    "battles_run": 8967860,
+    "battles_new": 6780620,
+    "runs": 30
    },
    "official": {
     "battles_run": 1624000,
@@ -861,6 +871,72 @@
   },
   "source": "checkpoints/S6/{holdout,policy_ab,luck,cotune,tune_best}.json (null = not produced yet)"
  },
+ "v2": {
+  "team": [
+   "swinub",
+   "slaking",
+   "weavile",
+   "alakazam",
+   "sneasel",
+   "ralts"
+  ],
+  "entries": {
+   "ds+ds": {
+    "S": 97.36,
+    "S_ci95": 0.31,
+    "turns_win": 13.7,
+    "n": 2000
+   },
+   "meo+meo": {
+    "S": 97.38,
+    "S_ci95": 0.32,
+    "turns_win": 15.5,
+    "n": 2000
+   },
+   "pcsd+pcsd": {
+    "S": 92.65,
+    "S_ci95": 0.54,
+    "turns_win": 11.9,
+    "n": 2000
+   },
+   "twk+twk": {
+    "S": 97.42,
+    "S_ci95": 0.34,
+    "turns_win": 11.8,
+    "n": 2000
+   },
+   "v2nonsac": {
+    "S": 97.16,
+    "S_ci95": 0.26,
+    "turns_win": 13.6,
+    "n": 4000
+   },
+   "v2ralts": {
+    "S": 98.36,
+    "S_ci95": 0.19,
+    "turns_win": 12.4,
+    "n": 4000
+   },
+   "v2sac": {
+    "S": 98.81,
+    "S_ci95": 0.11,
+    "turns_win": 12.7,
+    "n": 10000
+   }
+  },
+  "S": 98.81,
+  "board_top": 98.11,
+  "board_battles": 1800,
+  "holdout_seed_start": 60000000,
+  "bootstrap_samples": 100000,
+  "p_rank1": 0.9956,
+  "p_rank1_pct": 99.6,
+  "weak_spots": {
+   "patient": 68.9,
+   "glaceon_for_roserade_salamence": 91.1
+  },
+  "source": "checkpoints/org/holdout.json; checkpoints/org/rank_holdout_v2sac.json; submission/team_v2.json"
+ },
  "facts": {
   "team": {
    "members": [
@@ -1004,7 +1080,7 @@
  },
  "combinatorics": {
   "generated_by": "tools/combinatorics.py",
-  "generated_at": "2026-12-02T04:36:45",
+  "generated_at": "2026-12-03T16:39:26",
   "rules": {
    "team_size": 6,
    "moves_per_mon": 4,
