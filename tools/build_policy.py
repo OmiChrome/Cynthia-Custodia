@@ -374,9 +374,10 @@ def load_params(arg: str) -> Dict[str, Any]:
 def apply_params(core: str, overrides: Dict[str, Any]) -> str:
     """Replace the values in the PARAMS block (one key per line, closing brace at column 0)."""
     lines = core.split("\n")
-    if lines.count("PARAMS = {") != 1:
+    starts = [i for i, ln in enumerate(lines) if ln.split("#")[0].rstrip() == "PARAMS = {"]
+    if len(starts) != 1:
         raise ValueError("PARAMS block not found exactly once in the core")
-    start = lines.index("PARAMS = {")
+    start = starts[0]
     end = lines.index("}", start)
     seen = set()
     for i in range(start + 1, end):
