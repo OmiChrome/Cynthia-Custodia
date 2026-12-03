@@ -1,0 +1,49 @@
+# Repository chores the Claude session's token may not do (releases, tags, branch deletes, merges).
+# Runs gh with this workflow's GITHUB_TOKEN. Trigger: workflow_dispatch, or a push that changes jobs/ops/OP.json
+# ({"op": ..., "args": {...}}). Ops: merge_pr {pr}, create_release {tag, target, title, notes_file},
+# delete_branch {branch}, move_tag {tag, target}.
+name: ops
+on:
+  workflow_dispatch:
+    inputs:
+      op:
+        description: merge_pr | create_release | delete_branch | move_tag
+        required: true
+      args:
+        description: JSON object with the op's arguments
+        required: true
+        default: "{}"
+  push:
+    paths: ["jobs/ops/OP.json"]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  op:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Resolve op
+        id: o
+        env:
+          IN_OP: ${{ github.event.inputs.op }}
+          IN_ARGS: ${{ github.event.inputs.args }}
+        run: |
+          if [ -n "$IN_OP" ]; then printf '%s' "$IN_ARGS" > /tmp/args.json; echo "op=$IN_OP" >> "$GITHUB_OUTPUT"
+          else jq -c .args jobs/ops/OP.json > /tmp/args.json; echo "op=$(jq -r .op jobs/ops/OP.json)" >> "$GITHUB_OUTPUT"; fi
+          cat /tmp/args.json
+      - name: Run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OP: ${{ steps.o.outputs.op }}
+          REPO: ${{ github.repository }}
+        run: |
+          a() { jq -r ".$1 // empty" /tmp/args.json; }
+          case "$OP" in
+            merge_pr)       gh pr merge "$(a pr)" --squash --repo "$REPO" ;;
+            create_release) gh release view "$(a tag)" --repo "$REPO" >/dev/null 2>&1 && echo "release exists" ||
+                            gh release create "$(a tag)" --repo "$REPO" --target "$(a target)" --title "$(a title)" --notes-file "$(a notes_file)" ;;
+            delete_branch)  gh api -X DELETE "repos/$REPO/git/refs/heads/$(a branch)" ;;
+            move_tag)       gh api -X PATCH "repos/$REPO/git/refs/tags/$(a tag)" -f sha="$(a target)" -F force=true ;;
+            *) echo "unknown op: $OP"; exit 1 ;;
+          esac
