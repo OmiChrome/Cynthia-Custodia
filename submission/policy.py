@@ -2151,6 +2151,9 @@ PARAMS = {  # tuned on GitHub Actions (tools/s6_tune.py, checkpoints/S6/tune.jso
     "GUESS": 0,               # 1 = always add STAB guesses for unrevealed opponent moves (any species, up to 4 moves)
     "GUARD": 0.0,             # keep the baseline pilot's move unless the evaluator's pick beats it by more than this
     "SW_COOL": 0,             # turns after a voluntary switch before another voluntary switch is allowed
+    "PIVOT": 0,               # 1 = sacrifice pivot: a doomed valuable mon switches to cheap fodder, which absorbs the hit
+    "PIVOT_PKO": 0.6,         # ... when the opponent KOs our active mon before it acts with at least this probability
+    "PIVOT_CMAX": 2,          # ... fodder = bench mon with cost <= this; the active mon must cost >= 6
     "SCOPE": 1,               # 1 = evaluator only vs Cynthia's PUBLIC-variant species (public + Giratina team); others -> baseline
 }
 
@@ -2396,10 +2399,14 @@ def _policy(obs):
     return base
 
 
-def _w(sp):
+def _cost(sp):
     p = _data().pokemon[sp]
     bst = p.hp + p.attack + p.defense + p.sp_atk + p.sp_def + p.speed
-    cost = max(1, int(round((bst - 150) / 40.0)))
+    return max(1, int(round((bst - 150) / 40.0)))
+
+
+def _w(sp):
+    cost = _cost(sp)
     return PARAMS["W_MIN"] + (1.0 - PARAMS["W_MIN"]) * min(1.0, (cost - 1) / 9.0)
 
 
@@ -2549,6 +2556,20 @@ def _evaluator(obs):
                 and bv - vals[base["index"]] <= PARAMS["GUARD"]:
             best = base
     cool = turn - _LAST_SW[0] < int(PARAMS.get("SW_COOL", 0))
+    if int(PARAMS.get("PIVOT", 0)) and not can_ko_first and switches and turn - _LAST_SW[0] > 1:
+        they_first = oprio > 0 or ost["spe"] >= my_spe
+        if they_first and p_they_ko >= PARAMS["PIVOT_PKO"] and _cost(me_sp) >= 6:
+            fod, fw = None, None
+            for a in switches:
+                b = bench.get(a["index"])
+                if not b or b.get("fainted"):
+                    continue
+                bw = _cost(b["species"])
+                if bw <= PARAMS["PIVOT_CMAX"] and (fw is None or bw < fw):
+                    fod, fw = a, bw
+            if fod is not None:
+                _LAST_SW[0] = turn
+                return fod
     if not can_ko_first and not cool and switches and (int(PARAMS["ENABLE"]) & 2):
         stay = _exchange(me_sp, me_hp, me_max, my_spe, [m["identifier"] for m in me["moves"] if m["pp"] > 0], m_st,
                          opp_sp, opp_hp, ost["hp"], ost["spe"], opp_moves, o_st, False)

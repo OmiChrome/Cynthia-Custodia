@@ -20,6 +20,7 @@ sys.path.insert(0, str(REPO)); sys.path.insert(0, str(REPO / "tools"))
 SPACE = {  # name: (lo, hi, kind) ; kind "c" = categorical (lo = list of choices)
     "MODE": ([1, 2], None, "c"), "SCOPE": ([0, 1], None, "c"), "ENABLE": ([13, 15], None, "c"),
     "GUESS": ([0, 1], None, "c"), "GUARD": (0.0, 0.6, "f"), "SW_COOL": (0, 3, "i"),
+    "PIVOT": ([0, 1], None, "c"), "PIVOT_PKO": (0.3, 0.95, "f"), "PIVOT_CMAX": (1, 4, "i"),
     "KO_CONF": (0.5, 0.99, "f"), "RISK": (0.8, 2.2, "f"), "KILL": (0.5, 3.0, "f"), "DEATH": (0.5, 3.0, "f"),
     "W_MIN": (0.2, 1.0, "f"), "SW_STAY": (-1.5, 0.2, "f"), "SW_GAIN": (0.1, 1.5, "f"), "SWIN_DEATH": (0.5, 4.0, "f"),
     "SURV": (0.6, 1.4, "f"), "SLOW_HIT": (0.0, 1.0, "f"), "SURE_KO": (0.0, 1.0, "f"), "HORIZON": (2, 6, "i"),

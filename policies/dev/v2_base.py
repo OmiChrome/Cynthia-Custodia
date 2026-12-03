@@ -2129,28 +2129,31 @@ import math
 
 # ---------------------------------------------------------------------------------------------- tunables
 PARAMS = {  # tuned on GitHub Actions (tools/s6_tune.py, checkpoints/S6/tune.json)
-    "KO_CONF": 0.787,         # min P(KO this turn) to override with a KO move
+    "KO_CONF": 0.744,         # min P(KO this turn) to override with a KO move
     "DANGER": 0.5,            # P(opponent KOs us before we act) that makes priority worth it
     "SWITCH_MARGIN": 1.0,     # turns: bench must win the race by this much (after the switch-in hit) to switch
     "CRIT_W": 1.0,            # weight on crit expectation in expected damage
     "ACC_W": 1.0,             # exponent on accuracy (risk aversion: >1 prefers sure moves)
     "PRIO_CHIP": 0.25,        # doomed mon: use priority if it deals >= this fraction of the opponent's HP
-    "ENABLE": 15,             # bitmask: 1 KO, 2 race switch, 4 doomed, 8 forced replacement
+    "ENABLE": 13,             # bitmask: 1 KO, 2 race switch, 4 doomed, 8 forced replacement
     "MODE": 2,                # 0 = baseline + overrides; 1 = full HP-aware evaluator (baseline only as crash fallback)
-    "RISK": 0.945,            # multiplier on the opponent's expected damage (risk aversion)
-    "KILL": 2.914,            # value of KOing the opponent's active mon
-    "DEATH": 2.983,           # cost of losing our active mon (times its weight)
-    "W_MIN": 0.234,           # weight of a 1-point mon (weights rise linearly to 1 at cost >= 10)
-    "SW_STAY": -0.941,        # consider a voluntary switch only if staying is worth less than this
-    "SW_GAIN": 0.516,         # ... and the best switch-in beats staying by this much
+    "RISK": 1.0,            # multiplier on the opponent's expected damage (risk aversion)
+    "KILL": 3.0,            # value of KOing the opponent's active mon
+    "DEATH": 2.65,           # cost of losing our active mon (times its weight)
+    "W_MIN": 0.759,           # weight of a 1-point mon (weights rise linearly to 1 at cost >= 10)
+    "SW_STAY": -1.5,        # consider a voluntary switch only if staying is worth less than this
+    "SW_GAIN": 0.965,         # ... and the best switch-in beats staying by this much
     "HORIZON": 5,             # exchange simulation turns
-    "SURV": 0.656,            # MODE 2: we still hit back if our HP > SURV x their (risk-weighted) damage
-    "SLOW_HIT": 0.878,        # MODE 2: else count this fraction of our damage
-    "SURE_KO": 0.771,         # MODE 2: bonus for a guaranteed KO
-    "SWIN_DEATH": 1.65,       # value of a switch-in that dies to the entry hit = -SWIN_DEATH x its weight (fodder pivots)
+    "SURV": 1.115,            # MODE 2: we still hit back if our HP > SURV x their (risk-weighted) damage
+    "SLOW_HIT": 0.903,        # MODE 2: else count this fraction of our damage
+    "SURE_KO": 1.0,         # MODE 2: bonus for a guaranteed KO
+    "SWIN_DEATH": 2.622,       # value of a switch-in that dies to the entry hit = -SWIN_DEATH x its weight (fodder pivots)
     "GUESS": 1,               # 1 = always add STAB guesses for unrevealed opponent moves (any species, up to 4 moves)
-    "GUARD": 0.0,             # keep the baseline pilot's move unless the evaluator's pick beats it by more than this
+    "GUARD": 0.308,             # keep the baseline pilot's move unless the evaluator's pick beats it by more than this
     "SW_COOL": 0,             # turns after a voluntary switch before another voluntary switch is allowed
+    "PIVOT": 0,               # 1 = sacrifice pivot: a doomed valuable mon switches to cheap fodder, which absorbs the hit
+    "PIVOT_PKO": 0.6,         # ... when the opponent KOs our active mon before it acts with at least this probability
+    "PIVOT_CMAX": 2,          # ... fodder = bench mon with cost <= this; the active mon must cost >= 6
     "SCOPE": 0,               # 1 = evaluator only vs Cynthia's PUBLIC-variant species (public + Giratina team); others -> baseline
 }
 
@@ -2396,10 +2399,14 @@ def _policy(obs):
     return base
 
 
-def _w(sp):
+def _cost(sp):
     p = _data().pokemon[sp]
     bst = p.hp + p.attack + p.defense + p.sp_atk + p.sp_def + p.speed
-    cost = max(1, int(round((bst - 150) / 40.0)))
+    return max(1, int(round((bst - 150) / 40.0)))
+
+
+def _w(sp):
+    cost = _cost(sp)
     return PARAMS["W_MIN"] + (1.0 - PARAMS["W_MIN"]) * min(1.0, (cost - 1) / 9.0)
 
 
@@ -2549,6 +2556,20 @@ def _evaluator(obs):
                 and bv - vals[base["index"]] <= PARAMS["GUARD"]:
             best = base
     cool = turn - _LAST_SW[0] < int(PARAMS.get("SW_COOL", 0))
+    if int(PARAMS.get("PIVOT", 0)) and not can_ko_first and switches and turn - _LAST_SW[0] > 1:
+        they_first = oprio > 0 or ost["spe"] >= my_spe
+        if they_first and p_they_ko >= PARAMS["PIVOT_PKO"] and _cost(me_sp) >= 6:
+            fod, fw = None, None
+            for a in switches:
+                b = bench.get(a["index"])
+                if not b or b.get("fainted"):
+                    continue
+                bw = _cost(b["species"])
+                if bw <= PARAMS["PIVOT_CMAX"] and (fw is None or bw < fw):
+                    fod, fw = a, bw
+            if fod is not None:
+                _LAST_SW[0] = turn
+                return fod
     if not can_ko_first and not cool and switches and (int(PARAMS["ENABLE"]) & 2):
         stay = _exchange(me_sp, me_hp, me_max, my_spe, [m["identifier"] for m in me["moves"] if m["pp"] > 0], m_st,
                          opp_sp, opp_hp, ost["hp"], ost["spe"], opp_moves, o_st, False)
