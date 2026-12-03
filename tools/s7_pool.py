@@ -91,6 +91,23 @@ def main():
             continue
         mons = [(f1, rng.choice(sets[f1])), (f2, rng.choice(sets[f2]))] + [(s, rng.choice(sets[s])) for s in pick]
         add(f"sac:{len(pool)}", mons, ["sac"])
+    # 1-sacrifice builds: one fodder (cost 1-3) + 5 others; lead = fodder ("sac1") or a pillar with fodder in slot 2 ("sacmid")
+    for kind, want in (("sac1", a.n_sac // 3), ("sacmid", a.n_sac // 6)):
+        made, tries = 0, 0
+        while made < want and tries < 200000:
+            tries += 1
+            f1 = rng.choice(fodder)
+            pick = set()
+            while len(pick) < 5:
+                pick.add(rng.choices(rest, weights=wts)[0])
+            pick = sorted(pick, key=lambda s: -cost[s])
+            tot = cost[f1] + sum(cost[s] for s in pick)
+            if not (36 <= tot <= 40) or sum(cost[s] >= 8 for s in pick) < 2:
+                continue
+            others = [(s, rng.choice(sets[s])) for s in pick]
+            fm = (f1, rng.choice(sets[f1]))
+            mons = [fm] + others if kind == "sac1" else others[:2] + [fm] + others[2:]
+            made += add(f"{kind}:{len(pool)}", mons, [kind])
     json.dump(pool, open(REPO / a.out, "w"), indent=0)
     print(f"[pool] {len(pool)} teams ({sum('sac' in t['tags'] for t in pool)} sac, {sum('nonsac' in t['tags'] for t in pool)} non-sac); "
           f"fodder species {len(fodder)}, others {len(rest)}")
