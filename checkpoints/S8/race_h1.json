@@ -61,27 +61,27 @@
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 98.09259259259258,
-  "worst": 96.88888888888889,
+  "n": 3000,
+  "S": 98.44814814814814,
+  "worst": 97.45925925925926,
   "worst_mix": {
    "offensive": 0.8888888888888888,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.83,
+   "public_canonical": 98.27,
    "glaceon": 96.67,
-   "salamence": 99.17,
-   "glaceon_salamence": 98.17,
-   "glaceon_for_roserade_salamence": 96.83,
-   "offensive": 97.0,
-   "defensive": 99.17,
-   "speed": 99.0,
-   "status": 98.17,
-   "aggressive": 98.67,
-   "patient": 96.0
+   "salamence": 99.23,
+   "glaceon_salamence": 99.0,
+   "glaceon_for_roserade_salamence": 97.87,
+   "offensive": 97.53,
+   "defensive": 99.03,
+   "speed": 99.07,
+   "status": 98.03,
+   "aggressive": 98.53,
+   "patient": 96.87
   },
-  "turns_win": 13.132198142414861
+  "turns_win": 13.134215967657315
  },
  {
   "name": "swap5_ralts->pichu",
@@ -145,27 +145,28 @@
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 98.09259259259258,
-  "worst": 96.42592592592592,
+  "n": 3000,
+  "S": 98.42592592592591,
+  "worst": 96.51851851851852,
   "worst_mix": {
-   "public_canonical": 0.8888888888888888,
-   "glaceon_for_roserade_salamence": 0.1111111111111111
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.17,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
+   "public_canonical": 97.8,
+   "glaceon": 99.6,
+   "salamence": 97.67,
+   "glaceon_salamence": 99.83,
    "glaceon_for_roserade_salamence": 90.5,
-   "offensive": 99.83,
-   "defensive": 96.67,
-   "speed": 97.5,
-   "status": 97.33,
-   "aggressive": 97.83,
-   "patient": 74.33
+   "offensive": 99.8,
+   "defensive": 96.87,
+   "speed": 98.07,
+   "status": 97.57,
+   "aggressive": 97.2,
+   "patient": 74.53
   },
-  "turns_win": 12.574380165289256
+  "turns_win": 12.579646158244131
  },
  {
   "name": "swap5_ralts->azurill",
@@ -229,29 +230,28 @@
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 98.25925925925925,
-  "worst": 96.18518518518518,
+  "n": 3000,
+  "S": 98.46666666666665,
+  "worst": 96.45185185185184,
   "worst_mix": {
-   "salamence": 0.1111111111111111,
-   "public_canonical": 0.1111111111111111,
+   "salamence": 0.2222222222222222,
    "offensive": 0.6666666666666666,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.5,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 90.33,
-   "offensive": 99.67,
-   "defensive": 96.83,
-   "speed": 97.83,
-   "status": 97.5,
-   "aggressive": 97.83,
-   "patient": 72.67
+   "public_canonical": 97.9,
+   "glaceon": 99.63,
+   "salamence": 97.77,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 90.53,
+   "offensive": 99.8,
+   "defensive": 96.87,
+   "speed": 98.1,
+   "status": 97.7,
+   "aggressive": 97.27,
+   "patient": 73.73
   },
-  "turns_win": 12.630448615972002
+  "turns_win": 12.642816292813116
  },
  {
   "name": "swap5_ralts->feebas",
@@ -315,367 +315,29 @@
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 97.77777777777777,
-  "worst": 96.01851851851852,
-  "worst_mix": {
-   "public_canonical": 0.8888888888888888,
-   "glaceon_for_roserade_salamence": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 96.67,
-   "glaceon": 100.0,
-   "salamence": 97.33,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 90.83,
-   "offensive": 99.67,
-   "defensive": 96.33,
-   "speed": 97.17,
-   "status": 97.17,
-   "aggressive": 97.83,
-   "patient": 73.17
-  },
-  "turns_win": 12.63995539270352
- },
- {
-  "name": "swap3_alakazam->primeape",
-  "tags": [
-   "swap"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "primeape",
-    "moves": [
-     "ice-punch",
-     "seed-bomb",
-     "cross-chop",
-     "earthquake"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 99.07407407407408,
-  "worst": 95.74074074074072,
+  "n": 3000,
+  "S": 98.37407407407407,
+  "worst": 96.39999999999999,
   "worst_mix": {
    "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
+   "offensive": 0.5555555555555556,
+   "patient": 0.1111111111111111,
+   "glaceon_salamence": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 99.0,
-   "glaceon": 99.33,
-   "salamence": 97.83,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.0,
+   "public_canonical": 97.67,
+   "glaceon": 99.6,
+   "salamence": 97.57,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 90.77,
    "offensive": 99.83,
-   "defensive": 96.33,
-   "speed": 99.33,
-   "status": 98.67,
-   "aggressive": 45.5,
-   "patient": 67.0
+   "defensive": 96.67,
+   "speed": 98.1,
+   "status": 97.37,
+   "aggressive": 97.2,
+   "patient": 73.47
   },
-  "turns_win": 13.105483816870702
- },
- {
-  "name": "v2",
-  "tags": [
-   "base"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
-  "worst_mix": {
-   "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.83,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 96.67,
-   "patient": 69.33
-  },
-  "turns_win": 13.087710920089144
- },
- {
-  "name": "pol_g0.2_k0.45",
-  "tags": [
-   "policy"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "policies/hedge/g0.2_k0.45.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
-  "worst_mix": {
-   "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.67,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 96.33,
-   "patient": 69.33
-  },
-  "turns_win": 13.099060359929926
- },
- {
-  "name": "pol_g0.2_k0.564",
-  "tags": [
-   "policy"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "policies/hedge/g0.2_k0.564.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
-  "worst_mix": {
-   "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.83,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 96.67,
-   "patient": 69.33
-  },
-  "turns_win": 13.087233365170327
+  "turns_win": 12.651994147954964
  },
  {
   "name": "pol_g0.2_k0.7",
@@ -739,113 +401,28 @@
    }
   ],
   "policy": "policies/hedge/g0.2_k0.7.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98888888888888,
   "worst_mix": {
    "salamence": 0.2222222222222222,
    "offensive": 0.6666666666666666,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.33,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 96.67,
-   "patient": 69.33
+   "public_canonical": 98.3,
+   "glaceon": 99.6,
+   "salamence": 97.8,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 92.1,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.73,
+   "aggressive": 97.17,
+   "patient": 69.7
   },
-  "turns_win": 13.084408345277911
- },
- {
-  "name": "pol_g0.301_k0.45",
-  "tags": [
-   "policy"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "policies/hedge/g0.301_k0.45.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
-  "worst_mix": {
-   "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.67,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 96.33,
-   "patient": 69.33
-  },
-  "turns_win": 13.099538143016403
+  "turns_win": 13.082922484811858
  },
  {
   "name": "pol_g0.301_k0.7",
@@ -909,198 +486,28 @@
    }
   ],
   "policy": "policies/hedge/g0.301_k0.7.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98888888888888,
   "worst_mix": {
    "salamence": 0.2222222222222222,
    "offensive": 0.6666666666666666,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.33,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 96.67,
-   "patient": 69.33
+   "public_canonical": 98.3,
+   "glaceon": 99.6,
+   "salamence": 97.8,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 92.03,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.7,
+   "aggressive": 97.17,
+   "patient": 69.7
   },
-  "turns_win": 13.084886128364388
- },
- {
-  "name": "pol_g0.4_k0.45",
-  "tags": [
-   "policy"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "policies/hedge/g0.4_k0.45.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
-  "worst_mix": {
-   "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.5,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 95.5,
-   "patient": 69.33
-  },
-  "turns_win": 13.154790371433126
- },
- {
-  "name": "pol_g0.4_k0.564",
-  "tags": [
-   "policy"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "policies/hedge/g0.4_k0.564.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
-  "worst_mix": {
-   "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.67,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 95.33,
-   "patient": 69.33
-  },
-  "turns_win": 13.163876932886977
+  "turns_win": 13.08248504898842
  },
  {
   "name": "pol_g0.4_k0.7",
@@ -1164,28 +571,623 @@
    }
   ],
   "policy": "policies/hedge/g0.4_k0.7.py",
-  "n": 600,
-  "S": 98.61111111111111,
-  "worst": 95.7037037037037,
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98888888888888,
   "worst_mix": {
    "salamence": 0.2222222222222222,
    "offensive": 0.6666666666666666,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.67,
-   "glaceon": 100.0,
-   "salamence": 97.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 91.17,
-   "offensive": 99.5,
-   "defensive": 98.17,
-   "speed": 98.67,
-   "status": 97.67,
-   "aggressive": 95.17,
-   "patient": 69.33
+   "public_canonical": 98.3,
+   "glaceon": 99.6,
+   "salamence": 97.8,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 91.7,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.7,
+   "aggressive": 95.53,
+   "patient": 69.7
   },
-  "turns_win": 13.165576646993141
+  "turns_win": 13.165152818943813
+ },
+ {
+  "name": "v2",
+  "tags": [
+   "base"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "submission/policy_v2.py",
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98148148148148,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 98.3,
+   "glaceon": 99.57,
+   "salamence": 97.77,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 92.0,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.7,
+   "aggressive": 97.13,
+   "patient": 69.7
+  },
+  "turns_win": 13.085295240519216
+ },
+ {
+  "name": "pol_g0.2_k0.45",
+  "tags": [
+   "policy"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "policies/hedge/g0.2_k0.45.py",
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98148148148148,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 98.3,
+   "glaceon": 99.57,
+   "salamence": 97.77,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 91.97,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.73,
+   "aggressive": 97.03,
+   "patient": 69.7
+  },
+  "turns_win": 13.097998663654586
+ },
+ {
+  "name": "pol_g0.2_k0.564",
+  "tags": [
+   "policy"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "policies/hedge/g0.2_k0.564.py",
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98148148148148,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 98.3,
+   "glaceon": 99.57,
+   "salamence": 97.77,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 92.07,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.73,
+   "aggressive": 97.13,
+   "patient": 69.7
+  },
+  "turns_win": 13.08573246381422
+ },
+ {
+  "name": "pol_g0.301_k0.45",
+  "tags": [
+   "policy"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "policies/hedge/g0.301_k0.45.py",
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98148148148148,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 98.3,
+   "glaceon": 99.57,
+   "salamence": 97.77,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 91.9,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.7,
+   "aggressive": 97.03,
+   "patient": 69.7
+  },
+  "turns_win": 13.097562527843188
+ },
+ {
+  "name": "pol_g0.4_k0.45",
+  "tags": [
+   "policy"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "policies/hedge/g0.4_k0.45.py",
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98148148148148,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 98.3,
+   "glaceon": 99.57,
+   "salamence": 97.77,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 91.57,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.7,
+   "aggressive": 96.0,
+   "patient": 69.7
+  },
+  "turns_win": 13.155010355265254
+ },
+ {
+  "name": "pol_g0.4_k0.564",
+  "tags": [
+   "policy"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "policies/hedge/g0.4_k0.564.py",
+  "n": 3000,
+  "S": 98.75925925925925,
+  "worst": 95.98148148148148,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 98.3,
+   "glaceon": 99.57,
+   "salamence": 97.77,
+   "glaceon_salamence": 99.83,
+   "glaceon_for_roserade_salamence": 91.67,
+   "offensive": 99.77,
+   "defensive": 97.37,
+   "speed": 98.6,
+   "status": 97.7,
+   "aggressive": 95.57,
+   "patient": 69.7
+  },
+  "turns_win": 13.16207171314741
+ },
+ {
+  "name": "swap3_alakazam->primeape",
+  "tags": [
+   "swap"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "primeape",
+    "moves": [
+     "ice-punch",
+     "seed-bomb",
+     "cross-chop",
+     "earthquake"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "submission/policy_v2.py",
+  "n": 3000,
+  "S": 98.97407407407407,
+  "worst": 95.82222222222222,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 98.8,
+   "glaceon": 99.03,
+   "salamence": 97.63,
+   "glaceon_salamence": 99.9,
+   "glaceon_for_roserade_salamence": 91.77,
+   "offensive": 99.7,
+   "defensive": 97.0,
+   "speed": 99.03,
+   "status": 97.9,
+   "aggressive": 48.0,
+   "patient": 68.93
+  },
+  "turns_win": 13.102502422237814
  },
  {
   "name": "swap0_swinub->marill",
@@ -1249,198 +1251,28 @@
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 99.18518518518518,
-  "worst": 95.42592592592592,
+  "n": 3000,
+  "S": 99.02962962962962,
+  "worst": 95.63703703703703,
   "worst_mix": {
    "salamence": 0.2222222222222222,
    "offensive": 0.6666666666666666,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 98.83,
-   "glaceon": 99.83,
-   "salamence": 97.33,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 90.67,
-   "offensive": 99.67,
-   "defensive": 97.83,
-   "speed": 99.5,
-   "status": 97.83,
-   "aggressive": 97.83,
-   "patient": 66.17
+   "public_canonical": 98.8,
+   "glaceon": 99.77,
+   "salamence": 97.4,
+   "glaceon_salamence": 99.97,
+   "glaceon_for_roserade_salamence": 92.6,
+   "offensive": 99.53,
+   "defensive": 98.23,
+   "speed": 98.8,
+   "status": 97.37,
+   "aggressive": 97.13,
+   "patient": 68.73
   },
-  "turns_win": 14.019448429778416
- },
- {
-  "name": "lead_ralts",
-  "tags": [
-   "lead"
-  ],
-  "team": [
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   },
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "weavile",
-    "moves": [
-     "ice-punch",
-     "night-slash",
-     "brick-break",
-     "x-scissor"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   }
-  ],
-  "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 98.05555555555556,
-  "worst": 95.25925925925925,
-  "worst_mix": {
-   "salamence": 0.2222222222222222,
-   "offensive": 0.6666666666666666,
-   "patient": 0.1111111111111111
-  },
-  "per": {
-   "public_canonical": 97.5,
-   "glaceon": 99.83,
-   "salamence": 96.5,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 89.33,
-   "offensive": 99.67,
-   "defensive": 95.67,
-   "speed": 97.5,
-   "status": 95.83,
-   "aggressive": 97.83,
-   "patient": 66.33
-  },
-  "turns_win": 12.646718146718147
- },
- {
-  "name": "swap2_weavile->primeape",
-  "tags": [
-   "swap"
-  ],
-  "team": [
-   {
-    "species": "swinub",
-    "moves": [
-     "ice-shard",
-     "earthquake",
-     "ice-beam",
-     "take-down"
-    ]
-   },
-   {
-    "species": "slaking",
-    "moves": [
-     "strength",
-     "earthquake",
-     "ice-punch",
-     "fire-punch"
-    ]
-   },
-   {
-    "species": "primeape",
-    "moves": [
-     "ice-punch",
-     "seed-bomb",
-     "cross-chop",
-     "earthquake"
-    ]
-   },
-   {
-    "species": "alakazam",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "energy-ball",
-     "focus-blast"
-    ]
-   },
-   {
-    "species": "sneasel",
-    "moves": [
-     "ice-shard",
-     "ice-punch",
-     "brick-break",
-     "shadow-claw"
-    ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
-   }
-  ],
-  "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 97.5925925925926,
-  "worst": 95.13888888888889,
-  "worst_mix": {
-   "speed": 0.3333333333333333,
-   "offensive": 0.5,
-   "glaceon_for_roserade_salamence": 0.16666666666666666
-  },
-  "per": {
-   "public_canonical": 97.67,
-   "glaceon": 95.17,
-   "salamence": 97.17,
-   "glaceon_salamence": 98.33,
-   "glaceon_for_roserade_salamence": 82.0,
-   "offensive": 98.17,
-   "defensive": 96.33,
-   "speed": 97.17,
-   "status": 98.17,
-   "aggressive": 95.83,
-   "patient": 81.67
-  },
-  "turns_win": 13.164471570831996
+  "turns_win": 14.027694753577107
  },
  {
   "name": "swap0_swinub->azurill",
@@ -1504,42 +1336,51 @@
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 98.14814814814815,
-  "worst": 95.12962962962962,
+  "n": 3000,
+  "S": 98.42592592592591,
+  "worst": 95.25185185185184,
   "worst_mix": {
    "salamence": 0.2222222222222222,
    "offensive": 0.6666666666666666,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.67,
-   "glaceon": 99.83,
-   "salamence": 96.5,
-   "glaceon_salamence": 100.0,
+   "public_canonical": 98.33,
+   "glaceon": 99.53,
+   "salamence": 96.73,
+   "glaceon_salamence": 99.87,
    "glaceon_for_roserade_salamence": 88.33,
-   "offensive": 99.5,
-   "defensive": 96.0,
-   "speed": 97.67,
-   "status": 95.83,
-   "aggressive": 98.5,
-   "patient": 66.17
+   "offensive": 99.33,
+   "defensive": 96.17,
+   "speed": 98.07,
+   "status": 96.0,
+   "aggressive": 97.63,
+   "patient": 67.8
   },
-  "turns_win": 13.546975546975547
+  "turns_win": 13.573039121217962
  },
  {
-  "name": "swap0_swinub->feebas",
+  "name": "lead_ralts",
   "tags": [
-   "swap"
+   "lead"
   ],
   "team": [
    {
-    "species": "feebas",
+    "species": "ralts",
     "moves": [
-     "secret-power",
-     "surf",
-     "waterfall",
-     "blizzard"
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   },
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
     ]
    },
    {
@@ -1577,41 +1418,31 @@
      "brick-break",
      "shadow-claw"
     ]
-   },
-   {
-    "species": "ralts",
-    "moves": [
-     "psychic",
-     "shadow-ball",
-     "thunderbolt",
-     "magical-leaf"
-    ]
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 97.79629629629629,
-  "worst": 94.88888888888889,
+  "n": 3000,
+  "S": 98.27037037037036,
+  "worst": 95.13703703703703,
   "worst_mix": {
-   "salamence": 0.1111111111111111,
-   "public_canonical": 0.1111111111111111,
+   "salamence": 0.2222222222222222,
    "offensive": 0.6666666666666666,
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 96.17,
-   "glaceon": 98.67,
-   "salamence": 96.17,
-   "glaceon_salamence": 99.83,
-   "glaceon_for_roserade_salamence": 90.0,
-   "offensive": 99.67,
-   "defensive": 96.83,
-   "speed": 97.83,
-   "status": 95.5,
-   "aggressive": 96.67,
-   "patient": 63.67
+   "public_canonical": 97.87,
+   "glaceon": 99.57,
+   "salamence": 97.27,
+   "glaceon_salamence": 99.87,
+   "glaceon_for_roserade_salamence": 89.73,
+   "offensive": 99.6,
+   "defensive": 95.77,
+   "speed": 98.0,
+   "status": 96.43,
+   "aggressive": 97.2,
+   "patient": 64.1
   },
-  "turns_win": 13.322017458777886
+  "turns_win": 12.653306290644517
  },
  {
   "name": "swap0_swinub->pichu",
@@ -1675,8 +1506,8 @@
    }
   ],
   "policy": "submission/policy_v2.py",
-  "n": 600,
-  "S": 98.38888888888889,
+  "n": 3000,
+  "S": 98.58518518518518,
   "worst": 94.88888888888889,
   "worst_mix": {
    "salamence": 0.2222222222222222,
@@ -1684,19 +1515,189 @@
    "patient": 0.1111111111111111
   },
   "per": {
-   "public_canonical": 97.5,
-   "glaceon": 100.0,
-   "salamence": 97.17,
-   "glaceon_salamence": 100.0,
-   "glaceon_for_roserade_salamence": 90.0,
-   "offensive": 99.33,
-   "defensive": 97.67,
-   "speed": 98.33,
-   "status": 95.83,
-   "aggressive": 96.67,
-   "patient": 63.67
+   "public_canonical": 98.17,
+   "glaceon": 99.57,
+   "salamence": 97.53,
+   "glaceon_salamence": 99.87,
+   "glaceon_for_roserade_salamence": 90.53,
+   "offensive": 99.6,
+   "defensive": 96.77,
+   "speed": 98.47,
+   "status": 96.4,
+   "aggressive": 97.13,
+   "patient": 61.33
   },
-  "turns_win": 13.108894965417404
+  "turns_win": 13.109816168185183
+ },
+ {
+  "name": "swap0_swinub->feebas",
+  "tags": [
+   "swap"
+  ],
+  "team": [
+   {
+    "species": "feebas",
+    "moves": [
+     "secret-power",
+     "surf",
+     "waterfall",
+     "blizzard"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "weavile",
+    "moves": [
+     "ice-punch",
+     "night-slash",
+     "brick-break",
+     "x-scissor"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "submission/policy_v2.py",
+  "n": 3000,
+  "S": 97.86296296296297,
+  "worst": 94.48148148148147,
+  "worst_mix": {
+   "salamence": 0.2222222222222222,
+   "offensive": 0.6666666666666666,
+   "patient": 0.1111111111111111
+  },
+  "per": {
+   "public_canonical": 97.07,
+   "glaceon": 98.13,
+   "salamence": 96.1,
+   "glaceon_salamence": 99.87,
+   "glaceon_for_roserade_salamence": 92.47,
+   "offensive": 99.47,
+   "defensive": 96.3,
+   "speed": 97.23,
+   "status": 95.17,
+   "aggressive": 97.13,
+   "patient": 61.33
+  },
+  "turns_win": 13.3243173288469
+ },
+ {
+  "name": "swap2_weavile->primeape",
+  "tags": [
+   "swap"
+  ],
+  "team": [
+   {
+    "species": "swinub",
+    "moves": [
+     "ice-shard",
+     "earthquake",
+     "ice-beam",
+     "take-down"
+    ]
+   },
+   {
+    "species": "slaking",
+    "moves": [
+     "strength",
+     "earthquake",
+     "ice-punch",
+     "fire-punch"
+    ]
+   },
+   {
+    "species": "primeape",
+    "moves": [
+     "ice-punch",
+     "seed-bomb",
+     "cross-chop",
+     "earthquake"
+    ]
+   },
+   {
+    "species": "alakazam",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "energy-ball",
+     "focus-blast"
+    ]
+   },
+   {
+    "species": "sneasel",
+    "moves": [
+     "ice-shard",
+     "ice-punch",
+     "brick-break",
+     "shadow-claw"
+    ]
+   },
+   {
+    "species": "ralts",
+    "moves": [
+     "psychic",
+     "shadow-ball",
+     "thunderbolt",
+     "magical-leaf"
+    ]
+   }
+  ],
+  "policy": "submission/policy_v2.py",
+  "n": 3000,
+  "S": 96.74814814814813,
+  "worst": 94.30833333333334,
+  "worst_mix": {
+   "public_canonical": 0.75,
+   "glaceon_for_roserade_salamence": 0.125,
+   "glaceon": 0.125
+  },
+  "per": {
+   "public_canonical": 96.2,
+   "glaceon": 94.8,
+   "salamence": 97.13,
+   "glaceon_salamence": 98.73,
+   "glaceon_for_roserade_salamence": 82.47,
+   "offensive": 97.1,
+   "defensive": 95.47,
+   "speed": 96.87,
+   "status": 96.17,
+   "aggressive": 96.07,
+   "patient": 82.23
+  },
+  "turns_win": 13.1434332354744
  },
  {
   "name": "swap0_swinub->bidoof",
