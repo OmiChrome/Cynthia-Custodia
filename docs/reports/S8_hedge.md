@@ -46,3 +46,20 @@ Heracross is the natural fallback if the board ever turns out to weight `patient
 - **Adopted as v2.1:** `submission/team_v2_1.json` with the unchanged `submission/policy_v2.py`.
 
 **Risk:** the private `aggressive` Cynthia drops from 97.3% to 49.1%. None of the 8,898 plausible board mixes uses `aggressive`, so the worst-case check cannot see it. If the board ever adds `aggressive`, v2 is the safer pick.
+
+## Generalization check with the policy (gen90)
+
+**Setup:** v2, v2.1 and v2 + Heracross-for-Weavile, each with `submission/policy_v2.py` (sandboxed) and no Giratina swap.
+- Opponents: the Session 5 fresh pool (100 unseen Cynthia teams) plus aggressive and patient.
+- 500 battles per opponent on seeds 90,000,000+, the same seeds for every entry: 153,000 battles on the original sim.
+- `tools/gen_analyze.py` → `checkpoints/org/gen_gen90.json`.
+
+| entry | fitted S (S8) | mean G | worst-25% G | dG vs v2 | aggressive | patient |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| v2.1 (Primeape) | 98.97 | 71.32 | 27.42 | −8.04 (z −42) | 46.6 | 71.0 |
+| v2 | 98.76 | 79.36 | 44.99 | 0 | 97.0 | 67.8 |
+| Heracross | 98.45 | **82.77** | **49.97** | +3.41 (z 18) | 98.8 | 98.0 |
+
+**Safe pick** (highest mean G with fitted S ≥ 98.4): **Heracross**, `submission/team_safe.json`.
+
+**Leaderboard pick:** v2.1. It generalizes worst of the three. Its Primeape gain is specific to the known board mix.
