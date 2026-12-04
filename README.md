@@ -1,5 +1,7 @@
 <img src="assets/hero.svg" width="100%">
 
+<p align="center">🎮 <b>Official simulator:</b> <a href="https://cynthias-gauntlet.onrender.com/">cynthias-gauntlet.onrender.com</a> (by the organizers, Custodia x WiTS)</p>
+
 <p align="center"><a href="https://omichrome.github.io/Cynthia-Custodia/"><img src="https://img.shields.io/badge/%F0%9F%8C%B8%20Live%20site-omichrome.github.io%2FCynthia--Custodia-F08FA8?style=for-the-badge&labelColor=3A2540" alt="🌸 Live site"></a></p>
 
 <table>
@@ -16,6 +18,7 @@
 ![battles simulated](https://img.shields.io/badge/battles%20simulated-110.9M-D8B46A?style=for-the-badge&labelColor=3A2540)
 ![holdout verified](https://img.shields.io/badge/holdout-verified%20%E2%9C%93-3A2540?style=for-the-badge&labelColor=F08FA8)
 ![policy](https://img.shields.io/badge/with%20policy-P%2085.0%25-F6C1CE?style=for-the-badge&labelColor=3A2540)
+[![Official simulator](https://img.shields.io/badge/Official%20simulator-cynthias--gauntlet.onrender.com-F08FA8?style=for-the-badge&labelColor=3A2540)](https://cynthias-gauntlet.onrender.com/)
 
 </td>
 </tr>
