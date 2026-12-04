@@ -100,7 +100,17 @@ MEOMEOW, DataSage and the starter: 300 battles per variant on seeds 50,000+.
 
 **v2.1** (`submission/team_v2_1.json`, Alakazam → Primeape, same policy): on a paired holdout (seeds 80,000,000+, same seeds, 10,000 battles per fitted variant) it scores **99.02** against v2's 98.68 (+0.34 pp, z 4.63), with the worst case over plausible board mixes +0.09 pp (95.81). Rank 1 with probability 99.98%. Trade-off: the private `aggressive` Cynthia drops from 97.3% to 49.1%; no plausible board mix uses it.
 
-Bootstrapping 1,800-battle board samples from our holdout: **rank 1 with probability 99.6%**. The weak spot is the hidden `patient` Cynthia (68.9%), which the board mix does not seem to use.
+Bootstrapping 1,800-battle board samples from our holdout: **rank 1 with probability 99.6%**.
+
+**Which file to submit** (both with `submission/policy_v2.py`, public roster without the Giratina swap). Generalization: 100 unseen Cynthia teams (Session 5 fresh pool), 500 battles each, seeds 90,000,000+, original simulator, sandboxed:
+
+| pick | team | fitted S | mean G | worst-25% G | aggressive | patient |
+|---|---|:-:|:-:|:-:|:-:|:-:|
+| **Leaderboard pick** (v2.1) | `submission/team_v2_1.json` | 98.97 | 71.32 | 27.42 | 46.6 | 71.0 |
+| v2 | `submission/team_v2.json` | 98.76 | 79.36 | 44.99 | 97.0 | 67.8 |
+| **Safe pick** (Heracross for Weavile) | `submission/team_safe.json` | 98.45 | **82.77** | **49.97** | 98.8 | 98.0 |
+
+Fitted S is from S8 (3,000 battles per variant, same seeds for all three). Use the Leaderboard pick if the test is the board's known mix. Use the Safe pick for unknown tests: it gives up 0.5 pp of fitted S for +11.45 pp mean G. The weak spot is the hidden `patient` Cynthia (68.9%), which the board mix does not seem to use.
 
 <img src="assets/panels/divider_4.gif" width="100%">
 

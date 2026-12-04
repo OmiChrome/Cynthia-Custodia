@@ -368,6 +368,17 @@ def _v21():
             "p_rank1_pct": round(100 * rk["p_rank1_strict"], 2)}
 
 
+def _gen():
+    """Generalization of the team + policy picks (checkpoints/org/gen_gen90.json, tools/gen_analyze.py)."""
+    p = REPO / "checkpoints" / "org" / "gen_gen90.json"
+    if not p.exists():
+        return None
+    g = _read_json(p)
+    return {"entries": g, "seed_start": 90000000, "safe_pick": "hera", "leaderboard_pick": "v21",
+            "safe_minus_leaderboard_G_pp": round(g["hera"]["G"] - g["v21"]["G"], 2),
+            "safe_minus_leaderboard_S_pp": round(g["hera"]["S_fit_S8"] - g["v21"]["S_fit_S8"], 2)}
+
+
 def v2_section() -> dict:
     """v2 = team + policy under the organizers' real setup (docs/POSTMORTEM.md section 4): holdout bench
     checkpoints/org/holdout.json (seeds 60,000,000+, original sim, sandboxed) and rank bootstrap rank_holdout_v2sac.json.
@@ -386,6 +397,7 @@ def v2_section() -> dict:
             "bootstrap_samples": r["B"], "p_rank1": r["p_rank1_strict"], "p_rank1_pct": round(100 * r["p_rank1_strict"], 1),
             "weak_spots": {"patient": me["pat"], "glaceon_for_roserade_salamence": me["g1s5"]},
             "v21": _v21(),
+            "gen": _gen(),
             "source": "checkpoints/org/holdout.json; checkpoints/org/rank_holdout_v2sac.json; submission/team_v2.json"}
 
 
