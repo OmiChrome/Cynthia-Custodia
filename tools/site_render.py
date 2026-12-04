@@ -181,7 +181,7 @@ def blocks(S, D):
     return out
 
 
-FMT = {"pct0": lambda v: f"{round(v)}%", "pct1": lambda v: pct(v)}
+FMT = {"pct0": lambda v: f"{round(v)}%", "pct1": lambda v: pct(v), "pct2": lambda v: pct(v, 2)}
 
 
 def render(S: dict, D: dict) -> str:
