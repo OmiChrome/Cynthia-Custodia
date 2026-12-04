@@ -352,6 +352,22 @@ def policy_section() -> dict:
     return out
 
 
+def _v21():
+    """v2.1 = v2 with Alakazam -> Primeape (submission/team_v2_1.json), adopted on a paired holdout vs v2
+    (seeds 80,000,000+, original sim, sandboxed, same seeds; checkpoints/org/paired_paired80.json)."""
+    p = REPO / "checkpoints" / "org" / "paired_paired80.json"
+    r = REPO / "checkpoints" / "org" / "rank_paired80_primeape.json"
+    if not p.exists() or not r.exists():
+        return None
+    d, rk = _read_json(p), _read_json(r)
+    b = d["primeape"]
+    return {"S": round(b["S_fit"], 2), "S_v2_same_seeds": round(d["v2"]["S_fit"], 2), "dS_pp": round(d["dS_pp"], 2),
+            "z": d["z"], "worst": round(b["worst"], 2), "worst_v2": round(d["v2"]["worst"], 2), "dWorst_pp": round(d["dWorst_pp"], 2),
+            "aggressive": b["per"]["aggressive"], "aggressive_v2": d["v2"]["per"]["aggressive"],
+            "patient": b["per"]["patient"], "n_per_variant": 10000, "seed_start": 80000000,
+            "p_rank1_pct": round(100 * rk["p_rank1_strict"], 2)}
+
+
 def v2_section() -> dict:
     """v2 = team + policy under the organizers' real setup (docs/POSTMORTEM.md section 4): holdout bench
     checkpoints/org/holdout.json (seeds 60,000,000+, original sim, sandboxed) and rank bootstrap rank_holdout_v2sac.json.
@@ -369,6 +385,7 @@ def v2_section() -> dict:
             "S": h["v2sac"]["S"], "board_top": r["board_top"], "board_battles": 1800, "holdout_seed_start": 60000000,
             "bootstrap_samples": r["B"], "p_rank1": r["p_rank1_strict"], "p_rank1_pct": round(100 * r["p_rank1_strict"], 1),
             "weak_spots": {"patient": me["pat"], "glaceon_for_roserade_salamence": me["g1s5"]},
+            "v21": _v21(),
             "source": "checkpoints/org/holdout.json; checkpoints/org/rank_holdout_v2sac.json; submission/team_v2.json"}
 
 

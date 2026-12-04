@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-03T16:39:26",
+ "generated_at": "2026-12-04T05:56:50",
  "battles": {
-  "grand_total": 109590231,
+  "grand_total": 110877349,
   "split": {
    "S1_reconstructed": 4335980,
-   "local_S2_S3": 16357053,
-   "actions": 88897198
+   "local_S2_S3": 16357171,
+   "actions": 90184198
   },
   "by_kind": {
    "search": {
-    "shards": 15576862,
+    "shards": 15576980,
     "s1_reconstructed": 0
    },
    "official": {
@@ -37,18 +37,18 @@
     "s1_reconstructed": 0
    },
    "actions": {
-    "shards": 88897198,
+    "shards": 90184198,
     "s1_reconstructed": 0
    }
   },
   "method": "python tools/simcount.py total (per-process shards + S1 reconstruction, lower bound)"
  },
  "actions": {
-  "runs": 85,
-  "jobs": 1769,
-  "minutes": 7171.0,
-  "hours": 119.5,
-  "battles_counted": 88897198,
+  "runs": 112,
+  "jobs": 2336,
+  "minutes": 7707.5,
+  "hours": 128.5,
+  "battles_counted": 90184198,
   "by_name_prefix": {
    "S3": {
     "battles_run": 59756000,
@@ -74,6 +74,11 @@
     "battles_run": 8967860,
     "battles_new": 6780620,
     "runs": 30
+   },
+   "S8": {
+    "battles_run": 1503700,
+    "battles_new": 1287000,
+    "runs": 27
    },
    "official": {
     "battles_run": 1624000,
@@ -153,6 +158,11 @@
     "battles_run": 8967860,
     "battles_new": 6780620,
     "runs": 30
+   },
+   "S8": {
+    "battles_run": 1503700,
+    "battles_new": 1287000,
+    "runs": 27
    },
    "official": {
     "battles_run": 1624000,
@@ -935,6 +945,21 @@
    "patient": 68.9,
    "glaceon_for_roserade_salamence": 91.1
   },
+  "v21": {
+   "S": 99.02,
+   "S_v2_same_seeds": 98.68,
+   "dS_pp": 0.34,
+   "z": 4.63,
+   "worst": 95.81,
+   "worst_v2": 95.72,
+   "dWorst_pp": 0.09,
+   "aggressive": 49.15,
+   "aggressive_v2": 97.35,
+   "patient": 68.95,
+   "n_per_variant": 10000,
+   "seed_start": 80000000,
+   "p_rank1_pct": 99.98
+  },
   "source": "checkpoints/org/holdout.json; checkpoints/org/rank_holdout_v2sac.json; submission/team_v2.json"
  },
  "facts": {
@@ -1080,7 +1105,7 @@
  },
  "combinatorics": {
   "generated_by": "tools/combinatorics.py",
-  "generated_at": "2026-12-03T16:39:26",
+  "generated_at": "2026-12-04T05:56:50",
   "rules": {
    "team_size": 6,
    "moves_per_mon": 4,
