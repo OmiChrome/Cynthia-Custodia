@@ -1,6 +1,6 @@
 {
- "name": "holdout",
- "seed_start": 60000000,
+ "name": "paired80",
+ "seed_start": 80000000,
  "n": 10000,
  "chunk": 250,
  "opps": [
@@ -18,45 +18,58 @@
  ],
  "entries": [
   {
-   "id": "v2sac",
+   "id": "v2",
    "team": "jobs/org/team_v2_sac.json",
-   "policy": "policies/dev/v2_c2.py"
+   "policy": "submission/policy_v2.py",
+   "n": 10000,
+   "opps": [
+    "defensive",
+    "glaceon_salamence",
+    "offensive",
+    "public_canonical",
+    "speed"
+   ]
   },
   {
-   "id": "v2nonsac",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "policies/dev/v2_c2.py",
-   "n": 4000
+   "id": "v2",
+   "team": "jobs/org/team_v2_sac.json",
+   "policy": "submission/policy_v2.py",
+   "n": 4000,
+   "opps": [
+    "glaceon",
+    "salamence",
+    "glaceon_for_roserade_salamence",
+    "status",
+    "aggressive",
+    "patient"
+   ]
   },
   {
-   "id": "v2ralts",
-   "team": "jobs/org/team_v2_ralts.json",
-   "policy": "policies/dev/v2_c2.py",
-   "n": 4000
+   "id": "primeape",
+   "team": "jobs/org/team_v2_primeape.json",
+   "policy": "submission/policy_v2.py",
+   "n": 10000,
+   "opps": [
+    "defensive",
+    "glaceon_salamence",
+    "offensive",
+    "public_canonical",
+    "speed"
+   ]
   },
   {
-   "id": "ds+ds",
-   "team": "jobs/org/team_datasage.json",
-   "policy": "policies/rivals/datasage_policy.py",
-   "n": 2000
-  },
-  {
-   "id": "meo+meo",
-   "team": "jobs/org/team_meomeow.json",
-   "policy": "policies/rivals/meomeow_policy.py",
-   "n": 2000
-  },
-  {
-   "id": "twk+twk",
-   "team": "jobs/org/team_twinkle.json",
-   "policy": "policies/rivals/twinkle_policy.py",
-   "n": 2000
-  },
-  {
-   "id": "pcsd+pcsd",
-   "team": "jobs/org/team_pcsd.json",
-   "policy": "policies/rivals/pcsd_policy.py",
-   "n": 2000
+   "id": "primeape",
+   "team": "jobs/org/team_v2_primeape.json",
+   "policy": "submission/policy_v2.py",
+   "n": 4000,
+   "opps": [
+    "glaceon",
+    "salamence",
+    "glaceon_for_roserade_salamence",
+    "status",
+    "aggressive",
+    "patient"
+   ]
   }
  ]
 }
