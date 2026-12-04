@@ -66,6 +66,9 @@ def main():
     mine = units(spec)[a.shard::a.of]
     out = Path(a.out).resolve(); out.mkdir(parents=True, exist_ok=True)
     sim = build_sim(Path(tempfile.mkdtemp()))
+    for ex in spec.get("extra_variants", []):  # e.g. pool/fresh/*.json, copied into the temp sim (vendor/sim untouched)
+        exp = ROOT / ex
+        (sim / "variants" / f"{json.loads(exp.read_text())['variant']}.json").write_text(exp.read_text())
     with Pool(a.workers or os.cpu_count(), initializer=_init, initargs=(str(sim),)) as pool, \
             open(out / f"shard-{a.shard}.jsonl", "w") as f:
         for rows in pool.imap_unordered(run_unit, mine):
